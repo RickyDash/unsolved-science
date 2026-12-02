@@ -1,0 +1,56 @@
+{
+  "archive_files": 126,
+  "archive_sha256": "ceb8f69025e44a21ad93f7ef559735e27c6d4acd14f88b3edfbc2519e33a41ca",
+  "columns_in_each_glucose_file": [
+    "bg_ts",
+    "value"
+  ],
+  "day_first_minute_valid_rows": 356146,
+  "distinct_participant_minutes": 340231,
+  "files_with_conflicting_minutes": 4,
+  "files_with_day_first_only_dates": 17,
+  "glucose_csv_files": 17,
+  "minute_histogram": [
+    {
+      "distinct_values": 1,
+      "minutes": 324320,
+      "rows": 1
+    },
+    {
+      "distinct_values": 1,
+      "minutes": 15658,
+      "rows": 2
+    },
+    {
+      "distinct_values": 2,
+      "minutes": 249,
+      "rows": 2
+    },
+    {
+      "distinct_values": 2,
+      "minutes": 1,
+      "rows": 3
+    },
+    {
+      "distinct_values": 3,
+      "minutes": 3,
+      "rows": 3
+    }
+  ],
+  "minutes_with_conflicting_values": 253,
+  "month_first_minute_rows": {
+    "different": 131614,
+    "invalid": 211951,
+    "same": 12581
+  },
+  "record": "https://zenodo.org/records/15806142",
+  "repeated_participant_minutes": 15911,
+  "rows": 356146,
+  "rows_beyond_first_per_minute": 15915,
+  "rows_matching_readme_format_with_seconds": 0,
+  "unordered_pairs_within_participant_and_minute": {
+    "equal": 15659,
+    "total": 15919,
+    "unequal": 260
+  }
+}

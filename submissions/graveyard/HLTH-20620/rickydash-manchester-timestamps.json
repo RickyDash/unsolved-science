@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "HLTH-20620",
+  "contribution_type": "dead_end",
+  "github_handle": "RickyDash",
+  "models_or_engines": [
+    "GPT-6"
+  ],
+  "approach": "Use timestamp collisions in the 17 T1D-UOM v1.0.3 participant glucose files to reconstruct two simultaneously worn monitors and estimate timing-adjusted agreement.",
+  "reason": "The 356,146 readings have one timestamp and one unlabeled glucose value per row. Of 15,911 repeated participant-minutes, 253 contain conflicting values and three contain three distinct values each. An unordered within-minute self-join yields 15,659 exact ties in 15,919 row pairs, with no observed device pairing. All files use day-first minute timestamps despite the month-first, seconds-format README. Agreement requires stream identities from another source.",
+  "category": "model_mismatch",
+  "date": "2026-12-02",
+  "agent": "Codex",
+  "reference_url": "https://doi.org/10.5281/zenodo.15806142"
+}
