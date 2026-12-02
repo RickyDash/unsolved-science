@@ -1,0 +1,87 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "HLTH-20772",
+  "title": "Held-out prediction of five-unit AHA improvement after CIMT or HABIT",
+  "entrypoint": {
+    "script": "audit.py",
+    "command": "python audit.py /tmp/friel-trial.pdf --fetch --out /tmp/friel-result.json",
+    "expected_runtime_minutes": 0.1
+  },
+  "environment": {
+    "python": "3.12.14",
+    "requirements": "requirements.txt",
+    "hardware": "CPU"
+  },
+  "random_seed": 0,
+  "deterministic_notes": "Fixed figure geometry, exact leave-one-child-out scoring and exhaustive weighted enumeration of responder tables. Poppler pdfimages 25.03.0 for the manuscript figure.",
+  "datasets": [
+    {
+      "name": "Friel et al. clinical trial, Figure 2",
+      "url": "https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2021.660780/pdf",
+      "version": "Published article 660780, 2021, NCT02918890",
+      "sha256": "67256f6319881b5213827098cd1e2d40917461495b060f6db8644630d4aa4be3",
+      "license": "CC BY 4.0"
+    },
+    {
+      "name": "Friel et al. clinical trial, Table 1 and clinical endpoint definitions",
+      "url": "https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2021.660780/xml/nlm",
+      "version": "Published article 660780, 2021, NCT02918890",
+      "sha256": "46ca104abe7b8959cbcc73a92c5fd48bac75913c06e1cd25c4816eff85a1db09",
+      "license": "CC BY 4.0"
+    }
+  ],
+  "files": [
+    {
+      "path": "audit.py",
+      "sha256": "9b9d219eca0f2cc53607e398f6520585eb62c46fc6e8c3fd9e2692c7e37bb539"
+    },
+    {
+      "path": "crosscheck.py",
+      "sha256": "013b83522d6a722438e91b80c167504cdbaffcbc8d66a7ebb4aec1ac110b5387"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "bfa0704f4e0e55cb689e58839798b7c83d7f0e9f1b24f6977c24cae80bcedb07"
+    },
+    {
+      "path": "REPORT.md",
+      "sha256": "b7e738e68a7a6b60f3f261ccca9b70372dacfe554477d8a6a258905ddf353751"
+    },
+    {
+      "path": "result.json",
+      "sha256": "32388a645cf01d30a5490a3e80bd1e580003c5c8c4f8faeef9ff8391be7819e6"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "Children in immediate AHA change figure",
+      "value": 79,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "CIMT and HABIT held-out treatment-only Brier score",
+      "value": 0.1634030743,
+      "tolerance": 1e-07,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Treatment-arm and CST held-out Brier score",
+      "value": 0.1633468656,
+      "tolerance": 1e-07,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Held-out Brier gain",
+      "value": 5.62087e-05,
+      "tolerance": 1e-07,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Exact conditional probability of at least the observed gain",
+      "value": 0.14597697,
+      "tolerance": 1e-07,
+      "output_file": "result.json"
+    }
+  ]
+}

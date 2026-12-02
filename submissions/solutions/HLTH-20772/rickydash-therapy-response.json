@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "HLTH-20772",
+  "contribution_type": "reduction",
+  "github_handle": "RickyDash",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "summary": "In a 79-child randomized therapy trial, adding published CST class to assigned therapy changed held-out Brier score for a blinded five-unit AHA improvement from 0.163403 to 0.163347.",
+  "date": "2026-12-02",
+  "agent": "Codex",
+  "artifact_file": "artifacts/rickydash-therapy-response/repro.json",
+  "reduction": {
+    "target": "HLTH-20772 held-out functional response prediction under named intensive therapies",
+    "argument": "Reduce the forecast for one actual clinical threshold to six sufficient responder-count cells. Test whether adding the published CST category improves held-out probabilities beyond the assigned therapy alone, and exactly enumerate the conditional comparison."
+  },
+  "novelty": {
+    "class": "special_case",
+    "searched": [
+      "Friel et al. 2021, doi:10.3389/fneur.2021.660780",
+      "Registration NCT02918890, Table 1 and Figure 2",
+      "Upstream PRs, claims, verified, milestones and Graveyard",
+      "Official offline and online prior-art checks"
+    ],
+    "claim_delta": "The trial reports means and threshold totals. This check reconstructs the arm-specific category counts, resolves reversed arm denominators from the figure, and scores predictions held out by child."
+  },
+  "impact": {
+    "what": "Reported CST class changed held-out Brier error for clinically detectable AHA improvement by less than 0.0001 under the primary rule; other fixed smoothing choices changed the sign.",
+    "why_it_matters": "The published arm-by-category response counts suggest group differences. Held-out probability scoring quantifies what those differences add when estimating one child’s measured response.",
+    "honest_size": "ant",
+    "honest_size_reason": "A specific blinded endpoint in one 79-child classified trial sample.",
+    "if_scaled": "Independent trials with linked baseline clinical scores could compare these probabilities to stronger clinical baselines and assess transport.",
+    "limits": "The public functional outcome figure provides group labels and observed threshold outcomes. Age and severity are unavailable at child level. Rare cells are small. Scores do not establish equivalence or select therapy."
+  },
+  "references": [
+    "https://doi.org/10.3389/fneur.2021.660780",
+    "https://clinicaltrials.gov/study/NCT02918890",
+    "https://github.com/Okidoki9903/unsolved-science/pull/2482"
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "source_sha256": "67256f6319881b5213827098cd1e2d40917461495b060f6db8644630d4aa4be3",
+  "visit": "immediate post-treatment minus pre-treatment",
+  "threshold_aha_units": 5,
+  "n": 79,
+  "arms": {
+    "CIMT": {
+      "ipsilateral": {
+        "n": 26,
+        "reached_threshold": 2,
+        "proportion": 0.07692307692307693,
+        "exact_95": [
+          0.009455391003251528,
+          0.251302916695431
+        ]
+      },
+      "bilateral": {
+        "n": 7,
+        "reached_threshold": 0,
+        "proportion": 0.0,
+        "exact_95": [
+          0.0,
+          0.4096163972250487
+        ]
+      },
+      "contralateral": {
+        "n": 7,
+        "reached_threshold": 3,
+        "proportion": 0.42857142857142855,
+        "exact_95": [
+          0.09898827844243689,
+          0.81594843235993
+        ]
+      }
+    },
+    "HABIT": {
+      "ipsilateral": {
+        "n": 30,
+        "reached_threshold": 9,
+        "proportion": 0.3,
+        "exact_95": [
+          0.14734518475470124,
+          0.49395904146290204
+        ]
+      },
+      "bilateral": {
+        "n": 6,
+        "reached_threshold": 2,
+        "proportion": 0.3333333333333333,
+        "exact_95": [
+          0.043271868292889565,
+          0.7772219044964505
+        ]
+      },
+      "contralateral": {
+        "n": 3,
+        "reached_threshold": 0,
+        "proportion": 0.0,
+        "exact_95": [
+          0.0,
+          0.7075982261787133
+        ]
+      }
+    }
+  },
+  "primary_jeffreys": {
+    "n_scored": 79,
+    "arm_brier": 0.1634030742599389,
+    "arm_and_class_brier": 0.16334686557318356,
+    "brier_gain": 5.6208686755355276e-05
+  },
+  "exact_test": {
+    "weighted_assignments_at_least_as_favorable": 160991914435092,
+    "weighted_assignments": 1102858285400352,
+    "distinct_tables": 588,
+    "conditional_one_sided_p": 0.1459769732578559
+  },
+  "sensitivities": {
+    "laplace": {
+      "n_scored": 79,
+      "arm_brier": 0.16337059672889104,
+      "arm_and_class_brier": 0.16395984884660306,
+      "brier_gain": -0.0005892521177120326
+    },
+    "raw": {
+      "n_scored": 79,
+      "arm_brier": 0.16355436618041574,
+      "arm_and_class_brier": 0.164457052835433,
+      "brier_gain": -0.0009026866550172531
+    },
+    "five_child_arm_prior": {
+      "n_scored": 79,
+      "arm_brier": 0.1634030742599389,
+      "arm_and_class_brier": 0.16132061020242566,
+      "brier_gain": 0.0020824640575132607
+    },
+    "score_cells_n_at_least_4": {
+      "n_scored": 76,
+      "arm_brier": 0.166420983425032,
+      "arm_and_class_brier": 0.1686982769335285,
+      "brier_gain": -0.002277293508496516
+    }
+  }
+}
