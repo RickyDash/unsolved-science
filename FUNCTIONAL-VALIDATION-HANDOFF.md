@@ -1,12 +1,15 @@
 # Functional measurement research handoff
 
-2 December 2026. Each row represents a separate result ready for scientific review. Cloud authenticated as RickyDash and pushed the fork branches. GitHub declined Cloud's upstream draft PR creation with HTTP 403. The authorized Mac can use the branch heads below. The submissions contain aggregate results and publicly downloadable source references.
+2 December 2026. Each row represents a separate result ready for scientific review. Cloud authenticated as RickyDash and pushed the fork branches. GitHub declined the Actigraph upstream draft PR request with HTTP 403. The HABIT branch is ready on the fork. Its upstream submission awaits the owner's return of control. The authorized Mac can use the branch heads below. The submissions contain aggregate results and publicly downloadable source references.
 
 | Ready fork branch | Checked result | Checks that passed |
 | --- | --- | --- |
 | [Actigraph and AHA](https://github.com/RickyDash/unsolved-science/tree/research/hlth-20772-actigraph-aha) · [Pinned report](https://github.com/RickyDash/unsolved-science/blob/68d9565daafc5d1f6a98459cdcbc52e873279447/submissions/solutions/HLTH-20772/artifacts/rickydash-actigraph-aha/REPORT.md) | 50 participants with unilateral cerebral palsy. Adding bilateral wrist asymmetry to age and MACS lowered same-session held-out AHA RMSE from 9.57 to 7.00 units. The 95% participant-bootstrap interval for the 2.56-unit gain was 0.94–4.59. | Fresh download and byte-identical rerun, independent XML decoding and alternative fits including all bootstrap intervals, manifest checksum validation, submission schema and changed-file CI. The project’s online prior-art checker returned unchecked after partial API errors. |
+| [HABIT and timed hand function](https://github.com/RickyDash/unsolved-science/tree/research/hlth-20772-habit-dexterity) · [Pinned report](https://github.com/RickyDash/unsolved-science/blob/699981e7053c79d5809cfc9ab433a04093738b1e/submissions/solutions/HLTH-20772/artifacts/rickydash-habit-dexterity/REPORT.md) | After 30 hours of HABIT, 8 of 21 complete, uniquely identified children changed in opposite directions on the affected-hand Jebsen and Nine-Hole Peg timed assessments (38.1%, exact 95% interval 18.1–61.6%). The same eight were discordant when either candidate duplicate row was retained (8/22). | Pinned public workbook freshly retrieved, byte-identical rerun, independent workbook XML and scoring check, manifest checksum validation, submission schema and changed-file CI. Online prior-art coverage was partial. |
 
 The Actigraph result concerns a cross-sectional measurement in a structured assessment. The workbook has no therapy or follow-up measurements. The KU Leuven tactile and proprioceptive dataset is listed as restricted access in the DOI metadata. The closed audit #2482 and its copy in batch #3526 concern loopholes in a synthetic therapy model. The Actigraph branch contains a distinct patient-held-out test. No advisory lease was acquired. [Closed audit](https://github.com/Okidoki9903/unsolved-science/pull/2482) · [Batch audit](https://github.com/Okidoki9903/unsolved-science/pull/3526) · [Open workbook](https://doi.org/10.5281/zenodo.4061996) · [KU Leuven access metadata](https://api.datacite.org/dois/10.48804/BCKRKL)
+
+The HABIT comparison concerns test completion times immediately before and after treatment. Its small single cohort and lack of repeatability thresholds limit interpretation of any one child’s change. [Source article and data](https://doi.org/10.1371/journal.pone.0313018)
 
 ## Authorized Mac submission
 
@@ -17,4 +20,13 @@ gh pr list --repo Okidoki9903/unsolved-science --state all --head RickyDash:rese
 git fetch https://github.com/RickyDash/unsolved-science.git refs/heads/research/hlth-20772-actigraph-aha
 git show FETCH_HEAD:submissions/solutions/HLTH-20772/artifacts/rickydash-actigraph-aha/REPORT.md > /tmp/actigraph-aha-pr.md
 gh pr create --repo Okidoki9903/unsolved-science --base main --head RickyDash:research/hlth-20772-actigraph-aha --draft --title '[HLTH-20772] Validate wrist asymmetry against held-out AHA scores' --body-file /tmp/actigraph-aha-pr.md
+```
+
+For the HABIT branch after the owner returns control, use the same all-state check and the pinned report as the PR body.
+
+```sh
+gh pr list --repo Okidoki9903/unsolved-science --state all --head RickyDash:research/hlth-20772-habit-dexterity
+git fetch https://github.com/RickyDash/unsolved-science.git refs/heads/research/hlth-20772-habit-dexterity
+git show FETCH_HEAD:submissions/solutions/HLTH-20772/artifacts/rickydash-habit-dexterity/REPORT.md > /tmp/habit-dexterity-pr.md
+gh pr create --repo Okidoki9903/unsolved-science --base main --head RickyDash:research/hlth-20772-habit-dexterity --draft --title '[HLTH-20772] Check individual agreement of timed dexterity outcomes after HABIT' --body-file /tmp/habit-dexterity-pr.md
 ```
