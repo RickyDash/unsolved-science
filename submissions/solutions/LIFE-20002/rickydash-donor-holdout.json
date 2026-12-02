@@ -21,5 +21,8 @@
     "human_tissue_control_folds": 15,
     "human_tissue_control_query_cells_with_reference_donor": 600,
     "limitations": "Two prepared fixtures with three annotated donor keys apiece. Metadata audit only. Donor keys are scoped by source dataset; physical specimen identity and score impact were not measured."
-  }
+  },
+  "acknowledges": [
+    "LIFE-20002/jakeybakeypants-spec-audit-single-cell-benchmark"
+  ]
 }
