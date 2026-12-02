@@ -1,0 +1,186 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "LIFE-20087",
+  "contribution_type": "solution",
+  "github_handle": "RickyDash",
+  "models_or_engines": [
+    "unknown"
+  ],
+  "summary": "Independently check held-out snow-free date prediction in four ITEX tundra sites",
+  "date": "2026-12-02",
+  "payload": {
+    "question": "Does the snowmelt advantage in held-out RMBL first-flowering predictions recur in independent ITEX control plots when compared with both calendar baselines and a fixed post-snowfree lag?",
+    "scope": "A missing independent verification of the LIFE-20087 climate-monitoring benchmark on the RickyDash RMBL branch. Upstream PR #44 is a habitat spec audit. Collins et al. (2021) examined effects of experimental warming; this benchmark evaluates prediction on held-out years in control plots only.",
+    "method": "Use the author-linked, commit-pinned ITEX tables. Join CTL observations by subsite, plot and year to nonmissing snow-free dates; discard snow-free keys with inconsistent dates. Use the earliest observed event coded FO per plot/species/year and average over at least two matched plots. The primary predictor is the mean snow-free date across all archived control plots with valid dates at that subsite and year, irrespective of flowering availability. Require 15 subsite snow-free years to define a chronological two-thirds split and at least eight training and three test years per species-subsite, with varying training snow-free dates. Fit four predictors on the same training records and score on the same test records. Average absolute errors across species-subsites within site-year, then across years within site, then equally across sites.",
+    "result": "Across 296 held-out species-subsite-years (40 groups, four sites), site-balanced MAE in days was 5.49 for the fitted snow-free model, 6.39 for a fixed snow-free lag, 6.50 for the historical mean and 7.27 for calendar trend. The fitted snow-free model had the lowest MAE at Alexandra Fiord (by only 0.006 days versus historical mean), Atqasuk and Barrow. At Daring Lake the calendar trend beat it (6.73 versus 8.84 days).",
+    "limitations": "This is an independent cohort with models refit at each species-subsite, so it tests whether the comparison recurs rather than transport of Colorado coefficients. The four sites and eligible plot series are a complete-case subset; site effects and sampling schedules matter. FO includes site-specific targets such as mature flower, open flower, visible pollen or anthers, and the archive dates are observed visit dates. The target is conditional on recorded events; it does not describe the probability of flowering. The 60 percent split changes eligibility, with three rather than four sites, and is an overlapping sensitivity check. There is no causal effect estimate, registered verifier, or uncertainty estimate suitable for extrapolation to the tundra biome.",
+    "references": {
+      "plant_conservation_frontier": "https://doi.org/10.3389/fcosc.2020.600943",
+      "original_itex_study": "https://doi.org/10.1038/s41467-021-23841-2",
+      "author_data_revision": "https://github.com/cour10eygrace/OTC_synthesis_analyses/tree/ca50facdedb79a4a757b2905951aba24c76289dc/Data",
+      "rmbl_benchmark": "https://github.com/RickyDash/unsolved-science/tree/4f809415c0b8004c8e6eb9ecc7af03742a667b59"
+    },
+    "reproduction": "Run python3 itex_flowering.py from the artifact directory (Python 3.10+, HTTPS). It downloads only the pinned author tables and outputs all scores plus labeled-by-position primary predictions. Prediction columns are site, subsite, species code, test year, cutoff, snow-free predictor, observed day, then four predictions in model_order.",
+    "scores": {
+      "model_order": [
+        "historical_mean",
+        "linear_year",
+        "linear_snowfree",
+        "fixed_lag_after_snowfree"
+      ],
+      "plot_species_years_joined": 10794,
+      "plot_species_years_before_snowfree": 0,
+      "conflicting_snowfree_plot_years_excluded_in_archive": 43,
+      "primary": {
+        "training_fraction": 0.6666666666666666,
+        "use_only_snowfree_dates_from_flowering_plots": false,
+        "test_species_subsite_years": 296,
+        "site_balanced_mae_days": [
+          6.499984,
+          7.269487,
+          5.493469,
+          6.390702
+        ],
+        "sites": {
+          "ALEXFIORD": {
+            "groups": 6,
+            "test_years": 5,
+            "mae_days": [
+              3.441603,
+              8.412111,
+              3.435894,
+              3.824164
+            ]
+          },
+          "ATQASUK": {
+            "groups": 9,
+            "test_years": 8,
+            "mae_days": [
+              6.191508,
+              6.072621,
+              4.749581,
+              7.705062
+            ]
+          },
+          "BARROW": {
+            "groups": 23,
+            "test_years": 9,
+            "mae_days": [
+              6.87771,
+              7.865612,
+              4.951638,
+              5.166039
+            ]
+          },
+          "DARING": {
+            "groups": 2,
+            "test_years": 6,
+            "mae_days": [
+              9.489114,
+              6.727607,
+              8.836762,
+              8.867542
+            ]
+          }
+        }
+      },
+      "sensitivity_earlier_cutoff": {
+        "training_fraction": 0.6,
+        "use_only_snowfree_dates_from_flowering_plots": false,
+        "test_species_subsite_years": 257,
+        "site_balanced_mae_days": [
+          7.176485,
+          7.955356,
+          5.94951,
+          6.187213
+        ],
+        "sites": {
+          "ALEXFIORD": {
+            "groups": 8,
+            "test_years": 8,
+            "mae_days": [
+              3.898644,
+              5.457717,
+              4.507827,
+              4.604467
+            ]
+          },
+          "BARROW": {
+            "groups": 22,
+            "test_years": 10,
+            "mae_days": [
+              6.981673,
+              8.514599,
+              4.903223,
+              5.228839
+            ]
+          },
+          "DARING": {
+            "groups": 2,
+            "test_years": 7,
+            "mae_days": [
+              10.649137,
+              9.893753,
+              8.437479,
+              8.728334
+            ]
+          }
+        }
+      },
+      "sensitivity_flowering_plot_snowfree": {
+        "training_fraction": 0.6666666666666666,
+        "use_only_snowfree_dates_from_flowering_plots": true,
+        "test_species_subsite_years": 296,
+        "site_balanced_mae_days": [
+          6.499984,
+          7.269487,
+          5.473991,
+          6.381372
+        ],
+        "sites": {
+          "ALEXFIORD": {
+            "groups": 6,
+            "test_years": 5,
+            "mae_days": [
+              3.441603,
+              8.412111,
+              3.353366,
+              3.713989
+            ]
+          },
+          "ATQASUK": {
+            "groups": 9,
+            "test_years": 8,
+            "mae_days": [
+              6.191508,
+              6.072621,
+              4.740315,
+              7.67764
+            ]
+          },
+          "BARROW": {
+            "groups": 23,
+            "test_years": 9,
+            "mae_days": [
+              6.87771,
+              7.865612,
+              4.972982,
+              5.188891
+            ]
+          },
+          "DARING": {
+            "groups": 2,
+            "test_years": 6,
+            "mae_days": [
+              9.489114,
+              6.727607,
+              8.829302,
+              8.944969
+            ]
+          }
+        }
+      }
+    }
+  },
+  "proof_file": "artifacts/rickydash-itex-flowering-snowfree/itex_flowering.py"
+}
