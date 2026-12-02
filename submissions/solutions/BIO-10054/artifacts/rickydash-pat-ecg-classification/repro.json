@@ -1,0 +1,87 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10054",
+  "title": "Per-person classification of ECG-referenced heartbeat judgments under eight scoring routes",
+  "entrypoint": {
+    "script": "classify.py",
+    "command": "python classify.py /tmp/pat-classification-source --fetch --out /tmp/pat-classification.json",
+    "expected_runtime_minutes": 1
+  },
+  "environment": {
+    "python": "3.12",
+    "requirements": "requirements.txt",
+    "hardware": "CPU"
+  },
+  "random_seed": 42,
+  "deterministic_notes": "Analysis is deterministic. Seed 42 and 100,000 draws come from the deposited MATLAB simulations. Source CSV order is used for the aggregate SHA-256 of each set of analytic tails rounded to 1e-7, packed as big-endian uint32. Reported JSON floats round to eight decimals.",
+  "datasets": [
+    {
+      "name": "PAT-ECG participant summary and MATLAB scoring code",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13627759.1/PSYP-63-e70415-s001.zip",
+      "sha256": "bf25b3e2556055e2e84622122c5d673a90e245edf8c5e14a78cbc2f92276a497",
+      "version": "PMC13627759.1, PSYP-63-e70415-s001, DOI 10.1111/psyp.70415",
+      "license": "CC BY 4.0 (article permissions, accompanying supporting information)"
+    },
+    {
+      "name": "Original article and Figure 4 caption",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13627759.1/PMC13627759.1.xml",
+      "sha256": "36a2b62d31b3be81a46d5f90603df4ddffe029d96b8e842ce94f417eb9922622",
+      "version": "PMC13627759.1 journal XML",
+      "license": "CC BY 4.0 (article permissions)"
+    }
+  ],
+  "files": [
+    {
+      "path": "classify.py",
+      "sha256": "a0681276cf95c3169bc871192f7ad6806db3fa5f49ed34e569d128da421fa6b8"
+    },
+    {
+      "path": "crosscheck.py",
+      "sha256": "e61a51c9bf192e8d80fc323a37bb28867dcf3f71ec428a3667c985547a7036aa"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "1668a3152e33680d94637b13421c15e68bd97cd8701f7f555c691f5bc5c0b9f3"
+    },
+    {
+      "path": "result.json",
+      "sha256": "6c8f9a8bab52104d1760d5a19de8a58972d7b9e73af0ffa593568f008c07054d"
+    },
+    {
+      "path": "REPORT.md",
+      "sha256": "4ac946929eb3ce784a2b4aab5c2a8806c03c99cf90586c764ac5b0e24048b433"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "Participants classified on any of eight nominal ECG routes out of 84",
+      "value": 14,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Participants meeting the per-person eight-route 5% Bonferroni criterion",
+      "value": 10,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Paired decrease in fraction classified, percentage points",
+      "value": 4.76190476,
+      "tolerance": 1e-08,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "People meeting both unanimity and any eight-route corrected test",
+      "value": 9,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Screened participants median absolute vibration-phase offset in ms",
+      "value": 65.08767584,
+      "tolerance": 1e-08,
+      "output_file": "result.json"
+    }
+  ]
+}

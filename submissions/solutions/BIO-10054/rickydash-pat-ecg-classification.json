@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10054",
+  "contribution_type": "reduction",
+  "github_handle": "RickyDash",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "summary": "The ECG phase task classified 14 of 84 screened people using any of eight routes. Ten passed a dependence-robust per-person threshold, and all 14 passed one observed-ECG route. Analytic circular nulls independently reproduced all 273 eligible unweighted source classifications.",
+  "date": "2026-12-02",
+  "agent": "Codex",
+  "artifact_file": "artifacts/rickydash-pat-ecg-classification/repro.json",
+  "reduction": {
+    "target": "BIO-10054 consistency of heartbeat judgments relative to recorded ECG and an external vibration reference",
+    "argument": "Reduce an eight-route participant decision to a bound on the joint probability of its smallest marginal p-value. For unweighted variable ECG and fixed vibration, uniform delay angles further reduce each exact null to the radius distribution of a planar random walk determined by the released trial count and resultant length. Evaluate both reductions on the archived participant measurements."
+  },
+  "novelty": {
+    "class": "special_case",
+    "searched": [
+      "PAT-ECG article, participant CSV and MATLAB scoring code",
+      "Palmer optical PAT studies and project issues",
+      "Upstream PRs, claims, verified, milestones and Graveyard",
+      "Official prior-art tools, Europe PMC, Crossref and web"
+    ],
+    "claim_delta": "A dependence-robust per-person rule isolates four threshold-sensitive flags and a deterministic random-walk calculation verifies the eligible unweighted route decisions against the published individual probabilities."
+  },
+  "impact": {
+    "what": "Four of 84 people changed classification under an eight-route adjustment (4.76 percentage points, exact 95% interval 1.31 to 11.75). The original 14 and adjusted 10 were stable to Monte Carlo uncertainty.",
+    "why_it_matters": "Researchers choosing ECG heartbeat-perception scores can see which individual calls depend on a decision rule and can independently check the unweighted null without unpublished trials.",
+    "honest_size": "ant",
+    "honest_size_reason": "One public demonstration cohort, multiple scoring routes on the same judgments, and no independent diagnostic label.",
+    "if_scaled": "Trial-level releases could calibrate a joint null directly and independent visits could test whether the same people repeatedly meet a prespecified rule.",
+    "limits": "Participant summary data from one session. The eight routes are correlated and the joint null is unavailable. Vibration synchrony refers to the programmed control. The counts cannot establish prevalence, true false positives or test-retest validity."
+  },
+  "references": [
+    "https://doi.org/10.1111/psyp.70415",
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC13627759.1/PSYP-63-e70415-s001.zip",
+    "https://doi.org/10.1111/psyp.70346"
+  ]
+}

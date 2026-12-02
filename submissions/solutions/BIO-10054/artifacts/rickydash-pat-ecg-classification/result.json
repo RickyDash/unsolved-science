@@ -1,0 +1,189 @@
+{
+  "classifications": {
+    "Monte_Carlo_95_simultaneous_count_ranges": {
+      "all_eight_nominal": [
+        10,
+        10
+      ],
+      "any_eight_Bonferroni": [
+        10,
+        10
+      ],
+      "any_eight_nominal": [
+        14,
+        14
+      ],
+      "any_observed_unweighted_Bonferroni": [
+        12,
+        12
+      ]
+    },
+    "any_positive_among_screen_exclusions": 0,
+    "n": 84,
+    "per_person_rules": {
+      "all_eight_nominal": {
+        "count": 10,
+        "exact_95_percent": [
+          5.85894925,
+          20.80548986
+        ],
+        "n": 84,
+        "percent": 11.9047619
+      },
+      "any_eight_Bonferroni": {
+        "count": 10,
+        "exact_95_percent": [
+          5.85894925,
+          20.80548986
+        ],
+        "n": 84,
+        "percent": 11.9047619
+      },
+      "any_eight_nominal": {
+        "count": 14,
+        "exact_95_percent": [
+          9.42237397,
+          26.37996469
+        ],
+        "n": 84,
+        "percent": 16.66666667
+      },
+      "any_observed_unweighted_Bonferroni": {
+        "count": 12,
+        "exact_95_percent": [
+          7.60537064,
+          23.62494943
+        ],
+        "n": 84,
+        "percent": 14.28571429
+      },
+      "any_observed_unweighted_nominal": {
+        "count": 13,
+        "exact_95_percent": [
+          8.50593465,
+          25.00976809
+        ],
+        "n": 84,
+        "percent": 15.47619048
+      },
+      "both_Bonferroni_and_all_eight": {
+        "count": 9,
+        "exact_95_percent": [
+          5.0177389,
+          19.36700595
+        ],
+        "n": 84,
+        "percent": 10.71428571
+      },
+      "both_observed_unweighted_nominal": {
+        "count": 11,
+        "exact_95_percent": [
+          6.72235519,
+          22.22409613
+        ],
+        "n": 84,
+        "percent": 13.0952381
+      },
+      "lost_under_eight_route_adjustment": {
+        "count": 4,
+        "exact_95_percent": [
+          1.31250723,
+          11.74569714
+        ],
+        "n": 84,
+        "percent": 4.76190476
+      }
+    },
+    "route_count_histogram": [
+      70,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      10
+    ],
+    "route_totals": {
+      "PAT_estimated_unweighted_fixed": {
+        "adjusted_cutoff": 7,
+        "nominal": 12
+      },
+      "PAT_estimated_unweighted_variable": {
+        "adjusted_cutoff": 7,
+        "nominal": 13
+      },
+      "PAT_estimated_weighted_fixed": {
+        "adjusted_cutoff": 8,
+        "nominal": 13
+      },
+      "PAT_estimated_weighted_variable": {
+        "adjusted_cutoff": 8,
+        "nominal": 13
+      },
+      "PAT_observed_unweighted_fixed": {
+        "adjusted_cutoff": 7,
+        "nominal": 12
+      },
+      "PAT_observed_unweighted_variable": {
+        "adjusted_cutoff": 8,
+        "nominal": 12
+      },
+      "PAT_observed_weighted_fixed": {
+        "adjusted_cutoff": 10,
+        "nominal": 13
+      },
+      "PAT_observed_weighted_variable": {
+        "adjusted_cutoff": 8,
+        "nominal": 14
+      }
+    }
+  },
+  "participant_rows": 91,
+  "unkeyed_footer_rows": 1,
+  "unweighted_null_verification": {
+    "PAT_estimated_unweighted_variable": {
+      "different_05_flags": 0,
+      "max_abs_p_difference": 0.00171835,
+      "n": 91,
+      "outside_simultaneous_MC_interval": 0,
+      "rounded_tail_digest": "21e7a51e3cdc4cb05f684626fb5ecbccd10d004062445835aece05f879e71e61"
+    },
+    "PAT_observed_unweighted_variable": {
+      "different_05_flags": 0,
+      "max_abs_p_difference": 0.00200928,
+      "n": 91,
+      "outside_simultaneous_MC_interval": 0,
+      "rounded_tail_digest": "ed80aa2ea76f7b64d1f13e54c503abd39004ad10bf228a4b62c568b2e9967122"
+    },
+    "vibration_observed_unweighted_fixed": {
+      "different_05_flags": 0,
+      "max_abs_p_difference": 0.00176083,
+      "n": 91,
+      "outside_simultaneous_MC_interval": 0,
+      "rounded_tail_digest": "5622fc4a58628d88e95723544dd7a340d1643c085e4f45fafc483b4bf7a00667"
+    }
+  },
+  "vibration_all": {
+    "farther_than_125_ms": 7,
+    "median_absolute_ms": 68.52755441,
+    "median_signed_ms": 64.5174567,
+    "n": 91,
+    "quartiles_absolute_ms": [
+      45.21599605,
+      82.95078245
+    ]
+  },
+  "vibration_screened": {
+    "any_cardiac_positive_farther_than_125_ms": 0,
+    "farther_than_125_ms": 3,
+    "median_absolute_ms": 65.08767584,
+    "median_signed_ms": 64.60785177,
+    "n": 84,
+    "quartiles_absolute_ms": [
+      44.81838586,
+      80.46618197
+    ]
+  }
+}
