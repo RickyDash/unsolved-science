@@ -1,0 +1,86 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "HLTH-20771",
+  "title": "Reference agreement for smartphone buttoning-video change and same-hand clinical peg-test change",
+  "entrypoint": {
+    "script": "agreement.py",
+    "command": "python agreement.py /tmp/button-peg-source --fetch --out /tmp/button-peg-result.json",
+    "expected_runtime_minutes": 1
+  },
+  "environment": {
+    "python": "3.12",
+    "requirements": "requirements.txt",
+    "hardware": "CPU. Independent PDF graphic read also requires Poppler pdfimages (tested 25.03.0)."
+  },
+  "random_seed": 0,
+  "deterministic_notes": "Deterministic integer enumeration, no random draws. Inclusive nearest-five-point rounding, wider tolerance sensitivity and independent count reconstruction.",
+  "datasets": [
+    {
+      "name": "Figure 6, published categorical joint percentages",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10723247.1/ACN3-10-2394-g006.jpg",
+      "sha256": "c87d7098a9f5a93c5408542d8b8ea349737caf8c4fcd21c0d632f231b1df802c",
+      "version": "PMC10723247.1, published journal version",
+      "license": "CC BY-NC-ND 4.0 (article permissions). Data are aggregate factual measurements."
+    },
+    {
+      "name": "Published methods, clinical counts and Figure 6 legend",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10723247.1/PMC10723247.1.xml",
+      "sha256": "e0ea7ecbd2c03a0f571091d5c7bda73c19d8fa2b6d85c6de27cea0795d06d92d",
+      "version": "PMC10723247.1, published journal version",
+      "license": "CC BY-NC-ND 4.0 (article permissions). Data are aggregate factual measurements."
+    },
+    {
+      "name": "Published PDF with higher-resolution Figure 6",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10723247.1/PMC10723247.1.pdf",
+      "sha256": "bdc623b265377fe42890cb4ed048f5e849bff7d44129836c8136c1d5d1ba8e6d",
+      "version": "PMC10723247.1, published journal version",
+      "license": "CC BY-NC-ND 4.0 (article permissions). Data are aggregate factual measurements."
+    }
+  ],
+  "files": [
+    {
+      "path": "agreement.py",
+      "sha256": "6a878595fc588ed4f414ee3f9f9d8f99fda69c7123a271e69311830fde8b4a50"
+    },
+    {
+      "path": "crosscheck.py",
+      "sha256": "e9f10b258f383dfaa05a4d3a59bca782518543781d32aa409a64a9b5e465589f"
+    },
+    {
+      "path": "labels.csv",
+      "sha256": "3a6a650419976fac5244fb38502306bdbd6c4eece140cf4fbb2dea564a089fea"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "31cafb21cbae49bcc666e12f31c1c7db0ea13866868f041f1d251a776e5016a5"
+    },
+    {
+      "path": "result.json",
+      "sha256": "3dc9f7cf687982ed01abd4e35a549bff477e887a461321ab76ab056b058792dd"
+    },
+    {
+      "path": "REPORT.md",
+      "sha256": "fdd60cba2c5fee304bdb1ee4474303ca596ca1cb4cf1695af7f8fd2532010502"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "Largest possible reference overlap among eight bars at N=37",
+      "value": 0.22222222,
+      "tolerance": 1e-07,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Largest compatible clinical overlap at any paired N from 1 to 37",
+      "value": 0.25,
+      "tolerance": 1e-07,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Common denominator matching all bars and printed clinical counts 6 and 4",
+      "value": 36,
+      "tolerance": 0,
+      "output_file": "result.json"
+    }
+  ]
+}

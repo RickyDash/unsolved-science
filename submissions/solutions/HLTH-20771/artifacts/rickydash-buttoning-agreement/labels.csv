@@ -1,0 +1,9 @@
+hand,metric,video_only,peg_only,both,neither
+dominant,wrist position path length,65,5,10,20
+dominant,wrist position peaks,50,5,10,35
+dominant,index position path length,40,5,10,45
+dominant,index position peaks,60,5,10,25
+nondominant,wrist position path length,65,5,10,20
+nondominant,wrist position peaks,50,5,5,40
+nondominant,index position path length,45,5,5,45
+nondominant,index position peaks,65,5,5,25

@@ -1,0 +1,1115 @@
+{
+  "completers": 37,
+  "rounding_half_width_pp": 2.5,
+  "categorical_bars": [
+    {
+      "hand": "dominant",
+      "metric": "wrist position path length",
+      "labels_percent": [
+        65,
+        5,
+        10,
+        20
+      ],
+      "n37": {
+        "table_count": 3,
+        "both_people": [
+          3,
+          4
+        ],
+        "video_positive_people": [
+          27,
+          28
+        ],
+        "peg_positive_people": [
+          5,
+          6
+        ],
+        "overlap_fraction": [
+          0.11111111,
+          0.14285714
+        ],
+        "exact_95_union": [
+          0.02352745,
+          0.32665267
+        ],
+        "peg_risk_difference": [
+          -0.08888889,
+          0.03174603
+        ],
+        "video_among_peg_positive": [
+          0.6,
+          0.8
+        ],
+        "positive_association_fisher_p": [
+          0.64821506,
+          0.88978589
+        ]
+      },
+      "n37_reported_peg_count": {
+        "table_count": 1,
+        "overlap_fraction": [
+          0.14285714,
+          0.14285714
+        ],
+        "possible_n": [
+          37
+        ]
+      },
+      "any_n_up_to_37": {
+        "table_count": 46,
+        "overlap_fraction": [
+          0.11111111,
+          0.16666667
+        ],
+        "possible_n": [
+          16,
+          17,
+          19,
+          20,
+          21,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37
+        ]
+      },
+      "any_n_wider_5pp": {
+        "table_count": 411,
+        "overlap_fraction": [
+          0.06666667,
+          0.2
+        ],
+        "possible_n": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37
+        ]
+      },
+      "continuous_2_5pp_overlap": [
+        0.1,
+        0.16666667
+      ]
+    },
+    {
+      "hand": "dominant",
+      "metric": "wrist position peaks",
+      "labels_percent": [
+        50,
+        5,
+        10,
+        35
+      ],
+      "n37": {
+        "table_count": 3,
+        "both_people": [
+          3,
+          4
+        ],
+        "video_positive_people": [
+          22,
+          23
+        ],
+        "peg_positive_people": [
+          5,
+          6
+        ],
+        "overlap_fraction": [
+          0.13636364,
+          0.18181818
+        ],
+        "exact_95_union": [
+          0.02905585,
+          0.40284578
+        ],
+        "peg_risk_difference": [
+          0.0030303,
+          0.10248447
+        ],
+        "video_among_peg_positive": [
+          0.6,
+          0.8
+        ],
+        "positive_association_fisher_p": [
+          0.36159689,
+          0.68309486
+        ]
+      },
+      "n37_reported_peg_count": {
+        "table_count": 1,
+        "overlap_fraction": [
+          0.18181818,
+          0.18181818
+        ],
+        "possible_n": [
+          37
+        ]
+      },
+      "any_n_up_to_37": {
+        "table_count": 43,
+        "overlap_fraction": [
+          0.13333333,
+          0.2
+        ],
+        "possible_n": [
+          18,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37
+        ]
+      },
+      "any_n_wider_5pp": {
+        "table_count": 403,
+        "overlap_fraction": [
+          0.08333333,
+          0.25
+        ],
+        "possible_n": [
+          8,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37
+        ]
+      },
+      "continuous_2_5pp_overlap": [
+        0.125,
+        0.20833333
+      ]
+    },
+    {
+      "hand": "dominant",
+      "metric": "index position path length",
+      "labels_percent": [
+        40,
+        5,
+        10,
+        45
+      ],
+      "n37": {
+        "table_count": 4,
+        "both_people": [
+          3,
+          4
+        ],
+        "video_positive_people": [
+          18,
+          19
+        ],
+        "peg_positive_people": [
+          5,
+          6
+        ],
+        "overlap_fraction": [
+          0.16666667,
+          0.22222222
+        ],
+        "exact_95_union": [
+          0.03578508,
+          0.47637277
+        ],
+        "peg_risk_difference": [
+          0.06140351,
+          0.15497076
+        ],
+        "video_among_peg_positive": [
+          0.6,
+          0.8
+        ],
+        "positive_association_fisher_p": [
+          0.18673219,
+          0.47314847
+        ]
+      },
+      "n37_reported_peg_count": {
+        "table_count": 2,
+        "overlap_fraction": [
+          0.21052632,
+          0.22222222
+        ],
+        "possible_n": [
+          37
+        ]
+      },
+      "any_n_up_to_37": {
+        "table_count": 46,
+        "overlap_fraction": [
+          0.15384615,
+          0.25
+        ],
+        "possible_n": [
+          16,
+          18,
+          20,
+          22,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37
+        ]
+      },
+      "any_n_wider_5pp": {
+        "table_count": 433,
+        "overlap_fraction": [
+          0.1,
+          0.3
+        ],
+        "possible_n": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37
+        ]
+      },
+      "continuous_2_5pp_overlap": [
+        0.15,
+        0.25
+      ]
+    },
+    {
+      "hand": "dominant",
+      "metric": "index position peaks",
+      "labels_percent": [
+        60,
+        5,
+        10,
+        25
+      ],
+      "n37": {
+        "table_count": 6,
+        "both_people": [
+          3,
+          4
+        ],
+        "video_positive_people": [
+          25,
+          27
+        ],
+        "peg_positive_people": [
+          4,
+          6
+        ],
+        "overlap_fraction": [
+          0.11538462,
+          0.15384615
+        ],
+        "exact_95_union": [
+          0.02445808,
+          0.34867879
+        ],
+        "peg_risk_difference": [
+          -0.06643357,
+          0.06293706
+        ],
+        "video_among_peg_positive": [
+          0.6,
+          0.8
+        ],
+        "positive_association_fisher_p": [
+          0.52817523,
+          0.85623439
+        ]
+      },
+      "n37_reported_peg_count": {
+        "table_count": 1,
+        "overlap_fraction": [
+          0.15384615,
+          0.15384615
+        ],
+        "possible_n": [
+          37
+        ]
+      },
+      "any_n_up_to_37": {
+        "table_count": 48,
+        "overlap_fraction": [
+          0.11111111,
+          0.17647059
+        ],
+        "possible_n": [
+          17,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37
+        ]
+      },
+      "any_n_wider_5pp": {
+        "table_count": 407,
+        "overlap_fraction": [
+          0.07142857,
+          0.21428571
+        ],
+        "possible_n": [
+          7,
+          8,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37
+        ]
+      },
+      "continuous_2_5pp_overlap": [
+        0.10714286,
+        0.17857143
+      ]
+    },
+    {
+      "hand": "nondominant",
+      "metric": "wrist position path length",
+      "labels_percent": [
+        65,
+        5,
+        10,
+        20
+      ],
+      "n37": {
+        "table_count": 3,
+        "both_people": [
+          3,
+          4
+        ],
+        "video_positive_people": [
+          27,
+          28
+        ],
+        "peg_positive_people": [
+          5,
+          6
+        ],
+        "overlap_fraction": [
+          0.11111111,
+          0.14285714
+        ],
+        "exact_95_union": [
+          0.02352745,
+          0.32665267
+        ],
+        "peg_risk_difference": [
+          -0.08888889,
+          0.03174603
+        ],
+        "video_among_peg_positive": [
+          0.6,
+          0.8
+        ],
+        "positive_association_fisher_p": [
+          0.64821506,
+          0.88978589
+        ]
+      },
+      "n37_reported_peg_count": {
+        "table_count": 0,
+        "overlap_fraction": null,
+        "possible_n": []
+      },
+      "any_n_up_to_37": {
+        "table_count": 46,
+        "overlap_fraction": [
+          0.11111111,
+          0.16666667
+        ],
+        "possible_n": [
+          16,
+          17,
+          19,
+          20,
+          21,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37
+        ]
+      },
+      "any_n_wider_5pp": {
+        "table_count": 411,
+        "overlap_fraction": [
+          0.06666667,
+          0.2
+        ],
+        "possible_n": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37
+        ]
+      },
+      "continuous_2_5pp_overlap": [
+        0.1,
+        0.16666667
+      ]
+    },
+    {
+      "hand": "nondominant",
+      "metric": "wrist position peaks",
+      "labels_percent": [
+        50,
+        5,
+        5,
+        40
+      ],
+      "n37": {
+        "table_count": 4,
+        "both_people": [
+          1,
+          2
+        ],
+        "video_positive_people": [
+          20,
+          21
+        ],
+        "peg_positive_people": [
+          3,
+          4
+        ],
+        "overlap_fraction": [
+          0.05,
+          0.1
+        ],
+        "exact_95_union": [
+          0.00126509,
+          0.31698271
+        ],
+        "peg_risk_difference": [
+          -0.06764706,
+          0.0327381
+        ],
+        "video_among_peg_positive": [
+          0.33333333,
+          0.66666667
+        ],
+        "positive_association_fisher_p": [
+          0.6036036,
+          0.91248391
+        ]
+      },
+      "n37_reported_peg_count": {
+        "table_count": 2,
+        "overlap_fraction": [
+          0.0952381,
+          0.1
+        ],
+        "possible_n": [
+          37
+        ]
+      },
+      "any_n_up_to_37": {
+        "table_count": 50,
+        "overlap_fraction": [
+          0.05,
+          0.13333333
+        ],
+        "possible_n": [
+          16,
+          18,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37
+        ]
+      },
+      "any_n_wider_5pp": {
+        "table_count": 429,
+        "overlap_fraction": [
+          0.0,
+          0.18181818
+        ],
+        "possible_n": [
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37
+        ]
+      },
+      "continuous_2_5pp_overlap": [
+        0.04545455,
+        0.13636364
+      ]
+    },
+    {
+      "hand": "nondominant",
+      "metric": "index position path length",
+      "labels_percent": [
+        45,
+        5,
+        5,
+        45
+      ],
+      "n37": {
+        "table_count": 4,
+        "both_people": [
+          1,
+          2
+        ],
+        "video_positive_people": [
+          18,
+          19
+        ],
+        "peg_positive_people": [
+          3,
+          4
+        ],
+        "overlap_fraction": [
+          0.05555556,
+          0.11111111
+        ],
+        "exact_95_union": [
+          0.00140556,
+          0.34712044
+        ],
+        "peg_risk_difference": [
+          -0.0497076,
+          0.0497076
+        ],
+        "video_among_peg_positive": [
+          0.33333333,
+          0.66666667
+        ],
+        "positive_association_fisher_p": [
+          0.52084942,
+          0.87528958
+        ]
+      },
+      "n37_reported_peg_count": {
+        "table_count": 2,
+        "overlap_fraction": [
+          0.10526316,
+          0.11111111
+        ],
+        "possible_n": [
+          37
+        ]
+      },
+      "any_n_up_to_37": {
+        "table_count": 53,
+        "overlap_fraction": [
+          0.05555556,
+          0.14285714
+        ],
+        "possible_n": [
+          14,
+          16,
+          18,
+          20,
+          22,
+          24,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37
+        ]
+      },
+      "any_n_wider_5pp": {
+        "table_count": 525,
+        "overlap_fraction": [
+          0.0,
+          0.2
+        ],
+        "possible_n": [
+          2,
+          4,
+          6,
+          8,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37
+        ]
+      },
+      "continuous_2_5pp_overlap": [
+        0.05,
+        0.15
+      ]
+    },
+    {
+      "hand": "nondominant",
+      "metric": "index position peaks",
+      "labels_percent": [
+        65,
+        5,
+        5,
+        25
+      ],
+      "n37": {
+        "table_count": 3,
+        "both_people": [
+          1,
+          2
+        ],
+        "video_positive_people": [
+          25,
+          26
+        ],
+        "peg_positive_people": [
+          3,
+          4
+        ],
+        "overlap_fraction": [
+          0.04,
+          0.07692308
+        ],
+        "exact_95_union": [
+          0.0010122,
+          0.25130292
+        ],
+        "peg_risk_difference": [
+          -0.12666667,
+          -0.01398601
+        ],
+        "video_among_peg_positive": [
+          0.33333333,
+          0.66666667
+        ],
+        "positive_association_fisher_p": [
+          0.79472329,
+          0.97168597
+        ]
+      },
+      "n37_reported_peg_count": {
+        "table_count": 1,
+        "overlap_fraction": [
+          0.07692308,
+          0.07692308
+        ],
+        "possible_n": [
+          37
+        ]
+      },
+      "any_n_up_to_37": {
+        "table_count": 47,
+        "overlap_fraction": [
+          0.04,
+          0.10526316
+        ],
+        "possible_n": [
+          16,
+          17,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37
+        ]
+      },
+      "any_n_wider_5pp": {
+        "table_count": 449,
+        "overlap_fraction": [
+          0.0,
+          0.14285714
+        ],
+        "possible_n": [
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37
+        ]
+      },
+      "continuous_2_5pp_overlap": [
+        0.03571429,
+        0.10714286
+      ]
+    }
+  ],
+  "common_n_and_peg_positives_by_hand": {
+    "dominant": [
+      [
+        20,
+        3
+      ],
+      [
+        24,
+        3
+      ],
+      [
+        24,
+        4
+      ],
+      [
+        25,
+        4
+      ],
+      [
+        26,
+        4
+      ],
+      [
+        27,
+        4
+      ],
+      [
+        28,
+        4
+      ],
+      [
+        29,
+        4
+      ],
+      [
+        30,
+        4
+      ],
+      [
+        30,
+        5
+      ],
+      [
+        31,
+        5
+      ],
+      [
+        32,
+        4
+      ],
+      [
+        32,
+        5
+      ],
+      [
+        33,
+        4
+      ],
+      [
+        33,
+        5
+      ],
+      [
+        34,
+        5
+      ],
+      [
+        35,
+        5
+      ],
+      [
+        35,
+        6
+      ],
+      [
+        36,
+        5
+      ],
+      [
+        36,
+        6
+      ],
+      [
+        37,
+        5
+      ],
+      [
+        37,
+        6
+      ]
+    ],
+    "nondominant": [
+      [
+        32,
+        4
+      ],
+      [
+        36,
+        4
+      ]
+    ]
+  },
+  "common_n_with_6_dominant_and_4_nondominant": [
+    36
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "HLTH-20771",
+  "contribution_type": "reduction",
+  "github_handle": "RickyDash",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "summary": "Across eight six-month buttoning-video change measures, at most 25% of video flags coincided with the same-hand clinical peg-test flag under nearest-five-point rounding. A common denominator of 36 reconciles all eight bars with the printed clinical counts, while 37 does not.",
+  "date": "2026-12-02",
+  "agent": "Codex",
+  "artifact_file": "artifacts/rickydash-buttoning-agreement/repro.json",
+  "reduction": {
+    "target": "HLTH-20771 clinical-disability measurement component: paired agreement of buttoning video change with the clinical peg-test threshold",
+    "argument": "Reduce compatibility of the published sensor and clinical flags to feasible nonnegative four-cell tables subject to all printed margins. Derive sharp overlap bounds for each graphic and test whether a common clinical margin can explain all four metrics for each hand. This establishes which longitudinal measurement claims follow from the reported data."
+  },
+  "novelty": {
+    "class": "special_case",
+    "searched": [
+      "Primary paper, preprint, supplement and source repository",
+      "OpenAlex citations and exact dataset and method searches",
+      "Upstream PRs, claims, verified, empirical and Graveyard",
+      "Official offline and online prior-art tools"
+    ],
+    "claim_delta": "The source reports flag rates and correlations. We derive conditional same-hand agreement bounds and independently test whether its published joint categories admit a shared clinical denominator."
+  },
+  "impact": {
+    "what": "The observed clinical overlap among video flags was at most 25% under the display precision, or 30% with twice the rounding tolerance at up to 37 people. The printed clinical counts are compatible jointly at N=36.",
+    "why_it_matters": "This gives a checkable limit on agreement with a measured component used in MS progression endpoints and identifies a denominator needed for interpreting the original sensitivity comparison.",
+    "honest_size": "ant",
+    "honest_size_reason": "A small six-month cohort and rounded aggregate data give informative sample bounds with limited population precision.",
+    "if_scaled": "Publishing paired clinical and sensor classifications for follow-up cohorts could establish whether additional video flags anticipate subsequently confirmed functional decline.",
+    "limits": "The archived figure gives rounded categories, with thresholds described differently in prose and caption. The peg test is an imperfect clinical reference. Eight metrics share participants. Relapse adjudication, individual trial records and subsequent confirmation are unavailable."
+  },
+  "references": [
+    "https://doi.org/10.1002/acn3.51928",
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC10723247.1/ACN3-10-2394-g006.jpg",
+    "https://doi.org/10.1002/acn3.70111",
+    "https://doi.org/10.1101/2023.08.21.23294268"
+  ]
+}
