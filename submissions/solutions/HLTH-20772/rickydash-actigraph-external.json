@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "HLTH-20772",
+  "contribution_type": "reduction",
+  "github_handle": "RickyDash",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "summary": "A wrist-only model trained in 50 Italian participants had 13.07 AHA-unit RMSE on 17 visible Swedish pairs versus 11.93 for the training mean. For all 20 Swedish participants the plotted values and reported mean require sample wrist SD at least 18.28. The supplement gives 17.7.",
+  "date": "2026-12-02",
+  "agent": "Codex",
+  "artifact_file": "artifacts/rickydash-actigraph-external/repro.json",
+  "reduction": {
+    "target": "External agreement of a fixed clinical wrist asymmetry calibration with observed assisting-hand function",
+    "argument": "Reduce compatibility of the published test-cohort dispersion to a convex completion problem with seventeen visible wrist coordinates, a rounded mean and three unrestricted remaining values. A lower variance certificate rules out the printed SD. Construct two completions agreeing with the remaining reported statistics to test whether full-cohort external RMSE gain is identified."
+  },
+  "novelty": {
+    "class": "special_case",
+    "searched": [
+      "Beani and Hedberg-Graff studies, workbook and supplement",
+      "Clinical and free-living prediction literature and citations",
+      "Upstream PRs, claims, verified, milestones and Graveyard",
+      "Official offline and online prior-art checks"
+    ],
+    "claim_delta": "Tests transfer to an independent cohort and proves why its full-cohort predictive gain cannot be determined from the published clinical figure and supplement."
+  },
+  "impact": {
+    "what": "On 17 independent published pairs, wrist-only RMSE was 13.07 versus 11.93 AHA units for the frozen training mean. The wrist SD over all 20 must be at least 18.28 given the plotted points and the reported mean. The supplement reports 17.7.",
+    "why_it_matters": "Clinicians and device researchers can see how much an association supports prediction in another cohort. The proof identifies exactly which missing paired measurements or corrected summary could settle the full-sample error comparison.",
+    "honest_size": "brick",
+    "honest_size_reason": "Two separately recruited cohorts with the same measured outcome support one external precision test and a reproducible incompatibility certificate.",
+    "if_scaled": "Paired clinical files and age and MACS covariates from other cohorts could directly test external calibration of the multivariable model.",
+    "limits": "Seventeen of 20 Swedish clinical pairs are visible. Pixel recovery has finite precision, and the two-cohort bootstrap is conditional on these visible pairs. Age and MACS have no paired target labels. Longitudinal clinical change and treatment response were unmeasured."
+  },
+  "references": [
+    "https://doi.org/10.1186/s12984-019-0499-7",
+    "https://doi.org/10.5281/zenodo.4061996",
+    "https://doi.org/10.1080/09638288.2024.2393801",
+    "https://doi.org/10.6084/m9.figshare.26860925.v1",
+    "https://github.com/Okidoki9903/unsolved-science/pull/3956"
+  ]
+}

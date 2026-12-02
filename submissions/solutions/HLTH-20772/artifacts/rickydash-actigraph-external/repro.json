@@ -1,0 +1,98 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "HLTH-20772",
+  "title": "Independent clinical wrist-asymmetry calibration in unilateral cerebral palsy",
+  "entrypoint": {
+    "script": "external.py",
+    "command": "python external.py /tmp/aha-transport-sources --fetch --out /tmp/aha-transport.json",
+    "expected_runtime_minutes": 1
+  },
+  "environment": {
+    "python": "3.12",
+    "requirements": "requirements.txt",
+    "hardware": "CPU and Poppler pdfimages/pdftotext. A second extraction uses PyMuPDF."
+  },
+  "random_seed": 20772,
+  "deterministic_notes": "Visible pairs are sorted by wrist index, and training participants retain source workbook order. Two independently sampled sets of people per bootstrap replicate. Figures are read at their native pixel dimensions. All-three-missing completions are mathematical examples, not reconstructed participant records.",
+  "datasets": [
+    {
+      "name": "derivation.xlsx",
+      "url": "https://zenodo.org/api/records/4061996/files/Raw%20data_Actigraph_Beani%20et%20al.xlsx/content",
+      "sha256": "0813b9efe6e85e0ea7a15782077745579451ea91b51b8236085665cd93f232b9",
+      "version": "Beani et al., Zenodo record 4061996, 2020-10-01, DOI 10.5281/zenodo.4061996",
+      "license": "CC BY 4.0"
+    },
+    {
+      "name": "swedish.pdf",
+      "url": "https://uu.diva-portal.org/smash/get/diva2:1918198/FULLTEXT01.pdf",
+      "sha256": "a5d2a91816cb6c676fe96cbb372bfa26d9aff07d7cd2b8dee6a72851ae5c0e78",
+      "version": "Hedberg-Graff et al., version of record, DiVA 1918198, DOI 10.1080/09638288.2024.2393801",
+      "license": "CC BY 4.0"
+    },
+    {
+      "name": "clinical-summary.docx",
+      "url": "https://ndownloader.figshare.com/files/48845558",
+      "sha256": "402c0e020623f436a3f2b5e1921a1357446bdd174cea828d9aa156f87196d8f7",
+      "version": "Hedberg-Graff et al., Supplementary Table 1, Figshare v1, 10.6084/m9.figshare.26860925.v1",
+      "license": "CC BY 4.0"
+    }
+  ],
+  "files": [
+    {
+      "path": "external.py",
+      "sha256": "58614115f135ffc0eb9eb19e03a59e35884d98cdbbb7d10bc6f2405ce0cb3fd7"
+    },
+    {
+      "path": "crosscheck.py",
+      "sha256": "4a0f07ea0ae54644ae5ce1631149f3edfc7e90f73bbac1d11a797b4d7bb067eb"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "4ca753a6a38b026de3c9b49de7dccf13a4e895acee38f707be9c1ea825d26bcf"
+    },
+    {
+      "path": "result.json",
+      "sha256": "8ddf35a5916445c31674a76912073e99f5acdd2dc5fa1f6113402dd843ba37a2"
+    },
+    {
+      "path": "source-check.json",
+      "sha256": "a99f7f635618dc817fc9bd58c383e3d12d632e238774a988ffea68bb4d8b6827"
+    },
+    {
+      "path": "REPORT.md",
+      "sha256": "ac5aaf89ddef93a5d445e59ba559672a333785dcf19aaa986e9219d32922b38c"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "Separately visible AHA-wrist score pairs in the Swedish clinical figure",
+      "value": 17,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Wrist model RMSE on the visible Swedish observations (AHA units)",
+      "value": 13.06715936,
+      "tolerance": 1e-05,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Fixed Italian training mean RMSE (AHA units)",
+      "value": 11.92619657,
+      "tolerance": 1e-05,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Smallest full-cohort sample wrist index SD consistent with rounded mean and marker-position tolerance",
+      "value": 18.28456424,
+      "tolerance": 1e-05,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Smallest corresponding SD under a population divisor",
+      "value": 17.82158873,
+      "tolerance": 1e-05,
+      "output_file": "result.json"
+    }
+  ]
+}

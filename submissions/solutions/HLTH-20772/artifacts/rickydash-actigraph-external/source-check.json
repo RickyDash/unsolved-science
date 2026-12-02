@@ -1,0 +1,26 @@
+{
+  "dark_ring_count_Figure2d": 19,
+  "dark_ring_count_clinical": 17,
+  "full_training": {
+    "visible_baseline_rmse": 11.92619657,
+    "visible_bootstrap_reduction_95": [
+      -6.01622356,
+      4.72724678
+    ],
+    "visible_rmse": 13.06042274
+  },
+  "independent_constructed_RMSE_reductions": [
+    0.05682319,
+    -1.17024807
+  ],
+  "independent_minimum_population_sd": 17.8360815,
+  "independent_minimum_sample_sd": 18.29943351,
+  "limited_training": {
+    "visible_baseline_rmse": 12.14152065,
+    "visible_bootstrap_reduction_95": [
+      -6.21652384,
+      5.03023999
+    ],
+    "visible_rmse": 13.28440189
+  }
+}
