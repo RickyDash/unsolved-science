@@ -21,5 +21,22 @@
     "https://doi.org/10.3390/s19143079",
     "https://github.com/peterhcharlton/ppg-beats/blob/547efe7b35259b41a7320d1563e55874d5902768/source/assess_beat_detectors.m",
     "https://doi.org/10.3389/felec.2021.668619"
-  ]
+  ],
+  "novelty": {
+    "class": "new_result",
+    "claim_delta": "We derive and attain the sharp maximum amount of double credit allowed by the released ECG geometry, count it across 117 records and verify realized double credit with a fixed wrist-waveform detector.",
+    "searched": [
+      "Charlton et al., doi:10.1088/1361-6579/ac826d",
+      "ppg-beats release code and Zenodo 12793711",
+      "Upstream PRs, claims, verified, milestones and Graveyard"
+    ]
+  },
+  "impact": {
+    "what": "On 137,107 reference heartbeats, a published wrist-pulse scoring rule could count at most 39 extra matches. Every sitting record was immune.",
+    "why_it_matters": "A finite bound shows which parts of a published benchmark can be sensitive to reusing the same optical pulse.",
+    "honest_size": "ant",
+    "honest_size_reason": "Exact bound within one dataset and a specified matching rule.",
+    "if_scaled": "Other public benchmarks with beat times could use the same bound to identify evaluations that need one-to-one rescoring.",
+    "limits": "Exact changes to published activity medians and detector rankings need the original streams, shifts and masks. The pooled full-record bound does not transfer to those endpoints."
+  }
 }
