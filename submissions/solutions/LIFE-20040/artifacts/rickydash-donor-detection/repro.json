@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "LIFE-20040",
+  "title": "Donor-level calibration of beta-cell differential detection in two archives",
+  "entrypoint": {
+    "script": "audit.py",
+    "command": "python audit.py --data-dir cache --out run && python verify.py run",
+    "expected_runtime_minutes": 3
+  },
+  "environment": {
+    "python": "3.12.14",
+    "requirements": "requirements.txt",
+    "hardware": "CPU, curl for HTTPS data transfer"
+  },
+  "random_seed": 0,
+  "deterministic_notes": "No draws. All donor assignments are enumerated; the primary implementation uses rational arithmetic for every P value. Seed is a schema placeholder.",
+  "datasets": [
+    {
+      "name": "GSE86469_series_matrix.txt.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE86nnn/GSE86469/matrix/GSE86469_series_matrix.txt.gz",
+      "sha256": "95000652acc96c09622b453105adb6e9a484e793509d8e2ee2e1e09d0b3e494e",
+      "license": "Public GEO deposit under NCBI policies; file-specific license unspecified",
+      "version": "GSE86469 series matrix"
+    },
+    {
+      "name": "GSE86469_GEO.islet.single.cell.processed.data.RSEM.raw.expected.counts.csv.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE86nnn/GSE86469/suppl/GSE86469_GEO.islet.single.cell.processed.data.RSEM.raw.expected.counts.csv.gz",
+      "sha256": "a988a43bf9882a5a15b7934a1f0369a566715e174a1bf921b557b489a5c27822",
+      "license": "Public GEO deposit under NCBI policies; file-specific license unspecified",
+      "version": "GSE86469 author-supplied RSEM expected counts"
+    },
+    {
+      "name": "E-MTAB-5061.sdrf.txt",
+      "url": "https://www.ebi.ac.uk/biostudies/files/E-MTAB-5061/E-MTAB-5061.sdrf.txt",
+      "sha256": "65161475631723b384fcacdb2bbcdfbcfcb93fcdfe25c58fa23f474e95e5572b",
+      "license": "Public ArrayExpress deposit under EMBL-EBI Terms of Use; file-specific license unspecified",
+      "version": "E-MTAB-5061 sample/data relationship file"
+    },
+    {
+      "name": "E-MTAB-5061.processed.1.zip",
+      "url": "https://ftp.ebi.ac.uk/pub/databases/microarray/data/experiment/MTAB/E-MTAB-5061/E-MTAB-5061.processed.1.zip",
+      "sha256": "e6dbc46ceed2933ff936715cc2a11b4ceecac3ebb60e51df83e3373607359c51",
+      "license": "Public ArrayExpress deposit under EMBL-EBI Terms of Use; file-specific license unspecified",
+      "version": "E-MTAB-5061 deposited RPKM and count matrix"
+    }
+  ],
+  "files": [
+    {
+      "path": "audit.py",
+      "sha256": "38b295b119ea4c933fe3090ff8660de39e40f3d58df3673616a167b01c4d906e"
+    },
+    {
+      "path": "donors.tsv",
+      "sha256": "dfd4b7c2efd4b6b0895fb710ccc546eb5d0fe0ba1bddac65aba95d9794bca1ea"
+    },
+    {
+      "path": "joins.tsv",
+      "sha256": "df35b266e2eb20a1d9a5817d649e1a8c24f16af07bc15b3222fd72e6477a27c7"
+    },
+    {
+      "path": "protocol.md",
+      "sha256": "c74fc709c4f9b1502251be7eb48b86f12869fd9e84c86c0cac73ff5c3ec2463e"
+    },
+    {
+      "path": "report.md",
+      "sha256": "029aeb8605135462fc047059fe07a8cda9859c8bf670c8206529ef248a063fcb"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "1668a3152e33680d94637b13421c15e68bd97cd8701f7f555c691f5bc5c0b9f3"
+    },
+    {
+      "path": "summary.tsv",
+      "sha256": "c195644cc1cf143fd97383dfaf25068fe9f895ed2e7c0cbe18bff1fc30608e9d"
+    },
+    {
+      "path": "verify.py",
+      "sha256": "6c526a16291bc574324f43cd80bf54e7ccd205f716da7ed0479243c75927cb25"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "GSE86469 all donors MAFA cell Fisher rejects out of 70",
+      "value": 42,
+      "tolerance": 0,
+      "output_file": "summary.tsv"
+    },
+    {
+      "metric": "GSE86469 all donors MAFA pooled donor permutation rejects out of 70",
+      "value": 2,
+      "tolerance": 0,
+      "output_file": "summary.tsv"
+    },
+    {
+      "metric": "GSE86469 all donors MAFA equal donor permutation rejects out of 70",
+      "value": 2,
+      "tolerance": 0,
+      "output_file": "summary.tsv"
+    },
+    {
+      "metric": "E-MTAB-5061 all donors MAFA cell Fisher rejects out of 252",
+      "value": 126,
+      "tolerance": 0,
+      "output_file": "summary.tsv"
+    },
+    {
+      "metric": "E-MTAB-5061 all donors MAFA pooled donor permutation rejects out of 252",
+      "value": 12,
+      "tolerance": 0,
+      "output_file": "summary.tsv"
+    },
+    {
+      "metric": "E-MTAB-5061 all donors MAFA equal donor permutation rejects out of 252",
+      "value": 10,
+      "tolerance": 0,
+      "output_file": "summary.tsv"
+    }
+  ]
+}

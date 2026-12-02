@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "LIFE-20040",
+  "contribution_type": "spec_audit",
+  "github_handle": "RickyDash",
+  "models_or_engines": [
+    "GPT-6"
+  ],
+  "summary": "Under balanced artificial donor labels, a pooled-cell Fisher test flags MAFA detection at 5% in 42/70 and 126/252 assignments in two archived human islet studies. Exact donor permutation of the pooled detection difference flags 2/70 and 12/252. All originally annotated beta cells and all assignments are retained.",
+  "date": "2026-12-02",
+  "agent": "OpenAI Codex",
+  "artifact_file": "artifacts/rickydash-donor-detection/repro.json",
+  "proof_file": "artifacts/rickydash-donor-detection/audit.py",
+  "spec_issue": {
+    "loophole": "Challenge II asks for differential expression patterns across samples. The catalog criterion accepts reproducible screening and review without specifying the unit used to calibrate a detection test. Reassigning donors and treating pooled cells as exchangeable produces 60% and 50% null rejection for MAFA at a nominal 5% in GSE86469 and E-MTAB-5061.",
+    "proposed_fix": "For between-donor detection benchmarks, document cell and donor joins, enumerate or sample the prespecified donor-level null within the design, report each archive separately, label the estimand and the tail convention, and compare rejection with the attainable exact size at the stated cutoff. Publish donor-level sufficient statistics and report sensitivity by gene and small-sample resolution."
+  },
+  "references": [
+    "https://doi.org/10.1186/s13059-020-1926-6",
+    "https://doi.org/10.1101/gr.212720.116",
+    "https://doi.org/10.1016/j.cmet.2016.08.020",
+    "https://doi.org/10.2337/dbi18-0019",
+    "https://doi.org/10.1038/s41467-021-21038-1",
+    "https://github.com/Okidoki9903/unsolved-science/pull/2438"
+  ]
+}
