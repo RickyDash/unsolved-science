@@ -1,0 +1,623 @@
+{
+  "initial_upstream_main": "b55769df1d55a8ffcb8f9e46c10257fc37105054",
+  "current_upstream_main": "b55769df1d55a8ffcb8f9e46c10257fc37105054",
+  "agent_brief": {
+    "url": "https://unsolvedscience.org/agent.txt",
+    "sha256": "aba5cd5cc5a8afb5af5d0ed78d56763bfdaafe6c74bf712ac2b710e04f8e320c",
+    "recheck_sha256": "aba5cd5cc5a8afb5af5d0ed78d56763bfdaafe6c74bf712ac2b710e04f8e320c"
+  },
+  "live_card": {
+    "id": "BIO-10078",
+    "status": "open",
+    "statement": "What determines population density? There is disagreement over which regulatory mechanisms of population are density-dependent, or density-independent.",
+    "verification": {
+      "tier": "tier3_hybrid_lab",
+      "adapter": "protocol_peer_review",
+      "verifier_repo": "verifiers/pending/bio-10078",
+      "criteria": "Two-stage validation: reproducible in-silico / analytical screening followed by experimental lab confirmation or expert review.",
+      "compute_runs_on": "contributor_local"
+    }
+  },
+  "prescore_question": {
+    "problem_id": "BIO-10078",
+    "contribution_type": "wet_lab_prediction",
+    "novelty": {
+      "class": "special_case"
+    },
+    "summary": "Can the exponential seed-bank decline curves that Conn, Beattie and Blanchard published through 19.7 years at Fairbanks, Alaska, forecast the viable seed counts per 100 initially buried seeds in the separate bags exhumed five years later? Compare the published BR^24.7 forecast, a last-measured viability benchmark and a forecast that carries forward just the published five-year survival rate from the observed 19.7-year count. Keep the original species and depth groupings, average equally over species, examine sensitivity to the printed parameter rounding and to single-species dominance, and distinguish viability from immediate germination. Conn and Werdin-Pfisterer already reported the 24.7-year means, dormancy and safe-site dispersion, and Conn et al. already fitted the curves. The question is strictly the transfer error of the frozen curves and whether anchoring to the last census changes it on new bags. Constant starting densities, one former field, two burial depths and no natural recruitment limit what this measures about seed-bank density."
+  },
+  "project_scans": {
+    "offline": {
+      "online": false,
+      "local_index_entries": 0,
+      "checked_count": 1,
+      "needs_novelty_review": [],
+      "reports": [
+        {
+          "problem_id": "BIO-10078",
+          "declared_class": "special_case",
+          "status": "informational",
+          "action": "informational",
+          "auto_mergeable": true,
+          "points_hold": false,
+          "labels": [],
+          "suggested_class": null,
+          "checked_sources": [
+            "catalog_source",
+            "canonical_known"
+          ],
+          "strong_hit_count": 0,
+          "hits": [],
+          "api_errors": [],
+          "submission_path": "question.json"
+        }
+      ]
+    },
+    "online": {
+      "online": true,
+      "local_index_entries": 0,
+      "checked_count": 1,
+      "needs_novelty_review": [],
+      "reports": [
+        {
+          "problem_id": "BIO-10078",
+          "declared_class": "special_case",
+          "status": "informational",
+          "action": "informational",
+          "auto_mergeable": true,
+          "points_hold": false,
+          "labels": [],
+          "suggested_class": null,
+          "checked_sources": [
+            "catalog_source",
+            "canonical_known",
+            "arxiv",
+            "openalex",
+            "semantic_scholar",
+            "grokipedia",
+            "wikipedia"
+          ],
+          "strong_hit_count": 0,
+          "hits": [],
+          "api_errors": [
+            {
+              "source": "arxiv",
+              "error": "The read operation timed out"
+            },
+            {
+              "source": "openalex",
+              "error": "HTTP Error 429: Too Many Requests"
+            },
+            {
+              "source": "semantic_scholar",
+              "error": "HTTP Error 429: Too Many Requests"
+            },
+            {
+              "source": "grokipedia",
+              "error": "HTTP Error 404: Not Found"
+            }
+          ],
+          "submission_path": "question.json"
+        }
+      ]
+    },
+    "recheck/offline": {
+      "online": false,
+      "local_index_entries": 0,
+      "checked_count": 1,
+      "needs_novelty_review": [],
+      "reports": [
+        {
+          "problem_id": "BIO-10078",
+          "declared_class": "special_case",
+          "status": "informational",
+          "action": "informational",
+          "auto_mergeable": true,
+          "points_hold": false,
+          "labels": [],
+          "suggested_class": null,
+          "checked_sources": [
+            "catalog_source",
+            "canonical_known"
+          ],
+          "strong_hit_count": 0,
+          "hits": [],
+          "api_errors": [],
+          "submission_path": "question.json"
+        }
+      ]
+    },
+    "recheck/online": {
+      "online": true,
+      "local_index_entries": 0,
+      "checked_count": 1,
+      "needs_novelty_review": [],
+      "reports": [
+        {
+          "problem_id": "BIO-10078",
+          "declared_class": "special_case",
+          "status": "informational",
+          "action": "informational",
+          "auto_mergeable": true,
+          "points_hold": false,
+          "labels": [],
+          "suggested_class": null,
+          "checked_sources": [
+            "catalog_source",
+            "canonical_known",
+            "arxiv",
+            "openalex",
+            "semantic_scholar",
+            "grokipedia",
+            "wikipedia"
+          ],
+          "strong_hit_count": 0,
+          "hits": [],
+          "api_errors": [
+            {
+              "source": "arxiv",
+              "error": "The read operation timed out"
+            },
+            {
+              "source": "openalex",
+              "error": "HTTP Error 429: Too Many Requests"
+            },
+            {
+              "source": "semantic_scholar",
+              "error": "HTTP Error 429: Too Many Requests"
+            },
+            {
+              "source": "grokipedia",
+              "error": "HTTP Error 404: Not Found"
+            }
+          ],
+          "submission_path": "question.json"
+        }
+      ]
+    },
+    "recheck/submission-offline": {
+      "online": false,
+      "local_index_entries": 0,
+      "checked_count": 1,
+      "needs_novelty_review": [],
+      "reports": [
+        {
+          "problem_id": "BIO-10078",
+          "declared_class": "special_case",
+          "status": "informational",
+          "action": "informational",
+          "auto_mergeable": true,
+          "points_hold": false,
+          "labels": [],
+          "suggested_class": null,
+          "checked_sources": [
+            "catalog_source",
+            "canonical_known"
+          ],
+          "strong_hit_count": 0,
+          "hits": [],
+          "api_errors": [],
+          "submission_path": "rickydash-fairbanks-seedbank.json"
+        }
+      ]
+    },
+    "recheck/submission-online": {
+      "online": true,
+      "local_index_entries": 0,
+      "checked_count": 1,
+      "needs_novelty_review": [],
+      "reports": [
+        {
+          "problem_id": "BIO-10078",
+          "declared_class": "special_case",
+          "status": "informational",
+          "action": "informational",
+          "auto_mergeable": true,
+          "points_hold": false,
+          "labels": [],
+          "suggested_class": null,
+          "checked_sources": [
+            "catalog_source",
+            "canonical_known",
+            "arxiv",
+            "openalex",
+            "semantic_scholar",
+            "grokipedia",
+            "wikipedia"
+          ],
+          "strong_hit_count": 0,
+          "hits": [],
+          "api_errors": [
+            {
+              "source": "arxiv",
+              "error": "The read operation timed out"
+            },
+            {
+              "source": "openalex",
+              "error": "HTTP Error 429: Too Many Requests"
+            },
+            {
+              "source": "semantic_scholar",
+              "error": "HTTP Error 429: Too Many Requests"
+            },
+            {
+              "source": "grokipedia",
+              "error": "HTTP Error 404: Not Found"
+            }
+          ],
+          "submission_path": "rickydash-fairbanks-seedbank.json"
+        }
+      ]
+    }
+  },
+  "live_registry_and_pr_searches": {
+    "prescore": {
+      "time_utc": "2026-12-02T20:03:58.291848+00:00",
+      "github": {
+        "is:pr \"BIO-10078\"": {
+          "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22BIO-10078%22&per_page=100",
+          "count": 4,
+          "incomplete": false,
+          "items": [
+            {
+              "number": 3974,
+              "title": "[BIO-10078] Compare sapling ingrowth at persistent forest boundaries",
+              "state": "open",
+              "url": "https://github.com/Okidoki9903/unsolved-science/pull/3974"
+            },
+            {
+              "number": 3892,
+              "title": "BIO-10078: Test density feedback on later Soay sheep censuses",
+              "state": "open",
+              "url": "https://github.com/Okidoki9903/unsolved-science/pull/3892"
+            },
+            {
+              "number": 3496,
+              "title": "spec_audit: 50 verified code-backed audits (ARXB-30007, ARXC-30180, ARXC-30185, ARXC-30190, ARXM-30009 +45 more)",
+              "state": "open",
+              "url": "https://github.com/Okidoki9903/unsolved-science/pull/3496"
+            },
+            {
+              "number": 3085,
+              "title": "spec_audit: 10 verified code-backed audits (ARXC-30185, BIO-10078, FORM-20087, FORM-20210, FORM-20419 +5 more)",
+              "state": "closed",
+              "url": "https://github.com/Okidoki9903/unsolved-science/pull/3085"
+            }
+          ]
+        },
+        "is:issue \"BIO-10078\"": {
+          "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Aissue+%22BIO-10078%22&per_page=100",
+          "count": 0,
+          "incomplete": false,
+          "items": []
+        },
+        "is:pr \"Fairbanks\"": {
+          "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22Fairbanks%22&per_page=100",
+          "count": 0,
+          "incomplete": false,
+          "items": []
+        },
+        "is:pr \"WS-05-161R\"": {
+          "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22WS-05-161R%22&per_page=100",
+          "count": 0,
+          "incomplete": false,
+          "items": []
+        },
+        "is:pr \"buried seed\"": {
+          "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22buried+seed%22&per_page=100",
+          "count": 0,
+          "incomplete": false,
+          "items": []
+        },
+        "is:pr \"seed viability\"": {
+          "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22seed+viability%22&per_page=100",
+          "count": 0,
+          "incomplete": false,
+          "items": []
+        }
+      },
+      "registers": {
+        "shards/life-sciences": {
+          "url": "https://unsolvedscience.org/data/shards/life-sciences.json",
+          "entries": 442,
+          "sha256": "d8cfb35cde70073ac88fd6d386a3aa37db1d973848d2bc7511717b527e16888f",
+          "matches": 1
+        },
+        "verified": {
+          "url": "https://unsolvedscience.org/data/verified.json",
+          "entries": 130,
+          "sha256": "b6d69bae99ad59a8e84fdbced24a5a6fb59ff6ae57d46f8faf7777a50224a40e",
+          "matches": 0
+        },
+        "graveyard": {
+          "url": "https://unsolvedscience.org/data/graveyard.json",
+          "entries": 102,
+          "sha256": "9b333fb73e32dc85f14eab81ec65fe8d4b348efc62331858addf72d94c97ecb6",
+          "matches": 0
+        },
+        "milestones": {
+          "url": "https://unsolvedscience.org/data/milestones.json",
+          "entries": 37,
+          "sha256": "e89d06662aeae19a3b7b43b90e3b29a784720e05584530c6b3593d4f45a5649f",
+          "matches": 0
+        }
+      }
+    },
+    "recheck": {
+      "time_utc": "2026-12-02T20:13:48.913716+00:00",
+      "github": {
+        "is:pr \"BIO-10078\"": {
+          "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22BIO-10078%22&per_page=100",
+          "count": 4,
+          "incomplete": false,
+          "items": [
+            {
+              "number": 3974,
+              "title": "[BIO-10078] Compare sapling ingrowth at persistent forest boundaries",
+              "state": "open",
+              "url": "https://github.com/Okidoki9903/unsolved-science/pull/3974"
+            },
+            {
+              "number": 3892,
+              "title": "BIO-10078: Test density feedback on later Soay sheep censuses",
+              "state": "open",
+              "url": "https://github.com/Okidoki9903/unsolved-science/pull/3892"
+            },
+            {
+              "number": 3496,
+              "title": "spec_audit: 50 verified code-backed audits (ARXB-30007, ARXC-30180, ARXC-30185, ARXC-30190, ARXM-30009 +45 more)",
+              "state": "open",
+              "url": "https://github.com/Okidoki9903/unsolved-science/pull/3496"
+            },
+            {
+              "number": 3085,
+              "title": "spec_audit: 10 verified code-backed audits (ARXC-30185, BIO-10078, FORM-20087, FORM-20210, FORM-20419 +5 more)",
+              "state": "closed",
+              "url": "https://github.com/Okidoki9903/unsolved-science/pull/3085"
+            }
+          ]
+        },
+        "is:issue \"BIO-10078\"": {
+          "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Aissue+%22BIO-10078%22&per_page=100",
+          "count": 0,
+          "incomplete": false,
+          "items": []
+        },
+        "is:pr \"Fairbanks\"": {
+          "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22Fairbanks%22&per_page=100",
+          "count": 0,
+          "incomplete": false,
+          "items": []
+        },
+        "is:pr \"WS-05-161R\"": {
+          "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22WS-05-161R%22&per_page=100",
+          "count": 0,
+          "incomplete": false,
+          "items": []
+        },
+        "is:pr \"buried seed\"": {
+          "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22buried+seed%22&per_page=100",
+          "count": 0,
+          "incomplete": false,
+          "items": []
+        },
+        "is:pr \"seed viability\"": {
+          "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22seed+viability%22&per_page=100",
+          "count": 0,
+          "incomplete": false,
+          "items": []
+        }
+      },
+      "registers": {
+        "shards/life-sciences": {
+          "url": "https://unsolvedscience.org/data/shards/life-sciences.json",
+          "entries": 442,
+          "sha256": "d8cfb35cde70073ac88fd6d386a3aa37db1d973848d2bc7511717b527e16888f",
+          "matches": 1
+        },
+        "verified": {
+          "url": "https://unsolvedscience.org/data/verified.json",
+          "entries": 130,
+          "sha256": "b6d69bae99ad59a8e84fdbced24a5a6fb59ff6ae57d46f8faf7777a50224a40e",
+          "matches": 0
+        },
+        "graveyard": {
+          "url": "https://unsolvedscience.org/data/graveyard.json",
+          "entries": 102,
+          "sha256": "9b333fb73e32dc85f14eab81ec65fe8d4b348efc62331858addf72d94c97ecb6",
+          "matches": 0
+        },
+        "milestones": {
+          "url": "https://unsolvedscience.org/data/milestones.json",
+          "entries": 37,
+          "sha256": "e89d06662aeae19a3b7b43b90e3b29a784720e05584530c6b3593d4f45a5649f",
+          "matches": 0
+        }
+      }
+    }
+  },
+  "upstream_body_readbacks": [
+    {
+      "number": 3974,
+      "title": "[BIO-10078] Compare sapling ingrowth at persistent forest boundaries",
+      "url": "https://github.com/Okidoki9903/unsolved-science/pull/3974",
+      "body_sha256": "33421987b096a95a979cff937fe5171102467ae0b9f96f8d52408ce65b6e0d2c",
+      "matches": []
+    },
+    {
+      "number": 3892,
+      "title": "BIO-10078: Test density feedback on later Soay sheep censuses",
+      "url": "https://github.com/Okidoki9903/unsolved-science/pull/3892",
+      "body_sha256": "48578d65d68ac8a70d794111ef2470f46d09f5650a7e206a17b38b9ba0f86798",
+      "matches": []
+    },
+    {
+      "number": 3496,
+      "title": "spec_audit: 50 verified code-backed audits (ARXB-30007, ARXC-30180, ARXC-30185, ARXC-30190, ARXM-30009 +45 more)",
+      "url": "https://github.com/Okidoki9903/unsolved-science/pull/3496",
+      "body_sha256": "5f7a9d49a51f1da31b7c31b6085157cc4003d8a4afcfe2041a2c361039fe5229",
+      "matches": []
+    },
+    {
+      "number": 3085,
+      "title": "spec_audit: 10 verified code-backed audits (ARXC-30185, BIO-10078, FORM-20087, FORM-20210, FORM-20419 +5 more)",
+      "url": "https://github.com/Okidoki9903/unsolved-science/pull/3085",
+      "body_sha256": "c0826fc64eba82d937d6d41e39e3817eb2cfc6292fdf74116c27f625f4e378ff",
+      "matches": []
+    }
+  ],
+  "claims": {
+    "prescore": {
+      "generated_at": "2026-12-02T20:04:29Z",
+      "problem_ids": [
+        "BIO-10078"
+      ],
+      "items": [
+        {
+          "problem_id": "BIO-10078",
+          "kind": "open_pr",
+          "number": 3974,
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3974",
+          "author": "RickyDash",
+          "title": "[BIO-10078] Compare sapling ingrowth at persistent forest boundaries",
+          "head_ref": "research/bio-10078-fia-edge-ingrowth"
+        }
+      ]
+    },
+    "recheck": {
+      "generated_at": "2026-12-02T20:14:21Z",
+      "problem_ids": [
+        "BIO-10078"
+      ],
+      "items": [
+        {
+          "problem_id": "BIO-10078",
+          "kind": "open_pr",
+          "number": 3974,
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3974",
+          "author": "RickyDash",
+          "title": "[BIO-10078] Compare sapling ingrowth at persistent forest boundaries",
+          "head_ref": "research/bio-10078-fia-edge-ingrowth"
+        }
+      ]
+    }
+  },
+  "fork_pr_search": {
+    "url": "https://api.github.com/search/issues?q=repo%3ARickyDash%2Funsolved-science+is%3Apr+%22Fairbanks%22",
+    "total_count": 0,
+    "incomplete": false
+  },
+  "local_repo": {
+    "paths": [
+      "submissions",
+      "data",
+      "web/data/external_results.json"
+    ],
+    "terms": [
+      "WS-05-161R",
+      "WS-D-09-00084",
+      "Werdin-Pfisterer",
+      "buried seed",
+      "seed burial"
+    ],
+    "matching_lines": []
+  },
+  "citation_checks": {
+    "first": {
+      "semantic_scholar_query": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1614/WS-05-161R.1/citations?fields=title,abstract,externalIds&limit=100",
+      "semantic_scholar_listings": 101,
+      "semantic_scholar_readback_sha256": [
+        "44c7dfba5f069155b3beb061a4515b4e42c16d977dc237f2d82d2219201978db",
+        "87ffcd3a6bf88a771a299b6c49b6cc1f18c173ccfe5b6c9e026df037112542e8"
+      ],
+      "opencitations_query": "https://api.opencitations.net/index/v2/citations/doi:10.1614/WS-05-161R.1",
+      "opencitations_records": 48,
+      "opencitations_readback_sha256": "f4ca1ee8aa2d3ac9d2d7b388b43ecc1167f57fa39f6bd0965d77228cc695b135",
+      "openalex_citation_query": {
+        "url": "https://api.openalex.org/works?filter=cites%3AW2120528587&per_page=100&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cabstract_inverted_index",
+        "error": "HTTP Error 429: Too Many Requests"
+      },
+      "related_titles": [
+        {
+          "title": "Persistence and Changes in Morphological Traits of Herbaceous Seeds Due to Burial in Soil",
+          "doi": "10.3390/agronomy10030448"
+        },
+        {
+          "title": "Seed longevity of 12 native herbaceous species in a fire-maintained pine savanna after 8years of burial",
+          "doi": "10.1016/J.FORECO.2012.06.019"
+        },
+        {
+          "title": "Seed mortality in the soil is related to seed coat thickness",
+          "doi": "10.1017/S0960258510000255"
+        },
+        {
+          "title": "Variation in Seed Viability and Dormancy of 17 Weed Species after 24.7 Years of Burial: The Concept of Buried Seed Safe Sites",
+          "doi": "10.1614/WS-D-09-00084.1"
+        },
+        {
+          "title": "Weed seed bank affected by tillage intensity for barley in Alaska",
+          "doi": "10.1016/J.STILL.2005.08.014"
+        }
+      ]
+    },
+    "later": {
+      "semantic_scholar_query": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1614/WS-D-09-00084.1/citations?fields=title,abstract,externalIds&limit=100",
+      "semantic_scholar_listings": 17,
+      "semantic_scholar_readback_sha256": [
+        "6024667567ba2f384975831cd6f4a1ce4c3f9e4c6d9a765a0adfb28e20290d03"
+      ],
+      "opencitations_query": "https://api.opencitations.net/index/v2/citations/doi:10.1614/WS-D-09-00084.1",
+      "opencitations_records": 14,
+      "opencitations_readback_sha256": "b6aed530e18179b3ee058d615346a379c3b4c8e9327b6623569ae3798f896093",
+      "openalex_citation_query": {
+        "url": "https://api.openalex.org/works?filter=cites%3AW2101210856&per_page=100&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cabstract_inverted_index",
+        "error": "HTTP Error 429: Too Many Requests"
+      },
+      "related_titles": [
+        {
+          "title": "Persistence and Changes in Morphological Traits of Herbaceous Seeds Due to Burial in Soil",
+          "doi": "10.3390/agronomy10030448"
+        },
+        {
+          "title": "Comparison of Seed Longevity for Thirty Forest, Grassland and Weed Species of the Central European Flora: Results of a Seed Burial Experiment",
+          "doi": "10.3161/15052249PJE2016.64.3.002"
+        }
+      ]
+    }
+  },
+  "primary_and_related_sources": [
+    {
+      "url": "https://doi.org/10.1614/WS-05-161R.1",
+      "overlap": "Published exponential coefficients and original 19.7-year counts. The paper identifies slower late losses and already compares Alaska with other long burial experiments."
+    },
+    {
+      "url": "https://doi.org/10.1614/WS-D-09-00084.1",
+      "overlap": "Separate later packets. The authors already published both census means, replication patterns, slower late loss in some species and a possible safe-site interpretation. No scoring of the 2006 curves versus the last-count or updated-count forecasts was located in the paper."
+    },
+    {
+      "url": "https://doi.org/10.1017/s0043174500056277",
+      "overlap": "Earlier 4.7-year report from the same research field."
+    },
+    {
+      "url": "https://doi.org/10.1017/s0043174500081686",
+      "overlap": "Earlier 9.7-year report from the same field."
+    },
+    {
+      "url": "https://doi.org/10.1002/ajb2.16250",
+      "overlap": "Beal bottle germination after 141 years. Its authors used the 120-year bottle to anticipate which plants would emerge. Different species mixture, retrieval and germination assay."
+    },
+    {
+      "url": "https://doi.org/10.1002/ece3.2415",
+      "overlap": "Five-year common-garden seed burial and seed defenses in Illinois. Different field and time scale."
+    },
+    {
+      "url": "https://doi.org/10.1016/j.foreco.2012.06.019",
+      "overlap": "Eight-year burial of native herbaceous species in a fire-maintained pine savanna. Different panel, field and target date."
+    },
+    {
+      "url": "https://doi.org/10.3161/15052249PJE2016.64.3.002",
+      "overlap": "Compares burial longevity across 30 Central European forest, grassland and weed species. Different field data."
+    }
+  ],
+  "limits": "The project index contained zero entries. Several automated online providers returned timeouts, 429 or 404; exact errors appear in each report. Direct DOI lookups, two citation services, both full primary papers and their tables, the claims list, PR bodies, verified results, milestones and the Graveyard were checked. The later authors already described the observed decline and variation among packets. No prior numerical test of these frozen 2006 forecasts, 2009 holdout and comparators was identified. A later public Fairbanks recovery with the same dated observations was not located."
+}

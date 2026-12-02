@@ -1,0 +1,2008 @@
+{
+  "scope": {
+    "species": 17,
+    "table_rows": 21,
+    "planned_packets_per_census": 136,
+    "initial_seeds_in_planned_packets_per_census": 13600,
+    "positive_mean_at_24_7": 13,
+    "positive_species_at_24_7": 12,
+    "retabulated_early_values": [
+      [
+        "Flixweed",
+        "pooled",
+        0.3,
+        0.5
+      ],
+      [
+        "Pennsylvania smartweed",
+        "pooled",
+        3.3,
+        2.4
+      ],
+      [
+        "Rough cinquefoil",
+        "pooled",
+        1.4,
+        1.6
+      ],
+      [
+        "Shepherd's-purse",
+        "pooled",
+        1.9,
+        1.3
+      ]
+    ]
+  },
+  "primary": {
+    "equal_species": {
+      "methods": {
+        "curve": {
+          "mean_absolute_error": 1.1960355350497118,
+          "mean_signed_error": -0.8443344334677257,
+          "root_mean_squared_error": 2.051669618545477
+        },
+        "last": {
+          "mean_absolute_error": 1.3205882352941176,
+          "mean_signed_error": 0.5205882352941176,
+          "root_mean_squared_error": 2.7382368736963913
+        },
+        "updated": {
+          "mean_absolute_error": 1.1903023417573528,
+          "mean_signed_error": -0.6341414535491179,
+          "root_mean_squared_error": 1.9974942463960483
+        },
+        "zero": {
+          "mean_absolute_error": 4.3,
+          "mean_signed_error": -4.3,
+          "root_mean_squared_error": 12.810955789295898
+        }
+      },
+      "differences": {
+        "curve_minus_last": -0.12455270024440579,
+        "curve_minus_updated": 0.005733193292358996,
+        "last_minus_updated": 0.13028589353676479
+      }
+    },
+    "equal_rows": {
+      "methods": {
+        "curve": {
+          "mean_absolute_error": 1.329560405557989,
+          "mean_signed_error": -1.0448390654121618,
+          "root_mean_squared_error": 2.35780809524216
+        },
+        "last": {
+          "mean_absolute_error": 1.2666666666666666,
+          "mean_signed_error": 0.238095238095238,
+          "root_mean_squared_error": 2.547641299413281
+        },
+        "updated": {
+          "mean_absolute_error": 1.2826056213657142,
+          "mean_signed_error": -0.831269283292381,
+          "root_mean_squared_error": 2.1739284470506206
+        },
+        "zero": {
+          "mean_absolute_error": 3.9000000000000004,
+          "mean_signed_error": -3.9000000000000004,
+          "root_mean_squared_error": 11.664537220628539
+        }
+      },
+      "differences": {
+        "curve_minus_last": 0.06289373889132244,
+        "curve_minus_updated": 0.046954784192274834,
+        "last_minus_updated": -0.015938954699047603
+      }
+    },
+    "by_species": {
+      "American dragonhead": {
+        "methods": {
+          "curve": {
+            "mean_absolute_error": 2.4384323429500725,
+            "mean_signed_error": 2.4384323429500725,
+            "root_mean_squared_error": 2.4384323429500725
+          },
+          "last": {
+            "mean_absolute_error": 10.399999999999999,
+            "mean_signed_error": 10.399999999999999,
+            "root_mean_squared_error": 10.399999999999999
+          },
+          "updated": {
+            "mean_absolute_error": 4.4142656406399965,
+            "mean_signed_error": 4.4142656406399965,
+            "root_mean_squared_error": 4.4142656406399965
+          },
+          "zero": {
+            "mean_absolute_error": 51.9,
+            "mean_signed_error": -51.9,
+            "root_mean_squared_error": 51.9
+          }
+        },
+        "differences": {
+          "curve_minus_last": -7.961567657049926,
+          "curve_minus_updated": -1.975833297689924,
+          "last_minus_updated": 5.985734359360002
+        }
+      },
+      "Bluejoint reedgrass": {
+        "methods": {
+          "curve": {
+            "mean_absolute_error": 0.47940287945993887,
+            "mean_signed_error": -0.47937583636016123,
+            "root_mean_squared_error": 0.6779589318834031
+          },
+          "last": {
+            "mean_absolute_error": 0.5,
+            "mean_signed_error": -0.5,
+            "root_mean_squared_error": 0.7071067811865476
+          },
+          "updated": {
+            "mean_absolute_error": 0.5,
+            "mean_signed_error": -0.5,
+            "root_mean_squared_error": 0.7071067811865476
+          },
+          "zero": {
+            "mean_absolute_error": 0.5,
+            "mean_signed_error": -0.5,
+            "root_mean_squared_error": 0.7071067811865476
+          }
+        },
+        "differences": {
+          "curve_minus_last": -0.02059712054006113,
+          "curve_minus_updated": -0.02059712054006113,
+          "last_minus_updated": 0.0
+        }
+      },
+      "Common chickweed": {
+        "methods": {
+          "curve": {
+            "mean_absolute_error": 0.49553041530889896,
+            "mean_signed_error": 0.49553041530889896,
+            "root_mean_squared_error": 0.49553041530889896
+          },
+          "last": {
+            "mean_absolute_error": 1.2000000000000002,
+            "mean_signed_error": 1.2000000000000002,
+            "root_mean_squared_error": 1.2000000000000002
+          },
+          "updated": {
+            "mean_absolute_error": 0.23024650287999993,
+            "mean_signed_error": 0.23024650287999993,
+            "root_mean_squared_error": 0.23024650287999993
+          },
+          "zero": {
+            "mean_absolute_error": 0.4,
+            "mean_signed_error": -0.4,
+            "root_mean_squared_error": 0.4
+          }
+        },
+        "differences": {
+          "curve_minus_last": -0.7044695846911012,
+          "curve_minus_updated": 0.26528391242889904,
+          "last_minus_updated": 0.9697534971200003
+        }
+      },
+      "Common hempnettle": {
+        "methods": {
+          "curve": {
+            "mean_absolute_error": 8.289619738700628e-22,
+            "mean_signed_error": 8.289619738700628e-22,
+            "root_mean_squared_error": 8.289619738700628e-22
+          },
+          "last": {
+            "mean_absolute_error": 0.0,
+            "mean_signed_error": 0.0,
+            "root_mean_squared_error": 0.0
+          },
+          "updated": {
+            "mean_absolute_error": 0.0,
+            "mean_signed_error": 0.0,
+            "root_mean_squared_error": 0.0
+          },
+          "zero": {
+            "mean_absolute_error": 0.0,
+            "mean_signed_error": 0.0,
+            "root_mean_squared_error": 0.0
+          }
+        },
+        "differences": {
+          "curve_minus_last": 8.289619738700628e-22,
+          "curve_minus_updated": 8.289619738700628e-22,
+          "last_minus_updated": 0.0
+        }
+      },
+      "Common lambsquarters": {
+        "methods": {
+          "curve": {
+            "mean_absolute_error": 2.6839364363612357,
+            "mean_signed_error": -2.6839364363612357,
+            "root_mean_squared_error": 2.6839364363612357
+          },
+          "last": {
+            "mean_absolute_error": 0.20000000000000018,
+            "mean_signed_error": 0.20000000000000018,
+            "root_mean_squared_error": 0.20000000000000018
+          },
+          "updated": {
+            "mean_absolute_error": 2.0393423871999996,
+            "mean_signed_error": -2.0393423871999996,
+            "root_mean_squared_error": 2.0393423871999996
+          },
+          "zero": {
+            "mean_absolute_error": 2.8,
+            "mean_signed_error": -2.8,
+            "root_mean_squared_error": 2.8
+          }
+        },
+        "differences": {
+          "curve_minus_last": 2.4839364363612355,
+          "curve_minus_updated": 0.6445940491612361,
+          "last_minus_updated": -1.8393423871999994
+        }
+      },
+      "Corn spurry": {
+        "methods": {
+          "curve": {
+            "mean_absolute_error": 0.04523457958956154,
+            "mean_signed_error": -0.04523457958956154,
+            "root_mean_squared_error": 0.04523457958956154
+          },
+          "last": {
+            "mean_absolute_error": 0.0,
+            "mean_signed_error": 0.0,
+            "root_mean_squared_error": 0.0
+          },
+          "updated": {
+            "mean_absolute_error": 0.07780993376,
+            "mean_signed_error": -0.07780993376,
+            "root_mean_squared_error": 0.07780993376
+          },
+          "zero": {
+            "mean_absolute_error": 0.1,
+            "mean_signed_error": -0.1,
+            "root_mean_squared_error": 0.1
+          }
+        },
+        "differences": {
+          "curve_minus_last": 0.04523457958956154,
+          "curve_minus_updated": -0.03257535417043846,
+          "last_minus_updated": -0.07780993376
+        }
+      },
+      "Flixweed": {
+        "methods": {
+          "curve": {
+            "mean_absolute_error": 0.05537541304013984,
+            "mean_signed_error": 0.05537541304013984,
+            "root_mean_squared_error": 0.05537541304013984
+          },
+          "last": {
+            "mean_absolute_error": 0.3,
+            "mean_signed_error": 0.3,
+            "root_mean_squared_error": 0.3
+          },
+          "updated": {
+            "mean_absolute_error": 0.07119140624999999,
+            "mean_signed_error": 0.07119140624999999,
+            "root_mean_squared_error": 0.07119140624999999
+          },
+          "zero": {
+            "mean_absolute_error": 0.0,
+            "mean_signed_error": 0.0,
+            "root_mean_squared_error": 0.0
+          }
+        },
+        "differences": {
+          "curve_minus_last": -0.24462458695986014,
+          "curve_minus_updated": -0.01581599320986015,
+          "last_minus_updated": 0.22880859375
+        }
+      },
+      "Foxtail barley": {
+        "methods": {
+          "curve": {
+            "mean_absolute_error": 6.476753828221518e-06,
+            "mean_signed_error": 6.476753828221518e-06,
+            "root_mean_squared_error": 6.476753828221518e-06
+          },
+          "last": {
+            "mean_absolute_error": 0.0,
+            "mean_signed_error": 0.0,
+            "root_mean_squared_error": 0.0
+          },
+          "updated": {
+            "mean_absolute_error": 0.0,
+            "mean_signed_error": 0.0,
+            "root_mean_squared_error": 0.0
+          },
+          "zero": {
+            "mean_absolute_error": 0.0,
+            "mean_signed_error": 0.0,
+            "root_mean_squared_error": 0.0
+          }
+        },
+        "differences": {
+          "curve_minus_last": 6.476753828221518e-06,
+          "curve_minus_updated": 6.476753828221518e-06,
+          "last_minus_updated": 0.0
+        }
+      },
+      "Marsh yellowcress": {
+        "methods": {
+          "curve": {
+            "mean_absolute_error": 5.715016626800065,
+            "mean_signed_error": -5.715016626800065,
+            "root_mean_squared_error": 6.3907280865952885
+          },
+          "last": {
+            "mean_absolute_error": 2.5000000000000004,
+            "mean_signed_error": -2.5000000000000004,
+            "root_mean_squared_error": 2.507987240796891
+          },
+          "updated": {
+            "mean_absolute_error": 4.860083412845,
+            "mean_signed_error": -4.860083412845,
+            "root_mean_squared_error": 5.233450654561747
+          },
+          "zero": {
+            "mean_absolute_error": 6.9,
+            "mean_signed_error": -6.9,
+            "root_mean_squared_error": 7.925906888173745
+          }
+        },
+        "differences": {
+          "curve_minus_last": 3.215016626800064,
+          "curve_minus_updated": 0.8549332139550643,
+          "last_minus_updated": -2.360083412845
+        }
+      },
+      "Pennsylvania smartweed": {
+        "methods": {
+          "curve": {
+            "mean_absolute_error": 1.0347800690860576,
+            "mean_signed_error": -1.0347800690860576,
+            "root_mean_squared_error": 1.0347800690860576
+          },
+          "last": {
+            "mean_absolute_error": 2.1999999999999997,
+            "mean_signed_error": 2.1999999999999997,
+            "root_mean_squared_error": 2.1999999999999997
+          },
+          "updated": {
+            "mean_absolute_error": 0.3168945312500001,
+            "mean_signed_error": -0.3168945312500001,
+            "root_mean_squared_error": 0.3168945312500001
+          },
+          "zero": {
+            "mean_absolute_error": 1.1,
+            "mean_signed_error": -1.1,
+            "root_mean_squared_error": 1.1
+          }
+        },
+        "differences": {
+          "curve_minus_last": -1.1652199309139422,
+          "curve_minus_updated": 0.7178855378360575,
+          "last_minus_updated": 1.8831054687499997
+        }
+      },
+      "Pineapple-weed": {
+        "methods": {
+          "curve": {
+            "mean_absolute_error": 1.0741769402667778,
+            "mean_signed_error": -1.0741769402667778,
+            "root_mean_squared_error": 1.0741769402667778
+          },
+          "last": {
+            "mean_absolute_error": 1.0,
+            "mean_signed_error": -1.0,
+            "root_mean_squared_error": 1.0
+          },
+          "updated": {
+            "mean_absolute_error": 1.8900715000000001,
+            "mean_signed_error": -1.8900715000000001,
+            "root_mean_squared_error": 1.8900715000000001
+          },
+          "zero": {
+            "mean_absolute_error": 2.6,
+            "mean_signed_error": -2.6,
+            "root_mean_squared_error": 2.6
+          }
+        },
+        "differences": {
+          "curve_minus_last": 0.07417694026677779,
+          "curve_minus_updated": -0.8158945597332223,
+          "last_minus_updated": -0.8900715000000001
+        }
+      },
+      "Prostrate knotweed": {
+        "methods": {
+          "curve": {
+            "mean_absolute_error": 1.3937431442737083,
+            "mean_signed_error": -1.393544311882784,
+            "root_mean_squared_error": 1.970909866379187
+          },
+          "last": {
+            "mean_absolute_error": 1.15,
+            "mean_signed_error": -0.8499999999999999,
+            "root_mean_squared_error": 1.430034964607509
+          },
+          "updated": {
+            "mean_absolute_error": 1.33949482596,
+            "mean_signed_error": -1.3161668259600001,
+            "root_mean_squared_error": 1.8779088110265716
+          },
+          "zero": {
+            "mean_absolute_error": 1.4,
+            "mean_signed_error": -1.4,
+            "root_mean_squared_error": 1.979898987322333
+          }
+        },
+        "differences": {
+          "curve_minus_last": 0.24374314427370836,
+          "curve_minus_updated": 0.054248318313708355,
+          "last_minus_updated": -0.18949482596
+        }
+      },
+      "Quackgrass": {
+        "methods": {
+          "curve": {
+            "mean_absolute_error": 7.309641119915896e-09,
+            "mean_signed_error": 7.309641119915896e-09,
+            "root_mean_squared_error": 7.309641119915896e-09
+          },
+          "last": {
+            "mean_absolute_error": 0.0,
+            "mean_signed_error": 0.0,
+            "root_mean_squared_error": 0.0
+          },
+          "updated": {
+            "mean_absolute_error": 0.0,
+            "mean_signed_error": 0.0,
+            "root_mean_squared_error": 0.0
+          },
+          "zero": {
+            "mean_absolute_error": 0.0,
+            "mean_signed_error": 0.0,
+            "root_mean_squared_error": 0.0
+          }
+        },
+        "differences": {
+          "curve_minus_last": 7.309641119915896e-09,
+          "curve_minus_updated": 7.309641119915896e-09,
+          "last_minus_updated": 0.0
+        }
+      },
+      "Rough cinquefoil": {
+        "methods": {
+          "curve": {
+            "mean_absolute_error": 2.293508274456444,
+            "mean_signed_error": -2.293508274456444,
+            "root_mean_squared_error": 2.293508274456444
+          },
+          "last": {
+            "mean_absolute_error": 0.8999999999999999,
+            "mean_signed_error": -0.8999999999999999,
+            "root_mean_squared_error": 0.8999999999999999
+          },
+          "updated": {
+            "mean_absolute_error": 2.0964493004799998,
+            "mean_signed_error": -2.0964493004799998,
+            "root_mean_squared_error": 2.0964493004799998
+          },
+          "zero": {
+            "mean_absolute_error": 2.3,
+            "mean_signed_error": -2.3,
+            "root_mean_squared_error": 2.3
+          }
+        },
+        "differences": {
+          "curve_minus_last": 1.393508274456444,
+          "curve_minus_updated": 0.19705897397644412,
+          "last_minus_updated": -1.1964493004799999
+        }
+      },
+      "Shepherd's-purse": {
+        "methods": {
+          "curve": {
+            "mean_absolute_error": 2.3234596368071303,
+            "mean_signed_error": -2.3234596368071303,
+            "root_mean_squared_error": 2.3234596368071303
+          },
+          "last": {
+            "mean_absolute_error": 0.8999999999999999,
+            "mean_signed_error": -0.8999999999999999,
+            "root_mean_squared_error": 0.8999999999999999
+          },
+          "updated": {
+            "mean_absolute_error": 2.1375109638099996,
+            "mean_signed_error": -2.1375109638099996,
+            "root_mean_squared_error": 2.1375109638099996
+          },
+          "zero": {
+            "mean_absolute_error": 2.8,
+            "mean_signed_error": -2.8,
+            "root_mean_squared_error": 2.8
+          }
+        },
+        "differences": {
+          "curve_minus_last": 1.4234596368071304,
+          "curve_minus_updated": 0.1859486729971307,
+          "last_minus_updated": -1.2375109638099997
+        }
+      },
+      "Wild buckwheat": {
+        "methods": {
+          "curve": {
+            "mean_absolute_error": 0.2999990830426528,
+            "mean_signed_error": -0.2999990830426528,
+            "root_mean_squared_error": 0.2999990830426528
+          },
+          "last": {
+            "mean_absolute_error": 1.2,
+            "mean_signed_error": 1.2,
+            "root_mean_squared_error": 1.2
+          },
+          "updated": {
+            "mean_absolute_error": 0.2617794048,
+            "mean_signed_error": -0.2617794048,
+            "root_mean_squared_error": 0.2617794048
+          },
+          "zero": {
+            "mean_absolute_error": 0.3,
+            "mean_signed_error": -0.3,
+            "root_mean_squared_error": 0.3
+          }
+        },
+        "differences": {
+          "curve_minus_last": -0.9000009169573471,
+          "curve_minus_updated": 0.03821967824265282,
+          "last_minus_updated": 0.9382205952
+        }
+      },
+      "Wild oat": {
+        "methods": {
+          "curve": {
+            "mean_absolute_error": 1.7703389511315944e-06,
+            "mean_signed_error": 1.7703389511315944e-06,
+            "root_mean_squared_error": 2.5036373543165928e-06
+          },
+          "last": {
+            "mean_absolute_error": 0.0,
+            "mean_signed_error": 0.0,
+            "root_mean_squared_error": 0.0
+          },
+          "updated": {
+            "mean_absolute_error": 0.0,
+            "mean_signed_error": 0.0,
+            "root_mean_squared_error": 0.0
+          },
+          "zero": {
+            "mean_absolute_error": 0.0,
+            "mean_signed_error": 0.0,
+            "root_mean_squared_error": 0.0
+          }
+        },
+        "differences": {
+          "curve_minus_last": 1.7703389511315944e-06,
+          "curve_minus_updated": 1.7703389511315944e-06,
+          "last_minus_updated": 0.0
+        }
+      }
+    },
+    "omit_one_species": {
+      "American dragonhead": {
+        "curve_minus_last": 0.3652607345559393,
+        "curve_minus_updated": 0.12958109897875192,
+        "last_minus_updated": -0.2356796355771874
+      },
+      "Bluejoint reedgrass": {
+        "curve_minus_last": -0.1310499239759273,
+        "curve_minus_updated": 0.007378837906885316,
+        "last_minus_updated": 0.1384287618828126
+      },
+      "Common chickweed": {
+        "curve_minus_last": -0.08830789496648728,
+        "curve_minus_updated": -0.010488726653674618,
+        "last_minus_updated": 0.07781916831281266
+      },
+      "Common hempnettle": {
+        "curve_minus_last": -0.13233724400968105,
+        "curve_minus_updated": 0.006091517873131558,
+        "last_minus_updated": 0.1384287618828126
+      },
+      "Common lambsquarters": {
+        "curve_minus_last": -0.28758327128225836,
+        "curve_minus_updated": -0.034195610199445614,
+        "last_minus_updated": 0.25338766108281274
+      },
+      "Corn spurry": {
+        "curve_minus_last": -0.13516440523402862,
+        "curve_minus_updated": 0.008127477508784064,
+        "last_minus_updated": 0.14329188274281268
+      },
+      "Flixweed": {
+        "curve_minus_last": -0.11704820732468968,
+        "curve_minus_updated": 0.007080017448747977,
+        "last_minus_updated": 0.12412822477343766
+      },
+      "Foxtail barley": {
+        "curve_minus_last": -0.13233764880679533,
+        "curve_minus_updated": 0.006091113076017285,
+        "last_minus_updated": 0.1384287618828126
+      },
+      "Marsh yellowcress": {
+        "curve_minus_last": -0.3332757831846851,
+        "curve_minus_updated": -0.04734180799905985,
+        "last_minus_updated": 0.28593397518562524
+      },
+      "Pennsylvania smartweed": {
+        "curve_minus_last": -0.05951099832755968,
+        "curve_minus_updated": -0.03877632824162203,
+        "last_minus_updated": 0.020734670085937656
+      },
+      "Pineapple-weed": {
+        "curve_minus_last": -0.13697330277635467,
+        "curve_minus_updated": 0.05708492785645802,
+        "last_minus_updated": 0.1940582306328127
+      },
+      "Prostrate knotweed": {
+        "curve_minus_last": -0.14757119052678758,
+        "curve_minus_updated": 0.002700997978525077,
+        "last_minus_updated": 0.15027218850531265
+      },
+      "Quackgrass": {
+        "curve_minus_last": -0.1323372444665336,
+        "curve_minus_updated": 0.006091517416279002,
+        "last_minus_updated": 0.1384287618828126
+      },
+      "Rough cinquefoil": {
+        "curve_minus_last": -0.21943151116320858,
+        "curve_minus_updated": -0.006224668000396116,
+        "last_minus_updated": 0.21320684316281246
+      },
+      "Shepherd's-purse": {
+        "curve_minus_last": -0.2213034713101265,
+        "curve_minus_updated": -0.005530274189188944,
+        "last_minus_updated": 0.21577319712093757
+      },
+      "Wild buckwheat": {
+        "curve_minus_last": -0.07608718669984693,
+        "curve_minus_updated": 0.0037027879829658605,
+        "last_minus_updated": 0.07978997468281279
+      },
+      "Wild oat": {
+        "curve_minus_last": -0.1323373546558655,
+        "curve_minus_updated": 0.006091407226947121,
+        "last_minus_updated": 0.1384287618828126
+      }
+    }
+  },
+  "later_early_table": {
+    "equal_species": {
+      "methods": {
+        "curve": {
+          "mean_absolute_error": 1.1960355350497118,
+          "mean_signed_error": -0.8443344334677257,
+          "root_mean_squared_error": 2.051669618545477
+        },
+        "last": {
+          "mean_absolute_error": 1.302941176470588,
+          "mean_signed_error": 0.4558823529411764,
+          "root_mean_squared_error": 2.7180767421966925
+        },
+        "updated": {
+          "mean_absolute_error": 1.2162531387544115,
+          "mean_signed_error": -0.6545086108402943,
+          "root_mean_squared_error": 2.012267591816599
+        },
+        "zero": {
+          "mean_absolute_error": 4.3,
+          "mean_signed_error": -4.3,
+          "root_mean_squared_error": 12.810955789295898
+        }
+      },
+      "differences": {
+        "curve_minus_last": -0.10690564142087622,
+        "curve_minus_updated": -0.020217603704699716,
+        "last_minus_updated": 0.0866880377161765
+      }
+    },
+    "equal_rows": {
+      "methods": {
+        "curve": {
+          "mean_absolute_error": 1.329560405557989,
+          "mean_signed_error": -1.0448390654121618,
+          "root_mean_squared_error": 2.35780809524216
+        },
+        "last": {
+          "mean_absolute_error": 1.2523809523809522,
+          "mean_signed_error": 0.18571428571428564,
+          "root_mean_squared_error": 2.5301044586001917
+        },
+        "updated": {
+          "mean_absolute_error": 1.3036134094109524,
+          "mean_signed_error": -0.8477569820519049,
+          "root_mean_squared_error": 2.1849300075369675
+        },
+        "zero": {
+          "mean_absolute_error": 3.9000000000000004,
+          "mean_signed_error": -3.9000000000000004,
+          "root_mean_squared_error": 11.664537220628539
+        }
+      },
+      "differences": {
+        "curve_minus_last": 0.0771794531770369,
+        "curve_minus_updated": 0.02594699614703666,
+        "last_minus_updated": -0.051232457030000234
+      }
+    },
+    "by_species": {
+      "American dragonhead": {
+        "methods": {
+          "curve": {
+            "mean_absolute_error": 2.4384323429500725,
+            "mean_signed_error": 2.4384323429500725,
+            "root_mean_squared_error": 2.4384323429500725
+          },
+          "last": {
+            "mean_absolute_error": 10.399999999999999,
+            "mean_signed_error": 10.399999999999999,
+            "root_mean_squared_error": 10.399999999999999
+          },
+          "updated": {
+            "mean_absolute_error": 4.4142656406399965,
+            "mean_signed_error": 4.4142656406399965,
+            "root_mean_squared_error": 4.4142656406399965
+          },
+          "zero": {
+            "mean_absolute_error": 51.9,
+            "mean_signed_error": -51.9,
+            "root_mean_squared_error": 51.9
+          }
+        },
+        "differences": {
+          "curve_minus_last": -7.961567657049926,
+          "curve_minus_updated": -1.975833297689924,
+          "last_minus_updated": 5.985734359360002
+        }
+      },
+      "Bluejoint reedgrass": {
+        "methods": {
+          "curve": {
+            "mean_absolute_error": 0.47940287945993887,
+            "mean_signed_error": -0.47937583636016123,
+            "root_mean_squared_error": 0.6779589318834031
+          },
+          "last": {
+            "mean_absolute_error": 0.5,
+            "mean_signed_error": -0.5,
+            "root_mean_squared_error": 0.7071067811865476
+          },
+          "updated": {
+            "mean_absolute_error": 0.5,
+            "mean_signed_error": -0.5,
+            "root_mean_squared_error": 0.7071067811865476
+          },
+          "zero": {
+            "mean_absolute_error": 0.5,
+            "mean_signed_error": -0.5,
+            "root_mean_squared_error": 0.7071067811865476
+          }
+        },
+        "differences": {
+          "curve_minus_last": -0.02059712054006113,
+          "curve_minus_updated": -0.02059712054006113,
+          "last_minus_updated": 0.0
+        }
+      },
+      "Common chickweed": {
+        "methods": {
+          "curve": {
+            "mean_absolute_error": 0.49553041530889896,
+            "mean_signed_error": 0.49553041530889896,
+            "root_mean_squared_error": 0.49553041530889896
+          },
+          "last": {
+            "mean_absolute_error": 1.2000000000000002,
+            "mean_signed_error": 1.2000000000000002,
+            "root_mean_squared_error": 1.2000000000000002
+          },
+          "updated": {
+            "mean_absolute_error": 0.23024650287999993,
+            "mean_signed_error": 0.23024650287999993,
+            "root_mean_squared_error": 0.23024650287999993
+          },
+          "zero": {
+            "mean_absolute_error": 0.4,
+            "mean_signed_error": -0.4,
+            "root_mean_squared_error": 0.4
+          }
+        },
+        "differences": {
+          "curve_minus_last": -0.7044695846911012,
+          "curve_minus_updated": 0.26528391242889904,
+          "last_minus_updated": 0.9697534971200003
+        }
+      },
+      "Common hempnettle": {
+        "methods": {
+          "curve": {
+            "mean_absolute_error": 8.289619738700628e-22,
+            "mean_signed_error": 8.289619738700628e-22,
+            "root_mean_squared_error": 8.289619738700628e-22
+          },
+          "last": {
+            "mean_absolute_error": 0.0,
+            "mean_signed_error": 0.0,
+            "root_mean_squared_error": 0.0
+          },
+          "updated": {
+            "mean_absolute_error": 0.0,
+            "mean_signed_error": 0.0,
+            "root_mean_squared_error": 0.0
+          },
+          "zero": {
+            "mean_absolute_error": 0.0,
+            "mean_signed_error": 0.0,
+            "root_mean_squared_error": 0.0
+          }
+        },
+        "differences": {
+          "curve_minus_last": 8.289619738700628e-22,
+          "curve_minus_updated": 8.289619738700628e-22,
+          "last_minus_updated": 0.0
+        }
+      },
+      "Common lambsquarters": {
+        "methods": {
+          "curve": {
+            "mean_absolute_error": 2.6839364363612357,
+            "mean_signed_error": -2.6839364363612357,
+            "root_mean_squared_error": 2.6839364363612357
+          },
+          "last": {
+            "mean_absolute_error": 0.20000000000000018,
+            "mean_signed_error": 0.20000000000000018,
+            "root_mean_squared_error": 0.20000000000000018
+          },
+          "updated": {
+            "mean_absolute_error": 2.0393423871999996,
+            "mean_signed_error": -2.0393423871999996,
+            "root_mean_squared_error": 2.0393423871999996
+          },
+          "zero": {
+            "mean_absolute_error": 2.8,
+            "mean_signed_error": -2.8,
+            "root_mean_squared_error": 2.8
+          }
+        },
+        "differences": {
+          "curve_minus_last": 2.4839364363612355,
+          "curve_minus_updated": 0.6445940491612361,
+          "last_minus_updated": -1.8393423871999994
+        }
+      },
+      "Corn spurry": {
+        "methods": {
+          "curve": {
+            "mean_absolute_error": 0.04523457958956154,
+            "mean_signed_error": -0.04523457958956154,
+            "root_mean_squared_error": 0.04523457958956154
+          },
+          "last": {
+            "mean_absolute_error": 0.0,
+            "mean_signed_error": 0.0,
+            "root_mean_squared_error": 0.0
+          },
+          "updated": {
+            "mean_absolute_error": 0.07780993376,
+            "mean_signed_error": -0.07780993376,
+            "root_mean_squared_error": 0.07780993376
+          },
+          "zero": {
+            "mean_absolute_error": 0.1,
+            "mean_signed_error": -0.1,
+            "root_mean_squared_error": 0.1
+          }
+        },
+        "differences": {
+          "curve_minus_last": 0.04523457958956154,
+          "curve_minus_updated": -0.03257535417043846,
+          "last_minus_updated": -0.07780993376
+        }
+      },
+      "Flixweed": {
+        "methods": {
+          "curve": {
+            "mean_absolute_error": 0.05537541304013984,
+            "mean_signed_error": 0.05537541304013984,
+            "root_mean_squared_error": 0.05537541304013984
+          },
+          "last": {
+            "mean_absolute_error": 0.5,
+            "mean_signed_error": 0.5,
+            "root_mean_squared_error": 0.5
+          },
+          "updated": {
+            "mean_absolute_error": 0.11865234375,
+            "mean_signed_error": 0.11865234375,
+            "root_mean_squared_error": 0.11865234375
+          },
+          "zero": {
+            "mean_absolute_error": 0.0,
+            "mean_signed_error": 0.0,
+            "root_mean_squared_error": 0.0
+          }
+        },
+        "differences": {
+          "curve_minus_last": -0.4446245869598602,
+          "curve_minus_updated": -0.06327693070986015,
+          "last_minus_updated": 0.38134765625
+        }
+      },
+      "Foxtail barley": {
+        "methods": {
+          "curve": {
+            "mean_absolute_error": 6.476753828221518e-06,
+            "mean_signed_error": 6.476753828221518e-06,
+            "root_mean_squared_error": 6.476753828221518e-06
+          },
+          "last": {
+            "mean_absolute_error": 0.0,
+            "mean_signed_error": 0.0,
+            "root_mean_squared_error": 0.0
+          },
+          "updated": {
+            "mean_absolute_error": 0.0,
+            "mean_signed_error": 0.0,
+            "root_mean_squared_error": 0.0
+          },
+          "zero": {
+            "mean_absolute_error": 0.0,
+            "mean_signed_error": 0.0,
+            "root_mean_squared_error": 0.0
+          }
+        },
+        "differences": {
+          "curve_minus_last": 6.476753828221518e-06,
+          "curve_minus_updated": 6.476753828221518e-06,
+          "last_minus_updated": 0.0
+        }
+      },
+      "Marsh yellowcress": {
+        "methods": {
+          "curve": {
+            "mean_absolute_error": 5.715016626800065,
+            "mean_signed_error": -5.715016626800065,
+            "root_mean_squared_error": 6.3907280865952885
+          },
+          "last": {
+            "mean_absolute_error": 2.5000000000000004,
+            "mean_signed_error": -2.5000000000000004,
+            "root_mean_squared_error": 2.507987240796891
+          },
+          "updated": {
+            "mean_absolute_error": 4.860083412845,
+            "mean_signed_error": -4.860083412845,
+            "root_mean_squared_error": 5.233450654561747
+          },
+          "zero": {
+            "mean_absolute_error": 6.9,
+            "mean_signed_error": -6.9,
+            "root_mean_squared_error": 7.925906888173745
+          }
+        },
+        "differences": {
+          "curve_minus_last": 3.215016626800064,
+          "curve_minus_updated": 0.8549332139550643,
+          "last_minus_updated": -2.360083412845
+        }
+      },
+      "Pennsylvania smartweed": {
+        "methods": {
+          "curve": {
+            "mean_absolute_error": 1.0347800690860576,
+            "mean_signed_error": -1.0347800690860576,
+            "root_mean_squared_error": 1.0347800690860576
+          },
+          "last": {
+            "mean_absolute_error": 1.2999999999999998,
+            "mean_signed_error": 1.2999999999999998,
+            "root_mean_squared_error": 1.2999999999999998
+          },
+          "updated": {
+            "mean_absolute_error": 0.5304687500000002,
+            "mean_signed_error": -0.5304687500000002,
+            "root_mean_squared_error": 0.5304687500000002
+          },
+          "zero": {
+            "mean_absolute_error": 1.1,
+            "mean_signed_error": -1.1,
+            "root_mean_squared_error": 1.1
+          }
+        },
+        "differences": {
+          "curve_minus_last": -0.26521993091394225,
+          "curve_minus_updated": 0.5043113190860574,
+          "last_minus_updated": 0.7695312499999997
+        }
+      },
+      "Pineapple-weed": {
+        "methods": {
+          "curve": {
+            "mean_absolute_error": 1.0741769402667778,
+            "mean_signed_error": -1.0741769402667778,
+            "root_mean_squared_error": 1.0741769402667778
+          },
+          "last": {
+            "mean_absolute_error": 1.0,
+            "mean_signed_error": -1.0,
+            "root_mean_squared_error": 1.0
+          },
+          "updated": {
+            "mean_absolute_error": 1.8900715000000001,
+            "mean_signed_error": -1.8900715000000001,
+            "root_mean_squared_error": 1.8900715000000001
+          },
+          "zero": {
+            "mean_absolute_error": 2.6,
+            "mean_signed_error": -2.6,
+            "root_mean_squared_error": 2.6
+          }
+        },
+        "differences": {
+          "curve_minus_last": 0.07417694026677779,
+          "curve_minus_updated": -0.8158945597332223,
+          "last_minus_updated": -0.8900715000000001
+        }
+      },
+      "Prostrate knotweed": {
+        "methods": {
+          "curve": {
+            "mean_absolute_error": 1.3937431442737083,
+            "mean_signed_error": -1.393544311882784,
+            "root_mean_squared_error": 1.970909866379187
+          },
+          "last": {
+            "mean_absolute_error": 1.15,
+            "mean_signed_error": -0.8499999999999999,
+            "root_mean_squared_error": 1.430034964607509
+          },
+          "updated": {
+            "mean_absolute_error": 1.33949482596,
+            "mean_signed_error": -1.3161668259600001,
+            "root_mean_squared_error": 1.8779088110265716
+          },
+          "zero": {
+            "mean_absolute_error": 1.4,
+            "mean_signed_error": -1.4,
+            "root_mean_squared_error": 1.979898987322333
+          }
+        },
+        "differences": {
+          "curve_minus_last": 0.24374314427370836,
+          "curve_minus_updated": 0.054248318313708355,
+          "last_minus_updated": -0.18949482596
+        }
+      },
+      "Quackgrass": {
+        "methods": {
+          "curve": {
+            "mean_absolute_error": 7.309641119915896e-09,
+            "mean_signed_error": 7.309641119915896e-09,
+            "root_mean_squared_error": 7.309641119915896e-09
+          },
+          "last": {
+            "mean_absolute_error": 0.0,
+            "mean_signed_error": 0.0,
+            "root_mean_squared_error": 0.0
+          },
+          "updated": {
+            "mean_absolute_error": 0.0,
+            "mean_signed_error": 0.0,
+            "root_mean_squared_error": 0.0
+          },
+          "zero": {
+            "mean_absolute_error": 0.0,
+            "mean_signed_error": 0.0,
+            "root_mean_squared_error": 0.0
+          }
+        },
+        "differences": {
+          "curve_minus_last": 7.309641119915896e-09,
+          "curve_minus_updated": 7.309641119915896e-09,
+          "last_minus_updated": 0.0
+        }
+      },
+      "Rough cinquefoil": {
+        "methods": {
+          "curve": {
+            "mean_absolute_error": 2.293508274456444,
+            "mean_signed_error": -2.293508274456444,
+            "root_mean_squared_error": 2.293508274456444
+          },
+          "last": {
+            "mean_absolute_error": 0.6999999999999997,
+            "mean_signed_error": -0.6999999999999997,
+            "root_mean_squared_error": 0.6999999999999997
+          },
+          "updated": {
+            "mean_absolute_error": 2.0673706291199996,
+            "mean_signed_error": -2.0673706291199996,
+            "root_mean_squared_error": 2.0673706291199996
+          },
+          "zero": {
+            "mean_absolute_error": 2.3,
+            "mean_signed_error": -2.3,
+            "root_mean_squared_error": 2.3
+          }
+        },
+        "differences": {
+          "curve_minus_last": 1.5935082744564442,
+          "curve_minus_updated": 0.22613764533644432,
+          "last_minus_updated": -1.3673706291199998
+        }
+      },
+      "Shepherd's-purse": {
+        "methods": {
+          "curve": {
+            "mean_absolute_error": 2.3234596368071303,
+            "mean_signed_error": -2.3234596368071303,
+            "root_mean_squared_error": 2.3234596368071303
+          },
+          "last": {
+            "mean_absolute_error": 1.4999999999999998,
+            "mean_signed_error": -1.4999999999999998,
+            "root_mean_squared_error": 1.4999999999999998
+          },
+          "updated": {
+            "mean_absolute_error": 2.3467180278699997,
+            "mean_signed_error": -2.3467180278699997,
+            "root_mean_squared_error": 2.3467180278699997
+          },
+          "zero": {
+            "mean_absolute_error": 2.8,
+            "mean_signed_error": -2.8,
+            "root_mean_squared_error": 2.8
+          }
+        },
+        "differences": {
+          "curve_minus_last": 0.8234596368071305,
+          "curve_minus_updated": -0.02325839106286942,
+          "last_minus_updated": -0.84671802787
+        }
+      },
+      "Wild buckwheat": {
+        "methods": {
+          "curve": {
+            "mean_absolute_error": 0.2999990830426528,
+            "mean_signed_error": -0.2999990830426528,
+            "root_mean_squared_error": 0.2999990830426528
+          },
+          "last": {
+            "mean_absolute_error": 1.2,
+            "mean_signed_error": 1.2,
+            "root_mean_squared_error": 1.2
+          },
+          "updated": {
+            "mean_absolute_error": 0.2617794048,
+            "mean_signed_error": -0.2617794048,
+            "root_mean_squared_error": 0.2617794048
+          },
+          "zero": {
+            "mean_absolute_error": 0.3,
+            "mean_signed_error": -0.3,
+            "root_mean_squared_error": 0.3
+          }
+        },
+        "differences": {
+          "curve_minus_last": -0.9000009169573471,
+          "curve_minus_updated": 0.03821967824265282,
+          "last_minus_updated": 0.9382205952
+        }
+      },
+      "Wild oat": {
+        "methods": {
+          "curve": {
+            "mean_absolute_error": 1.7703389511315944e-06,
+            "mean_signed_error": 1.7703389511315944e-06,
+            "root_mean_squared_error": 2.5036373543165928e-06
+          },
+          "last": {
+            "mean_absolute_error": 0.0,
+            "mean_signed_error": 0.0,
+            "root_mean_squared_error": 0.0
+          },
+          "updated": {
+            "mean_absolute_error": 0.0,
+            "mean_signed_error": 0.0,
+            "root_mean_squared_error": 0.0
+          },
+          "zero": {
+            "mean_absolute_error": 0.0,
+            "mean_signed_error": 0.0,
+            "root_mean_squared_error": 0.0
+          }
+        },
+        "differences": {
+          "curve_minus_last": 1.7703389511315944e-06,
+          "curve_minus_updated": 1.7703389511315944e-06,
+          "last_minus_updated": 0.0
+        }
+      }
+    },
+    "omit_one_species": {
+      "American dragonhead": {
+        "curve_minus_last": 0.38401073455593937,
+        "curve_minus_updated": 0.10200837716937694,
+        "last_minus_updated": -0.28200235738656243
+      },
+      "Bluejoint reedgrass": {
+        "curve_minus_last": -0.11229992397592725,
+        "curve_minus_updated": -0.02019388390248955,
+        "last_minus_updated": 0.0921060400734377
+      },
+      "Common chickweed": {
+        "curve_minus_last": -0.06955789496648723,
+        "curve_minus_updated": -0.038061448463049485,
+        "last_minus_updated": 0.03149644650343775
+      },
+      "Common hempnettle": {
+        "curve_minus_last": -0.11358724400968101,
+        "curve_minus_updated": -0.02148120393624331,
+        "last_minus_updated": 0.0921060400734377
+      },
+      "Common lambsquarters": {
+        "curve_minus_last": -0.2688332712822583,
+        "curve_minus_updated": -0.0617683320088207,
+        "last_minus_updated": 0.2070649392734376
+      },
+      "Corn spurry": {
+        "curve_minus_last": -0.11641440523402857,
+        "curve_minus_updated": -0.019445244300590803,
+        "last_minus_updated": 0.09696916093343777
+      },
+      "Flixweed": {
+        "curve_minus_last": -0.08579820732468968,
+        "curve_minus_updated": -0.01752639576687698,
+        "last_minus_updated": 0.0682718115578127
+      },
+      "Foxtail barley": {
+        "curve_minus_last": -0.11358764880679528,
+        "curve_minus_updated": -0.021481608733357582,
+        "last_minus_updated": 0.0921060400734377
+      },
+      "Marsh yellowcress": {
+        "curve_minus_last": -0.31452578318468505,
+        "curve_minus_updated": -0.07491452980843483,
+        "last_minus_updated": 0.23961125337625022
+      },
+      "Pennsylvania smartweed": {
+        "curve_minus_last": -0.09701099832755955,
+        "curve_minus_updated": -0.05300066137912185,
+        "last_minus_updated": 0.0440103369484377
+      },
+      "Pineapple-weed": {
+        "curve_minus_last": -0.11822330277635462,
+        "curve_minus_updated": 0.029512206047083156,
+        "last_minus_updated": 0.14773550882343778
+      },
+      "Prostrate knotweed": {
+        "curve_minus_last": -0.12882119052678775,
+        "curve_minus_updated": -0.024871723830850012,
+        "last_minus_updated": 0.10394946669593774
+      },
+      "Quackgrass": {
+        "curve_minus_last": -0.11358724446653357,
+        "curve_minus_updated": -0.021481204393095865,
+        "last_minus_updated": 0.0921060400734377
+      },
+      "Rough cinquefoil": {
+        "curve_minus_last": -0.21318151116320871,
+        "curve_minus_updated": -0.035614806769771024,
+        "last_minus_updated": 0.1775667043934377
+      },
+      "Shepherd's-purse": {
+        "curve_minus_last": -0.1650534713101266,
+        "curve_minus_updated": -0.02002755449481386,
+        "last_minus_updated": 0.14502591681531274
+      },
+      "Wild buckwheat": {
+        "curve_minus_last": -0.05733718669984689,
+        "curve_minus_updated": -0.02386993382640923,
+        "last_minus_updated": 0.03346725287343766
+      },
+      "Wild oat": {
+        "curve_minus_last": -0.11358735465586545,
+        "curve_minus_updated": -0.021481314582427746,
+        "last_minus_updated": 0.0921060400734377
+      }
+    }
+  },
+  "integer_means": {
+    "equal_species": {
+      "methods": {
+        "curve": {
+          "mean_absolute_error": 1.1886825938732413,
+          "mean_signed_error": -0.8310991393500788,
+          "root_mean_squared_error": 2.0364436064689513
+        },
+        "last": {
+          "mean_absolute_error": 1.3161764705882353,
+          "mean_signed_error": 0.5220588235294118,
+          "root_mean_squared_error": 2.730882748899208
+        },
+        "updated": {
+          "mean_absolute_error": 1.1811668559389703,
+          "mean_signed_error": -0.6249068703904415,
+          "root_mean_squared_error": 1.9815173529124808
+        },
+        "zero": {
+          "mean_absolute_error": 4.286764705882353,
+          "mean_signed_error": -4.286764705882353,
+          "root_mean_squared_error": 12.80197738632591
+        }
+      },
+      "differences": {
+        "curve_minus_last": -0.12749387671499401,
+        "curve_minus_updated": 0.007515737934270961,
+        "last_minus_updated": 0.13500961464926498
+      }
+    },
+    "equal_rows": {
+      "methods": {
+        "curve": {
+          "mean_absolute_error": 1.3212270722246555,
+          "mean_signed_error": -1.0317438273169237,
+          "root_mean_squared_error": 2.3413533371201822
+        },
+        "last": {
+          "mean_absolute_error": 1.2619047619047619,
+          "mean_signed_error": 0.23809523809523808,
+          "root_mean_squared_error": 2.5413251136628174
+        },
+        "updated": {
+          "mean_absolute_error": 1.2732737296922616,
+          "mean_signed_error": -0.8220423128196431,
+          "root_mean_squared_error": 2.1575696307676964
+        },
+        "zero": {
+          "mean_absolute_error": 3.886904761904762,
+          "mean_signed_error": -3.886904761904762,
+          "root_mean_squared_error": 11.655170781776686
+        }
+      },
+      "differences": {
+        "curve_minus_last": 0.059322310319893656,
+        "curve_minus_updated": 0.04795334253239392,
+        "last_minus_updated": -0.01136896778749974
+      }
+    },
+    "by_species": {
+      "American dragonhead": {
+        "methods": {
+          "curve": {
+            "mean_absolute_error": 2.463432342950071,
+            "mean_signed_error": 2.463432342950071,
+            "root_mean_squared_error": 2.463432342950071
+          },
+          "last": {
+            "mean_absolute_error": 10.375,
+            "mean_signed_error": 10.375,
+            "root_mean_squared_error": 10.375
+          },
+          "updated": {
+            "mean_absolute_error": 4.394069600799995,
+            "mean_signed_error": 4.394069600799995,
+            "root_mean_squared_error": 4.394069600799995
+          },
+          "zero": {
+            "mean_absolute_error": 51.875,
+            "mean_signed_error": -51.875,
+            "root_mean_squared_error": 51.875
+          }
+        },
+        "differences": {
+          "curve_minus_last": -7.911567657049929,
+          "curve_minus_updated": -1.9306372578499236,
+          "last_minus_updated": 5.980930399200005
+        }
+      },
+      "Bluejoint reedgrass": {
+        "methods": {
+          "curve": {
+            "mean_absolute_error": 0.47940287945993887,
+            "mean_signed_error": -0.47937583636016123,
+            "root_mean_squared_error": 0.6779589318834031
+          },
+          "last": {
+            "mean_absolute_error": 0.5,
+            "mean_signed_error": -0.5,
+            "root_mean_squared_error": 0.7071067811865476
+          },
+          "updated": {
+            "mean_absolute_error": 0.5,
+            "mean_signed_error": -0.5,
+            "root_mean_squared_error": 0.7071067811865476
+          },
+          "zero": {
+            "mean_absolute_error": 0.5,
+            "mean_signed_error": -0.5,
+            "root_mean_squared_error": 0.7071067811865476
+          }
+        },
+        "differences": {
+          "curve_minus_last": -0.02059712054006113,
+          "curve_minus_updated": -0.02059712054006113,
+          "last_minus_updated": 0.0
+        }
+      },
+      "Common chickweed": {
+        "methods": {
+          "curve": {
+            "mean_absolute_error": 0.520530415308899,
+            "mean_signed_error": 0.520530415308899,
+            "root_mean_squared_error": 0.520530415308899
+          },
+          "last": {
+            "mean_absolute_error": 1.25,
+            "mean_signed_error": 1.25,
+            "root_mean_squared_error": 1.25
+          },
+          "updated": {
+            "mean_absolute_error": 0.2650941044874998,
+            "mean_signed_error": 0.2650941044874998,
+            "root_mean_squared_error": 0.2650941044874998
+          },
+          "zero": {
+            "mean_absolute_error": 0.375,
+            "mean_signed_error": -0.375,
+            "root_mean_squared_error": 0.375
+          }
+        },
+        "differences": {
+          "curve_minus_last": -0.729469584691101,
+          "curve_minus_updated": 0.25543631082139917,
+          "last_minus_updated": 0.9849058955125002
+        }
+      },
+      "Common hempnettle": {
+        "methods": {
+          "curve": {
+            "mean_absolute_error": 8.289619738700628e-22,
+            "mean_signed_error": 8.289619738700628e-22,
+            "root_mean_squared_error": 8.289619738700628e-22
+          },
+          "last": {
+            "mean_absolute_error": 0.0,
+            "mean_signed_error": 0.0,
+            "root_mean_squared_error": 0.0
+          },
+          "updated": {
+            "mean_absolute_error": 0.0,
+            "mean_signed_error": 0.0,
+            "root_mean_squared_error": 0.0
+          },
+          "zero": {
+            "mean_absolute_error": 0.0,
+            "mean_signed_error": 0.0,
+            "root_mean_squared_error": 0.0
+          }
+        },
+        "differences": {
+          "curve_minus_last": 8.289619738700628e-22,
+          "curve_minus_updated": 8.289619738700628e-22,
+          "last_minus_updated": 0.0
+        }
+      },
+      "Common lambsquarters": {
+        "methods": {
+          "curve": {
+            "mean_absolute_error": 2.633936436361236,
+            "mean_signed_error": -2.633936436361236,
+            "root_mean_squared_error": 2.633936436361236
+          },
+          "last": {
+            "mean_absolute_error": 0.25,
+            "mean_signed_error": 0.25,
+            "root_mean_squared_error": 0.25
+          },
+          "updated": {
+            "mean_absolute_error": 1.9893423872,
+            "mean_signed_error": -1.9893423872,
+            "root_mean_squared_error": 1.9893423872
+          },
+          "zero": {
+            "mean_absolute_error": 2.75,
+            "mean_signed_error": -2.75,
+            "root_mean_squared_error": 2.75
+          }
+        },
+        "differences": {
+          "curve_minus_last": 2.383936436361236,
+          "curve_minus_updated": 0.6445940491612359,
+          "last_minus_updated": -1.7393423872
+        }
+      },
+      "Corn spurry": {
+        "methods": {
+          "curve": {
+            "mean_absolute_error": 0.07023457958956153,
+            "mean_signed_error": -0.07023457958956153,
+            "root_mean_squared_error": 0.07023457958956153
+          },
+          "last": {
+            "mean_absolute_error": 0.0,
+            "mean_signed_error": 0.0,
+            "root_mean_squared_error": 0.0
+          },
+          "updated": {
+            "mean_absolute_error": 0.0972624172,
+            "mean_signed_error": -0.0972624172,
+            "root_mean_squared_error": 0.0972624172
+          },
+          "zero": {
+            "mean_absolute_error": 0.125,
+            "mean_signed_error": -0.125,
+            "root_mean_squared_error": 0.125
+          }
+        },
+        "differences": {
+          "curve_minus_last": 0.07023457958956153,
+          "curve_minus_updated": -0.027027837610438477,
+          "last_minus_updated": -0.0972624172
+        }
+      },
+      "Flixweed": {
+        "methods": {
+          "curve": {
+            "mean_absolute_error": 0.05537541304013984,
+            "mean_signed_error": 0.05537541304013984,
+            "root_mean_squared_error": 0.05537541304013984
+          },
+          "last": {
+            "mean_absolute_error": 0.25,
+            "mean_signed_error": 0.25,
+            "root_mean_squared_error": 0.25
+          },
+          "updated": {
+            "mean_absolute_error": 0.059326171875,
+            "mean_signed_error": 0.059326171875,
+            "root_mean_squared_error": 0.059326171875
+          },
+          "zero": {
+            "mean_absolute_error": 0.0,
+            "mean_signed_error": 0.0,
+            "root_mean_squared_error": 0.0
+          }
+        },
+        "differences": {
+          "curve_minus_last": -0.19462458695986015,
+          "curve_minus_updated": -0.003950758834860159,
+          "last_minus_updated": 0.190673828125
+        }
+      },
+      "Foxtail barley": {
+        "methods": {
+          "curve": {
+            "mean_absolute_error": 6.476753828221518e-06,
+            "mean_signed_error": 6.476753828221518e-06,
+            "root_mean_squared_error": 6.476753828221518e-06
+          },
+          "last": {
+            "mean_absolute_error": 0.0,
+            "mean_signed_error": 0.0,
+            "root_mean_squared_error": 0.0
+          },
+          "updated": {
+            "mean_absolute_error": 0.0,
+            "mean_signed_error": 0.0,
+            "root_mean_squared_error": 0.0
+          },
+          "zero": {
+            "mean_absolute_error": 0.0,
+            "mean_signed_error": 0.0,
+            "root_mean_squared_error": 0.0
+          }
+        },
+        "differences": {
+          "curve_minus_last": 6.476753828221518e-06,
+          "curve_minus_updated": 6.476753828221518e-06,
+          "last_minus_updated": 0.0
+        }
+      },
+      "Marsh yellowcress": {
+        "methods": {
+          "curve": {
+            "mean_absolute_error": 5.690016626800064,
+            "mean_signed_error": -5.690016626800064,
+            "root_mean_squared_error": 6.3571928736376835
+          },
+          "last": {
+            "mean_absolute_error": 2.5,
+            "mean_signed_error": -2.5,
+            "root_mean_squared_error": 2.5124689052802225
+          },
+          "updated": {
+            "mean_absolute_error": 4.8418503732375004,
+            "mean_signed_error": -4.8418503732375004,
+            "root_mean_squared_error": 5.20478448929471
+          },
+          "zero": {
+            "mean_absolute_error": 6.875,
+            "mean_signed_error": -6.875,
+            "root_mean_squared_error": 7.891847058832298
+          }
+        },
+        "differences": {
+          "curve_minus_last": 3.1900166268000643,
+          "curve_minus_updated": 0.8481662535625638,
+          "last_minus_updated": -2.3418503732375004
+        }
+      },
+      "Pennsylvania smartweed": {
+        "methods": {
+          "curve": {
+            "mean_absolute_error": 1.0597800690860575,
+            "mean_signed_error": -1.0597800690860575,
+            "root_mean_squared_error": 1.0597800690860575
+          },
+          "last": {
+            "mean_absolute_error": 2.125,
+            "mean_signed_error": 2.125,
+            "root_mean_squared_error": 2.125
+          },
+          "updated": {
+            "mean_absolute_error": 0.353759765625,
+            "mean_signed_error": -0.353759765625,
+            "root_mean_squared_error": 0.353759765625
+          },
+          "zero": {
+            "mean_absolute_error": 1.125,
+            "mean_signed_error": -1.125,
+            "root_mean_squared_error": 1.125
+          }
+        },
+        "differences": {
+          "curve_minus_last": -1.0652199309139425,
+          "curve_minus_updated": 0.7060203034610575,
+          "last_minus_updated": 1.771240234375
+        }
+      },
+      "Pineapple-weed": {
+        "methods": {
+          "curve": {
+            "mean_absolute_error": 1.0991769402667777,
+            "mean_signed_error": -1.0991769402667777,
+            "root_mean_squared_error": 1.0991769402667777
+          },
+          "last": {
+            "mean_absolute_error": 1.0,
+            "mean_signed_error": -1.0,
+            "root_mean_squared_error": 1.0
+          },
+          "updated": {
+            "mean_absolute_error": 1.9039788671875,
+            "mean_signed_error": -1.9039788671875,
+            "root_mean_squared_error": 1.9039788671875
+          },
+          "zero": {
+            "mean_absolute_error": 2.625,
+            "mean_signed_error": -2.625,
+            "root_mean_squared_error": 2.625
+          }
+        },
+        "differences": {
+          "curve_minus_last": 0.0991769402667777,
+          "curve_minus_updated": -0.8048019269207223,
+          "last_minus_updated": -0.9039788671875
+        }
+      },
+      "Prostrate knotweed": {
+        "methods": {
+          "curve": {
+            "mean_absolute_error": 1.3687431442737084,
+            "mean_signed_error": -1.368544311882784,
+            "root_mean_squared_error": 1.93555452741146
+          },
+          "last": {
+            "mean_absolute_error": 1.125,
+            "mean_signed_error": -0.875,
+            "root_mean_squared_error": 1.4252192813739224
+          },
+          "updated": {
+            "mean_absolute_error": 1.3170613993375,
+            "mean_signed_error": -1.2976213993375,
+            "root_mean_squared_error": 1.8489110377850702
+          },
+          "zero": {
+            "mean_absolute_error": 1.375,
+            "mean_signed_error": -1.375,
+            "root_mean_squared_error": 1.9445436482630056
+          }
+        },
+        "differences": {
+          "curve_minus_last": 0.24374314427370836,
+          "curve_minus_updated": 0.05168174493620836,
+          "last_minus_updated": -0.1920613993375
+        }
+      },
+      "Quackgrass": {
+        "methods": {
+          "curve": {
+            "mean_absolute_error": 7.309641119915896e-09,
+            "mean_signed_error": 7.309641119915896e-09,
+            "root_mean_squared_error": 7.309641119915896e-09
+          },
+          "last": {
+            "mean_absolute_error": 0.0,
+            "mean_signed_error": 0.0,
+            "root_mean_squared_error": 0.0
+          },
+          "updated": {
+            "mean_absolute_error": 0.0,
+            "mean_signed_error": 0.0,
+            "root_mean_squared_error": 0.0
+          },
+          "zero": {
+            "mean_absolute_error": 0.0,
+            "mean_signed_error": 0.0,
+            "root_mean_squared_error": 0.0
+          }
+        },
+        "differences": {
+          "curve_minus_last": 7.309641119915896e-09,
+          "curve_minus_updated": 7.309641119915896e-09,
+          "last_minus_updated": 0.0
+        }
+      },
+      "Rough cinquefoil": {
+        "methods": {
+          "curve": {
+            "mean_absolute_error": 2.243508274456444,
+            "mean_signed_error": -2.243508274456444,
+            "root_mean_squared_error": 2.243508274456444
+          },
+          "last": {
+            "mean_absolute_error": 0.875,
+            "mean_signed_error": -0.875,
+            "root_mean_squared_error": 0.875
+          },
+          "updated": {
+            "mean_absolute_error": 2.0500841344,
+            "mean_signed_error": -2.0500841344,
+            "root_mean_squared_error": 2.0500841344
+          },
+          "zero": {
+            "mean_absolute_error": 2.25,
+            "mean_signed_error": -2.25,
+            "root_mean_squared_error": 2.25
+          }
+        },
+        "differences": {
+          "curve_minus_last": 1.368508274456444,
+          "curve_minus_updated": 0.19342414005644404,
+          "last_minus_updated": -1.1750841344
+        }
+      },
+      "Shepherd's-purse": {
+        "methods": {
+          "curve": {
+            "mean_absolute_error": 2.2734596368071305,
+            "mean_signed_error": -2.2734596368071305,
+            "root_mean_squared_error": 2.2734596368071305
+          },
+          "last": {
+            "mean_absolute_error": 0.875,
+            "mean_signed_error": -0.875,
+            "root_mean_squared_error": 0.875
+          },
+          "updated": {
+            "mean_absolute_error": 2.0962279248124998,
+            "mean_signed_error": -2.0962279248124998,
+            "root_mean_squared_error": 2.0962279248124998
+          },
+          "zero": {
+            "mean_absolute_error": 2.75,
+            "mean_signed_error": -2.75,
+            "root_mean_squared_error": 2.75
+          }
+        },
+        "differences": {
+          "curve_minus_last": 1.3984596368071305,
+          "curve_minus_updated": 0.17723171199463073,
+          "last_minus_updated": -1.2212279248124998
+        }
+      },
+      "Wild buckwheat": {
+        "methods": {
+          "curve": {
+            "mean_absolute_error": 0.24999908304265284,
+            "mean_signed_error": -0.24999908304265284,
+            "root_mean_squared_error": 0.24999908304265284
+          },
+          "last": {
+            "mean_absolute_error": 1.25,
+            "mean_signed_error": 1.25,
+            "root_mean_squared_error": 1.25
+          },
+          "updated": {
+            "mean_absolute_error": 0.21177940480000002,
+            "mean_signed_error": -0.21177940480000002,
+            "root_mean_squared_error": 0.21177940480000002
+          },
+          "zero": {
+            "mean_absolute_error": 0.25,
+            "mean_signed_error": -0.25,
+            "root_mean_squared_error": 0.25
+          }
+        },
+        "differences": {
+          "curve_minus_last": -1.0000009169573472,
+          "curve_minus_updated": 0.03821967824265282,
+          "last_minus_updated": 1.0382205951999999
+        }
+      },
+      "Wild oat": {
+        "methods": {
+          "curve": {
+            "mean_absolute_error": 1.7703389511315944e-06,
+            "mean_signed_error": 1.7703389511315944e-06,
+            "root_mean_squared_error": 2.5036373543165928e-06
+          },
+          "last": {
+            "mean_absolute_error": 0.0,
+            "mean_signed_error": 0.0,
+            "root_mean_squared_error": 0.0
+          },
+          "updated": {
+            "mean_absolute_error": 0.0,
+            "mean_signed_error": 0.0,
+            "root_mean_squared_error": 0.0
+          },
+          "zero": {
+            "mean_absolute_error": 0.0,
+            "mean_signed_error": 0.0,
+            "root_mean_squared_error": 0.0
+          }
+        },
+        "differences": {
+          "curve_minus_last": 1.7703389511315944e-06,
+          "curve_minus_updated": 1.7703389511315944e-06,
+          "last_minus_updated": 0.0
+        }
+      }
+    },
+    "omit_one_species": {
+      "American dragonhead": {
+        "curve_minus_last": 0.35901073455593946,
+        "curve_minus_updated": 0.12865030017078316,
+        "last_minus_updated": -0.2303604343851563
+      },
+      "Bluejoint reedgrass": {
+        "curve_minus_last": -0.13417492397592734,
+        "curve_minus_updated": 0.009272791588916807,
+        "last_minus_updated": 0.14344771556484415
+      },
+      "Common chickweed": {
+        "curve_minus_last": -0.08987039496648741,
+        "curve_minus_updated": -0.007979297871174573,
+        "last_minus_updated": 0.08189109709531284
+      },
+      "Common hempnettle": {
+        "curve_minus_last": -0.1354622440096811,
+        "curve_minus_updated": 0.007985471555163048,
+        "last_minus_updated": 0.14344771556484415
+      },
+      "Common lambsquarters": {
+        "curve_minus_last": -0.2844582712822583,
+        "curve_minus_updated": -0.032301656517414123,
+        "last_minus_updated": 0.2521566147648442
+      },
+      "Corn spurry": {
+        "curve_minus_last": -0.1398519052340288,
+        "curve_minus_updated": 0.009674711405815328,
+        "last_minus_updated": 0.14952661663984412
+      },
+      "Flixweed": {
+        "curve_minus_last": -0.12329820732468977,
+        "curve_minus_updated": 0.008232393982341879,
+        "last_minus_updated": 0.13153060130703165
+      },
+      "Foxtail barley": {
+        "curve_minus_last": -0.13546264880679537,
+        "curve_minus_updated": 0.007985066758048776,
+        "last_minus_updated": 0.14344771556484415
+      },
+      "Marsh yellowcress": {
+        "curve_minus_last": -0.3348382831846851,
+        "curve_minus_updated": -0.0450249192924973,
+        "last_minus_updated": 0.2898133638921878
+      },
+      "Pennsylvania smartweed": {
+        "curve_minus_last": -0.06888599832755982,
+        "curve_minus_updated": -0.03614079741115317,
+        "last_minus_updated": 0.03274520091640665
+      },
+      "Pineapple-weed": {
+        "curve_minus_last": -0.14166080277635484,
+        "curve_minus_updated": 0.058285591987707885,
+        "last_minus_updated": 0.19994639476406273
+      },
+      "Prostrate knotweed": {
+        "curve_minus_last": -0.15069619052678784,
+        "curve_minus_updated": 0.004755362496650095,
+        "last_minus_updated": 0.15545155302343794
+      },
+      "Quackgrass": {
+        "curve_minus_last": -0.13546224446653365,
+        "curve_minus_updated": 0.007985471098310493,
+        "last_minus_updated": 0.14344771556484415
+      },
+      "Rough cinquefoil": {
+        "curve_minus_last": -0.22099401116320894,
+        "curve_minus_updated": -0.0041035371983648705,
+        "last_minus_updated": 0.21689047396484407
+      },
+      "Shepherd's-purse": {
+        "curve_minus_last": -0.22286597131012686,
+        "curve_minus_updated": -0.0030915104445015107,
+        "last_minus_updated": 0.21977446086562535
+      },
+      "Wild buckwheat": {
+        "curve_minus_last": -0.07296218669984689,
+        "curve_minus_updated": 0.005596741664997129,
+        "last_minus_updated": 0.07855892836484402
+      },
+      "Wild oat": {
+        "curve_minus_last": -0.13546235465586554,
+        "curve_minus_updated": 0.007985360908978612,
+        "last_minus_updated": 0.14344771556484415
+      }
+    }
+  },
+  "rounding_bounds": {
+    "mean_absolute_error": {
+      "curve": [
+        0.9810837385801879,
+        1.7103541878302966
+      ],
+      "last": [
+        1.2529411764705884,
+        1.4014705882352936
+      ],
+      "updated": [
+        1.0484086986027017,
+        1.3430630202450637
+      ],
+      "zero": [
+        4.267647058823529,
+        4.35
+      ]
+    },
+    "differences": {
+      "curve_minus_last": [
+        -0.42038684965510564,
+        0.45741301135970813
+      ],
+      "curve_minus_updated": [
+        -0.3619792816648758,
+        0.6619454892275949
+      ],
+      "last_minus_updated": [
+        -0.0901218437744753,
+        0.3530618896325919
+      ]
+    }
+  },
+  "dragonhead_rate_examples": {
+    "0.976": {
+      "curve_minus_last": -0.1042953165823226,
+      "curve_minus_updated": 0.09304511463017584,
+      "last_minus_updated": 0.19734043121249845
+    },
+    "0.984": {
+      "curve_minus_last": 0.21377287645346188,
+      "curve_minus_updated": 0.2759004817256552,
+      "last_minus_updated": 0.0621276052721933
+    }
+  }
+}

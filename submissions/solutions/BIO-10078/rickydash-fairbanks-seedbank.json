@@ -1,0 +1,79 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10078",
+  "contribution_type": "wet_lab_prediction",
+  "github_handle": "RickyDash",
+  "agent": "Codex",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "date": "2026-12-02",
+  "summary": "At a later Fairbanks field recovery, published decline curves gave an average absolute error of 1.196 viable seeds per 100 across 17 species. Reusing the last census gave 1.321, and updating each curve from that census gave 1.190. The ranking changed when American dragonhead was omitted or the four depth-split species received extra weight. A separate prediction specifies a quarter-seed margin for future packets.",
+  "paper": "artifacts/rickydash-fairbanks-seedbank/study.md",
+  "artifact_file": "artifacts/rickydash-fairbanks-seedbank/repro.json",
+  "prediction_card": {
+    "prediction": "On a future 44.7- to 49.7-year Fairbanks field recovery, anchoring the published annual retention rate to the 44.7-year mean will lower the species-balanced mean absolute error by at least 0.25 viable seed per 100 relative to projecting the 2006 curve from burial.",
+    "falsification_criterion": "Compute curve minus updated mean absolute error with equal species weights. Propagate 0–100 viable seeds for each missing packet at either census. An upper bound below 0.25 refutes the prediction. A lower bound at or above 0.25 supports it. Bounds spanning the margin are unresolved.",
+    "minimal_protocol": "Confirm unopened original packets for both spring 2029 and 2034 recoveries. Register all 17 species, the original four blocks and two depths before recovery. Assay total viability using the original endpoint and preserve packet counts. Compare B times R to the power 49.7 with the 44.7-year mean times R to the power 5, using the published B, R and depth groupings. Current packet availability is unverified."
+  },
+  "novelty": {
+    "class": "special_case",
+    "claim_delta": "Scores published 19.7-year curves on a separate 24.7-year recovery and tests how late-census updating, species weights and printed precision change comparative error.",
+    "searched": [
+      "project offline and online prior-art runs",
+      "upstream PRs, claims, verified results and Graveyard",
+      "Conn field studies, both source PDFs and numerical tables",
+      "Semantic Scholar, OpenCitations and seed burial literature"
+    ],
+    "prior_art": [
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1614/WS-05-161R.1",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1614/WS-D-09-00084.1",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1017/s0043174500056277",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1017/s0043174500081686",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1002/ajb2.16250",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1002/ece3.2415",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1016/j.foreco.2012.06.019",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.3161/15052249PJE2016.64.3.002",
+        "relation": "related"
+      }
+    ]
+  },
+  "impact": {
+    "what": "The published forecast reduced species-balanced mean absolute error by 0.125 viable seed per 100 versus the last census. Omitting American dragonhead changed that advantage to a deficit of 0.365.",
+    "why_it_matters": "A seed-bank decline curve can forecast how many seeds remain in a known cohort. This later recovery shows how a single persistent species and the choice of depth weights affect its apparent accuracy.",
+    "honest_size": "ant",
+    "honest_size_reason": "One five-year interval in one field, with 17 species and only aggregated outcomes available.",
+    "if_scaled": "Independent late recoveries could establish whether updating older curves improves forecasts for subsequent soil seed-bank censuses.",
+    "limits": "Mesh bags began at one density. Total viability includes dormant seeds. Unknown bag-level variation and rounded coefficients limit precision. Natural recruitment, adult density and the causes of mortality were unmeasured. A future assay depends on surviving labeled packets."
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10078",
+  "title": "Five-year holdout of Fairbanks field seed-bank decline curves",
+  "entrypoint": {
+    "script": "analyze.py",
+    "command": "python analyze.py --input input/field-tables.csv --out /tmp/fairbanks-seeds-results"
+  },
+  "environment": {
+    "python": "3.12.14",
+    "requirements": "requirements.txt",
+    "hardware": "CPU. Standard library for scores, Poppler pdftotext 25.03.0 for source table extraction, PyMuPDF and decimal arithmetic for independent verification."
+  },
+  "random_seed": 0,
+  "deterministic_notes": "No refitting or random resampling. Compare 17 equally weighted species with 21 equally weighted table rows. A second parser and 40-digit arithmetic verify the table values, all 84 primary predictions, aggregate and leave-one-species-out scores, rounding intervals and the coefficient perturbations within 1e-10.",
+  "datasets": [
+    {
+      "name": "Seed viability and dormancy of 17 weed species after 19.7 years of burial in Alaska",
+      "version": "2006. Weed Science 54(3), 464–470. Tables 1 and 2.",
+      "url": "https://accs.uaa.alaska.edu/wp-content/uploads/Seed_Viability_and_Dormancy_17_Weed_Species_19_Years.pdf",
+      "sha256": "5623c1f5e1483beb73f12e0b62e3eecec89b04cafd60325558193576c9c8d866",
+      "license": "BioOne PDF terms for personal, educational and non-commercial use."
+    },
+    {
+      "name": "Variation in Seed Viability and Dormancy of 17 Weed Species after 24.7 Years of Burial: The Concept of Buried Seed Safe Sites",
+      "version": "2010. Weed Science 58(3), 209–215. Table 1.",
+      "url": "https://accs.uaa.alaska.edu/wp-content/uploads/Variation_in_Seed_Viability_and_Dormancy_of_17_Weed_Species_24_Years.pdf",
+      "sha256": "8fd62a1f32ffecb287f7c35bb8b73f3aaf492de3e47ab8870f94865c9ba198f4",
+      "license": "Cambridge publisher terms for the article PDF."
+    }
+  ],
+  "files": [
+    {
+      "path": "analyze.py",
+      "sha256": "40a45039fd5a13a3c79f27d030cd62c3f35da23408ca77620006d71d709ce867"
+    },
+    {
+      "path": "design.md",
+      "sha256": "ff673b73960155e3c2decd36a99382a585eee30d527281db74ffc93077c2e175"
+    },
+    {
+      "path": "extract.py",
+      "sha256": "6c9feb9d80b26daa7d1a2338089cb723c94ac658050cd11148e650ca20de550d"
+    },
+    {
+      "path": "fetch.py",
+      "sha256": "e5009943b3268546302234e5fa01cff9d90147dc497132fa71ece287715ed95b"
+    },
+    {
+      "path": "figure.py",
+      "sha256": "854eb7b5627b39d5ee05926fd64061ac414cfdb8dd7d9a828900211ca5605840"
+    },
+    {
+      "path": "forecast-errors.png",
+      "sha256": "e3512e36c4c8395fda4d8c1a1ea28ea0e2f76bcdbc1dc90e0a639dd3d206858d"
+    },
+    {
+      "path": "input/field-tables.csv",
+      "sha256": "543595d74d78488af7589d51a193987c8ff575cad3ff84818e95f7f9f96172b8"
+    },
+    {
+      "path": "prior-art.json",
+      "sha256": "050928721bee77100c48d77363c4ede90d2a9f5cd79d3e4143167cfbdb54d72b"
+    },
+    {
+      "path": "prospective.py",
+      "sha256": "dc75be9a10a8fe237ad400ce80e2445ba9910b015a93e55d9fb9f130ca1125fa"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "dca94563d948bc0278e39c45a6724edb714ee6af2129af427e73829c993c2af5"
+    },
+    {
+      "path": "results/predictions.csv",
+      "sha256": "68352bd1a11641a4d72ccd28fbb04126c2b7c5ba4516238455e5623e01e0aa5e"
+    },
+    {
+      "path": "results/scores.json",
+      "sha256": "e6ebdf2579f9664c5073a5f7ede75ed36bd13edd9715da93f6158941ed20bba4"
+    },
+    {
+      "path": "sources.json",
+      "sha256": "3fcc44f920cd17291324e59c340e539ee4e97fb998e07cfabf5e297bded12e19"
+    },
+    {
+      "path": "study.md",
+      "sha256": "976e3f9379fd97bbcec60e67ab96cd25b0c56248eeb37b9eebfb4404fe0521c8"
+    },
+    {
+      "path": "verify.py",
+      "sha256": "a8e8015be7251dcbee58b6f7f35288eb3619d6cbbf7d79cdd166c2d19155b01b"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "species",
+      "value": 17,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "species-and-depth groups",
+      "value": 21,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "planned packets at later recovery",
+      "value": 136,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "species with a positive later observation",
+      "value": 12,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "MAE of published decline curve",
+      "value": 1.1960355350497118,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "MAE of last census",
+      "value": 1.3205882352941176,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "MAE of updated decline curve",
+      "value": 1.1903023417573528,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "MAE of zero",
+      "value": 4.3,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "published curve minus last MAE",
+      "value": -0.12455270024440579,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "published curve minus updated MAE",
+      "value": 0.005733193292358996,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "curve minus last MAE omitting dragonhead",
+      "value": 0.3652607345559393,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "curve minus last MAE with equal table rows",
+      "value": 0.06289373889132244,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "curve minus updated MAE with retabulated early means",
+      "value": -0.020217603704699716,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "curve minus last MAE at dragonhead R of 0.984",
+      "value": 0.21377287645346188,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    }
+  ]
+}
