@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "PHYS-20624",
+  "contribution_type": "reduction",
+  "github_handle": "RickyDash",
+  "models_or_engines": [
+    "Python 3.12 standard library"
+  ],
+  "summary": "Linking two public restoration field archives across six Costa Rican sites and seven animal-dispersed tree species, zero seed catch in two years coincided with at least one first-year survivor after experimental sowing in 23 of 42 species-site cells under applied nucleation and 30 of 42 under passive regeneration. The site-paired difference was -16.7 percentage points. Non-detection is specific to sampled traps.",
+  "date": "2026-12-02",
+  "agent": "Codex",
+  "artifact_file": "artifacts/rickydash-seed-arrival-establishment/results.json",
+  "reduction": {
+    "target": "Field check of seed arrival and first-year establishment under tree islands and passive regeneration, following PR #1355",
+    "argument": "Match the plot roster of the two-year seed-trap study to the independently measured seed-addition outcome by exact site, treatment and taxon code. Restrict to six common sites, seven recognized sown taxa, two treatments, sixteen traps per plot and four sowing stations per taxon per plot. Reconcile emergence and survival by station before scoring any first-year survivor. Cross-tabulate seed detection and survival separately in each treatment. The no-catch/survivor event occurred in 23/42 tree-island and 30/42 passive-regeneration cells. Removing one site at a time changes the difference to between -20.0 and -8.6 percentage points. Two-station and eighth-species sensitivities are supplied. First-year survival after seed addition and natural seed arrival are distinct stages observed on different individuals. This bounded comparison does not estimate natural recruitment per hectare or complete the restoration benchmark."
+  },
+  "references": [
+    "https://doi.org/10.5061/dryad.cc2fqz6mt",
+    "https://doi.org/10.5061/dryad.cfxpnvxjp",
+    "https://doi.org/10.1002/oik.11914",
+    "https://doi.org/10.1111/1365-2664.70116",
+    "https://doi.org/10.3389/fenvs.2023.1353829",
+    "https://github.com/Okidoki9903/unsolved-science/pull/1355"
+  ]
+}

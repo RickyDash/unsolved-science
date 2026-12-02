@@ -1,0 +1,239 @@
+{
+  "addition_species_absent_from_entire_rain_archive": [
+    "ERY_MAC"
+  ],
+  "by_species": {
+    "LAC_AGG": {
+      "AN": {
+        "trap_no_survivor_no": 0,
+        "trap_no_survivor_yes": 6,
+        "trap_yes_survivor_no": 0,
+        "trap_yes_survivor_yes": 0
+      },
+      "NR": {
+        "trap_no_survivor_no": 0,
+        "trap_no_survivor_yes": 6,
+        "trap_yes_survivor_no": 0,
+        "trap_yes_survivor_yes": 0
+      }
+    },
+    "OCO_PUB": {
+      "AN": {
+        "trap_no_survivor_no": 0,
+        "trap_no_survivor_yes": 1,
+        "trap_yes_survivor_no": 1,
+        "trap_yes_survivor_yes": 4
+      },
+      "NR": {
+        "trap_no_survivor_no": 0,
+        "trap_no_survivor_yes": 4,
+        "trap_yes_survivor_no": 0,
+        "trap_yes_survivor_yes": 2
+      }
+    },
+    "OTO_NOV": {
+      "AN": {
+        "trap_no_survivor_no": 0,
+        "trap_no_survivor_yes": 5,
+        "trap_yes_survivor_no": 0,
+        "trap_yes_survivor_yes": 1
+      },
+      "NR": {
+        "trap_no_survivor_no": 0,
+        "trap_no_survivor_yes": 5,
+        "trap_yes_survivor_no": 0,
+        "trap_yes_survivor_yes": 1
+      }
+    },
+    "PAL_PAD": {
+      "AN": {
+        "trap_no_survivor_no": 0,
+        "trap_no_survivor_yes": 0,
+        "trap_yes_survivor_no": 1,
+        "trap_yes_survivor_yes": 5
+      },
+      "NR": {
+        "trap_no_survivor_no": 0,
+        "trap_no_survivor_yes": 1,
+        "trap_yes_survivor_no": 0,
+        "trap_yes_survivor_yes": 5
+      }
+    },
+    "PSE_MOL": {
+      "AN": {
+        "trap_no_survivor_no": 1,
+        "trap_no_survivor_yes": 4,
+        "trap_yes_survivor_no": 0,
+        "trap_yes_survivor_yes": 1
+      },
+      "NR": {
+        "trap_no_survivor_no": 0,
+        "trap_no_survivor_yes": 6,
+        "trap_yes_survivor_no": 0,
+        "trap_yes_survivor_yes": 0
+      }
+    },
+    "QUE_BEN": {
+      "AN": {
+        "trap_no_survivor_no": 2,
+        "trap_no_survivor_yes": 3,
+        "trap_yes_survivor_no": 1,
+        "trap_yes_survivor_yes": 0
+      },
+      "NR": {
+        "trap_no_survivor_no": 2,
+        "trap_no_survivor_yes": 4,
+        "trap_yes_survivor_no": 0,
+        "trap_yes_survivor_yes": 0
+      }
+    },
+    "TRO_MEX": {
+      "AN": {
+        "trap_no_survivor_no": 0,
+        "trap_no_survivor_yes": 4,
+        "trap_yes_survivor_no": 0,
+        "trap_yes_survivor_yes": 2
+      },
+      "NR": {
+        "trap_no_survivor_no": 1,
+        "trap_no_survivor_yes": 4,
+        "trap_yes_survivor_no": 0,
+        "trap_yes_survivor_yes": 1
+      }
+    }
+  },
+  "include_all_eight_treating_unlisted_species_as_undetected": {
+    "cells_per_treatment": {
+      "AN": 48,
+      "NR": 48
+    },
+    "leave_one_site_out_range": [
+      -0.175,
+      -0.075
+    ],
+    "no_catch_with_survivor_share_AN_minus_NR": -0.145833,
+    "site_differences": {
+      "EC": 0.0,
+      "JG": -0.125,
+      "LL": 0.0,
+      "MM": -0.5,
+      "OM": -0.125,
+      "SG": -0.125
+    },
+    "tables": {
+      "AN": {
+        "trap_no_survivor_no": 3,
+        "trap_no_survivor_yes": 29,
+        "trap_yes_survivor_no": 3,
+        "trap_yes_survivor_yes": 13
+      },
+      "NR": {
+        "trap_no_survivor_no": 3,
+        "trap_no_survivor_yes": 36,
+        "trap_yes_survivor_no": 0,
+        "trap_yes_survivor_yes": 9
+      }
+    },
+    "trap_miss_given_survivor": {
+      "AN": 0.690476,
+      "NR": 0.8
+    }
+  },
+  "primary": {
+    "cells_per_treatment": {
+      "AN": 42,
+      "NR": 42
+    },
+    "leave_one_site_out_range": [
+      -0.2,
+      -0.085714
+    ],
+    "no_catch_with_survivor_share_AN_minus_NR": -0.166667,
+    "site_differences": {
+      "EC": 0.0,
+      "JG": -0.142857,
+      "LL": 0.0,
+      "MM": -0.571429,
+      "OM": -0.142857,
+      "SG": -0.142857
+    },
+    "tables": {
+      "AN": {
+        "trap_no_survivor_no": 3,
+        "trap_no_survivor_yes": 23,
+        "trap_yes_survivor_no": 3,
+        "trap_yes_survivor_yes": 13
+      },
+      "NR": {
+        "trap_no_survivor_no": 3,
+        "trap_no_survivor_yes": 30,
+        "trap_yes_survivor_no": 0,
+        "trap_yes_survivor_yes": 9
+      }
+    },
+    "trap_miss_given_survivor": {
+      "AN": 0.638889,
+      "NR": 0.769231
+    }
+  },
+  "shared_sites": [
+    "EC",
+    "JG",
+    "LL",
+    "MM",
+    "OM",
+    "SG"
+  ],
+  "shared_species": [
+    "LAC_AGG",
+    "OCO_PUB",
+    "OTO_NOV",
+    "PAL_PAD",
+    "PSE_MOL",
+    "QUE_BEN",
+    "TRO_MEX"
+  ],
+  "sites_only_in_addition": [
+    "SC"
+  ],
+  "sites_only_in_rain": [
+    "BB"
+  ],
+  "two_surviving_stations": {
+    "cells_per_treatment": {
+      "AN": 42,
+      "NR": 42
+    },
+    "leave_one_site_out_range": [
+      -0.142857,
+      -0.057143
+    ],
+    "no_catch_with_survivor_share_AN_minus_NR": -0.119048,
+    "site_differences": {
+      "EC": 0.0,
+      "JG": -0.142857,
+      "LL": 0.0,
+      "MM": -0.428571,
+      "OM": -0.142857,
+      "SG": 0.0
+    },
+    "tables": {
+      "AN": {
+        "trap_no_survivor_no": 5,
+        "trap_no_survivor_yes": 21,
+        "trap_yes_survivor_no": 5,
+        "trap_yes_survivor_yes": 11
+      },
+      "NR": {
+        "trap_no_survivor_no": 7,
+        "trap_no_survivor_yes": 26,
+        "trap_yes_survivor_no": 1,
+        "trap_yes_survivor_yes": 8
+      }
+    },
+    "trap_miss_given_survivor": {
+      "AN": 0.65625,
+      "NR": 0.764706
+    }
+  }
+}
