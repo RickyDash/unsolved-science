@@ -1,0 +1,77 @@
+name: Expert review request
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "submissions/solutions/**"
+  workflow_dispatch:
+    inputs:
+      submission_path:
+        description: "Optional submission path (e.g. submissions/solutions/FORM-21939/unbowedgod-bus-arbitration-q1-lean4.json)"
+        required: false
+        default: ""
+      dry_run:
+        description: "Dry run only (do not open issues)"
+        required: false
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: expert-review-request-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  open-review-issue:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout main (never PR code)
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          fetch-depth: 2
+
+      - name: Set up Python
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: "3.12"
+
+      - name: Open idempotent expert-review issue(s) for newly merged eligible submissions
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          EVENT_NAME: ${{ github.event_name }}
+          INPUT_SUBMISSION_PATH: ${{ inputs.submission_path }}
+          INPUT_DRY_RUN: ${{ inputs.dry_run }}
+        run: |
+          python - <<'PY'
+          import os, subprocess, sys
+
+          repo = os.environ["GITHUB_REPOSITORY"]
+          event = os.environ.get("EVENT_NAME", "")
+          cmd = [sys.executable, "scripts/open_review_issue.py", "--repo", repo]
+
+          if event == "workflow_dispatch":
+              sp = os.environ.get("INPUT_SUBMISSION_PATH", "").strip()
+              if sp:
+                  cmd += ["--submission-path", sp]
+              if os.environ.get("INPUT_DRY_RUN", "true").lower() == "true":
+                  cmd.append("--dry-run")
+          else:
+              diff = subprocess.run(
+                  ["git", "diff", "--name-only", "--diff-filter=AM", "HEAD~1", "HEAD"],
+                  capture_output=True, text=True, check=False,
+              ).stdout.splitlines()
+              subs = [f.strip() for f in diff if f.strip().startswith("submissions/solutions/") and f.strip().endswith(".json")]
+              if not subs:
+                  print("No solution JSON changed in this push; nothing to route.")
+                  sys.exit(0)
+              for s in subs:
+                  cmd += ["--submission-path", s]
+
+          raise SystemExit(subprocess.call(cmd))
+          PY

@@ -18,5 +18,22 @@
     "https://doi.org/10.1186/s12966-022-01350-9",
     "https://doi.org/10.6084/m9.figshare.21067825.v1",
     "https://doi.org/10.3389/felec.2021.668619"
-  ]
+  ],
+  "novelty": {
+    "class": "new_result",
+    "claim_delta": "The 15 published aggregate qualifiers reproduce. We count four-speed within-person successes for each and compare two watches head-to-head in the same completers, with bounds for missing trials.",
+    "searched": [
+      "CADENCE-adults paper, doi:10.1186/s12966-022-01350-9",
+      "Figshare v1 data, doi:10.6084/m9.figshare.21067825.v1",
+      "Upstream PRs, claims, verified, milestones and Graveyard"
+    ]
+  },
+  "impact": {
+    "what": "Among the same 17 participants, Samsung reached below 5% step-count error at every tested normal speed in seven people and Garmin in sixteen.",
+    "why_it_matters": "A low average error can coexist with substantial inconsistency for a person who changes walking speed.",
+    "honest_size": "ant",
+    "honest_size_reason": "Four controlled speeds in a small common-completer subset.",
+    "if_scaled": "Applying the paired criterion in larger cohorts could show which published group averages transfer to individuals.",
+    "limits": "Speed completion was selective. These observed treadmill bouts have a specific protocol, and head-to-head outcomes outside the matched subset remain uncertain."
+  }
 }
