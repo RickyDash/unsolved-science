@@ -18,5 +18,22 @@
     "https://doi.org/10.1038/s41597-022-01643-5",
     "https://doi.org/10.5281/zenodo.6420886",
     "https://doi.org/10.3389/felec.2021.668619"
-  ]
+  ],
+  "novelty": {
+    "class": "new_result",
+    "claim_delta": "The WEEE authors proposed comparing watches. We contrast accuracy conditional on a report with temporally documented accurate coverage and check the reversal using paired minutes and participant weighting.",
+    "searched": [
+      "WEEE dataset paper, doi:10.1038/s41597-022-01643-5",
+      "WEEE release and field descriptions, Zenodo 6420886",
+      "Upstream PRs, claims, verified, milestones and Graveyard"
+    ]
+  },
+  "impact": {
+    "what": "Apple Watch was within 5 bpm on 87.9% of minutes it reported. Fitbit delivered more documented accurate minutes across the full eligible time.",
+    "why_it_matters": "The denominator changes how frequently each watch can supply an ECG-consistent value to a user on this recording schedule.",
+    "honest_size": "ant",
+    "honest_size_reason": "One public protocol and two consumer watch export streams.",
+    "if_scaled": "Other validations could report both conditional accuracy and time with a documented accurate reading.",
+    "limits": "Errors during silent minutes are unknown. Export schedules, activity, one excluded session and timing choices limit generalization to other users, devices and live displays."
+  }
 }

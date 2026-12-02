@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0",
+  "note": "Hand-checked list of famous problems where toy or small-parameter work is common (Pivot A3.5). Special-case submissions below the known computational or analytic frontier earn 0 points. Merged in-memory onto catalog records by tools/submission_lib.py without touching unrelated shard files.",
+  "problems": {
+    "MATH-10088": {
+      "toy_risk": true,
+      "do_not": [
+        "Checking small Collatz cycle lengths (e.g. <= 200 odd steps) or small starting integers n; both are known far beyond anything a Lean file can reach in the literature.",
+        "Only a new structural theorem or a record bound beating the published literature counts."
+      ]
+    },
+    "MATH-10390": {
+      "toy_risk": true,
+      "do_not": [
+        "Proving Beal exponent families that follow directly from Fermat n=3,4 or other already-proved classical exponent cases.",
+        "Only an open exponent triple or new structural result counts."
+      ]
+    },
+    "MATH-10002": {
+      "toy_risk": true,
+      "do_not": [
+        "Proving global regularity for 1D, 2D, or finite-Fourier unidirectional periodic shear toy flows of Navier-Stokes.",
+        "Only genuine progress on full 3D Navier-Stokes regularity or blow-up counts."
+      ]
+    },
+    "PHYS-10003": {
+      "toy_risk": true,
+      "do_not": [
+        "Proving global regularity only on finite-mode unidirectional shear toy models.",
+        "Only genuine 3D Navier-Stokes structural or blow-up progress counts."
+      ]
+    },
+    "MATH-10362": {
+      "toy_risk": true,
+      "do_not": [
+        "Verifying small zeros of zeta(s) or re-proving classical zero-free regions already in the literature.",
+        "Only a new zero-density, zero-free, or structural bound beating the published record counts."
+      ]
+    },
+    "MATH-10329": {
+      "toy_risk": true,
+      "do_not": [
+        "Checking even Goldbach up to small finite N (known computationally far beyond Lean decide limits).",
+        "Only a new analytic/sieve bound or structural reduction counts."
+      ]
+    },
+    "MATH-10415": {
+      "toy_risk": true,
+      "do_not": [
+        "Checking even Goldbach up to small finite N (known computationally far beyond Lean decide limits).",
+        "Only a new analytic/sieve bound or structural reduction counts."
+      ]
+    },
+    "MATH-10417": {
+      "toy_risk": true,
+      "do_not": [
+        "Enumerating small twin primes or re-proving weaker bounded-gap constants already surpassed in the literature.",
+        "Only a new prime-gap bound beating the best published constant or a new structural method counts."
+      ]
+    },
+    "CS-10001": {
+      "toy_risk": true,
+      "do_not": [
+        "Restating P vs NP definitions, proving trivial toy circuit lower bounds, or assuming an unproved barrier-evading hypothesis.",
+        "Only a new circuit/proof-complexity lower bound or barrier-relevant structural result counts."
+      ]
+    },
+    "MATH-10001": {
+      "toy_risk": true,
+      "do_not": [
+        "Checking BSD on a single small-conductor elliptic curve already in LMFDB or covered by Gross-Zagier-Kolyvagin.",
+        "Only a new rank >= 2 family or new analytic/algebraic progress counts."
+      ]
+    },
+    "MATH-10376": {
+      "toy_risk": true,
+      "do_not": [
+        "Checking small coprime triples (a,b,c) or re-proving trivial special cases of abc.",
+        "Only a new effective bound beating the published literature or a new structural theorem counts."
+      ]
+    }
+  }
+}

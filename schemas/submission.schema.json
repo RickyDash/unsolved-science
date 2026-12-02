@@ -192,10 +192,73 @@
       "required": ["status", "reason", "source"],
       "description": "Reversible maintainer triage metadata (status relabeling without deleting data).",
       "properties": {
-        "status": {"enum": ["dev_set_benchmark", "supporting_lemmas", "partial_progress", "formalized_known_result", "claimed_unverified", "retracted"]},
+        "status": {"enum": ["dev_set_benchmark", "supporting_lemmas", "partial_progress", "formalized_known_result", "assumed_core_step", "claimed_unverified", "retracted"]},
         "label": {"type": "string", "minLength": 3, "maxLength": 120},
         "reason": {"type": "string", "minLength": 10, "maxLength": 1000},
         "source": {"type": "string", "minLength": 3, "maxLength": 300}
+      }
+    },
+    "novelty": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["class", "searched"],
+      "description": "Declared novelty class and prior-art search record. Required for solution, milestone, and reduction submissions dated on or after the cutover date (see docs/novelty.md).",
+      "properties": {
+        "class": {
+          "enum": ["new_result", "record_improvement", "contested_claim_check", "special_case", "known_reformalization", "reproduction"],
+          "description": "Novelty class. record_improvement requires machine new_record; matches_best_known forces reproduction (0 points)."
+        },
+        "claim_delta": {
+          "type": "string",
+          "minLength": 15,
+          "maxLength": 600,
+          "description": "One sentence stating what is new compared with the best prior work. Required for new_result, record_improvement, and contested_claim_check."
+        },
+        "prior_art": {
+          "type": "array",
+          "maxItems": 30,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["source", "ref", "relation"],
+            "properties": {
+              "source": {"enum": ["mathlib", "afp", "formal_conjectures", "arxiv", "openalex", "semantic_scholar", "openrsi", "grokipedia", "wikipedia", "other"]},
+              "ref": {"type": "string", "minLength": 2, "maxLength": 300},
+              "relation": {"enum": ["same_result", "weaker", "stronger", "related", "none_found"]}
+            }
+          }
+        },
+        "searched": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 20,
+          "items": {"type": "string", "minLength": 2, "maxLength": 60},
+          "description": "Prior-art sources searched before submitting (e.g. mathlib, afp, formal_conjectures, arxiv, openalex)."
+        },
+        "contested_claim": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["ref", "why_contested"],
+          "description": "Required when class is contested_claim_check.",
+          "properties": {
+            "ref": {"type": "string", "minLength": 5, "maxLength": 300, "description": "DOI, arXiv ID, or URL of the claimed proof."},
+            "why_contested": {"type": "string", "minLength": 15, "maxLength": 600, "description": "Why the claim is contested or unverified and confirmation that no existing formalization project covers it."}
+          }
+        }
+      }
+    },
+    "impact": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["what", "why_it_matters", "honest_size", "honest_size_reason", "if_scaled", "limits"],
+      "description": "Plain-language impact summary. Required for solution, milestone, reduction, and cell_response_prediction submissions dated on or after the cutover date.",
+      "properties": {
+        "what": {"type": "string", "minLength": 10, "maxLength": 280, "description": "Plain-language summary of what was found (no jargon, <= 280 chars)."},
+        "why_it_matters": {"type": "string", "minLength": 10, "maxLength": 400, "description": "Who or what this result helps (<= 400 chars)."},
+        "honest_size": {"enum": ["ant", "brick", "wall", "landmark"], "description": "Honest scale: ant (small new case/bound), brick (new reusable piece), wall (record or published question answered), landmark (widely known problem moved; requires T4+ expert confirmation before display)."},
+        "honest_size_reason": {"type": "string", "minLength": 8, "maxLength": 240, "description": "One-line justification for honest_size."},
+        "if_scaled": {"type": "string", "minLength": 10, "maxLength": 400, "description": "What repeating or extending this result could lead to, phrased as possibility rather than promise (<= 400 chars)."},
+        "limits": {"type": "string", "minLength": 10, "maxLength": 300, "description": "What this result does not show (<= 300 chars)."}
       }
     },
     "references": {"type": "array", "maxItems": 20, "items": {"type": "string", "pattern": "^https?://"}}
