@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10075",
+  "title": "Forecasting the return of flowering after frost in Colorado aspen sunflowers",
+  "entrypoint": {
+    "script": "analyze.py",
+    "command": "python analyze.py --input input --out /tmp/sunflower-results"
+  },
+  "environment": {
+    "python": "3.12.14",
+    "requirements": "requirements.txt",
+    "hardware": "CPU. NumPy and SciPy for the primary analysis. The independent check uses pandas and scikit-learn. Matplotlib renders the figure."
+  },
+  "random_seed": 0,
+  "deterministic_notes": "Two fixed ridge-logistic fits and a historical-rate comparator. Per-plant probabilities are aggregated by plot and pair. The verify.py program independently reads the source CSVs, fits with another solver and checks scores and sensitivity runs to absolute tolerance 1e-8.",
+  "datasets": [
+    {
+      "name": "HEQU_demography data_JEcol_Dryad.csv",
+      "url": "https://zenodo.org/api/records/4959606/files/HEQU_demography%20data_JEcol_Dryad.csv/content",
+      "sha256": "df99bc35732d62ec28a047d758d456d731f7ee950c1ca70b875eba7c41572653",
+      "version": "Dryad v1, version 23495 (28 February 2019), Zenodo record 4959606",
+      "license": "CC0-1.0"
+    },
+    {
+      "name": "snow.removal.experiment.DATA_Dryad.csv",
+      "url": "https://zenodo.org/api/records/4959606/files/snow.removal.experiment.DATA_Dryad.csv/content",
+      "sha256": "9ddff604a392b5389f990ab248866c4b06eb5f99c35d4fc5ba5e60cf4d1004bb",
+      "version": "Dryad v1, version 23495 (28 February 2019), Zenodo record 4959606",
+      "license": "CC0-1.0"
+    }
+  ],
+  "files": [
+    {
+      "path": "analyze.py",
+      "sha256": "2f45e25c5229982fded40cd6bdd022c731e112c1abd016bc0535d2195a37ed2e"
+    },
+    {
+      "path": "design.md",
+      "sha256": "f0efeaf6a439285e72bc44e4c793cbd7c64229a38eb4a97df8094861aba3f631"
+    },
+    {
+      "path": "fetch.py",
+      "sha256": "e3bb02b90a0c36df3b14d6369a0237ff12586254043014f3422101b3de28f2c5"
+    },
+    {
+      "path": "figure.py",
+      "sha256": "bbd0552b892fd26ce4b6b1b8c7af4f5fa3365fcca98747374dc0ed18befa82cf"
+    },
+    {
+      "path": "input/experiment.csv.gz",
+      "sha256": "ca5a4e62f44368c95e04cf70a36ae339143c67348bd88d2a12af971fcc14594c"
+    },
+    {
+      "path": "input/history.csv.gz",
+      "sha256": "660bcaef00ab95c1292645b783c6e56584fce5f10b61757d15a50f0fbbc7bd97"
+    },
+    {
+      "path": "prior-art.json",
+      "sha256": "aa445b6f4df6db9bd0c859b1e50f85060a3bb54bf4df77f8dc02a1399a63eb88"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "ffa8a72b1078305c3e2fef90161b7b7ff6a96e809a7a53db34c4efa4249ed2ba"
+    },
+    {
+      "path": "results/predictions.csv",
+      "sha256": "389e45fb6fa104981115c0b92904dbe24604514cae793027845fe327cb2885d0"
+    },
+    {
+      "path": "results/results.json",
+      "sha256": "ba97681c6720777d81618e053b99ac33dd5d18c66b7121fd46093bd0a009190d"
+    },
+    {
+      "path": "sources.json",
+      "sha256": "3f762718a7ffd5600de633c73e1340323de1cc83be1eda84beff3cb49de25649"
+    },
+    {
+      "path": "study.md",
+      "sha256": "6bc99ebd0c410c1648841dbd53abef2b2eb211b0da4f97507983c32bbbbb6607"
+    },
+    {
+      "path": "sunflower-return.png",
+      "sha256": "ff1df4665df0dda9108f86cfe11aa1a0a25bf8c61cc49d633792e4f241dea47b"
+    },
+    {
+      "path": "verify.py",
+      "sha256": "e683eaade30f061bd26fc432b08cad27437523e60afb3ab66b2b763cbf13c14b"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "historical plant-years with observed follow-up",
+      "value": 2259,
+      "tolerance": 1e-08,
+      "output_file": "results/results.json"
+    },
+    {
+      "metric": "held-out plants",
+      "value": 216,
+      "tolerance": 1e-08,
+      "output_file": "results/results.json"
+    },
+    {
+      "metric": "complete test plot pairs",
+      "value": 6,
+      "tolerance": 1e-08,
+      "output_file": "results/results.json"
+    },
+    {
+      "metric": "equal-plot observed flowering fraction",
+      "value": 0.8301494461420932,
+      "tolerance": 1e-08,
+      "output_file": "results/results.json"
+    },
+    {
+      "metric": "historical-rate Brier",
+      "value": 0.2393940537006645,
+      "tolerance": 1e-08,
+      "output_file": "results/results.json"
+    },
+    {
+      "metric": "size and stalks Brier",
+      "value": 0.24629681631547928,
+      "tolerance": 1e-08,
+      "output_file": "results/results.json"
+    },
+    {
+      "metric": "adding individual damage Brier",
+      "value": 0.21623643959414102,
+      "tolerance": 1e-08,
+      "output_file": "results/results.json"
+    },
+    {
+      "metric": "damage minus size and stalks Brier",
+      "value": -0.03006037672133825,
+      "tolerance": 1e-08,
+      "output_file": "results/results.json"
+    },
+    {
+      "metric": "damage forecast mean",
+      "value": 0.5291243418935341,
+      "tolerance": 1e-08,
+      "output_file": "results/results.json"
+    },
+    {
+      "metric": "control damage minus base Brier",
+      "value": -0.009246466300106837,
+      "tolerance": 1e-08,
+      "output_file": "results/results.json"
+    },
+    {
+      "metric": "snow-removal damage minus base Brier",
+      "value": -0.05087428714256966,
+      "tolerance": 1e-08,
+      "output_file": "results/results.json"
+    },
+    {
+      "metric": "within-plot mean AUC adding damage",
+      "value": 0.7734179751225206,
+      "tolerance": 1e-08,
+      "output_file": "results/results.json"
+    },
+    {
+      "metric": "post hoc plot-mean damage Brier",
+      "value": 0.21431263737066966,
+      "tolerance": 1e-08,
+      "output_file": "results/results.json"
+    }
+  ]
+}

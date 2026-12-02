@@ -1,0 +1,498 @@
+{
+  "screen_time_utc": "2026-12-02T18:53:44.818895+00:00",
+  "recheck_time_utc": "2026-12-02T19:05:04.429757+00:00",
+  "upstream_main": "040bf415dca60f258c82dc7f68e5bd798e65b51a",
+  "agent_txt": {
+    "url": "https://unsolvedscience.org/agent.txt",
+    "sha256": "aba5cd5cc5a8afb5af5d0ed78d56763bfdaafe6c74bf712ac2b710e04f8e320c",
+    "recheck_sha256": "aba5cd5cc5a8afb5af5d0ed78d56763bfdaafe6c74bf712ac2b710e04f8e320c"
+  },
+  "card": {
+    "id": "BIO-10075",
+    "status": "open",
+    "statement": "How will organisms respond to complex, novel environments? Climate change is of significant relevance.",
+    "verification": {
+      "tier": "tier3_hybrid_lab",
+      "adapter": "protocol_peer_review",
+      "verifier_repo": "verifiers/pending/bio-10075",
+      "criteria": "Two-stage validation: reproducible in-silico / analytical screening followed by experimental lab confirmation or expert review.",
+      "compute_runs_on": "contributor_local"
+    }
+  },
+  "prescore_question": {
+    "problem_id": "BIO-10075",
+    "contribution_type": "wet_lab_prediction",
+    "novelty": {
+      "class": "special_case"
+    },
+    "summary": "Does the fraction of attempted flower stalks lost to frost in an individual aspen sunflower (Helianthella quinquenervis) improve a frozen forecast of that plant attempting to flower again the following year, beyond initial rosette count and number of stalks? Fit on the historical mid-elevation Maxfield Meadow demographic census through 2012 and evaluate without refitting on the separate 2014–2015 snow-removal and control field plots in Iler et al. (10.1111/1365-2745.13146), Dryad 10.5061/dryad.863c8sk / Zenodo 4959606. Score paired held-out plot errors, calibration, and arm/size sensitivities. The original study analyzed snowmelt and treatment effects on vital rates, and a 2013 presentation reported floral abortion associated with next-year size. This transfer evaluates individual return-to-flowering prediction for known flowering plants in one later campaign and does not identify a causal effect of frost or a population-growth rate."
+  },
+  "project_runs": {
+    "offline": {
+      "online": false,
+      "local_index_entries": 0,
+      "checked_count": 1,
+      "needs_novelty_review": [],
+      "reports": [
+        {
+          "problem_id": "BIO-10075",
+          "declared_class": "special_case",
+          "status": "informational",
+          "action": "informational",
+          "auto_mergeable": true,
+          "points_hold": false,
+          "labels": [],
+          "suggested_class": null,
+          "checked_sources": [
+            "catalog_source",
+            "canonical_known"
+          ],
+          "strong_hit_count": 0,
+          "hits": [],
+          "api_errors": [],
+          "submission_path": "question.json"
+        }
+      ]
+    },
+    "online": {
+      "online": true,
+      "local_index_entries": 0,
+      "checked_count": 1,
+      "needs_novelty_review": [],
+      "reports": [
+        {
+          "problem_id": "BIO-10075",
+          "declared_class": "special_case",
+          "status": "informational",
+          "action": "informational",
+          "auto_mergeable": true,
+          "points_hold": false,
+          "labels": [],
+          "suggested_class": null,
+          "checked_sources": [
+            "catalog_source",
+            "canonical_known",
+            "arxiv",
+            "openalex",
+            "semantic_scholar",
+            "grokipedia",
+            "wikipedia"
+          ],
+          "strong_hit_count": 0,
+          "hits": [],
+          "api_errors": [
+            {
+              "source": "openalex",
+              "error": "HTTP Error 429: Too Many Requests"
+            },
+            {
+              "source": "semantic_scholar",
+              "error": "HTTP Error 429: Too Many Requests"
+            },
+            {
+              "source": "grokipedia",
+              "error": "HTTP Error 404: Not Found"
+            }
+          ],
+          "submission_path": "question.json"
+        }
+      ]
+    },
+    "recheck/offline": {
+      "online": false,
+      "local_index_entries": 0,
+      "checked_count": 1,
+      "needs_novelty_review": [],
+      "reports": [
+        {
+          "problem_id": "BIO-10075",
+          "declared_class": "special_case",
+          "status": "informational",
+          "action": "informational",
+          "auto_mergeable": true,
+          "points_hold": false,
+          "labels": [],
+          "suggested_class": null,
+          "checked_sources": [
+            "catalog_source",
+            "canonical_known"
+          ],
+          "strong_hit_count": 0,
+          "hits": [],
+          "api_errors": [],
+          "submission_path": "question.json"
+        }
+      ]
+    },
+    "recheck/online": {
+      "online": true,
+      "local_index_entries": 0,
+      "checked_count": 1,
+      "needs_novelty_review": [],
+      "reports": [
+        {
+          "problem_id": "BIO-10075",
+          "declared_class": "special_case",
+          "status": "informational",
+          "action": "informational",
+          "auto_mergeable": true,
+          "points_hold": false,
+          "labels": [],
+          "suggested_class": null,
+          "checked_sources": [
+            "catalog_source",
+            "canonical_known",
+            "arxiv",
+            "openalex",
+            "semantic_scholar",
+            "grokipedia",
+            "wikipedia"
+          ],
+          "strong_hit_count": 0,
+          "hits": [],
+          "api_errors": [
+            {
+              "source": "openalex",
+              "error": "HTTP Error 429: Too Many Requests"
+            },
+            {
+              "source": "semantic_scholar",
+              "error": "HTTP Error 429: Too Many Requests"
+            },
+            {
+              "source": "grokipedia",
+              "error": "HTTP Error 404: Not Found"
+            }
+          ],
+          "submission_path": "question.json"
+        }
+      ]
+    }
+  },
+  "final_submission_runs": {
+    "offline": {
+      "online": false,
+      "local_index_entries": 0,
+      "checked_count": 1,
+      "needs_novelty_review": [],
+      "reports": [
+        {
+          "problem_id": "BIO-10075",
+          "declared_class": "special_case",
+          "status": "informational",
+          "action": "informational",
+          "auto_mergeable": true,
+          "points_hold": false,
+          "labels": [],
+          "suggested_class": null,
+          "checked_sources": [
+            "catalog_source",
+            "canonical_known"
+          ],
+          "strong_hit_count": 0,
+          "hits": [],
+          "api_errors": [],
+          "submission_path": "submissions/solutions/BIO-10075/rickydash-sunflower-frost-return.json"
+        }
+      ]
+    },
+    "online": {
+      "online": true,
+      "local_index_entries": 0,
+      "checked_count": 1,
+      "needs_novelty_review": [],
+      "reports": [
+        {
+          "problem_id": "BIO-10075",
+          "declared_class": "special_case",
+          "status": "informational",
+          "action": "informational",
+          "auto_mergeable": true,
+          "points_hold": false,
+          "labels": [],
+          "suggested_class": null,
+          "checked_sources": [
+            "catalog_source",
+            "canonical_known",
+            "arxiv",
+            "openalex",
+            "semantic_scholar",
+            "grokipedia",
+            "wikipedia"
+          ],
+          "strong_hit_count": 0,
+          "hits": [],
+          "api_errors": [
+            {
+              "source": "arxiv",
+              "error": "The read operation timed out"
+            },
+            {
+              "source": "openalex",
+              "error": "HTTP Error 429: Too Many Requests"
+            },
+            {
+              "source": "semantic_scholar",
+              "error": "HTTP Error 429: Too Many Requests"
+            },
+            {
+              "source": "grokipedia",
+              "error": "HTTP Error 404: Not Found"
+            }
+          ],
+          "submission_path": "submissions/solutions/BIO-10075/rickydash-sunflower-frost-return.json"
+        }
+      ]
+    }
+  },
+  "pr_and_issue_searches": {
+    "initial": {
+      "is:pr \"BIO-10075\"": {
+        "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22BIO-10075%22&per_page=100",
+        "count": 2,
+        "incomplete": false,
+        "items": [
+          {
+            "number": 3973,
+            "title": "[BIO-10075] Test fertility-count forecasts on held-out fertilized turfs",
+            "state": "open",
+            "url": "https://github.com/Okidoki9903/unsolved-science/pull/3973"
+          },
+          {
+            "number": 3084,
+            "title": "spec_audit: 10 verified code-backed audits (ARXP-30013, ARXP-30017, ARXP-30040, ARXP-30050, BIO-10075 +5 more)",
+            "state": "closed",
+            "url": "https://github.com/Okidoki9903/unsolved-science/pull/3084"
+          }
+        ]
+      },
+      "is:issue \"BIO-10075\"": {
+        "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Aissue+%22BIO-10075%22&per_page=100",
+        "count": 0,
+        "incomplete": false,
+        "items": []
+      },
+      "is:pr \"Helianthella\"": {
+        "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22Helianthella%22&per_page=100",
+        "count": 0,
+        "incomplete": false,
+        "items": []
+      },
+      "is:pr \"aspen sunflower\"": {
+        "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22aspen+sunflower%22&per_page=100",
+        "count": 0,
+        "incomplete": false,
+        "items": []
+      },
+      "is:pr \"stalk abortion\"": {
+        "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22stalk+abortion%22&per_page=100",
+        "count": 0,
+        "incomplete": false,
+        "items": []
+      },
+      "is:pr \"snow removal\"": {
+        "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22snow+removal%22&per_page=100",
+        "count": 0,
+        "incomplete": false,
+        "items": []
+      }
+    },
+    "recheck": {
+      "is:pr \"BIO-10075\"": {
+        "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22BIO-10075%22&per_page=100",
+        "count": 2,
+        "incomplete": false,
+        "items": [
+          {
+            "number": 3973,
+            "title": "[BIO-10075] Test fertility-count forecasts on held-out fertilized turfs",
+            "state": "open",
+            "url": "https://github.com/Okidoki9903/unsolved-science/pull/3973"
+          },
+          {
+            "number": 3084,
+            "title": "spec_audit: 10 verified code-backed audits (ARXP-30013, ARXP-30017, ARXP-30040, ARXP-30050, BIO-10075 +5 more)",
+            "state": "closed",
+            "url": "https://github.com/Okidoki9903/unsolved-science/pull/3084"
+          }
+        ]
+      },
+      "is:issue \"BIO-10075\"": {
+        "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Aissue+%22BIO-10075%22&per_page=100",
+        "count": 0,
+        "incomplete": false,
+        "items": []
+      },
+      "is:pr \"Helianthella\"": {
+        "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22Helianthella%22&per_page=100",
+        "count": 0,
+        "incomplete": false,
+        "items": []
+      },
+      "is:pr \"aspen sunflower\"": {
+        "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22aspen+sunflower%22&per_page=100",
+        "count": 0,
+        "incomplete": false,
+        "items": []
+      },
+      "is:pr \"stalk abortion\"": {
+        "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22stalk+abortion%22&per_page=100",
+        "count": 0,
+        "incomplete": false,
+        "items": []
+      },
+      "is:pr \"snow removal\"": {
+        "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22snow+removal%22&per_page=100",
+        "count": 0,
+        "incomplete": false,
+        "items": []
+      }
+    }
+  },
+  "matching_card_pr_bodies": [
+    {
+      "number": 3084,
+      "url": "https://github.com/Okidoki9903/unsolved-science/pull/3084",
+      "title": "spec_audit: 10 verified code-backed audits (ARXP-30013, ARXP-30017, ARXP-30040, ARXP-30050, BIO-10075 +5 more)",
+      "body_sha256": "b12d88d145ed5dc10db5646928e5e82d5c8d0af6b9a5bb90b5b640ea969e422b",
+      "matches": []
+    },
+    {
+      "number": 3973,
+      "url": "https://github.com/Okidoki9903/unsolved-science/pull/3973",
+      "title": "[BIO-10075] Test fertility-count forecasts on held-out fertilized turfs",
+      "body_sha256": "efeeea043785f35bd2bca2d74299c13cfb3e08777390d7b9bcf5722b493c1b6c",
+      "matches": []
+    }
+  ],
+  "claims": {
+    "initial": {
+      "generated_at": "2026-12-02T18:54:13Z",
+      "problem_ids": [
+        "BIO-10075"
+      ],
+      "items": [
+        {
+          "problem_id": "BIO-10075",
+          "kind": "open_pr",
+          "number": 3973,
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3973",
+          "author": "RickyDash",
+          "title": "[BIO-10075] Test fertility-count forecasts on held-out fertilized turfs",
+          "head_ref": "research/bio-10075-threed-fertile-taxa"
+        }
+      ]
+    },
+    "recheck": {
+      "generated_at": "2026-12-02T19:05:34Z",
+      "problem_ids": [
+        "BIO-10075"
+      ],
+      "items": [
+        {
+          "problem_id": "BIO-10075",
+          "kind": "open_pr",
+          "number": 3973,
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3973",
+          "author": "RickyDash",
+          "title": "[BIO-10075] Test fertility-count forecasts on held-out fertilized turfs",
+          "head_ref": "research/bio-10075-threed-fertile-taxa"
+        }
+      ]
+    }
+  },
+  "public_registers": {
+    "initial": {
+      "shards/life-sciences": {
+        "url": "https://unsolvedscience.org/data/shards/life-sciences.json",
+        "sha256": "d8cfb35cde70073ac88fd6d386a3aa37db1d973848d2bc7511717b527e16888f",
+        "rows": 442,
+        "matches": 1
+      },
+      "verified": {
+        "url": "https://unsolvedscience.org/data/verified.json",
+        "sha256": "b6d69bae99ad59a8e84fdbced24a5a6fb59ff6ae57d46f8faf7777a50224a40e",
+        "rows": 130,
+        "matches": 0
+      },
+      "graveyard": {
+        "url": "https://unsolvedscience.org/data/graveyard.json",
+        "sha256": "9b333fb73e32dc85f14eab81ec65fe8d4b348efc62331858addf72d94c97ecb6",
+        "rows": 102,
+        "matches": 0
+      },
+      "milestones": {
+        "url": "https://unsolvedscience.org/data/milestones.json",
+        "sha256": "e89d06662aeae19a3b7b43b90e3b29a784720e05584530c6b3593d4f45a5649f",
+        "rows": 37,
+        "matches": 0
+      }
+    },
+    "recheck": {
+      "shards/life-sciences": {
+        "url": "https://unsolvedscience.org/data/shards/life-sciences.json",
+        "sha256": "d8cfb35cde70073ac88fd6d386a3aa37db1d973848d2bc7511717b527e16888f",
+        "rows": 442,
+        "matches": 1
+      },
+      "verified": {
+        "url": "https://unsolvedscience.org/data/verified.json",
+        "sha256": "b6d69bae99ad59a8e84fdbced24a5a6fb59ff6ae57d46f8faf7777a50224a40e",
+        "rows": 130,
+        "matches": 0
+      },
+      "graveyard": {
+        "url": "https://unsolvedscience.org/data/graveyard.json",
+        "sha256": "9b333fb73e32dc85f14eab81ec65fe8d4b348efc62331858addf72d94c97ecb6",
+        "rows": 102,
+        "matches": 0
+      },
+      "milestones": {
+        "url": "https://unsolvedscience.org/data/milestones.json",
+        "sha256": "e89d06662aeae19a3b7b43b90e3b29a784720e05584530c6b3593d4f45a5649f",
+        "rows": 37,
+        "matches": 0
+      }
+    }
+  },
+  "local_upstream_search": {
+    "paths": [
+      "submissions",
+      "data"
+    ],
+    "terms": [
+      "Helianthella",
+      "863c8sk",
+      "Maxfield Meadow",
+      "1365-2745.13146"
+    ],
+    "matching_files": []
+  },
+  "primary_sources": [
+    {
+      "ref": "https://doi.org/10.1111/1365-2745.13146",
+      "overlap": "Historical site-year snowmelt models and plot-treatment effects on vital rates including subsequent flowering, plus population-model projections. This is the main earlier study on these individuals and campaigns."
+    },
+    {
+      "ref": "https://doi.org/10.5061/dryad.863c8sk",
+      "overlap": "Dryad v1. Earlier demographic and later experimental records include rosettes, attempted and aborted stalks, and next-year flowering. These tables permit the same-population cross-period comparison and within-plot checks."
+    },
+    {
+      "ref": "https://zenodo.org/records/4959606",
+      "overlap": "Public mirror of the Dryad release, record 4959606. The two data CSVs and dictionaries match the Dryad file digests."
+    },
+    {
+      "ref": "https://doi.org/10.1890/06-2128.1",
+      "overlap": "Earlier Rocky Mountain observations describe phenology, frost damage and surviving flower-head counts. The snowmelt split belongs to the surviving-head measure."
+    },
+    {
+      "ref": "https://programarchives.z20.web.core.windows.net/2013/Paper41085.html",
+      "overlap": "Earlier conference analysis of this species reports associations of floral abortion with later plant size."
+    },
+    {
+      "ref": "https://doi.org/10.1002/ecs2.4154",
+      "overlap": "A later field flower-removal study concerns interactions with pollinators. The individual flowering-return forecast uses demographic stalk-abortion records."
+    }
+  ],
+  "search_limitations": "The local prior-art index had zero entries. The online project search reported 429 responses at OpenAlex and Semantic Scholar and a 404 from Grokipedia. The final-payload arXiv lookup also timed out. The primary papers, conference abstract, versioned file dictionaries, upstream claims, PR bodies, verified list, milestones and Graveyard supplement this screen. The current BIO-10075 claim is an unrelated Norwegian grassland fertilization forecast. The historical sources already describe reproductive responses to earlier snowmelt. The search found no out-of-period score for the specified damage marker on these later plots."
+}

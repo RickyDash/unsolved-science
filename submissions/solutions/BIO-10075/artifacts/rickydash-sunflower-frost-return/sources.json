@@ -1,0 +1,62 @@
+{
+  "reference": "https://doi.org/10.1111/1365-2745.13146",
+  "authors": [
+    "Amy M. Iler",
+    "Aldo Compagnoni",
+    "David W. Inouye",
+    "Jennifer L. Williams",
+    "Paul J. CaraDonna",
+    "Aaron Anderson",
+    "Tom E.X. Miller"
+  ],
+  "study_data": "https://doi.org/10.5061/dryad.863c8sk",
+  "dryad_version": "https://datadryad.org/api/v2/versions/23495",
+  "version_publication_date": "2019-02-28",
+  "zenodo_mirror": "https://zenodo.org/records/4959606",
+  "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source_tables": {
+    "history": {
+      "name": "HEQU_demography data_JEcol_Dryad.csv",
+      "url": "https://zenodo.org/api/records/4959606/files/HEQU_demography%20data_JEcol_Dryad.csv/content",
+      "sha256": "df99bc35732d62ec28a047d758d456d731f7ee950c1ca70b875eba7c41572653",
+      "version": "Dryad v1, version 23495 (28 February 2019), Zenodo record 4959606",
+      "license": "CC0-1.0",
+      "source_bytes": 1235520,
+      "release_md5": "05341fbe13d59098ad2cd42d7382f479",
+      "included_gzip": "input/history.csv.gz",
+      "dryad_file": "https://datadryad.org/api/v2/files/81566"
+    },
+    "experiment": {
+      "name": "snow.removal.experiment.DATA_Dryad.csv",
+      "url": "https://zenodo.org/api/records/4959606/files/snow.removal.experiment.DATA_Dryad.csv/content",
+      "sha256": "9ddff604a392b5389f990ab248866c4b06eb5f99c35d4fc5ba5e60cf4d1004bb",
+      "version": "Dryad v1, version 23495 (28 February 2019), Zenodo record 4959606",
+      "license": "CC0-1.0",
+      "source_bytes": 23733,
+      "release_md5": "66ea6a38ce54f8026ef3c4cbf360db17",
+      "included_gzip": "input/experiment.csv.gz",
+      "dryad_file": "https://datadryad.org/api/v2/files/81569"
+    }
+  },
+  "data_dictionaries": {
+    "README_for_HEQU_demography data_JEcol_Dryad.txt": {
+      "url": "https://zenodo.org/api/records/4959606/files/README_for_HEQU_demography%20data_JEcol_Dryad.txt/content",
+      "sha256": "a579051590181152c637c36285f7557506da2357c8e2e91c728fd2b9148b5532",
+      "release_md5": "4b0338a386aaee9cc1d44fc0ba31cebf"
+    },
+    "README_for_snow.removal.experiment.DATA_Dryad.txt": {
+      "url": "https://zenodo.org/api/records/4959606/files/README_for_snow.removal.experiment.DATA_Dryad.txt/content",
+      "sha256": "4197c5b571268c5c896cf7e09c10960d8a68050fc4f15da72fe9518b43b6180c",
+      "release_md5": "722e71d9e4ec254c0706d37050146906"
+    }
+  },
+  "field_variables": {
+    "sizeT": "Current aboveground meristems or rosettes.",
+    "fertilityT / fertiliityT": "All stalks attempted in the current year. The release spells the experimental column fertiliityT.",
+    "abort.stalks / abort.stalksT": "Stalks aborted in the current year. The release attributes this to frost.",
+    "pflowerT / pflowerT1": "Whether a plant attempted any flower stalk in the respective census, including frost-damaged stalks.",
+    "fertilityT1": "Next-year stalk count used only for checking an explicit outcome.",
+    "plot / plot.pair / treatment": "Six paired field plots per treatment at the mid-elevation population. The six controls reuse portions of historical plots. Removal plots were newly established adjacent plots."
+  },
+  "preservation": "Gzip compression retains the complete publisher bytes. No rows or columns were deleted from either source file. Published checksums and original field labels are retained."
+}

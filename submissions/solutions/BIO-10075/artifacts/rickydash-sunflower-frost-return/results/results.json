@@ -1,0 +1,734 @@
+{
+  "audit": {
+    "historical": {
+      "no_confirmed_initial_flowering": 10904,
+      "missing_followup": 167,
+      "repeated_keys": 52,
+      "identical_repeated_keys": 24,
+      "extra_exact_rows": 158,
+      "conflicting_keys_omitted": 28,
+      "conflicting_rows_omitted": 228,
+      "input_rows": 29040,
+      "scope_rows": 13716,
+      "keys": 13358,
+      "predictor_eligible": 2426,
+      "known_outcome": 2259
+    },
+    "experiment": {
+      "no_confirmed_initial_flowering": 290,
+      "input_rows": 506,
+      "scope_rows": 506,
+      "keys": 506,
+      "predictor_eligible": 216,
+      "known_outcome": 216
+    }
+  },
+  "parameters": {
+    "constant": {
+      "p": 0.5164733225869278
+    },
+    "size_stalks": {
+      "center": [
+        1.9374301830058962,
+        1.0718711245382964
+      ],
+      "scale": [
+        0.5979313523559693,
+        0.45390853675703924
+      ],
+      "coef": [
+        0.07198591022940615,
+        0.5898856820600941,
+        -0.07017943283812006
+      ]
+    },
+    "plus_damage": {
+      "center": [
+        1.9374301830058962,
+        1.0718711245382964,
+        0.6193878493166645
+      ],
+      "scale": [
+        0.5979313523559693,
+        0.45390853675703924,
+        0.45797195519468986
+      ],
+      "coef": [
+        0.07151031656405675,
+        0.611343981953155,
+        -0.06114048412546599,
+        0.4379469144454925
+      ]
+    }
+  },
+  "historical_unique_plants": 539,
+  "training_years": {
+    "1998": {
+      "known": 178,
+      "unique_plants": 178,
+      "mean_loss_fraction": 0.6346822653002429,
+      "flowering_fraction": 0.4606741573033708
+    },
+    "1999": {
+      "known": 126,
+      "unique_plants": 126,
+      "mean_loss_fraction": 0.04499244142101285,
+      "flowering_fraction": 0.373015873015873
+    },
+    "2000": {
+      "known": 101,
+      "unique_plants": 101,
+      "mean_loss_fraction": 0.8928217821782178,
+      "flowering_fraction": 0.43564356435643564
+    },
+    "2001": {
+      "known": 118,
+      "unique_plants": 118,
+      "mean_loss_fraction": 0.8892655367231639,
+      "flowering_fraction": 0.2288135593220339
+    },
+    "2002": {
+      "known": 54,
+      "unique_plants": 54,
+      "mean_loss_fraction": 0.5521604938271605,
+      "flowering_fraction": 0.8518518518518519
+    },
+    "2003": {
+      "known": 232,
+      "unique_plants": 232,
+      "mean_loss_fraction": 0.9977011494252873,
+      "flowering_fraction": 0.771551724137931
+    },
+    "2004": {
+      "known": 246,
+      "unique_plants": 246,
+      "mean_loss_fraction": 1.0,
+      "flowering_fraction": 0.7764227642276422
+    },
+    "2005": {
+      "known": 238,
+      "unique_plants": 238,
+      "mean_loss_fraction": 0.36355459433190523,
+      "flowering_fraction": 0.36554621848739494
+    },
+    "2006": {
+      "known": 108,
+      "unique_plants": 108,
+      "mean_loss_fraction": 0.8878747795414462,
+      "flowering_fraction": 0.8240740740740741
+    },
+    "2007": {
+      "known": 219,
+      "unique_plants": 219,
+      "mean_loss_fraction": 0.9308755216490914,
+      "flowering_fraction": 0.5799086757990868
+    },
+    "2008": {
+      "known": 156,
+      "unique_plants": 156,
+      "mean_loss_fraction": 0.10556573056573057,
+      "flowering_fraction": 0.6217948717948718
+    },
+    "2009": {
+      "known": 185,
+      "unique_plants": 185,
+      "mean_loss_fraction": 0.35258258258258257,
+      "flowering_fraction": 0.1945945945945946
+    },
+    "2010": {
+      "known": 66,
+      "unique_plants": 66,
+      "mean_loss_fraction": 0.9287878787878788,
+      "flowering_fraction": 0.7424242424242424
+    },
+    "2011": {
+      "known": 232,
+      "unique_plants": 232,
+      "mean_loss_fraction": 0.09056513409961686,
+      "flowering_fraction": 0.004310344827586207
+    }
+  },
+  "median_plant": {
+    "rosettes": 6,
+    "stalks": 2,
+    "p_zero_loss": 0.37385211056082895,
+    "p_full_loss": 0.6083896554038358
+  },
+  "holdout": {
+    "complete_pairs": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "scored_plants": 216,
+    "primary": {
+      "observed": 0.8301494461420932,
+      "constant_brier": 0.2393940537006645,
+      "constant_logloss": 0.6719277061947386,
+      "constant_predicted": 0.5164733225869277,
+      "size_stalks_brier": 0.24629681631547928,
+      "size_stalks_logloss": 0.6845315476635935,
+      "size_stalks_predicted": 0.4796426757664982,
+      "plus_damage_brier": 0.21623643959414102,
+      "plus_damage_logloss": 0.6222712456445959,
+      "plus_damage_predicted": 0.5291243418935341,
+      "damage_minus_base_brier": -0.03006037672133825
+    },
+    "by_pair": {
+      "1": {
+        "observed": 0.8616071428571428,
+        "constant_brier": 0.23835762812900702,
+        "constant_logloss": 0.6698541045487625,
+        "constant_predicted": 0.5164733225869277,
+        "size_stalks_brier": 0.23702612121384528,
+        "size_stalks_logloss": 0.6654213164118734,
+        "size_stalks_predicted": 0.46764968534172713,
+        "plus_damage_brier": 0.2012106966650568,
+        "plus_damage_logloss": 0.5908385806981207,
+        "plus_damage_predicted": 0.5227094381695256,
+        "damage_minus_base_brier": -0.035815424548788485
+      },
+      "2": {
+        "observed": 0.7666666666666666,
+        "constant_brier": 0.24148559831069155,
+        "constant_logloss": 0.6761123099565396,
+        "constant_predicted": 0.5164733225869276,
+        "size_stalks_brier": 0.22604553624214374,
+        "size_stalks_logloss": 0.6442736981716426,
+        "size_stalks_predicted": 0.4831105017024513,
+        "plus_damage_brier": 0.20341914761482943,
+        "plus_damage_logloss": 0.5979913193373382,
+        "plus_damage_predicted": 0.5487845882794997,
+        "damage_minus_base_brier": -0.02262638862731428
+      },
+      "3": {
+        "observed": 0.9285714285714286,
+        "constant_brier": 0.23615137956825774,
+        "constant_logloss": 0.6654400098254085,
+        "constant_predicted": 0.5164733225869276,
+        "size_stalks_brier": 0.23322959585857517,
+        "size_stalks_logloss": 0.6592431983288811,
+        "size_stalks_predicted": 0.5014199096256063,
+        "plus_damage_brier": 0.20582087199457377,
+        "plus_damage_logloss": 0.6011455125102381,
+        "plus_damage_predicted": 0.5386630412791212,
+        "damage_minus_base_brier": -0.02740872386400138
+      },
+      "4": {
+        "observed": 0.8398268398268398,
+        "constant_brier": 0.23907521604472542,
+        "constant_logloss": 0.6712898000042371,
+        "constant_predicted": 0.5164733225869277,
+        "size_stalks_brier": 0.26223658258020943,
+        "size_stalks_logloss": 0.715734780353015,
+        "size_stalks_predicted": 0.4616316107868755,
+        "plus_damage_brier": 0.21551435011963554,
+        "plus_damage_logloss": 0.6188073586296639,
+        "plus_damage_predicted": 0.526655229340343,
+        "damage_minus_base_brier": -0.0467222324605739
+      },
+      "5": {
+        "observed": 0.8088235294117647,
+        "constant_brier": 0.2400966711121858,
+        "constant_logloss": 0.6733334498012884,
+        "constant_predicted": 0.5164733225869278,
+        "size_stalks_brier": 0.24064421523377888,
+        "size_stalks_logloss": 0.6710490238993649,
+        "size_stalks_predicted": 0.48592927987652956,
+        "plus_damage_brier": 0.2245614116824544,
+        "plus_damage_logloss": 0.6362627961230899,
+        "plus_damage_predicted": 0.517887066320377,
+        "damage_minus_base_brier": -0.016082803551324493
+      },
+      "6": {
+        "observed": 0.7754010695187166,
+        "constant_brier": 0.24119782903911946,
+        "constant_logloss": 0.6755365630321957,
+        "constant_predicted": 0.5164733225869278,
+        "size_stalks_brier": 0.2785988467643231,
+        "size_stalks_logloss": 0.7514672688167836,
+        "size_stalks_predicted": 0.4781150672657995,
+        "plus_damage_brier": 0.24689215948829613,
+        "plus_damage_logloss": 0.688581906569125,
+        "plus_damage_predicted": 0.5200466879723376,
+        "damage_minus_base_brier": -0.03170668727602696
+      }
+    },
+    "by_plot": {
+      "1": {
+        "n": 14,
+        "pair": 1,
+        "arm": "control",
+        "observed": 0.7857142857142857,
+        "constant_brier": 0.2408580431645229,
+        "constant_logloss": 0.67485674523523,
+        "constant_predicted": 0.5164733225869276,
+        "size_stalks_brier": 0.23927604728962323,
+        "size_stalks_logloss": 0.6689035283444896,
+        "size_stalks_predicted": 0.4317761469044002,
+        "plus_damage_brier": 0.23408993571370887,
+        "plus_damage_logloss": 0.6579717064647835,
+        "plus_damage_predicted": 0.45836340606605075,
+        "damage_minus_base_brier": -0.005186111575914365
+      },
+      "1SR": {
+        "n": 16,
+        "pair": 1,
+        "arm": "snow.removal",
+        "observed": 0.9375,
+        "constant_brier": 0.23585721309349117,
+        "constant_logloss": 0.6648514638622949,
+        "constant_predicted": 0.5164733225869278,
+        "size_stalks_brier": 0.23477619513806733,
+        "size_stalks_logloss": 0.6619391044792573,
+        "size_stalks_predicted": 0.5035232237790541,
+        "plus_damage_brier": 0.16833145761640472,
+        "plus_damage_logloss": 0.5237054549314579,
+        "plus_damage_predicted": 0.5870554702730006,
+        "damage_minus_base_brier": -0.0664447375216626
+      },
+      "2": {
+        "n": 15,
+        "pair": 2,
+        "arm": "control",
+        "observed": 0.8666666666666667,
+        "constant_brier": 0.23819093379330603,
+        "constant_logloss": 0.6695205951696646,
+        "constant_predicted": 0.5164733225869276,
+        "size_stalks_brier": 0.26102664624718136,
+        "size_stalks_logloss": 0.7170787608992933,
+        "size_stalks_predicted": 0.4768307751443962,
+        "plus_damage_brier": 0.23876475629386132,
+        "plus_damage_logloss": 0.67527072013917,
+        "plus_damage_predicted": 0.5274860363789414,
+        "damage_minus_base_brier": -0.02226188995332004
+      },
+      "2SR": {
+        "n": 12,
+        "pair": 2,
+        "arm": "snow.removal",
+        "observed": 0.6666666666666666,
+        "constant_brier": 0.2447802628280771,
+        "constant_logloss": 0.6827040247434146,
+        "constant_predicted": 0.5164733225869277,
+        "size_stalks_brier": 0.1910644262371061,
+        "size_stalks_logloss": 0.5714686354439918,
+        "size_stalks_predicted": 0.48939022826050643,
+        "plus_damage_brier": 0.16807353893579757,
+        "plus_damage_logloss": 0.5207119185355064,
+        "plus_damage_predicted": 0.570083140180058,
+        "damage_minus_base_brier": -0.02299088730130852
+      },
+      "3": {
+        "n": 14,
+        "pair": 3,
+        "arm": "control",
+        "observed": 0.8571428571428571,
+        "constant_brier": 0.23850471136639034,
+        "constant_logloss": 0.6701483775303193,
+        "constant_predicted": 0.5164733225869276,
+        "size_stalks_brier": 0.22491937168677129,
+        "size_stalks_logloss": 0.6416733997771386,
+        "size_stalks_predicted": 0.48102100831113964,
+        "plus_damage_brier": 0.24302501039081922,
+        "plus_damage_logloss": 0.6810444777113176,
+        "plus_damage_predicted": 0.47169931726697134,
+        "damage_minus_base_brier": 0.01810563870404794
+      },
+      "3SR": {
+        "n": 23,
+        "pair": 3,
+        "arm": "snow.removal",
+        "observed": 1.0,
+        "constant_brier": 0.23379804777012514,
+        "constant_logloss": 0.6607316421204977,
+        "constant_predicted": 0.5164733225869277,
+        "size_stalks_brier": 0.24153982003037902,
+        "size_stalks_logloss": 0.6768129968806236,
+        "size_stalks_predicted": 0.5218188109400731,
+        "plus_damage_brier": 0.16861673359832832,
+        "plus_damage_logloss": 0.5212465473091585,
+        "plus_damage_predicted": 0.6056267652912711,
+        "damage_minus_base_brier": -0.0729230864320507
+      },
+      "4": {
+        "n": 11,
+        "pair": 4,
+        "arm": "control",
+        "observed": 0.7272727272727273,
+        "constant_brier": 0.24278349645390404,
+        "constant_logloss": 0.6787090460847025,
+        "constant_predicted": 0.5164733225869277,
+        "size_stalks_brier": 0.2566414583117891,
+        "size_stalks_logloss": 0.7055643894360043,
+        "size_stalks_predicted": 0.4489001531854614,
+        "plus_damage_brier": 0.23223323001279608,
+        "plus_damage_logloss": 0.6547026608082178,
+        "plus_damage_predicted": 0.5025923362545519,
+        "damage_minus_base_brier": -0.024408228298993
+      },
+      "4SR": {
+        "n": 21,
+        "pair": 4,
+        "arm": "snow.removal",
+        "observed": 0.9523809523809523,
+        "constant_brier": 0.23536693563554684,
+        "constant_logloss": 0.6638705539237717,
+        "constant_predicted": 0.5164733225869277,
+        "size_stalks_brier": 0.2678317068486298,
+        "size_stalks_logloss": 0.7259051712700257,
+        "size_stalks_predicted": 0.47436306838828957,
+        "plus_damage_brier": 0.19879547022647498,
+        "plus_damage_logloss": 0.5829120564511099,
+        "plus_damage_predicted": 0.5507181224261343,
+        "damage_minus_base_brier": -0.0690362366221548
+      },
+      "5": {
+        "n": 17,
+        "pair": 5,
+        "arm": "control",
+        "observed": 0.8235294117647058,
+        "constant_brier": 0.239612161624335,
+        "constant_logloss": 0.672364079979689,
+        "constant_predicted": 0.5164733225869278,
+        "size_stalks_brier": 0.22746775915733225,
+        "size_stalks_logloss": 0.6428165172549045,
+        "size_stalks_predicted": 0.5084821804734919,
+        "plus_damage_brier": 0.2401471075738281,
+        "plus_damage_logloss": 0.6676400559498215,
+        "plus_damage_predicted": 0.4965090561500831,
+        "damage_minus_base_brier": 0.012679348416495845
+      },
+      "5SR": {
+        "n": 34,
+        "pair": 5,
+        "arm": "snow.removal",
+        "observed": 0.7941176470588235,
+        "constant_brier": 0.24058118060003664,
+        "constant_logloss": 0.6743028196228876,
+        "constant_predicted": 0.5164733225869279,
+        "size_stalks_brier": 0.2538206713102255,
+        "size_stalks_logloss": 0.6992815305438252,
+        "size_stalks_predicted": 0.4633763792795672,
+        "plus_damage_brier": 0.20897571579108068,
+        "plus_damage_logloss": 0.6048855362963583,
+        "plus_damage_predicted": 0.5392650764906708,
+        "damage_minus_base_brier": -0.04484495551914483
+      },
+      "6": {
+        "n": 17,
+        "pair": 6,
+        "arm": "control",
+        "observed": 0.8235294117647058,
+        "constant_brier": 0.239612161624335,
+        "constant_logloss": 0.672364079979689,
+        "constant_predicted": 0.5164733225869278,
+        "size_stalks_brier": 0.26936779208484074,
+        "size_stalks_logloss": 0.7315655966684069,
+        "size_stalks_predicted": 0.5198191824466968,
+        "plus_damage_brier": 0.23496023699188334,
+        "plus_damage_logloss": 0.6609740006957459,
+        "plus_damage_predicted": 0.5306464245582639,
+        "damage_minus_base_brier": -0.0344075550929574
+      },
+      "6SR": {
+        "n": 22,
+        "pair": 6,
+        "arm": "snow.removal",
+        "observed": 0.7272727272727273,
+        "constant_brier": 0.24278349645390393,
+        "constant_logloss": 0.6787090460847023,
+        "constant_predicted": 0.5164733225869277,
+        "size_stalks_brier": 0.28782990144380544,
+        "size_stalks_logloss": 0.7713689409651603,
+        "size_stalks_predicted": 0.4364109520849022,
+        "plus_damage_brier": 0.2588240819847089,
+        "plus_damage_logloss": 0.7161898124425042,
+        "plus_damage_predicted": 0.5094469513864112,
+        "damage_minus_base_brier": -0.029005819459096527
+      }
+    },
+    "by_arm": {
+      "control": {
+        "observed": 0.8139758933876581,
+        "constant_brier": 0.23992691800446556,
+        "constant_logloss": 0.6729938206632158,
+        "constant_predicted": 0.5164733225869277,
+        "size_stalks_brier": 0.24644984579625634,
+        "size_stalks_logloss": 0.6846003653967062,
+        "size_stalks_predicted": 0.4778049077442644,
+        "plus_damage_brier": 0.2372033794961495,
+        "plus_damage_logloss": 0.6662672702948427,
+        "plus_damage_predicted": 0.49788276277914373,
+        "damage_minus_base_brier": -0.009246466300106837
+      },
+      "snow.removal": {
+        "observed": 0.8463229988965283,
+        "constant_brier": 0.23886118939686346,
+        "constant_logloss": 0.6708615917262615,
+        "constant_predicted": 0.5164733225869278,
+        "size_stalks_brier": 0.2461437868347022,
+        "size_stalks_logloss": 0.6844627299304806,
+        "size_stalks_predicted": 0.4814804437887321,
+        "plus_damage_brier": 0.19526949969213253,
+        "plus_damage_logloss": 0.5782752209943492,
+        "plus_damage_predicted": 0.5603659210079244,
+        "damage_minus_base_brier": -0.05087428714256966
+      }
+    },
+    "pooled_plant": {
+      "observed": 0.8379629629629629,
+      "constant_brier": 0.2391366245344074,
+      "constant_logloss": 0.6714126614510824,
+      "constant_predicted": 0.5164733225869276,
+      "size_stalks_brier": 0.2494195859713405,
+      "size_stalks_logloss": 0.6909028156913379,
+      "size_stalks_predicted": 0.4796249810352159,
+      "plus_damage_brier": 0.21506875303147718,
+      "plus_damage_logloss": 0.619645341644179,
+      "plus_damage_predicted": 0.5333081224701344,
+      "damage_minus_base_brier": -0.034350832939863324
+    }
+  },
+  "within_plot_ranking": {
+    "plots": {
+      "1": {
+        "size_stalks": 1.0,
+        "plus_damage": 0.9090909090909091
+      },
+      "1SR": {
+        "size_stalks": 1.0,
+        "plus_damage": 1.0
+      },
+      "2": {
+        "size_stalks": 0.7115384615384616,
+        "plus_damage": 0.6730769230769231
+      },
+      "2SR": {
+        "size_stalks": 0.890625,
+        "plus_damage": 0.890625
+      },
+      "3": {
+        "size_stalks": 0.9375,
+        "plus_damage": 0.8333333333333334
+      },
+      "4": {
+        "size_stalks": 0.6458333333333334,
+        "plus_damage": 0.6458333333333334
+      },
+      "4SR": {
+        "size_stalks": 1.0,
+        "plus_damage": 1.0
+      },
+      "5": {
+        "size_stalks": 0.7619047619047619,
+        "plus_damage": 0.7261904761904762
+      },
+      "5SR": {
+        "size_stalks": 0.7380952380952381,
+        "plus_damage": 0.7275132275132276
+      },
+      "6": {
+        "size_stalks": 0.16666666666666666,
+        "plus_damage": 0.5238095238095238
+      },
+      "6SR": {
+        "size_stalks": 0.59375,
+        "plus_damage": 0.578125
+      }
+    },
+    "means": {
+      "size_stalks": 0.7678103146853147,
+      "plus_damage": 0.7734179751225206
+    }
+  },
+  "missing_outcome_bounds": {
+    "missing": 0,
+    "pairs": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "min": -0.030060376721338263,
+    "max": -0.030060376721338263
+  },
+  "posthoc_plot_mean_diagnostic": {
+    "primary": {
+      "plot_mean_damage_brier": 0.21431263737066966,
+      "individual_minus_plot_mean_brier": 0.0019238022234713548
+    },
+    "by_arm": {
+      "control": {
+        "plot_mean_damage_brier": 0.2348990834546456,
+        "individual_minus_plot_mean_brier": 0.002304296041503895
+      },
+      "snow.removal": {
+        "plot_mean_damage_brier": 0.19372619128669374,
+        "individual_minus_plot_mean_brier": 0.0015433084054387869
+      }
+    },
+    "exposure_by_plot": {
+      "1": {
+        "n": 14,
+        "zero_loss": 1,
+        "full_loss": 9,
+        "mean_fraction": 0.7738095238095238
+      },
+      "1SR": {
+        "n": 16,
+        "zero_loss": 0,
+        "full_loss": 15,
+        "mean_fraction": 0.9875
+      },
+      "2": {
+        "n": 15,
+        "zero_loss": 1,
+        "full_loss": 11,
+        "mean_fraction": 0.8444444444444444
+      },
+      "2SR": {
+        "n": 12,
+        "zero_loss": 0,
+        "full_loss": 11,
+        "mean_fraction": 0.9895833333333334
+      },
+      "3": {
+        "n": 14,
+        "zero_loss": 6,
+        "full_loss": 8,
+        "mean_fraction": 0.5714285714285714
+      },
+      "3SR": {
+        "n": 23,
+        "zero_loss": 0,
+        "full_loss": 23,
+        "mean_fraction": 1.0
+      },
+      "4": {
+        "n": 11,
+        "zero_loss": 0,
+        "full_loss": 8,
+        "mean_fraction": 0.8545454545454545
+      },
+      "4SR": {
+        "n": 21,
+        "zero_loss": 0,
+        "full_loss": 19,
+        "mean_fraction": 0.9714285714285714
+      },
+      "5": {
+        "n": 17,
+        "zero_loss": 5,
+        "full_loss": 7,
+        "mean_fraction": 0.5661764705882353
+      },
+      "5SR": {
+        "n": 34,
+        "zero_loss": 0,
+        "full_loss": 31,
+        "mean_fraction": 0.9720588235294118
+      },
+      "6": {
+        "n": 17,
+        "zero_loss": 2,
+        "full_loss": 7,
+        "mean_fraction": 0.6666666666666666
+      },
+      "6SR": {
+        "n": 22,
+        "zero_loss": 1,
+        "full_loss": 21,
+        "mean_fraction": 0.9545454545454546
+      }
+    }
+  },
+  "sensitivity": {
+    "leave_one_training_year": {
+      "1998": -0.030808424992236988,
+      "1999": -0.02337317662849281,
+      "2000": -0.034738362366858254,
+      "2001": -0.034726408132927385,
+      "2002": -0.03633322113797436,
+      "2003": -0.032393218955943846,
+      "2004": -0.032553761725491716,
+      "2005": -0.02718649333112886,
+      "2006": -0.03174983784580484,
+      "2007": -0.034151736276325874,
+      "2008": -0.02876312235387394,
+      "2009": -0.02428886138242332,
+      "2010": -0.03329312912174127,
+      "2011": -0.015517718260020588
+    },
+    "leave_one_test_pair": {
+      "1": -0.028909367155848204,
+      "2": -0.03154717434014304,
+      "3": -0.030590707292805625,
+      "4": -0.026728005573491122,
+      "5": -0.032855891355341005,
+      "6": -0.029731114610400507
+    },
+    "plant_weighted_fit": {
+      "observed": 0.8301494461420932,
+      "constant_brier": 0.2581863619127199,
+      "constant_logloss": 0.7095231699690767,
+      "constant_predicted": 0.48782647189021694,
+      "size_stalks_brier": 0.27211738570442645,
+      "size_stalks_logloss": 0.7386052272293592,
+      "size_stalks_predicted": 0.4468360298395543,
+      "plus_damage_brier": 0.22868955933208557,
+      "plus_damage_logloss": 0.6511735161950224,
+      "plus_damage_predicted": 0.515156490186049,
+      "damage_minus_base_brier": -0.0434278263723409
+    },
+    "omit_any_repeated_historical_key": {
+      "n_training": 2254,
+      "metrics": {
+        "observed": 0.8301494461420932,
+        "constant_brier": 0.23961163863247578,
+        "constant_logloss": 0.6723633390474164,
+        "constant_predicted": 0.5161266835588585,
+        "size_stalks_brier": 0.24664874190388508,
+        "size_stalks_logloss": 0.6852619062803995,
+        "size_stalks_predicted": 0.47917390631201884,
+        "plus_damage_brier": 0.2165580922143901,
+        "plus_damage_logloss": 0.6229460737440854,
+        "plus_damage_predicted": 0.5285907513777958,
+        "damage_minus_base_brier": -0.030090649689494965
+      }
+    },
+    "historical_numeric_ranges": {
+      "rosettes": [
+        1,
+        43
+      ],
+      "stalks": [
+        1,
+        22
+      ],
+      "fraction": [
+        0.0,
+        1.0
+      ]
+    },
+    "within_historical_range": {
+      "observed": 0.8301494461420932,
+      "constant_brier": 0.2393940537006645,
+      "constant_logloss": 0.6719277061947386,
+      "constant_predicted": 0.5164733225869277,
+      "size_stalks_brier": 0.24629681631547928,
+      "size_stalks_logloss": 0.6845315476635935,
+      "size_stalks_predicted": 0.4796426757664982,
+      "plus_damage_brier": 0.21623643959414102,
+      "plus_damage_logloss": 0.6222712456445959,
+      "plus_damage_predicted": 0.5291243418935341,
+      "damage_minus_base_brier": -0.03006037672133825
+    },
+    "within_range_n": 216
+  }
+}

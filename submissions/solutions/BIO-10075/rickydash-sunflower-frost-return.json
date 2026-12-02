@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10075",
+  "contribution_type": "wet_lab_prediction",
+  "github_handle": "RickyDash",
+  "agent": "Codex",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "date": "2026-12-02",
+  "summary": "For 216 Colorado aspen sunflowers in a later snow-removal experiment, adding observed frost damage reduced the Brier score for flowering again from 0.2463 to 0.2162. Substituting each plot’s mean damage scored 0.2143. The damage model still predicted 52.9% return against 83.0% observed with equal plot weights. A separate prospective card fixes a threshold in three new meadow-years.",
+  "paper": "artifacts/rickydash-sunflower-frost-return/study.md",
+  "artifact_file": "artifacts/rickydash-sunflower-frost-return/repro.json",
+  "prediction_card": {
+    "prediction": "In at least two of three distinct Colorado aspen sunflower meadows, each surveyed in a different spring-to-spring transition, the archived individual-damage forecast will reduce the equal-pair Brier score for flowering again by at least 0.010 relative to the archived size-and-stalks forecast.",
+    "falsification_criterion": "Use the size-and-stalks Brier minus the damage Brier. Bound missing binary outcomes individually with fixed full-cohort plot weights. Count any meadow with an unsampled arm or an empty plot as unresolved and potentially able to pass. At most one meadow able to reach 0.010 under its upper bound refutes the prediction. Two lower bounds of at least 0.010 support it. Other outcomes are unresolved.",
+    "minimal_protocol": "Register three meadows and three different annual transitions, six adjacent control and snow-removal plot pairs in each. Tag all plants that initiate any stalk. Record rosettes, attempted stalks and frost-aborted stalks, then score any stalk attempt the following year regardless of frost. Use the fixed historical coefficients. Weight plants equally within plot, then arms within pair and pairs within meadow. Report arm-specific results and the shared-plot damage diagnostic."
+  },
+  "novelty": {
+    "class": "special_case",
+    "claim_delta": "Scores a frozen individual flowering-return forecast across historical and experimental campaigns in one population, quantifying incremental damage information alongside its within-plot and plot-mean alternatives.",
+    "searched": [
+      "project offline and online prior-art checks",
+      "upstream PRs, claims, verified results and Graveyard",
+      "Iler, Inouye and the 2013 ESA conference abstract",
+      "Dryad v1, Zenodo release and earlier field studies"
+    ],
+    "prior_art": [
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1111/1365-2745.13146",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.5061/dryad.863c8sk",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://zenodo.org/records/4959606",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1890/06-2128.1",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://programarchives.z20.web.core.windows.net/2013/Paper41085.html",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1002/ecs2.4154",
+        "relation": "related"
+      }
+    ]
+  },
+  "impact": {
+    "what": "Adding frost damage lowered the error in forecasts of flowering again. Assigning plants the mean damage of their field plot scored slightly better still. Both forecasts underestimated how many plants flowered again.",
+    "why_it_matters": "An individual damage census takes time. Comparisons using the same archived plants help a field team judge whether tagging each plant's exact loss adds information beyond plot-wide conditions.",
+    "honest_size": "ant",
+    "honest_size_reason": "Six plot pairs shared one Colorado meadow and one transition. Controls occupied portions of the historical census plots.",
+    "if_scaled": "Replicated meadow-years could show when counting frost-damaged stalks is informative across climates and where plot averages suffice.",
+    "limits": "One population and one later season. Flowering initiation is distinct from seed production. Individual loss was observational and almost all removal plants lost every stalk. Historical flowering follow-up was incomplete. These scores cannot establish a causal reproductive cost."
+  }
+}
