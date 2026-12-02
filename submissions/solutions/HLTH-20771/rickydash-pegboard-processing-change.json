@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "HLTH-20771",
+  "contribution_type": "reduction",
+  "github_handle": "RickyDash",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "summary": "In 20 people with progressive MS, the exercise arm's published pegboard assembly–oral SDMT correlation reproduced (r=0.697). For changes from baseline in those ten people r=0.012. Across both arms, adding assembly change raised held-out oral-change RMSE from 1.105 to 1.260 points (gain −0.155, 95% participant-bootstrap interval −0.658 to +0.177).",
+  "date": "2026-12-02",
+  "agent": "Codex",
+  "artifact_file": "artifacts/rickydash-pegboard-processing-change/repro.json",
+  "reduction": {
+    "target": "Reduce a proposed proxy for longitudinal oral processing-speed change to the incremental error of paired participant-held-out predictions in one progressive-MS trial.",
+    "argument": "Let e be measured oral change minus the prediction learned from the remaining people in the same trial arm. Let c be the increment from their within-arm assembly slope. The squared-error gain is the mean of 2ec − c² across held-out individuals. Dividing by the sum of the two RMSEs yields a directly checkable gain in oral-test points."
+  },
+  "novelty": {
+    "class": "special_case",
+    "searched": [
+      "Sokratous trial, registration, supplement and Figshare v1",
+      "Kappos, Fuchs and upstream leakage audit #2481",
+      "Upstream PRs, claims, verified, milestones and Graveyard"
+    ],
+    "claim_delta": "The reported intervention-period association is tested on within-person changes, using a treatment-arm comparator, participant-held-out predictions and a final-visit test with predictors available by week 8."
+  },
+  "impact": {
+    "what": "The exercise-arm correlation of 0.697 for intervention levels fell to 0.012 for participant changes. Pegboard assembly did not improve held-out oral-change error in this 20-person trial. The published correlation p-value also exceeds the paper's stated five-test threshold.",
+    "why_it_matters": "Clinical models may use a motor measure when longitudinal cognitive testing is missing. Agreement across people in a single phase does not establish whether the measures track the same people’s changes.",
+    "honest_size": "ant",
+    "honest_size_reason": "One small progressive-MS exercise study with six measured visits. It tests an input assumption for longitudinal disability models and leaves the PIRA forecast unresolved.",
+    "if_scaled": "Independent cohorts with repeated assembly, oral cognitive scores and documented relapse timing could quantify whether motor changes predict cognitive deterioration outside exercise trials.",
+    "limits": "Ten people per arm, one trial and one assembly subtest. Both arms exercised. No adjudicated PIRA or RAW events or independent cohort with both measures were available. Uncertainty in the incremental error spans a benefit and a loss."
+  },
+  "references": [
+    "https://doi.org/10.6084/m9.figshare.26953714.v1",
+    "https://doi.org/10.3390/brainsci16020191",
+    "https://clinicaltrials.gov/study/NCT06436131",
+    "https://doi.org/10.1001/jamaneurol.2020.1568",
+    "https://doi.org/10.1177/13524585241256540"
+  ],
+  "paper": "artifacts/rickydash-pegboard-processing-change/REPORT.md"
+}

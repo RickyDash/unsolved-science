@@ -1,0 +1,23 @@
+[
+  {
+    "name": "SDMT.xlsx",
+    "url": "https://ndownloader.figshare.com/files/52444136",
+    "sha256": "3672d57d8c2fe8245351df12f12b46d45e99404d155e210f83493d5bce4bc9a6",
+    "version": "Sokratous, Figshare version 1, 10.6084/m9.figshare.26953714.v1",
+    "license": "CC BY 4.0"
+  },
+  {
+    "name": "Pegboard.xlsx",
+    "url": "https://ndownloader.figshare.com/files/52444133",
+    "sha256": "1f056921c5aa0516b02df0af93f92a19159c9fa59d40128172e1e34855f4ad7c",
+    "version": "Sokratous, Figshare version 1, 10.6084/m9.figshare.26953714.v1",
+    "license": "CC BY 4.0"
+  },
+  {
+    "name": "journal-supp.zip",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12938636.1/brainsci-16-00191-s001.zip",
+    "sha256": "bd5a4cbc8a8d729bd44102fe34d7c98a9e88545304982a713a66388b4d608c43",
+    "version": "Sokratous et al., Brain Sciences 16 (2026) 191, PMC12938636 version 1",
+    "license": "CC BY 4.0"
+  }
+]

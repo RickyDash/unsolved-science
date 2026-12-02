@@ -1,0 +1,83 @@
+{
+  "arms": {
+    "Experimental Group": {
+      "n": 10,
+      "oral_means": [
+        55.1,
+        61.366666666666674
+      ],
+      "assembly_means": [
+        17.633333333333333,
+        22.233333333333334
+      ],
+      "mean_oral_change": 6.2666666666666675,
+      "mean_assembly_change": 4.6000000000000005,
+      "intervention_level_association": {
+        "r": 0.6973519302238889,
+        "two_sided_p": 0.024983153416771927
+      },
+      "phase_change_association": {
+        "r": 0.012408648102591301,
+        "two_sided_p": 0.9728602613619315
+      }
+    },
+    "Active Control Group": {
+      "n": 10,
+      "oral_means": [
+        55.03333333333334,
+        57.23333333333333
+      ],
+      "assembly_means": [
+        14.766666666666662,
+        15.1
+      ],
+      "mean_oral_change": 2.2,
+      "mean_assembly_change": 0.3333333333333336,
+      "intervention_level_association": {
+        "r": 0.18105606565804175,
+        "two_sided_p": 0.6166698485253732
+      },
+      "phase_change_association": {
+        "r": -0.16514456476895248,
+        "two_sided_p": 0.6484384653827948
+      }
+    }
+  },
+  "phase_change_validation": {
+    "arm_only_rmse": 1.1049210289019464,
+    "with_assembly_rmse": 1.260070158245244,
+    "rmse_gain": -0.1551491293432976,
+    "gain_percentile_95": [
+      -0.6584055212808135,
+      0.17665442777532714
+    ],
+    "arm_only_mae": 0.9185185185185173,
+    "with_assembly_mae": 1.0116686909810242,
+    "valid_draws": 10000,
+    "draws": 10000,
+    "delete_one_gain_range": [
+      -0.2163698958882303,
+      -0.017308593021005958
+    ]
+  },
+  "week12_change_validation": {
+    "arm_only_rmse": 1.227262335243029,
+    "with_assembly_rmse": 1.3429146002524355,
+    "rmse_gain": -0.11565226500940651,
+    "gain_percentile_95": [
+      -0.5450408832963287,
+      0.19599065434749016
+    ],
+    "arm_only_mae": 0.9555555555555555,
+    "with_assembly_mae": 1.0749589030496716,
+    "valid_draws": 10000,
+    "draws": 10000,
+    "delete_one_gain_range": [
+      -0.1529503612456815,
+      -0.10295093510305542
+    ]
+  },
+  "participants": 20,
+  "visits_per_participant": 6,
+  "separately_recorded_mistakes": 0
+}

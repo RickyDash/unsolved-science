@@ -1,0 +1,134 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "HLTH-20771",
+  "title": "Held-out change in pegboard assembly against recorded oral processing speed in progressive multiple sclerosis",
+  "entrypoint": {
+    "script": "analysis.py",
+    "command": "python analysis.py && python verify.py",
+    "expected_runtime_minutes": 2
+  },
+  "environment": {
+    "python": "3.12.14",
+    "requirements": "requirements.txt",
+    "hardware": "CPU"
+  },
+  "random_seed": 20771,
+  "deterministic_notes": "Participant IDs are nested within arm. The six raw scored visits are pinned and checked against the journal PDF. All copies of a test person are excluded from fitting. Two sets of ten IDs are sampled with PCG64 seed 20771 for each of 10,000 stratified bootstrap draws. A separate verifier fits literal least squares and computes block-deleted errors on independently read tables.",
+  "datasets": [
+    {
+      "name": "SDMT.xlsx",
+      "url": "https://ndownloader.figshare.com/files/52444136",
+      "sha256": "3672d57d8c2fe8245351df12f12b46d45e99404d155e210f83493d5bce4bc9a6",
+      "version": "Sokratous, Figshare version 1, 10.6084/m9.figshare.26953714.v1",
+      "license": "CC BY 4.0"
+    },
+    {
+      "name": "Pegboard.xlsx",
+      "url": "https://ndownloader.figshare.com/files/52444133",
+      "sha256": "1f056921c5aa0516b02df0af93f92a19159c9fa59d40128172e1e34855f4ad7c",
+      "version": "Sokratous, Figshare version 1, 10.6084/m9.figshare.26953714.v1",
+      "license": "CC BY 4.0"
+    },
+    {
+      "name": "journal-supp.zip",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12938636.1/brainsci-16-00191-s001.zip",
+      "sha256": "bd5a4cbc8a8d729bd44102fe34d7c98a9e88545304982a713a66388b4d608c43",
+      "version": "Sokratous et al., Brain Sciences 16 (2026) 191, PMC12938636 version 1",
+      "license": "CC BY 4.0"
+    }
+  ],
+  "files": [
+    {
+      "path": "REPORT.md",
+      "sha256": "e1c0c535fa3315891ed7a0476e39b74115ad3e88b7bdbe4b81e39a3ba680cbbc"
+    },
+    {
+      "path": "plan.txt",
+      "sha256": "d38b578311283b3aa053b0cbadde821cc69169aadb8e033df38e4c0cb05060da"
+    },
+    {
+      "path": "sources.json",
+      "sha256": "778dc15d6854e1090d8090f0109b53384074ec7ec77af1800496e82ba9d0f6a7"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "b6dc111ac15be6615ea2a34a7452155bdd0213a1a0bff39185e21739c2ea8c1f"
+    },
+    {
+      "path": "sources.py",
+      "sha256": "4805c15a685d08f37b6a193b214a017a7f8cdcbac2a6a7dabb3eccf56718625d"
+    },
+    {
+      "path": "analysis.py",
+      "sha256": "a6c1ba1ddbffb3d9380d0543510d263c7d0228a5d7252fdff621e19b5f30bf17"
+    },
+    {
+      "path": "journal.py",
+      "sha256": "e94b972136491b10a3b2edcd39ef826d7a65820b69e56689de1d4e2209cc6044"
+    },
+    {
+      "path": "verify.py",
+      "sha256": "f43c2b168d2e8f44b53065be6fc89b7a72af2ff38683eb7c497e3795436d1af5"
+    },
+    {
+      "path": "result.json",
+      "sha256": "b8a3274dd527b0ef771fed97566706d042f931eec39e9567dd2bc0ea8201e0c2"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "Matched trial participants",
+      "value": 20,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Bilateral-exercise intervention-level correlation",
+      "value": 0.6973519302238889,
+      "tolerance": 1e-08,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Bilateral-exercise phase-change correlation",
+      "value": 0.012408648102591301,
+      "tolerance": 1e-08,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Arm-only held-out RMSE for oral change",
+      "value": 1.1049210289019464,
+      "tolerance": 1e-08,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Held-out RMSE with assembly change",
+      "value": 1.260070158245244,
+      "tolerance": 1e-08,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Primary reduction in held-out RMSE",
+      "value": -0.1551491293432976,
+      "tolerance": 1e-08,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Primary 95% bootstrap lower bound",
+      "value": -0.6584055212808135,
+      "tolerance": 1e-08,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Primary 95% bootstrap upper bound",
+      "value": 0.17665442777532714,
+      "tolerance": 1e-08,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Reduction in final-visit held-out RMSE",
+      "value": -0.11565226500940651,
+      "tolerance": 1e-08,
+      "output_file": "result.json"
+    }
+  ]
+}
