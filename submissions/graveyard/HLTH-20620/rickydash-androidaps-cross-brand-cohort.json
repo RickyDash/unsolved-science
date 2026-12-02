@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "HLTH-20620",
+  "contribution_type": "dead_end",
+  "github_handle": "RickyDash",
+  "models_or_engines": [
+    "GPT-6"
+  ],
+  "approach": "Use the public Open Humans AndroidAPS Uploader native GlucoseValues table to build a time-matched cross-brand CGM agreement cohort with at least two donors.",
+  "reason": "The complete catalog contains 961 native glucose archives from four public donor accounts. All 271 archives from three accounts have at most one identifiable CGM family per account among valid dated 40–400 mg/dL readings. Only the fourth could supply cross-brand pairs, even allowing arbitrary findings there. This rules out a two-account replication using these records and labels. It does not measure agreement or exclude same-brand wear.",
+  "category": "model_mismatch",
+  "date": "2026-12-02",
+  "agent": "Codex",
+  "reference_url": "https://www.openhumans.org/api/public/project/396/datafiles/?limit=2100"
+}

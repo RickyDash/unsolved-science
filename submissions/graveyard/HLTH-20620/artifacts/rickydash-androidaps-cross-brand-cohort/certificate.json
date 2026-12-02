@@ -1,0 +1,87 @@
+{
+  "bound": {
+    "archives_required_for_bound": 271,
+    "fully_checked_single_family_donors": 3,
+    "maximum_possible_cross_brand_donors": 1
+  },
+  "evidence": {
+    "catalog_digest_and_category_sha256": "315f0850e1903ca3b289101bf9b46b325cfc111abb14f78937ab68faf526457a",
+    "catalog_files": 2055,
+    "file_categories": {
+      "BgReadings": 1024,
+      "GlucoseValues": 961,
+      "other": 70
+    },
+    "native_donor_grouping_sha256": "67bce40034b0c46a4b2801ab56423380f9d3ccf7a574725ace2d05b797d83ec1",
+    "native_groups_by_size": [
+      {
+        "archive_and_label_sha256": "62de3384aeafef4b262f119af58ccc1e0e193f3c8aa26e4fa1bc6dde66ba026a",
+        "native_archives": 47,
+        "source_sets": [
+          {
+            "archives": 46,
+            "labels": [
+              "DEXCOM_G6_G5_NATIVE_XDRIP"
+            ]
+          },
+          {
+            "archives": 1,
+            "labels": [
+              "DEXCOM_G6_G5_NATIVE_XDRIP",
+              "UNKNOWN"
+            ]
+          }
+        ]
+      },
+      {
+        "archive_and_label_sha256": "210e6735e83a39d85577e8f4ed02ac46ab98d6b3d92cda218bad6b5982bd8820",
+        "native_archives": 80,
+        "source_sets": [
+          {
+            "archives": 1,
+            "labels": [
+              "LIBRE_1_LIMITTER",
+              "LIBRE_1_TOMATO",
+              "UNKNOWN"
+            ]
+          },
+          {
+            "archives": 31,
+            "labels": [
+              "LIBRE_1_TOMATO"
+            ]
+          },
+          {
+            "archives": 16,
+            "labels": [
+              "LIBRE_1_TOMATO",
+              "UNKNOWN"
+            ]
+          },
+          {
+            "archives": 32,
+            "labels": [
+              "UNKNOWN"
+            ]
+          }
+        ]
+      },
+      {
+        "archive_and_label_sha256": "7786113668e7be81399c5ca14d93f50498834e03728aa8315084d725b26adb2e",
+        "native_archives": 144,
+        "source_sets": [
+          {
+            "archives": 144,
+            "labels": [
+              "DEXCOM_G6_G5_NATIVE_XDRIP"
+            ]
+          }
+        ]
+      },
+      {
+        "native_archives": 690,
+        "source_sets": []
+      }
+    ]
+  }
+}
