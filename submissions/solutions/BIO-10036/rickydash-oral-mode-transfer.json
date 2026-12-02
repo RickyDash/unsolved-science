@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10036",
+  "contribution_type": "reduction",
+  "github_handle": "RickyDash",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "summary": "In 544 cooler-room participants, fast oral temperature averaged 0.027°C below monitor mode. In 476 other participants tested in warmer rooms the gap was 0.074°C. Applying the cooler-group correction left a mean error of −0.047°C (95% day-bootstrap interval −0.078 to −0.016). With entirely disjoint collection days the interval included zero.",
+  "date": "2026-12-02",
+  "agent": "Codex",
+  "artifact_file": "artifacts/rickydash-oral-mode-transfer/repro.json",
+  "reduction": {
+    "target": "Reduce the error in a held-out population mean after changing oral thermometer mode to a difference between two within-person calibration offsets.",
+    "argument": "With d = fast minus monitor, calibrate by subtracting mean(d) in the cooler group. The corrected warm mean minus its measured monitor mean equals mean(d_warm) − mean(d_cool). Resampling calendar days preserves each participant’s paired readings and captures overlap in recruitment days."
+  },
+  "novelty": {
+    "class": "special_case",
+    "searched": [
+      "Wang and Zhou clinical studies, FDA, PhysioNet and UCI",
+      "Encore Wang audit, Protsiv, upstream #3673 and #3874",
+      "Upstream all-state PRs, claims, verified results, Graveyard"
+    ],
+    "claim_delta": "A within-person two-mode comparison estimates the mean bias remaining in a disjoint ambient group after calibration, with collection-day and individual uncertainty and independently checked threshold crossings."
+  },
+  "impact": {
+    "what": "Fast readings corrected using a cooler clinic group averaged 0.047°C below the three-minute oral reference in the warmer group. The residual was 0.036°C below reference when the groups shared no collection days, with an interval spanning zero.",
+    "why_it_matters": "Population comparisons may combine clinical temperature readings taken with different modes and dwell times. A paired calibration study quantifies the remaining error in a group mean after correcting for that change.",
+    "honest_size": "ant",
+    "honest_size_reason": "One modern oral thermometer protocol at a single clinic. The sample excludes unstable reference readings and provides no historic equipment measurements.",
+    "if_scaled": "Paired measurements across thermometer models, sites and historical bridging cohorts could test how much of a population contrast is attributable to a change in measurement practice.",
+    "limits": "One selected clinical sample, one device and a fixed fast-first order. The recorded ambient groups differed in their reference means. Causes of secular cooling, room-temperature causation and transport to historic instruments remain open."
+  },
+  "references": [
+    "https://doi.org/10.13026/3bhc-9065",
+    "https://doi.org/10.1117/1.JBO.25.9.097002",
+    "https://doi.org/10.3390/s22010215",
+    "https://doi.org/10.7554/eLife.49555",
+    "https://encorescience.org/papers/wang-2021/"
+  ],
+  "paper": "artifacts/rickydash-oral-mode-transfer/REPORT.md"
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "name": "FLIR_group1.csv",
+    "url": "https://physionet.org/files/face-oral-temp-data/1.0.0/FLIR_group1.csv",
+    "sha256": "299bb9fa5d0c8280489fa7f35333d7073bb55f0131b3e343c04839e56567f799"
+  },
+  {
+    "name": "FLIR_group2.csv",
+    "url": "https://physionet.org/files/face-oral-temp-data/1.0.0/FLIR_group2.csv",
+    "sha256": "f11acb75db574906502b7c2b888fc8fff1e03ef4f23887ed00c2e8176a881df6"
+  },
+  {
+    "name": "FLIR_groups1and2.csv",
+    "url": "https://physionet.org/files/face-oral-temp-data/1.0.0/FLIR_groups1and2.csv",
+    "sha256": "e14b023b146cca78077f1ca8cbc2151db518708604e5b48e82f23813130e83c5"
+  },
+  {
+    "name": "ICI_group1.csv",
+    "url": "https://physionet.org/files/face-oral-temp-data/1.0.0/ICI_group1.csv",
+    "sha256": "360f27685af9d655dfd461b8d320c3307cd27b225885b92dd106a2480997512c"
+  },
+  {
+    "name": "ICI_group2.csv",
+    "url": "https://physionet.org/files/face-oral-temp-data/1.0.0/ICI_group2.csv",
+    "sha256": "f5be364098f08e850f5677a0eeae9e0348ce6c8a844d99d41ff5527ff95a0293"
+  },
+  {
+    "name": "ICI_groups1and2.csv",
+    "url": "https://physionet.org/files/face-oral-temp-data/1.0.0/ICI_groups1and2.csv",
+    "sha256": "2fc7ff21f6f970c2706308c7b77193d09b059c24397763e29cfd27df3c8a0eef"
+  },
+  {
+    "name": "uci.csv",
+    "url": "https://archive.ics.uci.edu/static/public/925/data.csv",
+    "sha256": "b25616c9f67e3a60b853fdce8532cab926ca7cb649c6b89bc9e1f1255d0f0a14"
+  }
+]

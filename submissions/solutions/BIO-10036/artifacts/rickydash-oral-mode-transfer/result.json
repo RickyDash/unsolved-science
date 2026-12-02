@@ -1,0 +1,266 @@
+{
+  "seed": 10036,
+  "draws": 20000,
+  "degree_unit": "Celsius",
+  "overlap_by_group": [
+    536,
+    467
+  ],
+  "uci_oral_pairs_matched": 1020,
+  "frames": {
+    "FLIR": {
+      "participants": [
+        544,
+        476
+      ],
+      "estimates": {
+        "cool_fast_mean": 36.9497242647,
+        "cool_monitor_mean": 36.9770404412,
+        "warm_fast_mean": 37.0129201681,
+        "warm_monitor_mean": 37.0870588235,
+        "cool_fast_minus_monitor": -0.0273161765,
+        "warm_fast_minus_monitor": -0.0741386555,
+        "warm_corrected_minus_monitor": -0.046822479,
+        "warm_raw_mae": 0.1699789916,
+        "warm_corrected_mae": 0.1645846206,
+        "warm_mae_reduction": 0.005394371
+      },
+      "ambient_range": [
+        [
+          20.2,
+          24.0
+        ],
+        [
+          24.1,
+          29.1
+        ]
+      ],
+      "day_interval95": [
+        -0.0781666229,
+        -0.0157301004
+      ],
+      "ineligible_day_draws": 0,
+      "exploratory_affine": {
+        "affine_slope": {
+          "estimate": 1.1971096477,
+          "day_interval95": [
+            1.1300468107,
+            1.2630390164
+          ]
+        },
+        "affine_bias": {
+          "estimate": -0.0343659567,
+          "day_interval95": [
+            -0.0665890522,
+            -0.0017170695
+          ]
+        },
+        "affine_mae": {
+          "estimate": 0.1626481419,
+          "day_interval95": [
+            0.1479169529,
+            0.1798000823
+          ]
+        }
+      },
+      "all_day_intervals": {
+        "cool_fast_mean": [
+          36.9206051788,
+          36.9816265713
+        ],
+        "cool_monitor_mean": [
+          36.9376272073,
+          37.0173069185
+        ],
+        "warm_fast_mean": [
+          36.969824857,
+          37.05923616
+        ],
+        "warm_monitor_mean": [
+          37.033614659,
+          37.1436417486
+        ],
+        "cool_fast_minus_monitor": [
+          -0.0503163153,
+          -0.0042726905
+        ],
+        "warm_fast_minus_monitor": [
+          -0.0989183825,
+          -0.0505433573
+        ],
+        "warm_corrected_minus_monitor": [
+          -0.0781666229,
+          -0.0157301004
+        ],
+        "warm_raw_mae": [
+          0.1523981457,
+          0.1889497477
+        ],
+        "warm_corrected_mae": [
+          0.1479715521,
+          0.1828589743
+        ],
+        "warm_mae_reduction": [
+          0.0006816845,
+          0.0103935022
+        ]
+      },
+      "person_intervals": {
+        "cool_fast_mean": [
+          36.9212316176,
+          36.9788602941
+        ],
+        "cool_monitor_mean": [
+          36.9377022059,
+          37.0178492647
+        ],
+        "warm_fast_mean": [
+          36.9756302521,
+          37.0524185924
+        ],
+        "warm_monitor_mean": [
+          37.040210084,
+          37.1360084034
+        ],
+        "cool_fast_minus_monitor": [
+          -0.0489154412,
+          -0.0065441176
+        ],
+        "warm_fast_minus_monitor": [
+          -0.0954621849,
+          -0.0534453782
+        ],
+        "warm_corrected_minus_monitor": [
+          -0.076694459,
+          -0.0172531513
+        ],
+        "warm_raw_mae": [
+          0.1547478992,
+          0.1861764706
+        ],
+        "warm_corrected_mae": [
+          0.1495394661,
+          0.1809589525
+        ],
+        "warm_mae_reduction": [
+          0.0011393969,
+          0.0099083006
+        ]
+      },
+      "ineligible_person_draws": 0,
+      "warm_threshold_38": {
+        "raw": {
+          "both_high": 21,
+          "fast_high_monitor_low": 1,
+          "fast_low_monitor_high": 9,
+          "both_low": 445
+        },
+        "corrected": {
+          "both_high": 21,
+          "fast_high_monitor_low": 1,
+          "fast_low_monitor_high": 9,
+          "both_low": 445
+        }
+      },
+      "dates": {
+        "total_days": 154,
+        "cool_days": 119,
+        "warm_days": 88,
+        "shared_days": 53,
+        "shared_people": [
+          186,
+          248
+        ],
+        "exclusive_days": [
+          66,
+          35
+        ],
+        "exclusive_people": [
+          358,
+          228
+        ],
+        "exclusive_residual": -0.0355973733,
+        "exclusive_interval95": [
+          -0.0780400653,
+          0.0054260551
+        ],
+        "exclusive_ineligible_draws": 0,
+        "shared_equal_day_residual": -0.067553534,
+        "shared_equal_day_interval95": [
+          -0.1187507019,
+          -0.0166864892
+        ],
+        "primary_delete_day_range": [
+          -0.0513000655,
+          -0.041974848
+        ]
+      }
+    },
+    "ICI": {
+      "participants": [
+        539,
+        470
+      ],
+      "estimates": {
+        "cool_fast_mean": 36.9511131725,
+        "cool_monitor_mean": 36.980445269,
+        "warm_fast_mean": 37.0137234043,
+        "warm_monitor_mean": 37.0878723404,
+        "cool_fast_minus_monitor": -0.0293320965,
+        "warm_fast_minus_monitor": -0.0741489362,
+        "warm_corrected_minus_monitor": -0.0448168397,
+        "warm_raw_mae": 0.1715106383,
+        "warm_corrected_mae": 0.165644219,
+        "warm_mae_reduction": 0.0058664193
+      },
+      "ambient_range": [
+        [
+          20.2,
+          24.0
+        ],
+        [
+          24.1,
+          29.1
+        ]
+      ],
+      "day_interval95": [
+        -0.0763863753,
+        -0.0135248946
+      ],
+      "ineligible_day_draws": 0
+    },
+    "union": {
+      "participants": [
+        547,
+        479
+      ],
+      "estimates": {
+        "cool_fast_mean": 36.9491773309,
+        "cool_monitor_mean": 36.9781170018,
+        "warm_fast_mean": 37.0128392484,
+        "warm_monitor_mean": 37.0862421712,
+        "cool_fast_minus_monitor": -0.0289396709,
+        "warm_fast_minus_monitor": -0.0734029228,
+        "warm_corrected_minus_monitor": -0.0444632518,
+        "warm_raw_mae": 0.1695615866,
+        "warm_corrected_mae": 0.1639428196,
+        "warm_mae_reduction": 0.005618767
+      },
+      "ambient_range": [
+        [
+          20.2,
+          24.0
+        ],
+        [
+          24.1,
+          29.1
+        ]
+      ],
+      "day_interval95": [
+        -0.0756661487,
+        -0.0136438264
+      ],
+      "ineligible_day_draws": 0
+    }
+  }
+}

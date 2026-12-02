@@ -1,0 +1,140 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10036",
+  "title": "Held-out calibration of fast oral temperature against three-minute monitor readings",
+  "entrypoint": {
+    "script": "analysis.py",
+    "command": "python analysis.py && python verify.py",
+    "expected_runtime_minutes": 2
+  },
+  "environment": {
+    "python": "3.12.14",
+    "requirements": "requirements.txt",
+    "hardware": "CPU"
+  },
+  "random_seed": 10036,
+  "deterministic_notes": "All thermometer means in the source files are read in exact hundredths of a degree. NumPy PCG64 seed 10036 is used for joint date clusters and 10036/10037 for separate group resamples. Twenty thousand draws refit the relevant training correction. Disjoint people and overlapping study days are checked. verify.py independently uses SQL, direct resampled observations and rational classification.",
+  "datasets": [
+    {
+      "name": "FDA facial and oral temperature tables, FLIR_group1.csv",
+      "url": "https://physionet.org/files/face-oral-temp-data/1.0.0/FLIR_group1.csv",
+      "sha256": "299bb9fa5d0c8280489fa7f35333d7073bb55f0131b3e343c04839e56567f799",
+      "version": "PhysioNet 1.0.0, DOI 10.13026/3bhc-9065",
+      "license": "CC0 1.0 Universal"
+    },
+    {
+      "name": "FDA facial and oral temperature tables, FLIR_group2.csv",
+      "url": "https://physionet.org/files/face-oral-temp-data/1.0.0/FLIR_group2.csv",
+      "sha256": "f11acb75db574906502b7c2b888fc8fff1e03ef4f23887ed00c2e8176a881df6",
+      "version": "PhysioNet 1.0.0, DOI 10.13026/3bhc-9065",
+      "license": "CC0 1.0 Universal"
+    },
+    {
+      "name": "FDA facial and oral temperature tables, FLIR_groups1and2.csv",
+      "url": "https://physionet.org/files/face-oral-temp-data/1.0.0/FLIR_groups1and2.csv",
+      "sha256": "e14b023b146cca78077f1ca8cbc2151db518708604e5b48e82f23813130e83c5",
+      "version": "PhysioNet 1.0.0, DOI 10.13026/3bhc-9065",
+      "license": "CC0 1.0 Universal"
+    },
+    {
+      "name": "FDA facial and oral temperature tables, ICI_group1.csv",
+      "url": "https://physionet.org/files/face-oral-temp-data/1.0.0/ICI_group1.csv",
+      "sha256": "360f27685af9d655dfd461b8d320c3307cd27b225885b92dd106a2480997512c",
+      "version": "PhysioNet 1.0.0, DOI 10.13026/3bhc-9065",
+      "license": "CC0 1.0 Universal"
+    },
+    {
+      "name": "FDA facial and oral temperature tables, ICI_group2.csv",
+      "url": "https://physionet.org/files/face-oral-temp-data/1.0.0/ICI_group2.csv",
+      "sha256": "f5be364098f08e850f5677a0eeae9e0348ce6c8a844d99d41ff5527ff95a0293",
+      "version": "PhysioNet 1.0.0, DOI 10.13026/3bhc-9065",
+      "license": "CC0 1.0 Universal"
+    },
+    {
+      "name": "FDA facial and oral temperature tables, ICI_groups1and2.csv",
+      "url": "https://physionet.org/files/face-oral-temp-data/1.0.0/ICI_groups1and2.csv",
+      "sha256": "2fc7ff21f6f970c2706308c7b77193d09b059c24397763e29cfd27df3c8a0eef",
+      "version": "PhysioNet 1.0.0, DOI 10.13026/3bhc-9065",
+      "license": "CC0 1.0 Universal"
+    },
+    {
+      "name": "FDA facial and oral temperature tables, uci.csv",
+      "url": "https://archive.ics.uci.edu/static/public/925/data.csv",
+      "sha256": "b25616c9f67e3a60b853fdce8532cab926ca7cb649c6b89bc9e1f1255d0f0a14",
+      "version": "UCI dataset 925, checked copy of FLIR oral values",
+      "license": "CC0 1.0 Universal"
+    }
+  ],
+  "files": [
+    {
+      "path": "REPORT.md",
+      "sha256": "0a60bdfda6c1c917f992a29a7e2f3469844f66ca7610c81d123400768b4ca82e"
+    },
+    {
+      "path": "plan.txt",
+      "sha256": "54ae09dae167056b411971e5656a9a4d0005a394d595e18f3d9e500a17fec0fc"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "7bd6b8946940b79948c548c8048e545684b91c8edc9444d8dfc0c8f76a97c0a7"
+    },
+    {
+      "path": "sources.json",
+      "sha256": "7254c02c031554d6e2c22769a1b4948d6d404cab34e51c85453d7d895c2c39d3"
+    },
+    {
+      "path": "sources.py",
+      "sha256": "4bf5f95b9ee72ceaf90d19d8ac20a64215b50212575f9d370663f68b74186e3c"
+    },
+    {
+      "path": "analysis.py",
+      "sha256": "361e8682ef6d420b5741749193ab24c1b352bbb90f79168634c8cbafad86ff21"
+    },
+    {
+      "path": "verify.py",
+      "sha256": "c331514e8310a9d3fb6d7aebfb7e1740a83d104b9849d1d0741b84a696fd6bee"
+    },
+    {
+      "path": "result.json",
+      "sha256": "16538f268a84c505b59a4f0a17749bf1efd81bdf43dd13054a24760897a6b729"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "FLIR participants in calibration",
+      "value": 544,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "FLIR held-out participants",
+      "value": 476,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "held-out corrected mean minus monitor, Celsius",
+      "value": -0.046822479,
+      "tolerance": 1e-09,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "raw warm fast minus monitor, Celsius",
+      "value": -0.0741386555,
+      "tolerance": 1e-09,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "exclusive-day residual, Celsius",
+      "value": -0.0355973733,
+      "tolerance": 1e-09,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "deduplicated union residual, Celsius",
+      "value": -0.0444632518,
+      "tolerance": 1e-09,
+      "output_file": "result.json"
+    }
+  ]
+}
