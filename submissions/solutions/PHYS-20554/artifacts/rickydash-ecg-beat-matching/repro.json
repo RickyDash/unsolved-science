@@ -1,0 +1,129 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "PHYS-20554",
+  "title": "ECG-based bound on reuse of optical detections in PPG-DaLiA beat scoring",
+  "entrypoint": {
+    "script": "audit.py",
+    "command": "python audit.py /tmp/ppg-dalia --download",
+    "expected_runtime_minutes": 3
+  },
+  "environment": {
+    "python": "3.12.14",
+    "requirements": "requirements.txt",
+    "hardware": "CPU"
+  },
+  "random_seed": 0,
+  "deterministic_notes": "Integer comparisons at the strict 150 ms tolerance. Sparse maximum bipartite matching independently checks witnesses and the real wrist-signal comparison.",
+  "datasets": [
+    {
+      "name": "ppg_dalia_car_driving_data.mat",
+      "url": "https://zenodo.org/api/records/12793711/files/ppg_dalia_car_driving_data.mat/content",
+      "sha256": "2d5e1ce2f3baf54e09cd0ae35366b54cd2ced0b03b6f9af12e63e4cc31824bc5",
+      "license": "CC BY 4.0",
+      "version": "Zenodo 12793711, v1.0"
+    },
+    {
+      "name": "ppg_dalia_cycling_data.mat",
+      "url": "https://zenodo.org/api/records/12793711/files/ppg_dalia_cycling_data.mat/content",
+      "sha256": "e78e3dc06ad5ab7baa080c38e6163decd27bfba5e0cb5340eb182bcc61af76f4",
+      "license": "CC BY 4.0",
+      "version": "Zenodo 12793711, v1.0"
+    },
+    {
+      "name": "ppg_dalia_lunch_break_data.mat",
+      "url": "https://zenodo.org/api/records/12793711/files/ppg_dalia_lunch_break_data.mat/content",
+      "sha256": "b88193d58b4f718b86d6eaae6adc91d9ad4bc17de74e1cf18bbae8faef10b84f",
+      "license": "CC BY 4.0",
+      "version": "Zenodo 12793711, v1.0"
+    },
+    {
+      "name": "ppg_dalia_sitting_data.mat",
+      "url": "https://zenodo.org/api/records/12793711/files/ppg_dalia_sitting_data.mat/content",
+      "sha256": "bc1156ab6e52da2a5698d0b48184b46ac936389f8e7a08a55dc9fb5954b10d55",
+      "license": "CC BY 4.0",
+      "version": "Zenodo 12793711, v1.0"
+    },
+    {
+      "name": "ppg_dalia_stair_climbing_data.mat",
+      "url": "https://zenodo.org/api/records/12793711/files/ppg_dalia_stair_climbing_data.mat/content",
+      "sha256": "9bb57b8fbe91c37c1485627a49df7bef1921fb5a281c6dafe5c776ce003bdf23",
+      "license": "CC BY 4.0",
+      "version": "Zenodo 12793711, v1.0"
+    },
+    {
+      "name": "ppg_dalia_table_soccer_data.mat",
+      "url": "https://zenodo.org/api/records/12793711/files/ppg_dalia_table_soccer_data.mat/content",
+      "sha256": "5f6f1e6ccc9f0931080b62cff060603f7078af28d824754aa998d45d24533a50",
+      "license": "CC BY 4.0",
+      "version": "Zenodo 12793711, v1.0"
+    },
+    {
+      "name": "ppg_dalia_walking_data.mat",
+      "url": "https://zenodo.org/api/records/12793711/files/ppg_dalia_walking_data.mat/content",
+      "sha256": "bc6dd296786c5caf88bdd55c7d997533a1f2e39c9b8f5de7b176accfedafe9e1",
+      "license": "CC BY 4.0",
+      "version": "Zenodo 12793711, v1.0"
+    },
+    {
+      "name": "ppg_dalia_working_data.mat",
+      "url": "https://zenodo.org/api/records/12793711/files/ppg_dalia_working_data.mat/content",
+      "sha256": "f22a5f055f4554c897490355c179de3171c52848c50c9b298fbcfd98fb277622",
+      "license": "CC BY 4.0",
+      "version": "Zenodo 12793711, v1.0"
+    }
+  ],
+  "files": [
+    {
+      "path": "audit.py",
+      "sha256": "33c64fa3e4a55d06c2fbdd8b79d81db8eee994155d08e688ed0d8cba40a9c0b9"
+    },
+    {
+      "path": "crosscheck.py",
+      "sha256": "1fbbccc571c9b0df56fafc656710a7f1a47933c4e6106d80f0179aa1690f790b"
+    },
+    {
+      "path": "result.json",
+      "sha256": "f0068b7390835b3c503c078582265f6bfd96a2d08ce52a2cef464d8ed3117099"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "1668a3152e33680d94637b13421c15e68bd97cd8701f7f555c691f5bc5c0b9f3"
+    },
+    {
+      "path": "REPORT.md",
+      "sha256": "3bbc76c19be4aea18dc1ff1e7ef4071ca7bb13f291578d26f04194a287b05212"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "Recordings assessed",
+      "value": 117,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Unique ECG beats",
+      "value": 137107,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Recordings permitting multiple credit",
+      "value": 9,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Maximum excess reference hits over one-to-one matching",
+      "value": 39,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Extra hits on measured PPG at fixed zero offset",
+      "value": 8,
+      "tolerance": 0,
+      "output_file": "result.json"
+    }
+  ]
+}

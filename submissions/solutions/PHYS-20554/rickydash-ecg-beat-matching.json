@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "PHYS-20554",
+  "contribution_type": "reduction",
+  "github_handle": "RickyDash",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "summary": "On 137,107 PPG-DaLiA ECG beats, the published wrist-pulse scorer can credit at most 39 extra hits relative to one-to-one matching. All 15 sitting recordings are immune to double credit.",
+  "date": "2026-12-02",
+  "agent": "Codex",
+  "proof_file": "artifacts/rickydash-ecg-beat-matching/repro.json",
+  "reduction": {
+    "target": "PHYS-20554 verification of ECG-referenced wrist optical beat detection",
+    "argument": "Use measured ECG beat spacings to prove an exact limit on multiple credit under the published 150 ms scoring tolerance. Check all eight released activities with attaining witnesses, then compare the two rules on a fixed detector applied to the real wrist signal."
+  },
+  "references": [
+    "https://doi.org/10.1088/1361-6579/ac826d",
+    "https://doi.org/10.5281/zenodo.12793711",
+    "https://doi.org/10.24432/C53890",
+    "https://doi.org/10.3390/s19143079",
+    "https://github.com/peterhcharlton/ppg-beats/blob/547efe7b35259b41a7320d1563e55874d5902768/source/assess_beat_detectors.m",
+    "https://doi.org/10.3389/felec.2021.668619"
+  ]
+}
