@@ -1,0 +1,425 @@
+{
+  "schema_version": "1.0",
+  "note": "Reversible maintainer novelty relabeling overlay for historical merged submissions (Pivot A2). Contributor files are never edited or deleted. Entries not listed here remain unlabeled (needs-B6) pending manual Lean inspection.",
+  "overrides": [
+    {
+      "submission_path": "submissions/solutions/FORM-21939/unbowedgod-bus-arbitration-q1-lean4.json",
+      "class": "new_result",
+      "reason": "Explicit Lean-checked counterexamples to Q1 of Arora-Maia-Rashid (2021) and identification plus repair of an omitted carry-in job error in Lemma 4.2 of [2]. Pending independent external review.",
+      "source": "Pivot A2 audit / FORM-21939 BusBlocking.lean (pending external review)",
+      "reviewer": "maintainers",
+      "date": "2026-12-02",
+      "impact": {
+        "what": "Finds concrete 4-task counterexamples showing a published multicore bus timing test can miss real-time deadlines under round-robin, priority, TDMA, and FCFS scheduling, and fixes the counting formula that caused the gap.",
+        "why_it_matters": "Helps real-time systems engineers who rely on worst-case timing tests in safety-critical embedded hardware avoid an unsound bound.",
+        "honest_size": "brick",
+        "honest_size_reason": "Answers one open question (Q1) and repairs a published lemma with a machine-checked counterexample; still awaiting external peer review.",
+        "if_scaled": "If extended to Q2 and full multicore bus models, this could help build sound, machine-checked timing analyzers for safety-critical chips.",
+        "limits": "Does not settle Q2, does not provide a complete end-to-end repaired analyzer, and has not yet been externally peer-reviewed.",
+        "author": "maintainers (drafted)"
+      }
+    },
+    {
+      "submission_path": "submissions/solutions/PHYS-0005/nathanielshorb-sharp-spherical-wall-bound.json",
+      "class": "assumed_core_step",
+      "reason": "Lean file checks square-completion algebra on real scalars while assuming the integral, Einstein-tensor energy reduction, and strictness steps as hypotheses; scope is Eulerian-only.",
+      "source": "GitHub issue #3672",
+      "reviewer": "maintainers",
+      "date": "2026-12-02"
+    },
+    {
+      "submission_path": "submissions/solutions/ARXC-30147/noeloo6-unit-radius-extrema.json",
+      "class": "assumed_core_step",
+      "reason": "MetricRounding.lean defines no metric/continuous graphs or unit-radius balls; passes the geometric claims in as Finset/Nat endpoint hypotheses.",
+      "source": "GitHub issue #3586",
+      "reviewer": "maintainers",
+      "date": "2026-12-02"
+    },
+    {
+      "submission_path": "submissions/solutions/ARXM-30144/noeloo6-four-dimensional-branching.json",
+      "class": "assumed_core_step",
+      "reason": "Star.lean contains only scalar ring/linarith identities with no R^4 vectors or Gilbert-Steiner stars defined.",
+      "source": "GitHub issue #3586",
+      "reviewer": "maintainers",
+      "date": "2026-12-02"
+    },
+    {
+      "submission_path": "submissions/solutions/ARXC-30079/noeloo6-effective-midpoint-stumps.json",
+      "class": "assumed_core_step",
+      "reason": "StumpVote.lean proves a 1D telescoping sum and scalar algebraic identity with no AdaBoost dynamics, decision stumps, or distributions defined.",
+      "source": "GitHub issue #3586",
+      "reviewer": "maintainers",
+      "date": "2026-12-02"
+    },
+    {
+      "submission_path": "submissions/solutions/CS-0001/0jz-winograd-2x2-7m-15a.json",
+      "class": "reproduction",
+      "reason": "Known Winograd form of Strassen 2x2 matrix multiplication (1969/1971); CS-0001 verifier reports matches_best_known.",
+      "source": "CS-0001 verifier record_status=matches_best_known",
+      "reviewer": "maintainers",
+      "date": "2026-12-02",
+      "impact": {
+        "what": "Re-checks the classic 1969/1971 Strassen-Winograd 7-multiplication formula for 2x2 matrices using exact rational arithmetic.",
+        "why_it_matters": "Confirms that the local CS-0001 verifier accepts a textbook baseline scheme with zero floating-point error, though the math itself has been known for over 50 years.",
+        "honest_size": "ant",
+        "honest_size_reason": "Known textbook reproduction matching the existing 2x2 record; earns 0 points.",
+        "if_scaled": "If the same exact verifier workflow is applied to search 4x4 schemes over Q, it could help check a genuinely new rank-47 scheme.",
+        "limits": "Not a new result, does not beat any matrix multiplication record, and earns 0 discovery points.",
+        "author": "maintainers (drafted)"
+      }
+    },
+    {
+      "submission_path": "submissions/solutions/CS-0001/darylmartis-laderman-3x3-rank23-20261129.json",
+      "class": "reproduction",
+      "reason": "Known Laderman (1976) 3x3 rank-23 matrix multiplication decomposition; CS-0001 verifier reports matches_best_known.",
+      "source": "CS-0001 verifier record_status=matches_best_known / Laderman 1976",
+      "reviewer": "maintainers",
+      "date": "2026-12-02"
+    },
+    {
+      "submission_path": "submissions/solutions/PHYS-0001/0jz-m1-bb72-12-6.json",
+      "class": "reproduction",
+      "reason": "Regeneration of published Bravyi et al. (Nature 2024) [[72,12,6]] bivariate bicycle qLDPC code.",
+      "source": "Nature 2024 doi:10.1038/s41586-024-07107-7",
+      "reviewer": "maintainers",
+      "date": "2026-12-02"
+    },
+    {
+      "submission_path": "submissions/solutions/PHYS-0001/rynkatze-bb72-12-6-certified.json",
+      "class": "reproduction",
+      "reason": "Distance-certified reproduction of published Bravyi et al. (Nature 2024) [[72,12,6]] bivariate bicycle qLDPC code.",
+      "source": "Nature 2024 doi:10.1038/s41586-024-07107-7",
+      "reviewer": "maintainers",
+      "date": "2026-12-02"
+    },
+    {
+      "submission_path": "submissions/solutions/PHYS-0001/brean0-bb-7tick-bposd-threshold-m2.json",
+      "class": "reproduction",
+      "reason": "Circuit-level threshold benchmark reproduction on the published Bravyi et al. (Nature 2024) BB72 [[72,12,6]] code.",
+      "source": "Nature 2024 doi:10.1038/s41586-024-07107-7",
+      "reviewer": "maintainers",
+      "date": "2026-12-02"
+    },
+    {
+      "submission_path": "submissions/solutions/HLTH-0001/darylmartis-hlth0001-solution-20261130.json",
+      "class": "reproduction",
+      "reason": "Benchmark result on the public synthetic dev set only (hidden holdout not implemented; verifier notes not a nowcasting breakthrough).",
+      "source": "HLTH-0001 verifier claim_type=dev_set_benchmark",
+      "reviewer": "maintainers",
+      "date": "2026-12-02",
+      "impact": {
+        "what": "Scores a chain-ladder epidemic nowcasting model on the repository's small public synthetic dev dataset.",
+        "why_it_matters": "Provides a reproducible software baseline for testing outbreak reporting-delay pipelines once real held-out surveillance data is added.",
+        "honest_size": "ant",
+        "honest_size_reason": "Public synthetic dev-set benchmark run only; no hidden holdout evaluation yet.",
+        "if_scaled": "If tested on real multi-season public health reporting data with a locked holdout, this approach could help compare real-time outbreak trackers.",
+        "limits": "Evaluated only on a public synthetic dev set; not evidence of a real-world clinical or public-health advance.",
+        "author": "maintainers (drafted)"
+      }
+    },
+    {
+      "submission_path": "submissions/solutions/HLTH-0001/jakeybakeypants-hlth-0001-m2-causal-nowcast.json",
+      "class": "reproduction",
+      "reason": "Public synthetic dev-set nowcasting benchmark milestone (hidden holdout not implemented).",
+      "source": "HLTH-0001 dev-set verifier note",
+      "reviewer": "maintainers",
+      "date": "2026-12-02"
+    },
+    {
+      "submission_path": "submissions/solutions/ARXM-30104/raidwaleed-finite-otto-replication.json",
+      "class": "reproduction",
+      "reason": "Independent Lean replication of an already-merged submission (ARXM-30104/jakeybakeypants-finite-otto-quotient).",
+      "source": "Submission replication_of field",
+      "reviewer": "maintainers",
+      "date": "2026-12-02"
+    },
+    {
+      "submission_path": "submissions/solutions/ARXC-30004/unbowedgod-rational-disk-realization.json",
+      "class": "known_reformalization",
+      "reason": "Formalizes the already-known affirmative answer to the rational-center question from CCCG 2002.",
+      "source": "Existing triage=formalized_known_result",
+      "reviewer": "maintainers",
+      "date": "2026-12-02"
+    },
+    {
+      "submission_path": "submissions/solutions/ARXC-30140/unbowedgod-binary-lcp-codes-lean4.json",
+      "class": "known_reformalization",
+      "reason": "Lean 4 formalization of published theorems from Li-Shi-Ling (arXiv:2312.09482v1).",
+      "source": "Existing triage=formalized_known_result",
+      "reviewer": "maintainers",
+      "date": "2026-12-02"
+    },
+    {
+      "submission_path": "submissions/solutions/ARXM-30008/thijsmissiaen-sturmfels-100-swiss-francs-conjecture.json",
+      "class": "known_reformalization",
+      "reason": "Lean 4 re-formalization of Sturmfels's 100 Swiss Francs Conjecture, already proved in the literature (Matusevich 2000).",
+      "source": "Matusevich (2000), Experimental Mathematics",
+      "reviewer": "maintainers",
+      "date": "2026-12-02"
+    },
+    {
+      "submission_path": "submissions/solutions/ARXM-30034/jakeybakeypants-hutnik-lukasiewicz.json",
+      "class": "known_reformalization",
+      "reason": "Lean 4 formalization of a previously published Hutnik/Lukasiewicz result (FSTA 2014).",
+      "source": "Pivot A2 audit / FSTA 2014",
+      "reviewer": "maintainers",
+      "date": "2026-12-02"
+    },
+    {
+      "submission_path": "submissions/solutions/ARXM-30046/jakeybakeypants-dorff-counterexample.json",
+      "class": "known_reformalization",
+      "reason": "Lean 4 formalization of Dorff's known 2001 open-problem counterexample.",
+      "source": "Existing triage=formalized_known_result",
+      "reviewer": "maintainers",
+      "date": "2026-12-02"
+    },
+    {
+      "submission_path": "submissions/solutions/ARXM-30088/jakeybakeypants-sombor-index.json",
+      "class": "known_reformalization",
+      "reason": "Lean 4 formalization of Hechao Liu (arXiv:2208.11124v1) already-published Sombor index result.",
+      "source": "Existing triage=formalized_known_result",
+      "reviewer": "maintainers",
+      "date": "2026-12-02"
+    },
+    {
+      "submission_path": "submissions/solutions/ARXM-30095/jakeybakeypants-semigroup-cover.json",
+      "class": "known_reformalization",
+      "reason": "Submission summary explicitly notes it reproduces the published negative answer to Monzo's cover question from the catalog excerpt.",
+      "source": "Submission summary (card source answers question)",
+      "reviewer": "maintainers",
+      "date": "2026-12-02"
+    },
+    {
+      "submission_path": "submissions/solutions/ARXM-30188/zejzz-smooth-bullen-sharpness.json",
+      "class": "known_reformalization",
+      "reason": "Lean 4 formalization of known smooth-convex Bullen inequality result.",
+      "source": "Existing triage=formalized_known_result",
+      "reviewer": "maintainers",
+      "date": "2026-12-02"
+    },
+    {
+      "submission_path": "submissions/solutions/FORM-20302/raidwaleed-jun-shim-lele-fuzzy-filter-counterexample.json",
+      "class": "known_reformalization",
+      "reason": "Lean 4 formalization of the published negative answer by Y. L. Liu, S. Y. Liu, and Y. Xu.",
+      "source": "Existing triage=formalized_known_result",
+      "reviewer": "maintainers",
+      "date": "2026-12-02"
+    },
+    {
+      "submission_path": "submissions/solutions/FORM-20663/raidwaleed-shi-qi-power-exponential-lean.json",
+      "class": "known_reformalization",
+      "reason": "Lean 4 formalization of the published answer by Huan-Nan Shi to Feng Qi's problem.",
+      "source": "Existing triage=formalized_known_result",
+      "reviewer": "maintainers",
+      "date": "2026-12-02"
+    },
+    {
+      "submission_path": "submissions/solutions/MATH-10088/aghilliotti-collatz-short-cycle-certificates.json",
+      "class": "special_case",
+      "reason": "Rules out positive Collatz cycles with at most 200 odd steps, far below known computational and analytic cycle-length bounds in the literature.",
+      "source": "Pivot A2 audit (toy case on Collatz)",
+      "reviewer": "maintainers",
+      "date": "2026-12-02"
+    },
+    {
+      "submission_path": "submissions/solutions/MATH-10390/aghilliotti-beal-even-quartic.json",
+      "class": "special_case",
+      "reason": "Beal equation exponent family with result exponent divisible by 4, following from Fermat n=4.",
+      "source": "Pivot A2 audit (toy case on Beal)",
+      "reviewer": "maintainers",
+      "date": "2026-12-02"
+    },
+    {
+      "submission_path": "submissions/solutions/MATH-10390/noeloo6-beal-exponent-families.json",
+      "class": "special_case",
+      "reason": "Beal equation exponent families divisible by 3 or 4, following from classical Fermat n=3,4.",
+      "source": "Pivot A2 audit (toy case on Beal)",
+      "reviewer": "maintainers",
+      "date": "2026-12-02"
+    },
+    {
+      "submission_path": "submissions/solutions/MATH-10002/aghilliotti-periodic-shear-regularity.json",
+      "class": "special_case",
+      "reason": "Global regularity only for a finite-Fourier 3D periodic unidirectional shear toy model of Navier-Stokes.",
+      "source": "Existing triage=partial_progress / Pivot A2 audit",
+      "reviewer": "maintainers",
+      "date": "2026-12-02"
+    },
+    {
+      "submission_path": "submissions/solutions/MATH-10002/aghilliotti-clay-navier-stokes-statement.json",
+      "class": "special_case",
+      "reason": "Statement formulation and supporting definitions only for Clay Navier-Stokes.",
+      "source": "Existing triage=supporting_lemmas",
+      "reviewer": "maintainers",
+      "date": "2026-12-02"
+    },
+    {
+      "submission_path": "submissions/solutions/ARXC-30010/unbowedgod-gossip-common-knowledge-word-lean4.json",
+      "class": "special_case",
+      "reason": "Solution.lean header explicitly notes structural lemmas for Problem 3, leaving the uniform component-diameter bound in SOLUTION.md.",
+      "source": "GitHub issue #3586",
+      "reviewer": "maintainers",
+      "date": "2026-12-02"
+    },
+    {
+      "submission_path": "submissions/solutions/ARXC-30100/unbowedgod-oriented-adjacent-swaps.json",
+      "class": "special_case",
+      "reason": "Restricts Open Problem 43 (arXiv:2608.19397v2) to the subclass of asymmetric 2-letter adjacent-swap systems.",
+      "source": "GitHub issue #3586",
+      "reviewer": "maintainers",
+      "date": "2026-12-02"
+    },
+    {
+      "submission_path": "submissions/solutions/ARXC-30003/okidoki9903-lean4-conjecture-8-formalization.json",
+      "class": "special_case",
+      "reason": "Core-only partial formalization of an already-merged contributor proof.",
+      "source": "Existing triage=partial_progress",
+      "reviewer": "maintainers",
+      "date": "2026-12-02"
+    },
+    {
+      "submission_path": "submissions/solutions/ARXC-30031/noeloo6-priority-prediction-bit-law.json",
+      "class": "special_case",
+      "reason": "Restricted nonpreemptive M/G/1 FIFO subclass partial result.",
+      "source": "Existing triage=partial_progress",
+      "reviewer": "maintainers",
+      "date": "2026-12-02"
+    },
+    {
+      "submission_path": "submissions/solutions/ARXC-30049/noeloo6-algebraic-centrality-collisions.json",
+      "class": "special_case",
+      "reason": "Restricted beta=1 regular digraph case.",
+      "source": "Existing triage=partial_progress",
+      "reviewer": "maintainers",
+      "date": "2026-12-02"
+    },
+    {
+      "submission_path": "submissions/solutions/ARXC-30053/noeloo6-masked-interaction-minimax.json",
+      "class": "special_case",
+      "reason": "Partial section II.C sub-question result.",
+      "source": "Existing triage=partial_progress",
+      "reviewer": "maintainers",
+      "date": "2026-12-02"
+    },
+    {
+      "submission_path": "submissions/solutions/ARXC-30086/noeloo6-pointwise-autoparallel-leaves.json",
+      "class": "special_case",
+      "reason": "Pointwise Lie-rank sub-case of Nagaoka Section 6 Question 2.",
+      "source": "Existing triage=partial_progress",
+      "reviewer": "maintainers",
+      "date": "2026-12-02"
+    },
+    {
+      "submission_path": "submissions/solutions/ARXM-30028/unbowedgod-integer-cosine-rule.json",
+      "class": "special_case",
+      "reason": "Forward partial lemma for ordered nondegenerate lattice triangles.",
+      "source": "Existing triage=partial_progress",
+      "reviewer": "maintainers",
+      "date": "2026-12-02"
+    },
+    {
+      "submission_path": "submissions/solutions/ARXM-30029/noeloo6-reliability-renewal-inverse.json",
+      "class": "special_case",
+      "reason": "Partial Remark 1 subclass result.",
+      "source": "Existing triage=partial_progress",
+      "reviewer": "maintainers",
+      "date": "2026-12-02"
+    },
+    {
+      "submission_path": "submissions/solutions/ARXM-30037/aghilliotti-ffs3-indecomposable.json",
+      "class": "special_case",
+      "reason": "Partial FFS3 sub-question result from VADU 2018 report.",
+      "source": "Existing triage=partial_progress",
+      "reviewer": "maintainers",
+      "date": "2026-12-02"
+    },
+    {
+      "submission_path": "submissions/solutions/ARXM-30069/noeloo6-chihara-full-line-blocks.json",
+      "class": "special_case",
+      "reason": "Partial section 2 example-existence sub-question.",
+      "source": "Existing triage=partial_progress",
+      "reviewer": "maintainers",
+      "date": "2026-12-02"
+    },
+    {
+      "submission_path": "submissions/solutions/ARXM-30144/albertojrigail-gilbert-steiner-branching-degree.json",
+      "class": "special_case",
+      "reason": "Partial progress on Question 1.2 of ARXM-30144.",
+      "source": "Existing triage=partial_progress",
+      "reviewer": "maintainers",
+      "date": "2026-12-02"
+    },
+    {
+      "submission_path": "submissions/solutions/ARXM-30167/noeloo6-transport-moment-obstruction.json",
+      "class": "special_case",
+      "reason": "Partial Question 3 under restricted smooth compactly supported data.",
+      "source": "Existing triage=partial_progress",
+      "reviewer": "maintainers",
+      "date": "2026-12-02"
+    },
+    {
+      "submission_path": "submissions/solutions/ARXP-30008/noeloo6-jacobi-endpoint-orthogonality-measure.json",
+      "class": "special_case",
+      "reason": "Partial first-family orthogonality measure in positive-measure regime.",
+      "source": "Existing triage=partial_progress",
+      "reviewer": "maintainers",
+      "date": "2026-12-02"
+    },
+    {
+      "submission_path": "submissions/solutions/ARXP-30016/noeloo6-gaussian-known-state-protection.json",
+      "class": "special_case",
+      "reason": "Partial deterministic finite-mode Gaussian channel sub-case.",
+      "source": "Existing triage=partial_progress",
+      "reviewer": "maintainers",
+      "date": "2026-12-02"
+    },
+    {
+      "submission_path": "submissions/solutions/ARXP-30076/noeloo6-equipartition-entropy-region.json",
+      "class": "special_case",
+      "reason": "Partial strict-slack sub-case of Conjecture 3.22.",
+      "source": "Existing triage=partial_progress",
+      "reviewer": "maintainers",
+      "date": "2026-12-02"
+    },
+    {
+      "submission_path": "submissions/solutions/CS-10004/aghilliotti-randomized-threshold-barrier.json",
+      "class": "special_case",
+      "reason": "Conditional milestone barrier lemma for integer factoring threshold model.",
+      "source": "Milestone submission (conditional model lemma)",
+      "reviewer": "maintainers",
+      "date": "2026-12-02"
+    },
+    {
+      "submission_path": "submissions/solutions/CS-10004/noeloo6-factoring-threshold-language.json",
+      "class": "special_case",
+      "reason": "Formalization of threshold-factor decision language definition milestone.",
+      "source": "Milestone submission (statement definition)",
+      "reviewer": "maintainers",
+      "date": "2026-12-02"
+    },
+    {
+      "submission_path": "submissions/solutions/CS-10005/aghilliotti-prime-order-generic-dlog.json",
+      "class": "special_case",
+      "reason": "Known square-root generic-group discrete-log lower bound milestone.",
+      "source": "Milestone submission (generic group model bound)",
+      "reviewer": "maintainers",
+      "date": "2026-12-02"
+    },
+    {
+      "submission_path": "submissions/solutions/CS-10005/noeloo6-prime-field-dlog-transducer.json",
+      "class": "special_case",
+      "reason": "Formalization of prime-field discrete-log transducer definition milestone.",
+      "source": "Milestone submission (statement definition)",
+      "reviewer": "maintainers",
+      "date": "2026-12-02"
+    },
+    {
+      "submission_path": "submissions/solutions/PHYS-0001/h-o-n-z-o-nonabelian-2bga-96-16-6.json",
+      "class": "special_case",
+      "reason": "Valid weight-6 2BGA qLDPC code [[96,16,6]] milestone (rate 1/6, distance 6; does not beat best-known distance/rate frontier).",
+      "source": "PHYS-0001 milestone code evaluation",
+      "reviewer": "maintainers",
+      "date": "2026-12-02"
+    }
+  ]
+}

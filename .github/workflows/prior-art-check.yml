@@ -1,0 +1,67 @@
+name: Prior-art novelty check (informational)
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - "submissions/solutions/**"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  prior-art-check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    continue-on-error: true
+    steps:
+      - name: Checkout repository (full history for PR diff)
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: "3.12"
+
+      - name: Run prior-art check on changed submissions (non-blocking)
+        env:
+          BASE_REF: ${{ github.base_ref || 'main' }}
+        run: |
+          python tools/prior_art.py --changed "origin/${BASE_REF}" --online --out prior-art-report.json
+          python - <<'PY'
+          import json, os, pathlib
+          data = json.loads(pathlib.Path("prior-art-report.json").read_text(encoding="utf-8"))
+          lines = [
+              "## Prior-Art Novelty Check",
+              f"- Submissions checked: **{data['checked_count']}** (local index entries: {data['local_index_entries']})",
+              f"- Flagged `needs-novelty-review`: **{len(data['needs_novelty_review'])}**",
+          ]
+          for rep in data.get("reports", []):
+              lines.append(
+                  f"- `{rep.get('submission_path')}` ({rep.get('problem_id')}): "
+                  f"declared=`{rep.get('declared_class')}`, status=`{rep.get('status')}`, "
+                  f"action=`{rep.get('action')}`, strong_hits={rep.get('strong_hit_count', 0)}"
+              )
+              if rep.get("suggested_class"):
+                  lines.append(f"  - suggested_class: `{rep['suggested_class']}`")
+          summary = "\n".join(lines) + "\n"
+          print(summary)
+          out = os.environ.get("GITHUB_STEP_SUMMARY")
+          if out:
+              with open(out, "a", encoding="utf-8") as fh:
+                  fh.write(summary)
+          PY
+
+      - name: Upload prior-art JSON report artifact
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: prior-art-report
+          path: prior-art-report.json
+          retention-days: 14
