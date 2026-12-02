@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "PHYS-21183",
+  "contribution_type": "reduction",
+  "github_handle": "RickyDash",
+  "models_or_engines": [
+    "Python 3.12, pandas 2.2.3"
+  ],
+  "summary": "Across eight field studies, plant-specific visitor history pooled over months improved next-year log loss to 4.921 bits per record from 5.326 for monthly site history. A plant-by-month comparison improved by 0.137 bits at the primary smoothing setting, with reversal at weak smoothing.",
+  "date": "2026-12-02",
+  "agent": "Codex",
+  "artifact_file": "artifacts/rickydash-flower-visitor-forecast/repro.json",
+  "reduction": {
+    "target": "A time-ordered empirical forecast of recorded visitor identity under the community-predictability question and PR #3561",
+    "argument": "Use two previous years at the same archive-defined site to predict recorded visitors in the next year, conditional on the plant and month. Use a common training-only novelty probability and score every eligible record, including unfamiliar taxa. Ten site units in eight studies provide 16 test site-years and 21,106 records. Equalize study weight, compare season-only and plant-specific baselines, test three smoothing strengths, report frequency-weight sensitivity and all primary test blocks. The outcome is recorded visitation under the original survey designs. This public-data hindcast addresses a natural-community comparison and cannot establish general trophic prediction, preferences or pollination function."
+  },
+  "references": [
+    "https://doi.org/10.1186/1741-7007-12-22",
+    "https://github.com/Okidoki9903/unsolved-science/pull/3561",
+    "https://doi.org/10.1111/oik.07303",
+    "https://doi.org/10.5061/dryad.qz612jmbp"
+  ]
+}

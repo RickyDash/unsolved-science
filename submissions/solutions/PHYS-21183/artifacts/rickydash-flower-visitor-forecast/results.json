@@ -1,0 +1,817 @@
+{
+  "inventory": {
+    "source_rows": 150914,
+    "zero_frequency_rows_excluded": 1,
+    "source_studies": 30,
+    "source_site_units": 343,
+    "eligible_test_blocks": 16
+  },
+  "variants": {
+    "primary": {
+      "weight": "records",
+      "smoothing": 20,
+      "study_balanced_bits": {
+        "site": 5.33783317,
+        "month": 5.32631422,
+        "plant": 4.92100856,
+        "plant_month": 5.18907039
+      },
+      "study_balanced_gain_bits": 0.13724383,
+      "positive_studies": 7,
+      "positive_blocks": 14,
+      "total_test": 21106,
+      "total_new_visitor": 1739,
+      "delete_one_study_gain_range": [
+        0.07370502,
+        0.18714612
+      ],
+      "studies": {
+        "Alarcon2008": {
+          "sites": 1,
+          "site_years": 1,
+          "n_test": 1089,
+          "new_visitor": 111,
+          "bits": {
+            "site": 5.16235623,
+            "month": 5.20110386,
+            "plant": 4.38074745,
+            "plant_month": 4.61908833
+          },
+          "gain_bits": 0.58201553
+        },
+        "CaraDonna2017": {
+          "sites": 1,
+          "site_years": 1,
+          "n_test": 2865,
+          "new_visitor": 323,
+          "bits": {
+            "site": 4.96839482,
+            "month": 4.79297737,
+            "plant": 4.46177048,
+            "plant_month": 4.6914248
+          },
+          "gain_bits": 0.10155257
+        },
+        "Chacoff2018": {
+          "sites": 1,
+          "site_years": 4,
+          "n_test": 5939,
+          "new_visitor": 374,
+          "bits": {
+            "site": 5.73193906,
+            "month": 5.88047854,
+            "plant": 5.2924914,
+            "plant_month": 5.65936726
+          },
+          "gain_bits": 0.22111128
+        },
+        "Fang2016": {
+          "sites": 1,
+          "site_years": 1,
+          "n_test": 1904,
+          "new_visitor": 409,
+          "bits": {
+            "site": 5.46996319,
+            "month": 5.85976766,
+            "plant": 5.36673255,
+            "plant_month": 5.80367758
+          },
+          "gain_bits": 0.05609008
+        },
+        "MacLeod2016": {
+          "sites": 1,
+          "site_years": 2,
+          "n_test": 4228,
+          "new_visitor": 24,
+          "bits": {
+            "site": 4.71344194,
+            "month": 4.44173955,
+            "plant": 4.06746526,
+            "plant_month": 4.26636831
+          },
+          "gain_bits": 0.17537125
+        },
+        "Petanidou2008": {
+          "sites": 1,
+          "site_years": 3,
+          "n_test": 3671,
+          "new_visitor": 348,
+          "bits": {
+            "site": 7.64526018,
+            "month": 7.2347483,
+            "plant": 7.00183569,
+            "plant_month": 7.08136748
+          },
+          "gain_bits": 0.15338081
+        },
+        "ResascoYY": {
+          "sites": 1,
+          "site_years": 1,
+          "n_test": 1016,
+          "new_visitor": 74,
+          "bits": {
+            "site": 5.17913149,
+            "month": 5.38051655,
+            "plant": 5.05238848,
+            "plant_month": 5.59258873
+          },
+          "gain_bits": -0.21207218
+        },
+        "WinfreeYYb": {
+          "sites": 3,
+          "site_years": 3,
+          "n_test": 394,
+          "new_visitor": 76,
+          "bits": {
+            "site": 3.83217848,
+            "month": 3.81918196,
+            "plant": 3.7446372,
+            "plant_month": 3.79868066
+          },
+          "gain_bits": 0.0205013
+        }
+      },
+      "blocks": [
+        {
+          "study": "Alarcon2008",
+          "site": "SanBern",
+          "year": 2003,
+          "n_test": 1089,
+          "new_visitor": 111,
+          "new_plant": 51,
+          "new_plant_month": 116,
+          "n_train": 2943,
+          "known_visitor_taxa": 183,
+          "p_new_visitor": 0.09205191,
+          "bits": {
+            "site": 5.16235623,
+            "month": 5.20110386,
+            "plant": 4.38074745,
+            "plant_month": 4.61908833
+          },
+          "gain_bits": 0.58201553
+        },
+        {
+          "study": "CaraDonna2017",
+          "site": "rmbl1",
+          "year": 2015,
+          "n_test": 2865,
+          "new_visitor": 323,
+          "new_plant": 20,
+          "new_plant_month": 74,
+          "n_train": 2285,
+          "known_visitor_taxa": 68,
+          "p_new_visitor": 0.15856861,
+          "bits": {
+            "site": 4.96839482,
+            "month": 4.79297737,
+            "plant": 4.46177048,
+            "plant_month": 4.6914248
+          },
+          "gain_bits": 0.10155257
+        },
+        {
+          "study": "Chacoff2018",
+          "site": "villavicencio",
+          "year": 2009,
+          "n_test": 1271,
+          "new_visitor": 112,
+          "new_plant": 105,
+          "new_plant_month": 200,
+          "n_train": 1535,
+          "known_visitor_taxa": 106,
+          "p_new_visitor": 0.14738806,
+          "bits": {
+            "site": 5.94818126,
+            "month": 6.19185966,
+            "plant": 5.43977992,
+            "plant_month": 5.95681472
+          },
+          "gain_bits": 0.23504494
+        },
+        {
+          "study": "Chacoff2018",
+          "site": "villavicencio",
+          "year": 2010,
+          "n_test": 1178,
+          "new_visitor": 67,
+          "new_plant": 5,
+          "new_plant_month": 43,
+          "n_train": 2074,
+          "known_visitor_taxa": 118,
+          "p_new_visitor": 0.16705975,
+          "bits": {
+            "site": 5.80979034,
+            "month": 5.889845,
+            "plant": 5.24104314,
+            "plant_month": 5.54668497
+          },
+          "gain_bits": 0.34316002
+        },
+        {
+          "study": "Chacoff2018",
+          "site": "villavicencio",
+          "year": 2011,
+          "n_test": 830,
+          "new_visitor": 23,
+          "new_plant": 22,
+          "new_plant_month": 42,
+          "n_train": 2449,
+          "known_visitor_taxa": 130,
+          "p_new_visitor": 0.05894826,
+          "bits": {
+            "site": 5.6959353,
+            "month": 5.80853633,
+            "plant": 5.23515686,
+            "plant_month": 5.60358841
+          },
+          "gain_bits": 0.20494793
+        },
+        {
+          "study": "Chacoff2018",
+          "site": "villavicencio",
+          "year": 2012,
+          "n_test": 2660,
+          "new_visitor": 172,
+          "new_plant": 40,
+          "new_plant_month": 279,
+          "n_train": 2008,
+          "known_visitor_taxa": 118,
+          "p_new_visitor": 0.04031288,
+          "bits": {
+            "site": 5.47384933,
+            "month": 5.63167315,
+            "plant": 5.25398569,
+            "plant_month": 5.53038092
+          },
+          "gain_bits": 0.10129223
+        },
+        {
+          "study": "Fang2016",
+          "site": "shangrila",
+          "year": 2010,
+          "n_test": 1904,
+          "new_visitor": 409,
+          "new_plant": 159,
+          "new_plant_month": 423,
+          "n_train": 3232,
+          "known_visitor_taxa": 220,
+          "p_new_visitor": 0.24151235,
+          "bits": {
+            "site": 5.46996319,
+            "month": 5.85976766,
+            "plant": 5.36673255,
+            "plant_month": 5.80367758
+          },
+          "gain_bits": 0.05609008
+        },
+        {
+          "study": "MacLeod2016",
+          "site": "capemay",
+          "year": 2012,
+          "n_test": 1853,
+          "new_visitor": 14,
+          "new_plant": 3,
+          "new_plant_month": 3,
+          "n_train": 4141,
+          "known_visitor_taxa": 84,
+          "p_new_visitor": 0.11083172,
+          "bits": {
+            "site": 4.6813195,
+            "month": 4.36535441,
+            "plant": 4.05463939,
+            "plant_month": 4.22114562
+          },
+          "gain_bits": 0.14420879
+        },
+        {
+          "study": "MacLeod2016",
+          "site": "capemay",
+          "year": 2013,
+          "n_test": 2375,
+          "new_visitor": 10,
+          "new_plant": 0,
+          "new_plant_month": 63,
+          "n_train": 4437,
+          "known_visitor_taxa": 76,
+          "p_new_visitor": 0.11461704,
+          "bits": {
+            "site": 4.74556438,
+            "month": 4.51812469,
+            "plant": 4.08029113,
+            "plant_month": 4.31159099
+          },
+          "gain_bits": 0.2065337
+        },
+        {
+          "study": "Petanidou2008",
+          "site": "daphni",
+          "year": 1985,
+          "n_test": 2097,
+          "new_visitor": 240,
+          "new_plant": 50,
+          "new_plant_month": 339,
+          "n_train": 2424,
+          "known_visitor_taxa": 476,
+          "p_new_visitor": 0.18992863,
+          "bits": {
+            "site": 7.66018354,
+            "month": 7.29636251,
+            "plant": 6.91167893,
+            "plant_month": 7.10763985
+          },
+          "gain_bits": 0.18872266
+        },
+        {
+          "study": "Petanidou2008",
+          "site": "daphni",
+          "year": 1986,
+          "n_test": 1471,
+          "new_visitor": 101,
+          "new_plant": 50,
+          "new_plant_month": 220,
+          "n_train": 3357,
+          "known_visitor_taxa": 533,
+          "p_new_visitor": 0.18422307,
+          "bits": {
+            "site": 7.78148938,
+            "month": 7.32211394,
+            "plant": 6.86673802,
+            "plant_month": 7.10450381
+          },
+          "gain_bits": 0.21761013
+        },
+        {
+          "study": "Petanidou2008",
+          "site": "daphni",
+          "year": 1987,
+          "n_test": 103,
+          "new_visitor": 7,
+          "new_plant": 2,
+          "new_plant_month": 38,
+          "n_train": 3568,
+          "known_visitor_taxa": 518,
+          "p_new_visitor": 0.10360054,
+          "bits": {
+            "site": 7.49410762,
+            "month": 7.08576843,
+            "plant": 7.22709011,
+            "plant_month": 7.03195879
+          },
+          "gain_bits": 0.05380965
+        },
+        {
+          "study": "ResascoYY",
+          "site": "Elk M.",
+          "year": 2017,
+          "n_test": 1016,
+          "new_visitor": 74,
+          "new_plant": 2,
+          "new_plant_month": 39,
+          "n_train": 1794,
+          "known_visitor_taxa": 161,
+          "p_new_visitor": 0.28702163,
+          "bits": {
+            "site": 5.17913149,
+            "month": 5.38051655,
+            "plant": 5.05238848,
+            "plant_month": 5.59258873
+          },
+          "gain_bits": -0.21207218
+        },
+        {
+          "study": "WinfreeYYb",
+          "site": "RO_C",
+          "year": 2015,
+          "n_test": 103,
+          "new_visitor": 17,
+          "new_plant": 25,
+          "new_plant_month": 36,
+          "n_train": 78,
+          "known_visitor_taxa": 23,
+          "p_new_visitor": 0.37234043,
+          "bits": {
+            "site": 4.19709902,
+            "month": 4.22812412,
+            "plant": 4.11883248,
+            "plant_month": 4.19744395
+          },
+          "gain_bits": 0.03068017
+        },
+        {
+          "study": "WinfreeYYb",
+          "site": "RO_T",
+          "year": 2015,
+          "n_test": 200,
+          "new_visitor": 46,
+          "new_plant": 11,
+          "new_plant_month": 23,
+          "n_train": 382,
+          "known_visitor_taxa": 36,
+          "p_new_visitor": 0.16108787,
+          "bits": {
+            "site": 3.50901882,
+            "month": 3.37196239,
+            "plant": 3.43044492,
+            "plant_month": 3.46032291
+          },
+          "gain_bits": -0.08836052
+        },
+        {
+          "study": "WinfreeYYb",
+          "site": "UR_C",
+          "year": 2015,
+          "n_test": 91,
+          "new_visitor": 13,
+          "new_plant": 13,
+          "new_plant_month": 18,
+          "n_train": 86,
+          "known_visitor_taxa": 21,
+          "p_new_visitor": 0.18965517,
+          "bits": {
+            "site": 3.79041759,
+            "month": 3.85745938,
+            "plant": 3.68463419,
+            "plant_month": 3.73827513
+          },
+          "gain_bits": 0.11918425
+        }
+      ]
+    },
+    "weak_smoothing": {
+      "weight": "records",
+      "smoothing": 5,
+      "study_balanced_bits": {
+        "site": 5.33783317,
+        "month": 5.45186507,
+        "plant": 5.11325067,
+        "plant_month": 5.52875516
+      },
+      "study_balanced_gain_bits": -0.07689009,
+      "positive_studies": 1,
+      "positive_blocks": 4,
+      "total_test": 21106,
+      "total_new_visitor": 1739,
+      "delete_one_study_gain_range": [
+        -0.15849389,
+        -0.00993319
+      ],
+      "studies": {
+        "Alarcon2008": {
+          "sites": 1,
+          "site_years": 1,
+          "n_test": 1089,
+          "new_visitor": 111,
+          "bits": {
+            "site": 5.16235623,
+            "month": 5.31019763,
+            "plant": 4.47316399,
+            "plant_month": 4.81586112
+          },
+          "gain_bits": 0.49433651
+        },
+        "CaraDonna2017": {
+          "sites": 1,
+          "site_years": 1,
+          "n_test": 2865,
+          "new_visitor": 323,
+          "bits": {
+            "site": 4.96839482,
+            "month": 4.8440683,
+            "plant": 4.57199573,
+            "plant_month": 4.95755286
+          },
+          "gain_bits": -0.11348456
+        },
+        "Chacoff2018": {
+          "sites": 1,
+          "site_years": 4,
+          "n_test": 5939,
+          "new_visitor": 374,
+          "bits": {
+            "site": 5.73193906,
+            "month": 6.00220478,
+            "plant": 5.52397692,
+            "plant_month": 6.0475005
+          },
+          "gain_bits": -0.04529573
+        },
+        "Fang2016": {
+          "sites": 1,
+          "site_years": 1,
+          "n_test": 1904,
+          "new_visitor": 409,
+          "bits": {
+            "site": 5.46996319,
+            "month": 6.01117321,
+            "plant": 5.66709492,
+            "plant_month": 6.22240482
+          },
+          "gain_bits": -0.21123162
+        },
+        "MacLeod2016": {
+          "sites": 1,
+          "site_years": 2,
+          "n_test": 4228,
+          "new_visitor": 24,
+          "bits": {
+            "site": 4.71344194,
+            "month": 4.48594077,
+            "plant": 4.18594076,
+            "plant_month": 4.49043224
+          },
+          "gain_bits": -0.00449148
+        },
+        "Petanidou2008": {
+          "sites": 1,
+          "site_years": 3,
+          "n_test": 3671,
+          "new_visitor": 348,
+          "bits": {
+            "site": 7.64526018,
+            "month": 7.43875775,
+            "plant": 7.3562362,
+            "plant_month": 7.54960031
+          },
+          "gain_bits": -0.11084255
+        },
+        "ResascoYY": {
+          "sites": 1,
+          "site_years": 1,
+          "n_test": 1016,
+          "new_visitor": 74,
+          "bits": {
+            "site": 5.17913149,
+            "month": 5.60127685,
+            "plant": 5.27980921,
+            "plant_month": 6.14686528
+          },
+          "gain_bits": -0.54558843
+        },
+        "WinfreeYYb": {
+          "sites": 3,
+          "site_years": 3,
+          "n_test": 394,
+          "new_visitor": 76,
+          "bits": {
+            "site": 3.83217848,
+            "month": 3.92130125,
+            "plant": 3.84778761,
+            "plant_month": 3.99982415
+          },
+          "gain_bits": -0.0785229
+        }
+      }
+    },
+    "strong_smoothing": {
+      "weight": "records",
+      "smoothing": 100,
+      "study_balanced_bits": {
+        "site": 5.33783317,
+        "month": 5.21834128,
+        "plant": 4.92294888,
+        "plant_month": 5.03484853
+      },
+      "study_balanced_gain_bits": 0.18349275,
+      "positive_studies": 8,
+      "positive_blocks": 16,
+      "total_test": 21106,
+      "total_new_visitor": 1739,
+      "delete_one_study_gain_range": [
+        0.14689381,
+        0.20779715
+      ],
+      "studies": {
+        "Alarcon2008": {
+          "sites": 1,
+          "site_years": 1,
+          "n_test": 1089,
+          "new_visitor": 111,
+          "bits": {
+            "site": 5.16235623,
+            "month": 5.10159442,
+            "plant": 4.55555463,
+            "plant_month": 4.6619091
+          },
+          "gain_bits": 0.43968531
+        },
+        "CaraDonna2017": {
+          "sites": 1,
+          "site_years": 1,
+          "n_test": 2865,
+          "new_visitor": 323,
+          "bits": {
+            "site": 4.96839482,
+            "month": 4.75505515,
+            "plant": 4.51812011,
+            "plant_month": 4.59744923
+          },
+          "gain_bits": 0.15760591
+        },
+        "Chacoff2018": {
+          "sites": 1,
+          "site_years": 4,
+          "n_test": 5939,
+          "new_visitor": 374,
+          "bits": {
+            "site": 5.73193906,
+            "month": 5.73589141,
+            "plant": 5.24699572,
+            "plant_month": 5.46095958
+          },
+          "gain_bits": 0.27493183
+        },
+        "Fang2016": {
+          "sites": 1,
+          "site_years": 1,
+          "n_test": 1904,
+          "new_visitor": 409,
+          "bits": {
+            "site": 5.46996319,
+            "month": 5.67937111,
+            "plant": 5.29992323,
+            "plant_month": 5.57667014
+          },
+          "gain_bits": 0.10270098
+        },
+        "MacLeod2016": {
+          "sites": 1,
+          "site_years": 2,
+          "n_test": 4228,
+          "new_visitor": 24,
+          "bits": {
+            "site": 4.71344194,
+            "month": 4.40445668,
+            "plant": 4.02344364,
+            "plant_month": 4.13117724
+          },
+          "gain_bits": 0.27327944
+        },
+        "Petanidou2008": {
+          "sites": 1,
+          "site_years": 3,
+          "n_test": 3671,
+          "new_visitor": 348,
+          "bits": {
+            "site": 7.64526018,
+            "month": 7.10596002,
+            "plant": 7.05660467,
+            "plant_month": 6.9349779
+          },
+          "gain_bits": 0.17098212
+        },
+        "ResascoYY": {
+          "sites": 1,
+          "site_years": 1,
+          "n_test": 1016,
+          "new_visitor": 74,
+          "bits": {
+            "site": 5.17913149,
+            "month": 5.17775513,
+            "plant": 4.92649953,
+            "plant_month": 5.16439323
+          },
+          "gain_bits": 0.0133619
+        },
+        "WinfreeYYb": {
+          "sites": 3,
+          "site_years": 3,
+          "n_test": 394,
+          "new_visitor": 76,
+          "bits": {
+            "site": 3.83217848,
+            "month": 3.78664631,
+            "plant": 3.75644955,
+            "plant_month": 3.75125182
+          },
+          "gain_bits": 0.03539448
+        }
+      }
+    },
+    "frequency_weight": {
+      "weight": "visits",
+      "smoothing": 20,
+      "study_balanced_bits": {
+        "site": 5.08812742,
+        "month": 5.09574539,
+        "plant": 4.69927462,
+        "plant_month": 5.00809305
+      },
+      "study_balanced_gain_bits": 0.08765234,
+      "positive_studies": 6,
+      "positive_blocks": 11,
+      "total_test": 53721,
+      "total_new_visitor": 3885,
+      "delete_one_study_gain_range": [
+        0.01702902,
+        0.13047013
+      ],
+      "studies": {
+        "Alarcon2008": {
+          "sites": 1,
+          "site_years": 1,
+          "n_test": 1089,
+          "new_visitor": 111,
+          "bits": {
+            "site": 5.16235623,
+            "month": 5.20110386,
+            "plant": 4.38074745,
+            "plant_month": 4.61908833
+          },
+          "gain_bits": 0.58201553
+        },
+        "CaraDonna2017": {
+          "sites": 1,
+          "site_years": 1,
+          "n_test": 13426,
+          "new_visitor": 886,
+          "bits": {
+            "site": 4.25448512,
+            "month": 3.94698268,
+            "plant": 3.4506917,
+            "plant_month": 3.8664706
+          },
+          "gain_bits": 0.08051208
+        },
+        "Chacoff2018": {
+          "sites": 1,
+          "site_years": 4,
+          "n_test": 21446,
+          "new_visitor": 798,
+          "bits": {
+            "site": 5.18625717,
+            "month": 5.42024062,
+            "plant": 5.07515249,
+            "plant_month": 5.4107503
+          },
+          "gain_bits": 0.00949032
+        },
+        "Fang2016": {
+          "sites": 1,
+          "site_years": 1,
+          "n_test": 8451,
+          "new_visitor": 1568,
+          "bits": {
+            "site": 4.73190874,
+            "month": 5.32144957,
+            "plant": 4.82127865,
+            "plant_month": 5.42942998
+          },
+          "gain_bits": -0.10798041
+        },
+        "MacLeod2016": {
+          "sites": 1,
+          "site_years": 2,
+          "n_test": 4228,
+          "new_visitor": 24,
+          "bits": {
+            "site": 4.71344194,
+            "month": 4.44173955,
+            "plant": 4.06746526,
+            "plant_month": 4.26636831
+          },
+          "gain_bits": 0.17537125
+        },
+        "Petanidou2008": {
+          "sites": 1,
+          "site_years": 3,
+          "n_test": 3671,
+          "new_visitor": 348,
+          "bits": {
+            "site": 7.64526018,
+            "month": 7.2347483,
+            "plant": 7.00183569,
+            "plant_month": 7.08136748
+          },
+          "gain_bits": 0.15338081
+        },
+        "ResascoYY": {
+          "sites": 1,
+          "site_years": 1,
+          "n_test": 1016,
+          "new_visitor": 74,
+          "bits": {
+            "site": 5.17913149,
+            "month": 5.38051655,
+            "plant": 5.05238848,
+            "plant_month": 5.59258873
+          },
+          "gain_bits": -0.21207218
+        },
+        "WinfreeYYb": {
+          "sites": 3,
+          "site_years": 3,
+          "n_test": 394,
+          "new_visitor": 76,
+          "bits": {
+            "site": 3.83217848,
+            "month": 3.81918196,
+            "plant": 3.7446372,
+            "plant_month": 3.79868066
+          },
+          "gain_bits": 0.0205013
+        }
+      }
+    }
+  }
+}

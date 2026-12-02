@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "PHYS-21183",
+  "title": "Temporal holdouts of recorded flower visitors in eight field studies",
+  "entrypoint": {
+    "script": "forecast.py",
+    "command": "python forecast.py schwarz.zip",
+    "expected_runtime_minutes": 0.2
+  },
+  "environment": {
+    "python": "3.12.14",
+    "requirements": "requirements.txt",
+    "hardware": "CPU"
+  },
+  "random_seed": 0,
+  "deterministic_notes": "All inputs are from two earlier study-site years. Repeated dates, matching codes and folds are deterministic. SHA-256 identifies the CSV member inside the archived ZIP.",
+  "datasets": [
+    {
+      "name": "Schwarz et al., OIK-07303_database.csv",
+      "url": "https://datadryad.org/api/v2/versions/76211/download",
+      "version": "Dryad version 76211, CSV member file 382717",
+      "license": "CC0-1.0",
+      "sha256": "9a9d865501d80312b0d856cc023956020fb99f744dba2b6c3192aa1540e20a3f"
+    }
+  ],
+  "files": [
+    {
+      "path": "forecast.py",
+      "sha256": "bbcc0c0a84dfb9c131ed5b4320daa0604056c059b7990d425800560797fb97b9"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "50bd36afe0a4a4950f51db01fddfedc5d16814a1664c8a21a02e7c247b481bda"
+    },
+    {
+      "path": "results.json",
+      "sha256": "ffca43573575ec7fd09ea927c2f151005d2911a0ebc122e680867f3af052c445"
+    },
+    {
+      "path": "README.md",
+      "sha256": "01a7523411038c391ca351c6e55c94359ed6efee47b61d34136fdbfd03a2aebe"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "variants.primary.study_balanced_bits.site",
+      "value": 5.33783317,
+      "tolerance": 1e-07,
+      "output_file": "results.json"
+    },
+    {
+      "metric": "variants.primary.study_balanced_bits.month",
+      "value": 5.32631422,
+      "tolerance": 1e-07,
+      "output_file": "results.json"
+    },
+    {
+      "metric": "variants.primary.study_balanced_bits.plant",
+      "value": 4.92100856,
+      "tolerance": 1e-07,
+      "output_file": "results.json"
+    },
+    {
+      "metric": "variants.primary.study_balanced_bits.plant_month",
+      "value": 5.18907039,
+      "tolerance": 1e-07,
+      "output_file": "results.json"
+    }
+  ]
+}
