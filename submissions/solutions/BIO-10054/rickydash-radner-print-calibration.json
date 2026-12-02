@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10054",
+  "contribution_type": "reduction",
+  "github_handle": "RickyDash",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "summary": "In 85 adults, a correction fitted to other people left dim-screen reading scores 0.0236 LogRAD farther from print on average than bright-screen scores (95% interval 0.0125 to 0.0344). Bounding a median correction narrowed the gap to 0.0037 (−0.0067 to 0.0396) in an exploratory check.",
+  "date": "2026-12-02",
+  "agent": "Codex",
+  "artifact_file": "artifacts/rickydash-radner-print-calibration/repro.json",
+  "reduction": {
+    "target": "Reduce the held-out error from an additive offset for a dim smartphone reading score to the paired dim-minus-print differences and the observed errors of bright-screen readings.",
+    "argument": "Write d_i for dim minus print. Subtracting the mean difference in the other n−1 people leaves (n*d_i − sum_j d_j)/(n−1). Compare its absolute value with the measured bright-versus-print error within each participant. A paired refitted bootstrap propagates sampling and calibration uncertainty."
+  },
+  "novelty": {
+    "class": "special_case",
+    "searched": [
+      "Grasso 2024 paper and Zenodo 8158654",
+      "Altınbay et al. print/tablet MNREAD comparison",
+      "Upstream PRs, claims, verified results and Graveyard"
+    ],
+    "claim_delta": "A held-out individual comparison on Zenodo 8158654 quantifies residual print disagreement for dim-screen scores and its dependence on median calibration and the physical display limits."
+  },
+  "impact": {
+    "what": "A brightness offset trained on other people left a 0.0236 LogRAD error gap to the bright setting. A bounded median offset narrowed the gap to 0.0037 with an interval spanning zero.",
+    "why_it_matters": "Researchers validating near-vision tests can use the held-out individual errors and record how the physical display floor changes apparent agreement with a printed reference.",
+    "honest_size": "ant",
+    "honest_size_reason": "One open, controlled, 85-person cohort with one handset. An exploratory model approached the bright setting with a wide interval.",
+    "if_scaled": "A separate cohort and additional handset luminances could test whether the bounded calibration transfers to remote reading assessments.",
+    "limits": "One binocular Italian chart, controlled 40 cm viewing distance and one handset. The paper score has measurement error. Performance across visits, in vision impairment and on other devices remains open."
+  },
+  "references": [
+    "https://doi.org/10.5281/zenodo.8158654",
+    "https://doi.org/10.1038/s41433-024-02950-4",
+    "https://doi.org/10.4274/tjo.galenos.2021.33581"
+  ],
+  "paper": "artifacts/rickydash-radner-print-calibration/REPORT.md"
+}

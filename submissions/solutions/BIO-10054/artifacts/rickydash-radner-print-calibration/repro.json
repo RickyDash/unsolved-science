@@ -1,0 +1,90 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10054",
+  "title": "Held-out low-luminance calibration of a smartphone Radner reading chart against print",
+  "entrypoint": {
+    "script": "analysis.py",
+    "command": "python analysis.py && python verify.py",
+    "expected_runtime_minutes": 1
+  },
+  "environment": {
+    "python": "3.12.14",
+    "requirements": "requirements.txt",
+    "hardware": "CPU"
+  },
+  "random_seed": 20772,
+  "deterministic_notes": "The versioned workbook is SHA-256 checked. Exact thousandths are retained for one-step thresholds. Paired bootstrap draws use NumPy PCG64, seed 20772; all copies of a held-out participant are excluded during each refit. verify.py derives all 19 outcomes, agreement limits and intervals independently from workbook XML.",
+  "datasets": [
+    {
+      "name": "Grasso, Gurioli and Boccardo, smartphone and paper Radner chart measurements",
+      "url": "https://zenodo.org/api/records/8158654/files/Data4Zenodo.xlsx/content",
+      "version": "10.5281/zenodo.8158654, Data4Zenodo.xlsx",
+      "sha256": "3dc930f56bcdcab4ba16c5826cf92d0f6e721ff536a425817ce933e032fd733a",
+      "license": "CC BY 4.0"
+    }
+  ],
+  "files": [
+    {
+      "path": "analysis.py",
+      "sha256": "159825a9aa08a44f233c7b0a56ce9a6dc1d7eadb1fd1fd291503bb987e67f4bb"
+    },
+    {
+      "path": "verify.py",
+      "sha256": "7f950a206d708fa014863062f8261ebe1d9fb5fd019bc0ef4ed048ed2bf5c2c4"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "fd79e4cd0cea13ea3dcbfc35b4886effa20a6beb230acba3fcdce5ec324b129d"
+    },
+    {
+      "path": "plan.txt",
+      "sha256": "695765c87fade0ba1ea0aac9cc16ba3719ebf0c358c631f680485d10fb947a98"
+    },
+    {
+      "path": "result.json",
+      "sha256": "aecddf53b7ba47a3c6b0afe1933d0c1812135fe5ac20f71142fa3da374f76abb"
+    },
+    {
+      "path": "REPORT.md",
+      "sha256": "0fe992779cd0560c777fb8554abbc0392689e31655734be77de5ef60bc08d71d"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "participants",
+      "value": 85,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "raw_low_mae",
+      "value": 0.0711764706,
+      "tolerance": 1e-09,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "corrected_low_mae",
+      "value": 0.061267507,
+      "tolerance": 1e-09,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "raw_high_mae",
+      "value": 0.0376235294,
+      "tolerance": 1e-09,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "corrected_low_minus_high_mae",
+      "value": 0.0236439776,
+      "tolerance": 1e-09,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "bounded_median_minus_high_mae",
+      "value": 0.0037176471,
+      "tolerance": 1e-09,
+      "output_file": "result.json"
+    }
+  ]
+}
