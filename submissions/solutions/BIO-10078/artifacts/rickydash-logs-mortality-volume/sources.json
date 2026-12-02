@@ -1,0 +1,46 @@
+[
+  {
+    "site": "iron",
+    "name": "iron.pdf",
+    "url": "https://research.fs.usda.gov/download/treesearch/33534.pdf",
+    "doi": "https://doi.org/10.2737/PNW-RP-580",
+    "version": "PNW-RP-580, August 2009, printed edition",
+    "license": "US Forest Service public research report, numerical tables",
+    "sha256": "4536f3a2bf56e174a54219efeb80a47287659aebdc4e18a0700548dd4fbbec41",
+    "first_metric_page": 51,
+    "first_table": 16
+  },
+  {
+    "site": "rocky",
+    "name": "rocky.pdf",
+    "url": "https://research.fs.usda.gov/download/treesearch/33053.pdf",
+    "doi": "https://doi.org/10.2737/PNW-RP-578",
+    "version": "PNW-RP-578, June 2009, printed edition",
+    "license": "US Forest Service public research report, numerical tables",
+    "sha256": "e06a146c02dfb71f1430c9d40ced002583987b9ebc507241db0688632dbd39ad",
+    "first_metric_page": 59,
+    "first_table": 21
+  },
+  {
+    "site": "hoskins",
+    "name": "hoskins.pdf",
+    "url": "https://research.fs.usda.gov/download/treesearch/5090.pdf",
+    "doi": "https://doi.org/10.2737/PNW-RP-537",
+    "version": "PNW-RP-537, March 2002, printed edition",
+    "license": "US Forest Service public research report, numerical tables",
+    "sha256": "7fe1f7e1cff233c12e3d9b18613416ecae73ed3b7ab0d8477ff66dfbbfddfcd6",
+    "first_metric_page": 74,
+    "first_table": 18
+  },
+  {
+    "site": "stampede",
+    "name": "stampede.pdf",
+    "url": "https://research.fs.usda.gov/download/treesearch/4440.pdf",
+    "doi": "https://doi.org/10.2737/PNW-RP-543",
+    "version": "PNW-RP-543, July 2002, printed edition",
+    "license": "US Forest Service public research report, numerical tables",
+    "sha256": "dfd963d2dfe68f427e884962515cab1d604b5cd6a883f2ea05270649166cb34b",
+    "first_metric_page": 67,
+    "first_table": 20
+  }
+]

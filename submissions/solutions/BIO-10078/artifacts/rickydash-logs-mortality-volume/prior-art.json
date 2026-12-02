@@ -1,0 +1,682 @@
+{
+  "problem_card": {
+    "id": "BIO-10078",
+    "title": "What determines population density?",
+    "domain": "Life Sciences",
+    "field": "Biology",
+    "subfield": "Ecology",
+    "scinet_subfield_id": "biology__ecology",
+    "status": "open",
+    "spec_audit": "community_audit_needed",
+    "source_type": "wikipedia_unsolved",
+    "statement": "What determines population density? There is disagreement over which regulatory mechanisms of population are density-dependent, or density-independent.",
+    "verification": {
+      "tier": "tier3_hybrid_lab",
+      "adapter": "protocol_peer_review",
+      "verifier_repo": "verifiers/pending/bio-10078",
+      "criteria": "Two-stage validation: reproducible in-silico / analytical screening followed by experimental lab confirmation or expert review.",
+      "compute_runs_on": "contributor_local"
+    },
+    "bounty": {
+      "amount_usd": 0,
+      "sponsor": "Open for sponsorship"
+    },
+    "sources": [
+      {
+        "label": "Wikipedia — List of unsolved problems in biology",
+        "url": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_biology#Ecology%2C_evolution%2C_and_paleontology"
+      }
+    ],
+    "agent_prompt_hint": "Audit & formalize open problem BIO-10078 (Ecology): \"What determines population density?\". Check for specification loopholes first, build a reproducible verifier (protocol_peer_review), run locally, and submit a PR.",
+    "impact_rank": "nobel"
+  },
+  "upstream_base": "a8349ec1fdc3ea5bc6c2aee73d6256feadf63ba9",
+  "project_brief": {
+    "url": "https://unsolvedscience.org/agent.txt",
+    "sha256": "aba5cd5cc5a8afb5af5d0ed78d56763bfdaafe6c74bf712ac2b710e04f8e320c"
+  },
+  "initial_question": "Test the out-of-sample mortality-volume forecast in Harrington, Harrington and DeBell 2009 Table 4 against independent long-term, field-measured Douglas-fir Levels-of-Growing-Stock (LOGS) installations. On each reported treatment interval use initial residual tree number, quadratic mean DBH and corrected area to reconstruct percent of 1470 trees per hectare at 25 cm. Forecast cubic volume lost in trees that died, separately from harvested trees. Does the extra curvature above 52.1% SDI lower error against the fixed linear component, zero mortality and an available preceding-interval mortality benchmark? Evaluate original density support, age and thinning differences, temporal alignment, incomplete field visits, repeated site and treatment structure and publication overlap before scoring. An independent quantitative test of the frozen coefficients on published field observations, not a new volume or density law.",
+  "specified_question": "Test the out-of-sample mortality-volume forecast in Harrington, Harrington and DeBell 2009 Table 4 against independent long-term, field-measured Douglas-fir Levels-of-Growing-Stock (LOGS) installations. On each reported treatment interval use initial residual tree number, quadratic mean DBH and corrected area to reconstruct percent of 1470 trees per hectare at 25 cm. Forecast cubic volume lost in trees that died, separately from harvested trees. Does the extra curvature above 52.1% SDI lower error against the fixed linear component, zero mortality and an available preceding-interval mortality benchmark? Evaluate original density support, age and thinning differences, temporal alignment, incomplete field visits, repeated site and treatment structure and publication overlap before scoring. An independent quantitative test of the frozen coefficients on published field observations, not a new volume or density law. Fixed sites are Iron Creek, Rocky Brook, Stampede Creek and Hoskins, using three- to five-year intervals and stand-density indices above 52.1% and at or below 75%. Compare reported all-cause cubic volume mortality and equal-installation mean absolute prediction errors of the complete Table 4 equation and the fixed 0.008*s linear component.",
+  "design_sha256_before_scoring": "a77a1730660ac3bd7dad3b5435e262915b8c28cdc18d893e3c264be19716445a",
+  "project_checks_before_scoring": [
+    {
+      "reported_scope": "offline",
+      "local_index_entries": 0,
+      "sha256": "7b935007c7b168bdb18cdb53d46cd86ceb0dbea4614ac50e76214d316b8da2d9",
+      "checked_sources": [
+        "catalog_source",
+        "canonical_known"
+      ],
+      "status": "informational",
+      "strong_hit_count": 0,
+      "api_errors": []
+    },
+    {
+      "reported_scope": "online",
+      "local_index_entries": 0,
+      "sha256": "b61b581a3d1e6d5d438566cf66d11c143448dcd209d8015cc19d5dc1b134a201",
+      "checked_sources": [
+        "catalog_source",
+        "canonical_known",
+        "arxiv",
+        "openalex",
+        "semantic_scholar",
+        "grokipedia",
+        "wikipedia"
+      ],
+      "status": "informational",
+      "strong_hit_count": 0,
+      "api_errors": [
+        {
+          "source": "openalex",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "source": "semantic_scholar",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "source": "grokipedia",
+          "error": "HTTP Error 404: Not Found"
+        }
+      ]
+    },
+    {
+      "reported_scope": "specified-offline",
+      "local_index_entries": 0,
+      "sha256": "e5435b425acc1155b089a42177bdfa8f3e56018c995b525758f2a5f18cd719ab",
+      "checked_sources": [
+        "catalog_source",
+        "canonical_known"
+      ],
+      "status": "informational",
+      "strong_hit_count": 0,
+      "api_errors": []
+    },
+    {
+      "reported_scope": "specified-online",
+      "local_index_entries": 0,
+      "sha256": "4819510f9377a3f9692a50dc3dce5390dc7d1092b2917e6b8577b70970728b67",
+      "checked_sources": [
+        "catalog_source",
+        "canonical_known",
+        "arxiv",
+        "openalex",
+        "semantic_scholar",
+        "grokipedia",
+        "wikipedia"
+      ],
+      "status": "informational",
+      "strong_hit_count": 0,
+      "api_errors": [
+        {
+          "source": "openalex",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "source": "semantic_scholar",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "source": "grokipedia",
+          "error": "HTTP Error 404: Not Found"
+        }
+      ]
+    }
+  ],
+  "registries_time_utc": "2026-12-02T22:43:55.411558+00:00",
+  "registries": {
+    "shards/life-sciences": {
+      "url": "https://unsolvedscience.org/data/shards/life-sciences.json",
+      "rows": 442,
+      "sha256": "d8cfb35cde70073ac88fd6d386a3aa37db1d973848d2bc7511717b527e16888f",
+      "matches": 1
+    },
+    "verified": {
+      "url": "https://unsolvedscience.org/data/verified.json",
+      "rows": 130,
+      "sha256": "b6d69bae99ad59a8e84fdbced24a5a6fb59ff6ae57d46f8faf7777a50224a40e",
+      "matches": 0
+    },
+    "graveyard": {
+      "url": "https://unsolvedscience.org/data/graveyard.json",
+      "rows": 102,
+      "sha256": "9b333fb73e32dc85f14eab81ec65fe8d4b348efc62331858addf72d94c97ecb6",
+      "matches": 0
+    },
+    "milestones": {
+      "url": "https://unsolvedscience.org/data/milestones.json",
+      "rows": 37,
+      "sha256": "e89d06662aeae19a3b7b43b90e3b29a784720e05584530c6b3593d4f45a5649f",
+      "matches": 0
+    }
+  },
+  "upstream_queries": {
+    "is:pr \"BIO-10078\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22BIO-10078%22&per_page=100",
+      "count": 4,
+      "incomplete": false,
+      "items": [
+        {
+          "number": 3974,
+          "title": "[BIO-10078] Compare sapling ingrowth at persistent forest boundaries",
+          "state": "open",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3974"
+        },
+        {
+          "number": 3892,
+          "title": "BIO-10078: Test density feedback on later Soay sheep censuses",
+          "state": "open",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3892"
+        },
+        {
+          "number": 3496,
+          "title": "spec_audit: 50 verified code-backed audits (ARXB-30007, ARXC-30180, ARXC-30185, ARXC-30190, ARXM-30009 +45 more)",
+          "state": "open",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3496"
+        },
+        {
+          "number": 3085,
+          "title": "spec_audit: 10 verified code-backed audits (ARXC-30185, BIO-10078, FORM-20087, FORM-20210, FORM-20419 +5 more)",
+          "state": "closed",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3085"
+        }
+      ]
+    },
+    "is:issue \"BIO-10078\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Aissue+%22BIO-10078%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"levels-of-growing-stock\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22levels-of-growing-stock%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"Iron Creek\" \"Douglas\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22Iron+Creek%22+%22Douglas%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"Stampede Creek\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22Stampede+Creek%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"Harrington\" \"Douglas-fir\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22Harrington%22+%22Douglas-fir%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    }
+  },
+  "claims": {
+    "generated_at": "2026-12-02T22:44:22Z",
+    "problem_ids": [
+      "BIO-10078"
+    ],
+    "items": [
+      {
+        "problem_id": "BIO-10078",
+        "kind": "open_pr",
+        "number": 3974,
+        "url": "https://github.com/Okidoki9903/unsolved-science/pull/3974",
+        "author": "RickyDash",
+        "title": "[BIO-10078] Compare sapling ingrowth at persistent forest boundaries",
+        "head_ref": "research/bio-10078-fia-edge-ingrowth"
+      }
+    ]
+  },
+  "existing_exact_branch_pr": [],
+  "fork_refs_examined": 159,
+  "overlap": "FIA PR #3974 studies sapling ingrowth at northeastern forest boundaries. #3892 studies sheep. #3496 and #3085 concern audits. The Lambir seedling, Yellowstone stand-density and regional TV010 coverage records use distinct field cohorts and outcomes.",
+  "manual_primary_sources": [
+    {
+      "url": "https://doi.org/10.1016/j.foreco.2009.03.039",
+      "scope": "Harrington, Harrington and DeBell fitted this equation on 34 Wind River plantation plots and compared their results with other spacing trials. The coefficients, density normalization and nominal threshold are published."
+    },
+    {
+      "url": "https://doi.org/10.2737/PNW-RP-580",
+      "scope": "Original LOGS field measurements and published treatment summaries for iron. Every growth, harvest and mortality entry predates this analysis."
+    },
+    {
+      "url": "https://doi.org/10.2737/PNW-RP-578",
+      "scope": "Original LOGS field measurements and published treatment summaries for rocky. Every growth, harvest and mortality entry predates this analysis."
+    },
+    {
+      "url": "https://doi.org/10.2737/PNW-RP-537",
+      "scope": "Original LOGS field measurements and published treatment summaries for hoskins. Every growth, harvest and mortality entry predates this analysis."
+    },
+    {
+      "url": "https://doi.org/10.2737/PNW-RP-543",
+      "scope": "Original LOGS field measurements and published treatment summaries for stampede. Every growth, harvest and mortality entry predates this analysis."
+    },
+    {
+      "url": "https://doi.org/10.2737/PNW-RP-376",
+      "scope": "Curtis tested a different simulator, DFSIM, with actual LOGS treatment histories. This establishes prior model evaluation on the same sites."
+    },
+    {
+      "url": "https://research.fs.usda.gov/treesearch/25539",
+      "scope": "Curtis analyzed volume growth and yields across the cooperative installations and noted the zone of competition-related mortality."
+    },
+    {
+      "url": "https://doi.org/10.2737/PNW-RP-607",
+      "scope": "Curtis, Bansal and Harrington analyzed later measurements in the original Wind River spacing trial."
+    },
+    {
+      "url": "https://doi.org/10.1016/j.foreco.2025.122724",
+      "scope": "Slesak and colleagues examined survival, growth and spacing in other reforestation experiments."
+    },
+    {
+      "url": "https://doi.org/10.1093/forestscience/39.1.7",
+      "scope": "Puettmann and colleagues studied regional size-density trajectories including control plots from the LOGS program. Their onset criterion and density scaling differ from this forecast."
+    },
+    {
+      "url": "https://andrewsforest.oregonstate.edu/publications/3034",
+      "scope": "Bible analyzed causes of death, density and growth in another field network."
+    }
+  ],
+  "direct_searches": {
+    "crossref_titles": [
+      {
+        "title": "Levels-of-growing-stock cooperative study in Douglas-fir: report no. 07—Preliminary results, Stampede Creek, and some comparisons with Iron Creek and Hoskins.",
+        "doi": "10.2737/pnw-rp-323"
+      },
+      {
+        "title": "Levels-of-growing-stock cooperative study in Douglas-fir: report no. 11—Stampede Creek, a 20-year progress report.",
+        "doi": "10.2737/pnw-rp-442"
+      },
+      {
+        "title": "Levels-of-growing-stock cooperative study in Douglas-fir: report no. 14—Stampede Creek, 30-year results.",
+        "doi": "10.2737/pnw-rp-543"
+      },
+      {
+        "title": "Levels-of-growing-stock cooperative study in douglas-fir : report no. 11--Stampede Creek : a 20-year progress report /",
+        "doi": "10.5962/bhl.title.94404"
+      },
+      {
+        "title": "A Simple Index of Stand Density for Douglas-fir",
+        "doi": "10.1093/forestscience/28.1.92"
+      },
+      {
+        "title": "Levels-of-growing-stock cooperative study in Douglas-fir: report no. 19—The Iron Creek study, 1966–2006.",
+        "doi": "10.2737/pnw-rp-580"
+      },
+      {
+        "title": "Levels-of-growing-stock cooperative study in Douglas-fir: report no. 12—The Iron Creek Study, 1966-89.",
+        "doi": "10.2737/pnw-rp-475"
+      },
+      {
+        "title": "Levels-of-growing-stock cooperative study in Douglas-fir: report no. 18--Rocky Brook, 1963-2006.",
+        "doi": "10.2737/pnw-rp-578"
+      },
+      {
+        "title": "Relation of initial spacing and relative stand density indices to stand characteristics in a Douglas-fir plantation spacing trial",
+        "doi": "10.2737/pnw-rp-607"
+      },
+      {
+        "title": "A Tree Area Power Function and Related Stand Density Measures for Douglas-Fir",
+        "doi": "10.1093/forestscience/17.2.146"
+      },
+      {
+        "title": "Stand Density Management: an Alternative Approach and Its Application to Douglas-fir Plantations",
+        "doi": "10.1093/forestscience/25.3.518"
+      },
+      {
+        "title": "Douglas-fir levels of growing stock study (LOGS) data from the Pacific Northwest",
+        "doi": "10.2737/rds-2018-0055"
+      },
+      {
+        "title": "Levels-of-growing-stock cooperative study in Douglas-fir: report no. 15—The Hoskins Study, 1963-1998.",
+        "doi": "10.2737/pnw-rp-537"
+      },
+      {
+        "title": "Levels-of-growing-stock cooperative study in Douglas-fir: report no. 10—The Hoskins Study, 1963-83.",
+        "doi": "10.2737/pnw-rp-448"
+      },
+      {
+        "title": "Stand density index applied to timber and goshawk habitat objectives in Douglas-fir",
+        "doi": "10.1007/bf02393898"
+      },
+      {
+        "title": "Climate, topography, and stand conditions interact to shape maximum stand density in interior Douglas-fir forests",
+        "doi": "10.1016/j.foreco.2025.123122"
+      },
+      {
+        "title": "Stand Density and Initial Spacing",
+        "doi": "10.1007/3-540-32479-8_7"
+      },
+      {
+        "title": "Seasonal and cumulative loblolly pine development under two stand density and fertility levels through four growing seasons",
+        "doi": "10.2737/so-rp-283"
+      },
+      {
+        "title": "Initial Shock and Long-Term Stand Development Following Thinning in a Douglas-fir Plantation",
+        "doi": "10.1093/forestscience/29.1.33"
+      },
+      {
+        "title": "Variable-density Retention Promotes Spatial Heterogeneity and Structural Complexity in a Douglas-fir/Tanoak Stand",
+        "doi": "10.29011/2638-0013.100008"
+      },
+      {
+        "title": "Stand development 18 years after gap creation in a uniform Douglas-fir plantation",
+        "doi": "10.2737/pnw-rp-610"
+      },
+      {
+        "title": "Normal Forest and Actual Forest, Normal Growing Stock and Actual Growing Stock, Normal Stand and Actual Stand",
+        "doi": "10.1093/jof/13.2.154"
+      },
+      {
+        "title": "Figure 6: Diurnal sap flux density in the Hubbard Brook Successional stand on July 19, 2018.",
+        "doi": "10.7717/peerj.14410/fig-6"
+      },
+      {
+        "title": "An individual-tree measure of growing stock and stand density.",
+        "doi": "10.2737/srs-gtr-274-pap4"
+      },
+      {
+        "title": "Peer Review #1 of \"Development of a stem taper equation and modelling the effect of stand density on taper for Chinese fir plantations in Southern China (v0.1)\"",
+        "doi": "10.7287/peerj.1929v0.1/reviews/1"
+      }
+    ],
+    "semantic_scholar_citing_titles": [
+      {
+        "title": "SPATIAL STRUCTURE OF PSEUDOTSUGA MENZIESII PLANTINGS IN NORTHWESTERN RUSSIA",
+        "doi": "10.58168/minbifoa2026_76-82"
+      },
+      {
+        "title": "Optimal planting density promotes tree growth and understory diversity, and enhances soil quality in poplar plantations",
+        "doi": "10.1007/s11104-026-09107-0"
+      },
+      {
+        "title": "Contemporary Silvicultural Practices in the Western Portion of the Pacific Northwest, USA",
+        "doi": "10.1007/s44392-026-00110-y"
+      },
+      {
+        "title": "Douglas-fir dominates when grown in dual species mixtures with three western conifers",
+        "doi": "10.1016/j.foreco.2025.123141"
+      },
+      {
+        "title": "Stand structure mediates the process of nutrient resorption in Chinese fir plantations during different stand developments",
+        "doi": "10.3389/fpls.2025.1621379"
+      },
+      {
+        "title": "Effects of Planting Density and Site Index on Stand and Soil Nutrients in Chinese Fir Plantations",
+        "doi": "10.3390/su17135867"
+      },
+      {
+        "title": "Long-term effects of tree spacing during reforestation on survival and growth of three important tree species in the Pacific Northwest, USA",
+        "doi": "10.1016/j.foreco.2025.122724"
+      },
+      {
+        "title": "Practitioner Perspectives on Assisted Migration and Adapting Reforestation for Climate Change in the Western US",
+        "doi": "10.1007/s44392-025-00026-z"
+      },
+      {
+        "title": "Influence of stand density, site, age, and competition on the timber assortment structure of Chinese fir plantations",
+        "doi": "10.1038/s41598-024-79411-1"
+      },
+      {
+        "title": "Effects of Planting Density and Nitrogen Fertilization on Growth Traits and Leaf and Wood Characteristics of Three Poplar Clones",
+        "doi": "10.3390/su16198561"
+      },
+      {
+        "title": "A comprehensive crown profile model of planted Larix kaempferi from different latitudes in China",
+        "doi": "10.1007/s10342-024-01703-y"
+      },
+      {
+        "title": "Responses of the Crown Shape of Larix kaempferi Plantations to Site Index in Subtropical Areas of China",
+        "doi": "10.3390/f14112181"
+      },
+      {
+        "title": "The Relationship between Stand Structure and Tree Growth Form—Investigating the Effects of Selection Cuttings in Mountainous Mixed Beech Forests",
+        "doi": "10.3390/f14091861"
+      },
+      {
+        "title": "The impact of planting density on forest monospecific plantations: An overview",
+        "doi": "10.1016/j.foreco.2023.120882"
+      },
+      {
+        "title": "The Necessity of Maintaining the Resilience of Peri-Urban Forests to Secure Environmental and Ecological Balance: A Case Study of Forest Stands Located on the Romanian Sector of the Pannonian Plain",
+        "doi": "10.3390/d15030380"
+      },
+      {
+        "title": "Comparing 16-year-old shortleaf and loblolly pine growth and yield on a north Mississippi afforested site",
+        "doi": "10.21750/refor.14.02.97"
+      },
+      {
+        "title": "Effect of Initial Planting Density on the Moisture Content and Chemical Composition of the Triploid Chinese White Poplar (Populus× tomentosa Carrière) Plantation",
+        "doi": "10.3390/f13091494"
+      },
+      {
+        "title": "Non-destructive evaluation of strength and stiffness of Eucalyptus pellita. A comparison of near infrared spectroscopy and acoustic wave velocity assessment",
+        "doi": "10.1177/09670335221117301"
+      },
+      {
+        "title": "Assessment of the effect of stand density on the height growth of Scots pine using repeated ALS data",
+        "doi": "10.1016/j.jag.2022.102763"
+      },
+      {
+        "title": "Effect of Initial Planting Density on Growth Traits and Wood Properties of Triploid Chinese White Poplar (Populus tometosa) Plantation",
+        "doi": "10.3390/f12121676"
+      },
+      {
+        "title": "Space Planting, Competition, and Productivity of a Seven-Year-Old Clonal Teak Plantation in the East Java Monsoon Forest Area",
+        "doi": "10.7226/jtfm.27.2.123"
+      },
+      {
+        "title": "Effects of initial spacing and species mix on stand developmental patterns in two field trials in central Oregon",
+        "doi": "10.1016/J.FORECO.2021.119153"
+      },
+      {
+        "title": "Effects of Planting Density on Morphological and Photosynthetic Characteristics of Leaves in Different Positions on Cunninghamia lanceolata Saplings",
+        "doi": "10.3390/f12070853"
+      },
+      {
+        "title": "Site index models with density effect for hybrid aspen (Populus tremula L. × P. tremuloides Michx.) plantations in southern Finland",
+        "doi": "10.1016/j.foreco.2020.118669"
+      },
+      {
+        "title": "Selective thinning and initial planting density management promote biomass and carbon storage in a chronosequence of evergreen conifer plantations in Southeast China",
+        "doi": "10.1016/j.gecco.2020.e01216"
+      },
+      {
+        "title": "Silver birch aboveground biomass allocation pattern, stem and foliage traits with regard to intraspecific crown competition",
+        "doi": "10.2478/forj-2020-0013"
+      },
+      {
+        "title": "Effects of provenance and initial planting density on growth and wood properties in young sawtooth oak (Quercus acutissima) plantations",
+        "doi": "10.1007/s10342-020-01308-1"
+      },
+      {
+        "title": "The flexural lumber properties ofPinus patulaSchiede ex Schltdl. & Cham. improve with decreasing initial tree spacing",
+        "doi": "10.1007/s13595-020-00975-9"
+      },
+      {
+        "title": "Role of thinning intensity in creating mixed hardwood and conifer forests within a Cryptomeria japonica conifer plantation: A 14-year study",
+        "doi": "10.1016/j.foreco.2020.118184"
+      },
+      {
+        "title": "Effects of competition, age and climate on tree slenderness of Chinese fir plantations in southern China",
+        "doi": "10.1016/j.foreco.2019.117815"
+      },
+      {
+        "title": "GROWTH AND VOLUMETRIC PRODUCTION OF EUCALYPTUS CLONES IN DIFFERENT PLANTING SPACES",
+        "doi": "10.32404/REAN.V6I3.3386"
+      },
+      {
+        "title": "Pyrolysis of Anadenanthera peregrina wood grown in different spacings from a forest plantation in Brazil aiming at the energy production",
+        "doi": "10.1007/s10668-019-00418-0"
+      },
+      {
+        "title": "Growth, Biomass Production and Root Development of Chinese fir in Relation to Initial Planting Density",
+        "doi": "10.3390/F10030236"
+      },
+      {
+        "title": "A Nonlinear Mixed-Effects Height-to-Diameter Ratio Model for Several Tree Species Based on Czech National Forest Inventory Data",
+        "doi": "10.3390/F10010070"
+      },
+      {
+        "title": "Growth of tree species and sugarcane production in agroforestry systems.",
+        "doi": "10.1590/0001-3765201820170313"
+      },
+      {
+        "title": "Productivity and dynamics of pure and mixed-species plantations of Populous deltoids Bartr. ex Marsh and Alnus subcordata C. A. Mey",
+        "doi": "10.1016/J.FORECO.2017.11.016"
+      },
+      {
+        "title": "Economic and Biophysical Implications of Alternative Street-tree Spacings in Halifax, Canada",
+        "doi": null
+      },
+      {
+        "title": "Greenhouse gas emissions and carbon sequestration by agroforestry systems in southeastern Brazil",
+        "doi": "10.1038/s41598-017-16821-4"
+      },
+      {
+        "title": "Biomass conversion and expansion factors in Douglas-fir stands of different planting density: variation according to individual growth and prediction equations",
+        "doi": "10.5424/FS/2017261-10239"
+      },
+      {
+        "title": "Early forest thinning changes aboveground carbon distribution among pools, but not total amount",
+        "doi": "10.1016/J.FORECO.2016.12.018"
+      },
+      {
+        "title": "Long-term precommercial thinning effects on Larix occidentalis (western larch) tree and stand characteristics",
+        "doi": "10.1139/CJFR-2017-0074"
+      },
+      {
+        "title": "Effects of spacing on early growth rate and carbon sequestration in Pinus brutia Ten. plantations",
+        "doi": "10.5424/FS/2016252-09290"
+      },
+      {
+        "title": "Modeling individual tree height to diameter ratio for Norway spruce and European beech in Czech Republic",
+        "doi": "10.1007/s00468-016-1425-2"
+      },
+      {
+        "title": "Root system development in naturally regenerated Douglas-fir saplings as influenced by canopy closure and crowding",
+        "doi": "10.17221/8426-jfs"
+      },
+      {
+        "title": "Wood quality in complex forests versus even-aged monocultures: review and perspectives",
+        "doi": "10.1007/s00226-016-0827-z"
+      },
+      {
+        "title": "Growth, Mortality, and Damage in Fast Growing Douglas-fir Stands in Coastal British Columbia Twenty Years After Heavy Juvenile Thinning and Moderate Pruning at Age Nine",
+        "doi": "10.3955/046.088.0304"
+      },
+      {
+        "title": "Modeling regional and climatic variation of wood density and ring width in intensively managed Douglas-fir",
+        "doi": "10.1139/CJFR-2013-0275"
+      },
+      {
+        "title": "Modelling height to diameter ratio – an opportunity to increase Norway spruce stand stability in the Western Carpathians",
+        "doi": "10.2478/FORJ-2014-0007"
+      },
+      {
+        "title": "CRESCIMENTO DE CLONE DE Eucalyptus urophylla x E. grandis EM DIFERENTES ESPAÇAMENTOS",
+        "doi": "10.5380/RF.V44I3.32188"
+      },
+      {
+        "title": "Growth response at age 10 years of five Eucalyptus genotypes planted at three densities on a drought-prone site in KwaZulu-Natal, South Africa",
+        "doi": "10.2989/20702620.2013.820442"
+      },
+      {
+        "title": "Effect of genotype by spacing interaction on radiata pine genetic parameters for height and diameter growth",
+        "doi": "10.1016/J.FORECO.2013.05.015"
+      },
+      {
+        "title": "Indices of tree competition in dense spruces stand originated from natural regeneration",
+        "doi": "10.2478/v10114-011-0024-9"
+      },
+      {
+        "title": "Spatially explicit competition in a mixed planting of Araucaria cunninghamii and Flindersia brayleyana",
+        "doi": "10.1007/s13595-013-0304-x"
+      },
+      {
+        "title": "Relationship between above-ground biomass allocation and stand density index in Populus × euramericana stands",
+        "doi": "10.1093/FORESTRY/CPS071"
+      },
+      {
+        "title": "Stand responses to initial spacing in Norway spruce plantations in Norway",
+        "doi": "10.1080/02827581.2012.693191"
+      },
+      {
+        "title": "Density effects on the growth of self-thinning Eucalyptus urophylla stands",
+        "doi": "10.1007/s00468-011-0576-4"
+      },
+      {
+        "title": "Growing Plantation Forests",
+        "doi": "10.1007/978-3-319-01827-0"
+      },
+      {
+        "title": "Effects of spacing and site quality on tree growth, stand productivity, and biomass allocation of hybrid poplar (Populus spp.) plantations",
+        "doi": "10.1016/j.biombioe.2025.108735"
+      },
+      {
+        "title": "ODRŮSTÁNÍ SAZENIC VYBRANÝCH INTRODUKOVANÝCH JEHLIČNATÝCH DŘEVIN NA SUCHEM OHROŽENÉM STANOVIŠTI VE VZTAHU K JEJICH ADAPTAČNÍMU POTENCIÁLU / GROWTH PERFORMANCE OF SELECTED INTRODUCED CONIFEROUS TREE SEEDLINGS ON A DROUGHT-PRONE SITE IN RELATION TO THEIR ADAPTIVE POTENTIAL",
+        "doi": "10.11118/978-80-7701-049-8-0181"
+      },
+      {
+        "title": "Tree height and species composition of young forest stands fifteen years after the large-scale wind disturbance in Tatra National Park",
+        "doi": null
+      },
+      {
+        "title": "Effects of thinning on stand-structure dynamics and growth in pure and mixed Douglas-fir and western hemlock stands in coastal British Columbia",
+        "doi": "10.14288/1.0376213"
+      },
+      {
+        "title": "Do the Growing Conditions of Trees Influence the Wood Properties?",
+        "doi": "10.1590/2179-8087.035318"
+      },
+      {
+        "title": "Relation of initial spacing and relative stand density indices to stand characteristics in a Douglas-fir plantation spacing trial",
+        "doi": null
+      },
+      {
+        "title": "DENSITY MANAGEMENT IN YOUNG WESTERN LARCH STANDS: TREE GROWTH, STAND YIELD, AND CARBON STORAGE 54 YEARS AFTER THINNING",
+        "doi": null
+      },
+      {
+        "title": "o Acacia mangium Early Growth f Improved at Different Planting Densities",
+        "doi": null
+      },
+      {
+        "title": "Assessment and Management of Oak Coppice Stands in Shangnan County, Southern Shaanxi Province, China",
+        "doi": null
+      },
+      {
+        "title": "UNIVERSIDADE FEDERAL DOS VALES DO JEQUITINHONHA E MUCURI - UFVJM",
+        "doi": null
+      },
+      {
+        "title": "UNIVERSIDADE FEDERAL RURAL DO RIO DE JANEIRO INSTITUTO DE FLORESTAS CURSO DE GRADUAÇÃO EM ENGENHARIA FLORESTAL",
+        "doi": null
+      },
+      {
+        "title": "UNIVERSIDADE FEDERAL RURAL DO RIO DE JANEIRO INSTITUTO DE FLORESTAS CURSO DE GRADUAÇÃO EM ENGENHARIA FLORESTAL",
+        "doi": null
+      },
+      {
+        "title": "Multiple Regression Inference of Yield for Douglas-fir Plantations in the Pacific Northwest",
+        "doi": null
+      },
+      {
+        "title": "Response of ponderosa pine stands to pre-commercial thinning on Nez Perce and Spokane Tribal forests in the Inland Northwest, USA",
+        "doi": "10.2737/RMRS-RP-88"
+      }
+    ],
+    "citation_coverage": "71 records in the direct Semantic Scholar citation lookup. The search did not locate the specified benchmark on these four installations. Direct OpenAlex cited-by lookup returned 429 and OpenCitations returned 503. Search completeness is uncertain.",
+    "primary_paper_pdf": {
+      "url": "https://research.fs.usda.gov/download/treesearch/34487.pdf",
+      "sha256": "e32c6a9cc616ef70aacd6e691b70e7007b60f092a2da5389a242f7a791040803"
+    },
+    "dfsim_pdf": {
+      "url": "https://research.fs.usda.gov/download/treesearch/25398.pdf",
+      "sha256": "45d249eac9bcb11c7c4c58326e1258fca49ff675d1c8b6cfb356351cb350db09"
+    }
+  }
+}

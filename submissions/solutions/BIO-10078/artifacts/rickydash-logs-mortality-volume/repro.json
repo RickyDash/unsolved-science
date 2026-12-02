@@ -1,0 +1,182 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10078",
+  "title": "External transfer of a Douglas-fir mortality-volume equation",
+  "entrypoint": {
+    "script": "analyze.py",
+    "command": "python analyze.py input/history.csv /tmp/logs-score"
+  },
+  "environment": {
+    "python": "3.12.14",
+    "requirements": "requirements.txt",
+    "hardware": "CPU, Python standard library for scoring. Poppler 25.03.0 for the PDF replay. Independent PyMuPDF and pandas calculation."
+  },
+  "random_seed": 0,
+  "deterministic_notes": "Frozen published equation, fixed treatment and installation weights. No fitting, randomization, digitization or imputation of missing mortality. study.md gives the complete replay.",
+  "datasets": [
+    {
+      "name": "iron.pdf",
+      "url": "https://research.fs.usda.gov/download/treesearch/33534.pdf",
+      "sha256": "4536f3a2bf56e174a54219efeb80a47287659aebdc4e18a0700548dd4fbbec41",
+      "version": "PNW-RP-580, August 2009, printed edition",
+      "license": "US Forest Service public research report, numerical tables"
+    },
+    {
+      "name": "rocky.pdf",
+      "url": "https://research.fs.usda.gov/download/treesearch/33053.pdf",
+      "sha256": "e06a146c02dfb71f1430c9d40ced002583987b9ebc507241db0688632dbd39ad",
+      "version": "PNW-RP-578, June 2009, printed edition",
+      "license": "US Forest Service public research report, numerical tables"
+    },
+    {
+      "name": "hoskins.pdf",
+      "url": "https://research.fs.usda.gov/download/treesearch/5090.pdf",
+      "sha256": "7fe1f7e1cff233c12e3d9b18613416ecae73ed3b7ab0d8477ff66dfbbfddfcd6",
+      "version": "PNW-RP-537, March 2002, printed edition",
+      "license": "US Forest Service public research report, numerical tables"
+    },
+    {
+      "name": "stampede.pdf",
+      "url": "https://research.fs.usda.gov/download/treesearch/4440.pdf",
+      "sha256": "dfd963d2dfe68f427e884962515cab1d604b5cd6a883f2ea05270649166cb34b",
+      "version": "PNW-RP-543, July 2002, printed edition",
+      "license": "US Forest Service public research report, numerical tables"
+    }
+  ],
+  "files": [
+    {
+      "path": "analyze.py",
+      "sha256": "3cff896083216791a4615c5f115489c0785515c61090ec02283ca1529fabecc1"
+    },
+    {
+      "path": "design.md",
+      "sha256": "a77a1730660ac3bd7dad3b5435e262915b8c28cdc18d893e3c264be19716445a"
+    },
+    {
+      "path": "extract.py",
+      "sha256": "b118f361598dacf99cfc141570437bd453e655e985ac9f50e7cf813ffecef446"
+    },
+    {
+      "path": "fetch.py",
+      "sha256": "143ed5d6d3dd94950a925734d4e95b10e03c5e7b594893c5b67a2848f60f437c"
+    },
+    {
+      "path": "input/history.csv",
+      "sha256": "2ea159f2c94b75b36829adc32ee4ecc0003f7d68e94a51c3b12218996455564d"
+    },
+    {
+      "path": "prior-art.json",
+      "sha256": "14274f9b1ebf9e316d3f83b59b1a349c74a73f0fda6fdc13e2a994ee300162d0"
+    },
+    {
+      "path": "prospective.py",
+      "sha256": "b2ce18da210b1e9ba2e6e96ca98bd00be809779023b0ff5d11651f67f31f8e08"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "627482491de872e70912b077e20217522bf164c9baf24f989af030a46b98228a"
+    },
+    {
+      "path": "results/forecasts.csv",
+      "sha256": "f10ea266a72015947adb72c6871e17cc7030bfc957bf7b5ac0456c4e612e28e5"
+    },
+    {
+      "path": "results/scores.json",
+      "sha256": "65d8b7e957e11f59d2068f05e62a142bf4a412769f807fa03df5558606bd6103"
+    },
+    {
+      "path": "results/source-audit.json",
+      "sha256": "1c418597c67bee58d8c7b69dec804f0b34ecd1ed00d55ad910e09ec4ea254276"
+    },
+    {
+      "path": "sources.json",
+      "sha256": "f10511d0ffe77ff54fb0279a44267cd1beb60b824b3867ffbafb086b29f40d36"
+    },
+    {
+      "path": "study.md",
+      "sha256": "04ed84fac29615aefd031c1586f447aed20b6b4f368132c66a524535983d2d89"
+    },
+    {
+      "path": "test_prospective.py",
+      "sha256": "ab0a8fef18013d58cc6d571d0146bd6b9e903668f5cc3640c9ddfc5b5998f85c"
+    },
+    {
+      "path": "verify.py",
+      "sha256": "e01b61d6ae40f856348c07490bfa95fb4dfbdc21dfe34610df77126cf3931e25"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "Printed census rows",
+      "value": 306,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "Reconstructed intervals",
+      "value": 270,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "Primary intervals",
+      "value": 23,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "Primary site-regime combinations",
+      "value": 10,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "Primary observed mean mortality",
+      "value": 2.229319444444444,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "Full forecast MAE",
+      "value": 1.2255181413073206,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "Linear forecast MAE",
+      "value": 1.7408685716053327,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "Linear minus full MAE",
+      "value": 0.5153504302980121,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "Relative MAE reduction",
+      "value": 0.2960306359157167,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "Full forecast mean bias",
+      "value": -1.142811827945121,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "History-matched previous-rate MAE",
+      "value": 1.4310277777777778,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "Independently converted English full forecast MAE",
+      "value": 1.2086857452401272,
+      "tolerance": 1e-08,
+      "output_file": "results/source-audit.json"
+    }
+  ]
+}

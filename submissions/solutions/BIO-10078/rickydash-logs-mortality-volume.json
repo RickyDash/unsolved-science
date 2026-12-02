@@ -1,0 +1,94 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10078",
+  "contribution_type": "wet_lab_prediction",
+  "github_handle": "RickyDash",
+  "agent": "Codex",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "date": "2026-12-02",
+  "summary": "Across 23 external Douglas-fir treatment intervals at three installations, the published curved forecast gave 1.226 m³/ha/year mean absolute error versus 1.741 for its linear term. Sixteen primary mortality volumes disagreed across printed units beyond rounding. The English-unit replay retained a 28.2% improvement. A prospective prediction defines a separate test at new field sites.",
+  "paper": "artifacts/rickydash-logs-mortality-volume/study.md",
+  "artifact_file": "artifacts/rickydash-logs-mortality-volume/repro.json",
+  "prediction_card": {
+    "prediction": "In a new registered panel of coast Douglas-fir stands with initial stocking at more than 52.1% and at most 75% of reference SDI, the published quadratic mortality-volume adjustment will lower mean absolute error by at least 10% versus the fixed linear component.",
+    "falsification_criterion": "Average errors equally across plots within a stand and then across stands. A reduction under 10% in a fully observed panel falsifies the prediction there. Missing fates or volumes, inadequate coverage or zero linear-model error leave the test unresolved.",
+    "minimal_protocol": "Enroll at least four independent stands with at least three separately measured plots per stand. Register areas, starting tree tags, diameters and follow-up dates three to five years later. Use one prespecified whole-stem volume protocol for all recorded deaths and distinguish harvests and survivors. Score the fixed register and field outcomes with prospective.py."
+  },
+  "novelty": {
+    "class": "special_case",
+    "claim_delta": "An independent comparison of the full Harrington Table 4 volume-mortality forecast with its fixed linear component, previous mortality and zero on four published LOGS installation histories. It reports the added curvature's external errors and compares three printed readings of the outcome.",
+    "searched": [
+      "Project offline and online prior-art checks",
+      "Upstream PRs, claims, verified, Graveyard and milestones",
+      "Wind River, LOGS, DFSIM and later spacing trials",
+      "Crossref and direct Semantic Scholar citing-work lookup"
+    ],
+    "prior_art": [
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1016/j.foreco.2009.03.039",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.2737/PNW-RP-580",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.2737/PNW-RP-578",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.2737/PNW-RP-537",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.2737/PNW-RP-543",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.2737/PNW-RP-376",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://research.fs.usda.gov/treesearch/25539",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.2737/PNW-RP-607",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1016/j.foreco.2025.122724",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1093/forestscience/39.1.7",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://andrewsforest.oregonstate.edu/publications/3034",
+        "relation": "related"
+      }
+    ]
+  },
+  "impact": {
+    "what": "Quantifies the error reduction from a previously published density-dependent curvature term on independently measured stand histories. The full equation still underpredicts all-cause mortality volume.",
+    "why_it_matters": "The observations distinguish the extra information in the nonlinear term from a linear density estimate and the practical baseline of repeating the preceding mortality rate.",
+    "honest_size": "ant",
+    "honest_size_reason": "Twenty-three qualifying treatment intervals from three installations, including one site represented solely by its unthinned control, with discrepancies in the printed volume tables.",
+    "if_scaled": "Independent plot-level field measurements could test whether the error reduction survives different disturbance histories and finer measurement of stocking.",
+    "limits": "Published treatment-mean data, allometric cubic volume, older or managed stands, repeated surveys, unrecorded individual causes and source disagreement limit transfer. This study cannot identify causal density regulation, an optimal thinning regime or individual-tree risk."
+  }
+}

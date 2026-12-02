@@ -1,0 +1,1338 @@
+{
+  "metric_censuses": 306,
+  "English_censuses": 306,
+  "checked_forecasts": 270,
+  "primary_membership_disagreements": 0,
+  "converted_English_primary_intervals": 23,
+  "converted_English_primary": {
+    "full": {
+      "mae": 1.2086857452401272,
+      "rmse": 1.87161788901933,
+      "bias": -1.0788576743477136,
+      "mean": 1.07451537432079
+    },
+    "linear": {
+      "mae": 1.6841874299547355,
+      "rmse": 2.26455091718062,
+      "bias": -1.6586372103436238,
+      "mean": 0.4947358383248795
+    },
+    "zero": {
+      "mae": 2.1533730486685037,
+      "rmse": 2.6556857901050623,
+      "bias": -2.1533730486685037,
+      "mean": 0.0
+    }
+  },
+  "metric_max_abs_cumulative_yield_difference_m3_ha": 1.0999999999999543,
+  "yield_differences_over_0.25_m3_ha": [
+    {
+      "site": "hoskins",
+      "arm": 1,
+      "year": 1966,
+      "dead_m3_ha": 0.6,
+      "from_yield": 0.09999999999999432
+    },
+    {
+      "site": "hoskins",
+      "arm": 2,
+      "year": 1966,
+      "dead_m3_ha": 0.7,
+      "from_yield": 0.20000000000000284
+    },
+    {
+      "site": "hoskins",
+      "arm": 2,
+      "year": 1973,
+      "dead_m3_ha": 0.7,
+      "from_yield": 0.20000000000004547
+    },
+    {
+      "site": "hoskins",
+      "arm": 2,
+      "year": 1993,
+      "dead_m3_ha": 6.2,
+      "from_yield": 5.600000000000023
+    },
+    {
+      "site": "hoskins",
+      "arm": 3,
+      "year": 1966,
+      "dead_m3_ha": 0.7,
+      "from_yield": 0.09999999999999432
+    },
+    {
+      "site": "hoskins",
+      "arm": 3,
+      "year": 1993,
+      "dead_m3_ha": 3.1,
+      "from_yield": 2.7000000000000455
+    },
+    {
+      "site": "hoskins",
+      "arm": 3,
+      "year": 1998,
+      "dead_m3_ha": 2.6,
+      "from_yield": 2.1000000000000227
+    },
+    {
+      "site": "hoskins",
+      "arm": 4,
+      "year": 1966,
+      "dead_m3_ha": 0.8,
+      "from_yield": 0.29999999999999716
+    },
+    {
+      "site": "hoskins",
+      "arm": 4,
+      "year": 1988,
+      "dead_m3_ha": 4.8,
+      "from_yield": 3.7000000000000455
+    },
+    {
+      "site": "hoskins",
+      "arm": 4,
+      "year": 1998,
+      "dead_m3_ha": 21.5,
+      "from_yield": 21.0
+    },
+    {
+      "site": "hoskins",
+      "arm": 5,
+      "year": 1966,
+      "dead_m3_ha": 0.8,
+      "from_yield": 0.29999999999999716
+    },
+    {
+      "site": "hoskins",
+      "arm": 5,
+      "year": 1973,
+      "dead_m3_ha": 1.4,
+      "from_yield": 0.8999999999999773
+    },
+    {
+      "site": "hoskins",
+      "arm": 5,
+      "year": 1975,
+      "dead_m3_ha": 1.6,
+      "from_yield": 1.1999999999999886
+    },
+    {
+      "site": "hoskins",
+      "arm": 5,
+      "year": 1983,
+      "dead_m3_ha": 7.4,
+      "from_yield": 6.900000000000034
+    },
+    {
+      "site": "hoskins",
+      "arm": 5,
+      "year": 1988,
+      "dead_m3_ha": 1.5,
+      "from_yield": 0.9999999999998863
+    },
+    {
+      "site": "hoskins",
+      "arm": 5,
+      "year": 1993,
+      "dead_m3_ha": 10.8,
+      "from_yield": 10.399999999999977
+    },
+    {
+      "site": "hoskins",
+      "arm": 5,
+      "year": 1998,
+      "dead_m3_ha": 13.6,
+      "from_yield": 13.000000000000114
+    },
+    {
+      "site": "hoskins",
+      "arm": 6,
+      "year": 1993,
+      "dead_m3_ha": 19.8,
+      "from_yield": 19.299999999999955
+    },
+    {
+      "site": "hoskins",
+      "arm": 7,
+      "year": 1975,
+      "dead_m3_ha": 0.9,
+      "from_yield": 0.39999999999997726
+    },
+    {
+      "site": "hoskins",
+      "arm": 7,
+      "year": 1979,
+      "dead_m3_ha": 5.1,
+      "from_yield": 4.600000000000023
+    },
+    {
+      "site": "hoskins",
+      "arm": 7,
+      "year": 1983,
+      "dead_m3_ha": 1.1,
+      "from_yield": 0.599999999999909
+    },
+    {
+      "site": "hoskins",
+      "arm": 7,
+      "year": 1988,
+      "dead_m3_ha": 6.4,
+      "from_yield": 5.900000000000091
+    },
+    {
+      "site": "hoskins",
+      "arm": 7,
+      "year": 1993,
+      "dead_m3_ha": 7.8,
+      "from_yield": 7.300000000000068
+    },
+    {
+      "site": "hoskins",
+      "arm": 7,
+      "year": 1998,
+      "dead_m3_ha": 16.7,
+      "from_yield": 16.199999999999932
+    },
+    {
+      "site": "hoskins",
+      "arm": 8,
+      "year": 1966,
+      "dead_m3_ha": 0.8,
+      "from_yield": 0.30000000000001137
+    },
+    {
+      "site": "hoskins",
+      "arm": 8,
+      "year": 1973,
+      "dead_m3_ha": 0.0,
+      "from_yield": -0.39999999999997726
+    },
+    {
+      "site": "hoskins",
+      "arm": 8,
+      "year": 1979,
+      "dead_m3_ha": 0.9,
+      "from_yield": 0.39999999999997726
+    },
+    {
+      "site": "hoskins",
+      "arm": 8,
+      "year": 1983,
+      "dead_m3_ha": 1.9,
+      "from_yield": 1.3000000000000682
+    },
+    {
+      "site": "hoskins",
+      "arm": 8,
+      "year": 1988,
+      "dead_m3_ha": 2.8,
+      "from_yield": 2.2999999999999545
+    },
+    {
+      "site": "hoskins",
+      "arm": 8,
+      "year": 1993,
+      "dead_m3_ha": 9.4,
+      "from_yield": 8.899999999999977
+    },
+    {
+      "site": "hoskins",
+      "arm": 8,
+      "year": 1998,
+      "dead_m3_ha": 4.8,
+      "from_yield": 4.300000000000182
+    },
+    {
+      "site": "hoskins",
+      "arm": 9,
+      "year": 1966,
+      "dead_m3_ha": 2.4,
+      "from_yield": 1.9000000000000057
+    },
+    {
+      "site": "hoskins",
+      "arm": 9,
+      "year": 1970,
+      "dead_m3_ha": 16.1,
+      "from_yield": 15.599999999999994
+    },
+    {
+      "site": "hoskins",
+      "arm": 9,
+      "year": 1973,
+      "dead_m3_ha": 13.7,
+      "from_yield": 13.199999999999989
+    },
+    {
+      "site": "hoskins",
+      "arm": 9,
+      "year": 1975,
+      "dead_m3_ha": 21.9,
+      "from_yield": 21.400000000000034
+    },
+    {
+      "site": "hoskins",
+      "arm": 9,
+      "year": 1979,
+      "dead_m3_ha": 34.0,
+      "from_yield": 33.5
+    },
+    {
+      "site": "hoskins",
+      "arm": 9,
+      "year": 1983,
+      "dead_m3_ha": 32.7,
+      "from_yield": 32.200000000000045
+    },
+    {
+      "site": "hoskins",
+      "arm": 9,
+      "year": 1988,
+      "dead_m3_ha": 85.1,
+      "from_yield": 84.60000000000002
+    },
+    {
+      "site": "hoskins",
+      "arm": 9,
+      "year": 1993,
+      "dead_m3_ha": 85.2,
+      "from_yield": 84.69999999999993
+    },
+    {
+      "site": "hoskins",
+      "arm": 9,
+      "year": 1998,
+      "dead_m3_ha": 91.3,
+      "from_yield": 90.80000000000007
+    },
+    {
+      "site": "stampede",
+      "arm": 1,
+      "year": 1973,
+      "dead_m3_ha": 1.1,
+      "from_yield": 0.5999999999999943
+    },
+    {
+      "site": "stampede",
+      "arm": 1,
+      "year": 1978,
+      "dead_m3_ha": 0.6,
+      "from_yield": 0.09999999999999432
+    },
+    {
+      "site": "stampede",
+      "arm": 1,
+      "year": 1998,
+      "dead_m3_ha": 8.4,
+      "from_yield": 7.900000000000034
+    },
+    {
+      "site": "stampede",
+      "arm": 2,
+      "year": 1973,
+      "dead_m3_ha": 1.8,
+      "from_yield": 1.200000000000017
+    },
+    {
+      "site": "stampede",
+      "arm": 2,
+      "year": 1978,
+      "dead_m3_ha": 3.0,
+      "from_yield": 2.5999999999999943
+    },
+    {
+      "site": "stampede",
+      "arm": 2,
+      "year": 1988,
+      "dead_m3_ha": 18.7,
+      "from_yield": 18.299999999999955
+    },
+    {
+      "site": "stampede",
+      "arm": 2,
+      "year": 1993,
+      "dead_m3_ha": 1.7,
+      "from_yield": 1.099999999999966
+    },
+    {
+      "site": "stampede",
+      "arm": 2,
+      "year": 1998,
+      "dead_m3_ha": 18.5,
+      "from_yield": 18.0
+    },
+    {
+      "site": "stampede",
+      "arm": 3,
+      "year": 1973,
+      "dead_m3_ha": 1.0,
+      "from_yield": 0.5
+    },
+    {
+      "site": "stampede",
+      "arm": 3,
+      "year": 1983,
+      "dead_m3_ha": 0.6,
+      "from_yield": 0.0999999999999659
+    },
+    {
+      "site": "stampede",
+      "arm": 4,
+      "year": 1973,
+      "dead_m3_ha": 1.3,
+      "from_yield": 0.799999999999983
+    },
+    {
+      "site": "stampede",
+      "arm": 4,
+      "year": 1978,
+      "dead_m3_ha": 2.2,
+      "from_yield": 1.700000000000017
+    },
+    {
+      "site": "stampede",
+      "arm": 4,
+      "year": 1983,
+      "dead_m3_ha": 2.6,
+      "from_yield": 2.099999999999966
+    },
+    {
+      "site": "stampede",
+      "arm": 5,
+      "year": 1973,
+      "dead_m3_ha": 0.6,
+      "from_yield": 0.09999999999999432
+    },
+    {
+      "site": "stampede",
+      "arm": 5,
+      "year": 1993,
+      "dead_m3_ha": 1.3,
+      "from_yield": 0.6999999999999886
+    },
+    {
+      "site": "stampede",
+      "arm": 5,
+      "year": 1998,
+      "dead_m3_ha": 13.5,
+      "from_yield": 13.100000000000023
+    },
+    {
+      "site": "stampede",
+      "arm": 6,
+      "year": 1973,
+      "dead_m3_ha": 0.7,
+      "from_yield": 0.30000000000001137
+    },
+    {
+      "site": "stampede",
+      "arm": 6,
+      "year": 1978,
+      "dead_m3_ha": 0.7,
+      "from_yield": 0.09999999999999432
+    },
+    {
+      "site": "stampede",
+      "arm": 6,
+      "year": 1988,
+      "dead_m3_ha": 2.0,
+      "from_yield": 1.5
+    },
+    {
+      "site": "stampede",
+      "arm": 6,
+      "year": 1993,
+      "dead_m3_ha": 4.1,
+      "from_yield": 3.599999999999909
+    },
+    {
+      "site": "stampede",
+      "arm": 6,
+      "year": 1998,
+      "dead_m3_ha": 1.5,
+      "from_yield": 0.900000000000091
+    },
+    {
+      "site": "stampede",
+      "arm": 7,
+      "year": 1973,
+      "dead_m3_ha": 0.6,
+      "from_yield": 0.09999999999999432
+    },
+    {
+      "site": "stampede",
+      "arm": 7,
+      "year": 1978,
+      "dead_m3_ha": 1.7,
+      "from_yield": 1.200000000000017
+    },
+    {
+      "site": "stampede",
+      "arm": 7,
+      "year": 1983,
+      "dead_m3_ha": 0.8,
+      "from_yield": 0.30000000000001137
+    },
+    {
+      "site": "stampede",
+      "arm": 7,
+      "year": 1993,
+      "dead_m3_ha": 9.8,
+      "from_yield": 9.299999999999955
+    },
+    {
+      "site": "stampede",
+      "arm": 7,
+      "year": 1998,
+      "dead_m3_ha": 5.0,
+      "from_yield": 4.5
+    },
+    {
+      "site": "stampede",
+      "arm": 8,
+      "year": 1978,
+      "dead_m3_ha": 1.2,
+      "from_yield": 0.7000000000000455
+    },
+    {
+      "site": "stampede",
+      "arm": 8,
+      "year": 1988,
+      "dead_m3_ha": 1.4,
+      "from_yield": 0.9000000000000341
+    },
+    {
+      "site": "stampede",
+      "arm": 8,
+      "year": 1998,
+      "dead_m3_ha": 5.1,
+      "from_yield": 4.600000000000023
+    },
+    {
+      "site": "stampede",
+      "arm": 9,
+      "year": 1973,
+      "dead_m3_ha": 2.1,
+      "from_yield": 1.6000000000000227
+    },
+    {
+      "site": "stampede",
+      "arm": 9,
+      "year": 1978,
+      "dead_m3_ha": 4.9,
+      "from_yield": 4.399999999999977
+    },
+    {
+      "site": "stampede",
+      "arm": 9,
+      "year": 1983,
+      "dead_m3_ha": 11.0,
+      "from_yield": 10.5
+    },
+    {
+      "site": "stampede",
+      "arm": 9,
+      "year": 1988,
+      "dead_m3_ha": 14.0,
+      "from_yield": 13.5
+    },
+    {
+      "site": "stampede",
+      "arm": 9,
+      "year": 1993,
+      "dead_m3_ha": 27.5,
+      "from_yield": 27.0
+    },
+    {
+      "site": "stampede",
+      "arm": 9,
+      "year": 1998,
+      "dead_m3_ha": 13.5,
+      "from_yield": 13.099999999999909
+    }
+  ],
+  "English_print_rounding_limits": {
+    "n_ha": 1.7355269073358268,
+    "qmd_cm": 0.177,
+    "dead_m3_ha": 0.08498622589531682
+  },
+  "English_metric_exceptions": [
+    {
+      "site": "hoskins",
+      "arm": 1,
+      "year": 1966,
+      "variable": "dead_m3_ha",
+      "metric": 0.6,
+      "converted_English": 0.13994490358126724
+    },
+    {
+      "site": "hoskins",
+      "arm": 2,
+      "year": 1966,
+      "variable": "dead_m3_ha",
+      "metric": 0.7,
+      "converted_English": 0.13994490358126724
+    },
+    {
+      "site": "hoskins",
+      "arm": 2,
+      "year": 1973,
+      "variable": "dead_m3_ha",
+      "metric": 0.7,
+      "converted_English": 0.20991735537190084
+    },
+    {
+      "site": "hoskins",
+      "arm": 2,
+      "year": 1993,
+      "variable": "dead_m3_ha",
+      "metric": 6.2,
+      "converted_English": 5.667768595041323
+    },
+    {
+      "site": "hoskins",
+      "arm": 3,
+      "year": 1966,
+      "variable": "dead_m3_ha",
+      "metric": 0.7,
+      "converted_English": 0.13994490358126724
+    },
+    {
+      "site": "hoskins",
+      "arm": 3,
+      "year": 1993,
+      "variable": "dead_m3_ha",
+      "metric": 3.1,
+      "converted_English": 2.6589531680440777
+    },
+    {
+      "site": "hoskins",
+      "arm": 3,
+      "year": 1998,
+      "variable": "dead_m3_ha",
+      "metric": 2.6,
+      "converted_English": 2.0991735537190084
+    },
+    {
+      "site": "hoskins",
+      "arm": 4,
+      "year": 1966,
+      "variable": "dead_m3_ha",
+      "metric": 0.8,
+      "converted_English": 0.2798898071625345
+    },
+    {
+      "site": "hoskins",
+      "arm": 4,
+      "year": 1988,
+      "variable": "dead_m3_ha",
+      "metric": 4.8,
+      "converted_English": 4.268319559228651
+    },
+    {
+      "site": "hoskins",
+      "arm": 4,
+      "year": 1993,
+      "variable": "dead_m3_ha",
+      "metric": 19.0,
+      "converted_English": 18.472727272727273
+    },
+    {
+      "site": "hoskins",
+      "arm": 4,
+      "year": 1998,
+      "variable": "dead_m3_ha",
+      "metric": 21.5,
+      "converted_English": 20.92176308539945
+    },
+    {
+      "site": "hoskins",
+      "arm": 5,
+      "year": 1966,
+      "variable": "dead_m3_ha",
+      "metric": 0.8,
+      "converted_English": 0.2798898071625345
+    },
+    {
+      "site": "hoskins",
+      "arm": 5,
+      "year": 1973,
+      "variable": "dead_m3_ha",
+      "metric": 1.4,
+      "converted_English": 0.9096418732782371
+    },
+    {
+      "site": "hoskins",
+      "arm": 5,
+      "year": 1975,
+      "variable": "dead_m3_ha",
+      "metric": 1.6,
+      "converted_English": 1.119559228650138
+    },
+    {
+      "site": "hoskins",
+      "arm": 5,
+      "year": 1983,
+      "variable": "dead_m3_ha",
+      "metric": 7.4,
+      "converted_English": 6.8573002754820935
+    },
+    {
+      "site": "hoskins",
+      "arm": 5,
+      "year": 1988,
+      "variable": "dead_m3_ha",
+      "metric": 1.5,
+      "converted_English": 0.9796143250688706
+    },
+    {
+      "site": "hoskins",
+      "arm": 5,
+      "year": 1993,
+      "variable": "dead_m3_ha",
+      "metric": 10.8,
+      "converted_English": 10.355922865013776
+    },
+    {
+      "site": "hoskins",
+      "arm": 5,
+      "year": 1998,
+      "variable": "dead_m3_ha",
+      "metric": 13.6,
+      "converted_English": 13.084848484848486
+    },
+    {
+      "site": "hoskins",
+      "arm": 6,
+      "year": 1993,
+      "variable": "dead_m3_ha",
+      "metric": 19.8,
+      "converted_English": 19.31239669421488
+    },
+    {
+      "site": "hoskins",
+      "arm": 7,
+      "year": 1975,
+      "variable": "dead_m3_ha",
+      "metric": 0.9,
+      "converted_English": 0.4198347107438017
+    },
+    {
+      "site": "hoskins",
+      "arm": 7,
+      "year": 1979,
+      "variable": "dead_m3_ha",
+      "metric": 5.1,
+      "converted_English": 4.618181818181818
+    },
+    {
+      "site": "hoskins",
+      "arm": 7,
+      "year": 1983,
+      "variable": "dead_m3_ha",
+      "metric": 1.1,
+      "converted_English": 0.6297520661157024
+    },
+    {
+      "site": "hoskins",
+      "arm": 7,
+      "year": 1988,
+      "variable": "dead_m3_ha",
+      "metric": 6.4,
+      "converted_English": 5.877685950413224
+    },
+    {
+      "site": "hoskins",
+      "arm": 7,
+      "year": 1993,
+      "variable": "dead_m3_ha",
+      "metric": 7.8,
+      "converted_English": 7.34710743801653
+    },
+    {
+      "site": "hoskins",
+      "arm": 7,
+      "year": 1998,
+      "variable": "dead_m3_ha",
+      "metric": 16.7,
+      "converted_English": 16.163636363636364
+    },
+    {
+      "site": "hoskins",
+      "arm": 8,
+      "year": 1966,
+      "variable": "dead_m3_ha",
+      "metric": 0.8,
+      "converted_English": 0.2798898071625345
+    },
+    {
+      "site": "hoskins",
+      "arm": 8,
+      "year": 1975,
+      "variable": "dead_m3_ha",
+      "metric": 0.8,
+      "converted_English": 0.3498622589531681
+    },
+    {
+      "site": "hoskins",
+      "arm": 8,
+      "year": 1979,
+      "variable": "dead_m3_ha",
+      "metric": 0.9,
+      "converted_English": 0.3498622589531681
+    },
+    {
+      "site": "hoskins",
+      "arm": 8,
+      "year": 1983,
+      "variable": "dead_m3_ha",
+      "metric": 1.9,
+      "converted_English": 1.3994490358126723
+    },
+    {
+      "site": "hoskins",
+      "arm": 8,
+      "year": 1988,
+      "variable": "dead_m3_ha",
+      "metric": 2.8,
+      "converted_English": 2.239118457300276
+    },
+    {
+      "site": "hoskins",
+      "arm": 8,
+      "year": 1993,
+      "variable": "dead_m3_ha",
+      "metric": 9.4,
+      "converted_English": 8.88650137741047
+    },
+    {
+      "site": "hoskins",
+      "arm": 8,
+      "year": 1998,
+      "variable": "dead_m3_ha",
+      "metric": 4.8,
+      "converted_English": 4.268319559228651
+    },
+    {
+      "site": "hoskins",
+      "arm": 9,
+      "year": 1966,
+      "variable": "n_ha",
+      "metric": 4043.0,
+      "converted_English": 4045.115094617497
+    },
+    {
+      "site": "hoskins",
+      "arm": 9,
+      "year": 1966,
+      "variable": "dead_m3_ha",
+      "metric": 2.4,
+      "converted_English": 1.8892561983471077
+    },
+    {
+      "site": "hoskins",
+      "arm": 9,
+      "year": 1970,
+      "variable": "n_ha",
+      "metric": 3141.0,
+      "converted_English": 3143.1804522623434
+    },
+    {
+      "site": "hoskins",
+      "arm": 9,
+      "year": 1970,
+      "variable": "dead_m3_ha",
+      "metric": 16.1,
+      "converted_English": 15.533884297520663
+    },
+    {
+      "site": "hoskins",
+      "arm": 9,
+      "year": 1973,
+      "variable": "n_ha",
+      "metric": 2684.0,
+      "converted_English": 2686.0354965480874
+    },
+    {
+      "site": "hoskins",
+      "arm": 9,
+      "year": 1973,
+      "variable": "dead_m3_ha",
+      "metric": 13.7,
+      "converted_English": 13.224793388429754
+    },
+    {
+      "site": "hoskins",
+      "arm": 9,
+      "year": 1975,
+      "variable": "dead_m3_ha",
+      "metric": 21.9,
+      "converted_English": 21.411570247933884
+    },
+    {
+      "site": "hoskins",
+      "arm": 9,
+      "year": 1979,
+      "variable": "dead_m3_ha",
+      "metric": 34.0,
+      "converted_English": 33.5168044077135
+    },
+    {
+      "site": "hoskins",
+      "arm": 9,
+      "year": 1983,
+      "variable": "dead_m3_ha",
+      "metric": 32.7,
+      "converted_English": 32.18732782369146
+    },
+    {
+      "site": "hoskins",
+      "arm": 9,
+      "year": 1988,
+      "variable": "dead_m3_ha",
+      "metric": 85.1,
+      "converted_English": 84.59669421487604
+    },
+    {
+      "site": "hoskins",
+      "arm": 9,
+      "year": 1993,
+      "variable": "dead_m3_ha",
+      "metric": 85.2,
+      "converted_English": 84.66666666666667
+    },
+    {
+      "site": "hoskins",
+      "arm": 9,
+      "year": 1998,
+      "variable": "dead_m3_ha",
+      "metric": 91.3,
+      "converted_English": 90.75426997245181
+    },
+    {
+      "site": "iron",
+      "arm": 9,
+      "year": 1966,
+      "variable": "n_ha",
+      "metric": 3153.0,
+      "converted_English": 3155.5357213357015
+    },
+    {
+      "site": "iron",
+      "arm": 9,
+      "year": 1970,
+      "variable": "n_ha",
+      "metric": 3092.0,
+      "converted_English": 3093.7593759689103
+    },
+    {
+      "site": "iron",
+      "arm": 9,
+      "year": 1984,
+      "variable": "n_ha",
+      "metric": 2239.0,
+      "converted_English": 2241.2458099071896
+    },
+    {
+      "site": "rocky",
+      "arm": 5,
+      "year": 1965,
+      "variable": "n_ha",
+      "metric": 932.0,
+      "converted_English": 934.0583419458851
+    },
+    {
+      "site": "rocky",
+      "arm": 9,
+      "year": 1976,
+      "variable": "n_ha",
+      "metric": 3227.0,
+      "converted_English": 3229.6673357758514
+    },
+    {
+      "site": "stampede",
+      "arm": 1,
+      "year": 1973,
+      "variable": "dead_m3_ha",
+      "metric": 1.1,
+      "converted_English": 0.559779614325069
+    },
+    {
+      "site": "stampede",
+      "arm": 1,
+      "year": 1978,
+      "variable": "dead_m3_ha",
+      "metric": 0.6,
+      "converted_English": 0.06997245179063362
+    },
+    {
+      "site": "stampede",
+      "arm": 1,
+      "year": 1998,
+      "variable": "qmd_cm",
+      "metric": 48.7,
+      "converted_English": 48.514
+    },
+    {
+      "site": "stampede",
+      "arm": 1,
+      "year": 1998,
+      "variable": "dead_m3_ha",
+      "metric": 8.4,
+      "converted_English": 7.906887052341599
+    },
+    {
+      "site": "stampede",
+      "arm": 2,
+      "year": 1973,
+      "variable": "dead_m3_ha",
+      "metric": 1.8,
+      "converted_English": 1.259504132231405
+    },
+    {
+      "site": "stampede",
+      "arm": 2,
+      "year": 1978,
+      "variable": "dead_m3_ha",
+      "metric": 3.0,
+      "converted_English": 2.51900826446281
+    },
+    {
+      "site": "stampede",
+      "arm": 2,
+      "year": 1988,
+      "variable": "dead_m3_ha",
+      "metric": 18.7,
+      "converted_English": 18.19283746556474
+    },
+    {
+      "site": "stampede",
+      "arm": 2,
+      "year": 1993,
+      "variable": "dead_m3_ha",
+      "metric": 1.7,
+      "converted_English": 1.1895316804407714
+    },
+    {
+      "site": "stampede",
+      "arm": 2,
+      "year": 1998,
+      "variable": "dead_m3_ha",
+      "metric": 18.5,
+      "converted_English": 18.052892561983473
+    },
+    {
+      "site": "stampede",
+      "arm": 3,
+      "year": 1973,
+      "variable": "dead_m3_ha",
+      "metric": 1.0,
+      "converted_English": 0.559779614325069
+    },
+    {
+      "site": "stampede",
+      "arm": 3,
+      "year": 1983,
+      "variable": "dead_m3_ha",
+      "metric": 0.6,
+      "converted_English": 0.13994490358126724
+    },
+    {
+      "site": "stampede",
+      "arm": 4,
+      "year": 1973,
+      "variable": "dead_m3_ha",
+      "metric": 1.3,
+      "converted_English": 0.7696969696969698
+    },
+    {
+      "site": "stampede",
+      "arm": 4,
+      "year": 1978,
+      "variable": "dead_m3_ha",
+      "metric": 2.2,
+      "converted_English": 1.7493112947658402
+    },
+    {
+      "site": "stampede",
+      "arm": 4,
+      "year": 1983,
+      "variable": "dead_m3_ha",
+      "metric": 2.6,
+      "converted_English": 2.0991735537190084
+    },
+    {
+      "site": "stampede",
+      "arm": 5,
+      "year": 1973,
+      "variable": "dead_m3_ha",
+      "metric": 0.6,
+      "converted_English": 0.13994490358126724
+    },
+    {
+      "site": "stampede",
+      "arm": 5,
+      "year": 1983,
+      "variable": "qmd_cm",
+      "metric": 28.4,
+      "converted_English": 28.194
+    },
+    {
+      "site": "stampede",
+      "arm": 5,
+      "year": 1993,
+      "variable": "dead_m3_ha",
+      "metric": 1.3,
+      "converted_English": 0.8396694214876034
+    },
+    {
+      "site": "stampede",
+      "arm": 5,
+      "year": 1998,
+      "variable": "dead_m3_ha",
+      "metric": 13.5,
+      "converted_English": 12.94490358126722
+    },
+    {
+      "site": "stampede",
+      "arm": 6,
+      "year": 1973,
+      "variable": "dead_m3_ha",
+      "metric": 0.7,
+      "converted_English": 0.20991735537190084
+    },
+    {
+      "site": "stampede",
+      "arm": 6,
+      "year": 1978,
+      "variable": "dead_m3_ha",
+      "metric": 0.7,
+      "converted_English": 0.20991735537190084
+    },
+    {
+      "site": "stampede",
+      "arm": 6,
+      "year": 1988,
+      "variable": "dead_m3_ha",
+      "metric": 2.0,
+      "converted_English": 1.5393939393939395
+    },
+    {
+      "site": "stampede",
+      "arm": 6,
+      "year": 1993,
+      "variable": "dead_m3_ha",
+      "metric": 4.1,
+      "converted_English": 3.5685950413223146
+    },
+    {
+      "site": "stampede",
+      "arm": 6,
+      "year": 1998,
+      "variable": "dead_m3_ha",
+      "metric": 1.5,
+      "converted_English": 0.9796143250688706
+    },
+    {
+      "site": "stampede",
+      "arm": 7,
+      "year": 1973,
+      "variable": "dead_m3_ha",
+      "metric": 0.6,
+      "converted_English": 0.06997245179063362
+    },
+    {
+      "site": "stampede",
+      "arm": 7,
+      "year": 1978,
+      "variable": "dead_m3_ha",
+      "metric": 1.7,
+      "converted_English": 1.1895316804407714
+    },
+    {
+      "site": "stampede",
+      "arm": 7,
+      "year": 1983,
+      "variable": "dead_m3_ha",
+      "metric": 0.8,
+      "converted_English": 0.3498622589531681
+    },
+    {
+      "site": "stampede",
+      "arm": 7,
+      "year": 1993,
+      "variable": "dead_m3_ha",
+      "metric": 9.8,
+      "converted_English": 9.306336088154271
+    },
+    {
+      "site": "stampede",
+      "arm": 7,
+      "year": 1998,
+      "variable": "dead_m3_ha",
+      "metric": 5.0,
+      "converted_English": 4.548209366391185
+    },
+    {
+      "site": "stampede",
+      "arm": 8,
+      "year": 1978,
+      "variable": "dead_m3_ha",
+      "metric": 1.2,
+      "converted_English": 0.6997245179063362
+    },
+    {
+      "site": "stampede",
+      "arm": 8,
+      "year": 1988,
+      "variable": "dead_m3_ha",
+      "metric": 1.4,
+      "converted_English": 0.9096418732782371
+    },
+    {
+      "site": "stampede",
+      "arm": 8,
+      "year": 1998,
+      "variable": "dead_m3_ha",
+      "metric": 5.1,
+      "converted_English": 4.618181818181818
+    },
+    {
+      "site": "stampede",
+      "arm": 9,
+      "year": 1973,
+      "variable": "dead_m3_ha",
+      "metric": 2.1,
+      "converted_English": 1.5393939393939395
+    },
+    {
+      "site": "stampede",
+      "arm": 9,
+      "year": 1978,
+      "variable": "dead_m3_ha",
+      "metric": 4.9,
+      "converted_English": 4.4082644628099175
+    },
+    {
+      "site": "stampede",
+      "arm": 9,
+      "year": 1983,
+      "variable": "dead_m3_ha",
+      "metric": 11.0,
+      "converted_English": 10.425895316804409
+    },
+    {
+      "site": "stampede",
+      "arm": 9,
+      "year": 1988,
+      "variable": "dead_m3_ha",
+      "metric": 14.0,
+      "converted_English": 13.434710743801654
+    },
+    {
+      "site": "stampede",
+      "arm": 9,
+      "year": 1993,
+      "variable": "dead_m3_ha",
+      "metric": 27.5,
+      "converted_English": 27.009366391184574
+    },
+    {
+      "site": "stampede",
+      "arm": 9,
+      "year": 1998,
+      "variable": "dead_m3_ha",
+      "metric": 13.5,
+      "converted_English": 13.014876033057853
+    }
+  ],
+  "alternative_primary_targets": {
+    "signed_yield_rate": {
+      "full": {
+        "mae": 1.2057379506094812,
+        "rmse": 1.8618610014295676,
+        "bias": -1.0705896057228979,
+        "mean": 1.0865076164993235
+      },
+      "linear": {
+        "mae": 1.6853130160497767,
+        "rmse": 2.2665860835905325,
+        "bias": -1.6613349051200605,
+        "mean": 0.49576231710216084
+      },
+      "zero": {
+        "mae": 2.1570972222222213,
+        "rmse": 2.659080167645,
+        "bias": -2.1570972222222213,
+        "mean": 0.0
+      }
+    },
+    "english_rate": {
+      "full": {
+        "mae": 1.202961358935166,
+        "rmse": 1.8596375282990782,
+        "bias": -1.0668654321691797,
+        "mean": 1.0865076164993235
+      },
+      "linear": {
+        "mae": 1.6826050653304627,
+        "rmse": 2.263431549405589,
+        "bias": -1.6576107315663426,
+        "mean": 0.49576231710216084
+      },
+      "zero": {
+        "mae": 2.1533730486685037,
+        "rmse": 2.6556857901050623,
+        "bias": -2.1533730486685037,
+        "mean": 0.0
+      }
+    },
+    "lowest_reported": {
+      "full": {
+        "mae": 1.202212698084232,
+        "rmse": 1.8587222613971313,
+        "bias": -1.0646156234761885,
+        "mean": 1.0865076164993235
+      },
+      "linear": {
+        "mae": 1.680685835149869,
+        "rmse": 2.262100027400378,
+        "bias": -1.655360922873351,
+        "mean": 0.49576231710216084
+      },
+      "zero": {
+        "mae": 2.151123239975512,
+        "rmse": 2.6541275990094193,
+        "bias": -2.151123239975512,
+        "mean": 0.0
+      }
+    },
+    "highest_reported": {
+      "full": {
+        "mae": 1.2256044207686,
+        "rmse": 1.8931220950675125,
+        "bias": -1.1434662892245824,
+        "mean": 1.0865076164993235
+      },
+      "linear": {
+        "mae": 1.7415230328847942,
+        "rmse": 2.3143351088404627,
+        "bias": -1.734211588621745,
+        "mean": 0.49576231710216084
+      },
+      "zero": {
+        "mae": 2.229973905723906,
+        "rmse": 2.713517341734053,
+        "bias": -2.229973905723906,
+        "mean": 0.0
+      }
+    }
+  },
+  "target_only_gain_range_m3_ha_year": [
+    0.478473137065637,
+    0.515918612116194
+  ],
+  "primary_rows_over_yield_rounding_tolerance": 16,
+  "primary_rows_over_unit_mortality_rounding_tolerance": 16
+}
