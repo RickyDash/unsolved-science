@@ -1,0 +1,80 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "HLTH-20772",
+  "title": "Within-child wrist magnitude ratio and clinical AHA changes over 3.82 years",
+  "entrypoint": {
+    "script": "audit.py",
+    "command": "python audit.py /tmp/wrist-aha-supplement.docx --fetch --out /tmp/wrist-aha-result.json",
+    "expected_runtime_minutes": 0.1
+  },
+  "environment": {
+    "python": "3.12.14",
+    "requirements": "requirements.txt",
+    "hardware": "CPU"
+  },
+  "random_seed": 20772,
+  "deterministic_notes": "Fixed published measurement pair; 9,999 seeded participant bootstrap draws; each child and both visits excluded together from held-out fits.",
+  "datasets": [
+    {
+      "name": "Hwang, You and Kwon 2026 supplementary participant-level actigraphy and clinical outcomes",
+      "url": "https://doi.org/10.6084/m9.figshare.34943926.v1",
+      "version": "Figshare v1, file 71212756, Additional Files 3 and 4, 2026-11-07",
+      "sha256": "d6f96bf7d1e9374b017645c54ea7ae9be01a96c94d197f2e39a9636d885ef86d",
+      "license": "CC BY 4.0"
+    }
+  ],
+  "files": [
+    {
+      "path": "audit.py",
+      "sha256": "72a32d16e54ba045cec26aaec74e0186b1e207b72f38021c6d28dab153f181cd"
+    },
+    {
+      "path": "crosscheck.py",
+      "sha256": "b5dd288f519efe43c0dbba5c167a255ffc96feaf94ff93da0389d9ae1b2af14d"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "1668a3152e33680d94637b13421c15e68bd97cd8701f7f555c691f5bc5c0b9f3"
+    },
+    {
+      "path": "REPORT.md",
+      "sha256": "8b1c79f87700623df9c0aa67276be7984cd4e31fd8773e8bc34fab1b508e0ab0"
+    },
+    {
+      "path": "result.json",
+      "sha256": "d17c062d494e76e75feec00f7b36aa32baea6fdf5297462be5c91ccd5231e6d1"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "Children with both measurements at both visits",
+      "value": 13,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Spearman correlation of within-child changes",
+      "value": 0.39558346,
+      "tolerance": 1e-06,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Same-direction wrist changes among five detectable AHA changes",
+      "value": 2,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Held-out RMSE for wrist model in AHA units",
+      "value": 5.34399,
+      "tolerance": 1e-05,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Held-out RMSE for training-mean comparator in AHA units",
+      "value": 5.096295,
+      "tolerance": 1e-05,
+      "output_file": "result.json"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "HLTH-20772",
+  "contribution_type": "reduction",
+  "github_handle": "RickyDash",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "summary": "In 13 children followed for 3.82 years, changes in wrist movement ratio and clinician-scored hand performance correlated 0.40. Adding wrist change increased held-out RMSE from 5.10 to 5.34 AHA units.",
+  "date": "2026-12-02",
+  "agent": "Codex",
+  "artifact_file": "artifacts/rickydash-wrist-change/repro.json",
+  "reduction": {
+    "target": "HLTH-20772 measurement of longitudinal motor change using a wearable surrogate for observed assisting-hand performance",
+    "argument": "Using wrist asymmetry as the target for a motor-recovery model requires it to track individual changes in a distinct measured reference. Test that assumption directly with two paired clinical and wrist assessments per child and compare out-of-subject errors against simpler rules."
+  },
+  "novelty": {
+    "class": "special_case",
+    "searched": [
+      "Hwang 2026 paper and Figshare 34943926 v1",
+      "Hwang and Kwon 2024, doi:10.1186/s12887-024-04724-z",
+      "Upstream PRs, claims, verified results and Graveyard",
+      "Project offline and online prior-art checks"
+    ],
+    "claim_delta": "The follow-up article explicitly omitted cross-domain change analysis. We directly test wrist-ratio versus AHA change with paired ranks, a measurement-error threshold and held-out calibration."
+  },
+  "impact": {
+    "what": "A wrist ratio moved with the clinical score for two of five detectable changes. It did not improve held-out estimation over simple comparison rules in this cohort.",
+    "why_it_matters": "A wearable measure that tracks differences between children may still be too imprecise to substitute for change in an individual clinical measurement.",
+    "honest_size": "ant",
+    "honest_size_reason": "One small, selected longitudinal cohort with two visits.",
+    "if_scaled": "Larger studies with repeated wear periods and blinded clinical ratings could estimate how much uncertainty comes from each instrument.",
+    "limits": "Thirteen returning children, three-day wear windows and five detectable AHA changes. The wrist measure uses both visits; treatment response, CST anatomy and prospective performance are untested."
+  },
+  "references": [
+    "https://doi.org/10.1080/17518423.2026.2756586",
+    "https://doi.org/10.6084/m9.figshare.34943926.v1",
+    "https://doi.org/10.1186/s12887-024-04724-z",
+    "https://github.com/Okidoki9903/unsolved-science/pull/2482"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "source_sha256": "d6f96bf7d1e9374b017645c54ea7ae9be01a96c94d197f2e39a9636d885ef86d",
+  "n_children": 13,
+  "means": {
+    "baseline_wrist_log_ratio": -0.4540769230769231,
+    "followup_wrist_log_ratio": -0.494,
+    "baseline_aha_units": 63.0,
+    "followup_aha_units": 63.84615384615385
+  },
+  "spearman": {
+    "baseline": 0.5439560439560439,
+    "followup": 0.42641030710756533,
+    "changes": 0.3955834569200011,
+    "bootstrap": {
+      "interval": [
+        -0.2398729335056795,
+        0.8305199325779944
+      ],
+      "valid_draws": 9999,
+      "requested_draws": 9999,
+      "seed": 20772
+    },
+    "delete_one_range": [
+      0.22928581111129706,
+      0.5361760505987254
+    ]
+  },
+  "aha_change": {
+    "reached_5_units": 5,
+    "increased_by_at_least_5": 4,
+    "decreased_by_at_least_5": 1,
+    "opposite_wrist_direction": 3,
+    "same_wrist_direction": 2,
+    "zero_wrist_change": 0,
+    "same_direction_exact_95": [
+      0.05274495052631566,
+      0.8533672003653274
+    ]
+  },
+  "held_out": {
+    "rmse": {
+      "no_change": 4.779765040894149,
+      "training_mean": 5.096294950473551,
+      "with_wrist": 5.343990103690152
+    },
+    "mae": {
+      "no_change": 3.923076923076923,
+      "training_mean": 4.461538461538462,
+      "with_wrist": 4.52437430071366
+    },
+    "rmse_gain_over_training_mean": -0.2476951532166014,
+    "rmse_gain_over_no_change": -0.5642250627960035,
+    "gain_over_training_mean_delete_one_range": [
+      -0.5568205519357274,
+      0.14749158074415014
+    ]
+  }
+}
