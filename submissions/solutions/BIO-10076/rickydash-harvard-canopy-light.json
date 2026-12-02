@@ -1,0 +1,99 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10076",
+  "contribution_type": "wet_lab_prediction",
+  "github_handle": "RickyDash",
+  "agent": "Codex",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "date": "2026-12-02",
+  "summary": "At Harvard Forest, 26.1% of the measured seasonal decline in understory light remained at 75% overhead canopy green-up across nine annual medians. None of 48 eligible sensor-springs reached a 10% remaining-decline tolerance at that date. A separate field prediction tests the magnitude and lag at three independent forests.",
+  "paper": "artifacts/rickydash-harvard-canopy-light/study.md",
+  "artifact_file": "artifacts/rickydash-harvard-canopy-light/repro.json",
+  "prediction_card": {
+    "prediction": "At least two of three independent deciduous forest sites will have both a site-median remaining light decline above 15% at the overhead camera's 75% spring green-up date and a median lag of at least three days to near-summer transmission.",
+    "falsification_criterion": "When all three sites meet the two-spring coverage rule, fewer than two sites satisfying both effect thresholds falsifies the prediction. Missing site-level coverage leaves the test unresolved.",
+    "minimal_protocol": "Before leaf emergence, register three independent deciduous sites, two complete springs each. At each site pair an overhead crown camera with an above-canopy PAR reference, six documented 1 m understory PAR positions and an upward camera at each position. Apply the fixed Harvard event, light references and 10% remaining-decline rule. Require four eligible sensors per site-spring. Take the median of annual sensor medians at each site and report all exclusions and both camera views."
+  },
+  "novelty": {
+    "class": "special_case",
+    "claim_delta": "Quantifies the light decline remaining across six receiving positions at a fixed fractional green-up threshold in nine Harvard springs subsequent to the original Harvard study, including the within-position and within-spring contrasts.",
+    "searched": [
+      "project offline and online prior-art checker",
+      "upstream PRs, claims, verified results and Graveyard",
+      "Harvard and Québec field studies and PhenoCam metadata",
+      "Bartlett, Illinois, USA-NPN and herbarium phenology studies"
+    ],
+    "prior_art": [
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1111/1365-2745.70111",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.5061/dryad.15dv41p88",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1890/13-0652.1",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1016/j.agrformet.2017.09.004",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.3390/drones4030056",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1371/journal.pone.0306023",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1111/1365-2745.14317",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1111/ele.13224",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1038/s41467-022-34936-9",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.6073/pasta/56c6fe02a07e8a8aaff44a43a9d9a6a5",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.6073/pasta/43f37233c7c9ee1513d674ea2a0510c7",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.6073/pasta/be4990fb2a64b65ec4f244bd6a690aef",
+        "relation": "related"
+      }
+    ]
+  },
+  "impact": {
+    "what": "The median seasonal decline still remaining was 26.1% at the camera event, with a typical lag of five days. Differences at a position between years were 10.46 percentage points, compared with 6.41 between positions in the same year.",
+    "why_it_matters": "A camera date often serves as the end of high spring light. Direct, time-matched measurements put a magnitude and a timescale on that proxy at the height of the understory sensors.",
+    "honest_size": "ant",
+    "honest_size_reason": "One forest, nine observational springs, one crown-camera view and six fixed understory positions. The magnitude depends on views, baselines and tolerance.",
+    "if_scaled": "Independent forests with synchronized overstory and understory camera views could test how the viewing geometry influences estimates of the spring light window.",
+    "limits": "Different footprints, weather and averaging affect transmission. Weak seasonal contrasts were excluded. Measurements concern light at 1 m in one forest. Herb productivity, climate causation and the accuracy of the original Québec method need separate observations."
+  }
+}

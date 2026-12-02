@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10076",
+  "title": "Remaining decline in field-measured understory light at a spring crown-camera threshold",
+  "entrypoint": {
+    "script": "analyze.py",
+    "command": "python analyze.py --input input --out /tmp/harvard-canopy-results"
+  },
+  "environment": {
+    "python": "3.12.14",
+    "requirements": "requirements.txt",
+    "hardware": "CPU. Standard-library primary analysis, NumPy and pandas verification, Matplotlib figure."
+  },
+  "random_seed": 0,
+  "deterministic_notes": "Exact compact source values and all calendar decisions are frozen. No stochastic inference. verify.py independently recomputes the full row table from the three raw sources or the archived excerpts.",
+  "datasets": [
+    {
+      "name": "Munger and Wofsy (2024), Harvard Forest HF004 v36, final measured product",
+      "url": "https://harvardforest1.fas.harvard.edu/data/p00/hf004/hf004-01-final.csv",
+      "sha256": "3aadde014eb2649c8e96bca066e19ba81a742cd2a2f9cb0c4376457140d9d12a",
+      "version": "HF004 v36 / hf004-01",
+      "license": "CC0-1.0"
+    },
+    {
+      "name": "Munger and Hadley (2025), Harvard Forest HF206 v30, EMS understory",
+      "url": "https://harvardforest1.fas.harvard.edu/data/p20/hf206/hf206-05-EMS-understory.csv",
+      "sha256": "704cd9fe1cf7205bc101d46aeef6f3feeaff6c95987eed19013673025ea4e505",
+      "version": "HF206 v30 / hf206-05",
+      "license": "CC0-1.0"
+    },
+    {
+      "name": "PhenoCam Network, site harvard, deciduous foreground DB_0001, one-day provisional summary; archived raw-byte digest and selected original values",
+      "url": "https://phenocam.nau.edu/data/archive/harvard/ROI/harvard_DB_0001_1day.csv",
+      "sha256": "7d272c5f0f0f8249a0444f1bb1c0f9081ea25dfcea2c374de3ecca4600850dc4",
+      "version": "Harvard DB_0001 one-day, updated 2026-12-02 10:59:37",
+      "license": "CC-BY-4.0"
+    }
+  ],
+  "files": [
+    {
+      "path": "analyze.py",
+      "sha256": "41ba259fe3424ecbe2087a2815dafa0017912cf44a97f184aa672c23288c6e63"
+    },
+    {
+      "path": "canopy-light.png",
+      "sha256": "e9100caf02f7184666858f3b92041e20f0b1386229b06aa16bf726a6784d2de4"
+    },
+    {
+      "path": "design.md",
+      "sha256": "65557543ba9a561d264c2974a6ad4e4439e469e17ecc5cf0fc7e9b4dd06e9f77"
+    },
+    {
+      "path": "fetch.py",
+      "sha256": "96cf1ab5a2762480ccfbc3ae7c3cb83274f2e5148d099610d972ea83929b2c3c"
+    },
+    {
+      "path": "figure.py",
+      "sha256": "9a7dd77b9206f3775b8f3b5c9e68c169398254c8a729ad53f6dff519e77c92f3"
+    },
+    {
+      "path": "input/above.csv.gz",
+      "sha256": "2e1dda2fe346f93ca96bad9944be6a3975f867a9b26d243bb838966bc720776f"
+    },
+    {
+      "path": "input/camera.csv.gz",
+      "sha256": "012d865b857ae1dfcad7336fe47574a91cbf74632f6bdd3888255570c6ae156f"
+    },
+    {
+      "path": "input/under.csv.gz",
+      "sha256": "026f2eaf44a2686d26454c487c147c7f66e49416bb8f154a123f0336b7c259fc"
+    },
+    {
+      "path": "prior-art.json",
+      "sha256": "9add45bae22844ed4e075f278405051265672a353f7f2ecba31c731fdb81a005"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "4a3b8f655b2cbaa5e7a06fea1584c7553e94ef3ff58161798cb4c120fd627c3a"
+    },
+    {
+      "path": "results/results.json",
+      "sha256": "08467c6b092e90d9afe81a988179746e386c8511e2dae9765e26aeb0d1042e87"
+    },
+    {
+      "path": "results/sensor_year.csv",
+      "sha256": "0ad6fd7bfe2177f42194a783504de4d4e312d9beebc3331d6d29d5e70b9d1426"
+    },
+    {
+      "path": "sources.json",
+      "sha256": "139790d0fba9c5b7d39e85f748a0e712fc85edb054253e9050687d2588fa7b23"
+    },
+    {
+      "path": "study.md",
+      "sha256": "0d95fde7278fb5e2634afed2a8fe66d78ee09bf2cbf088d3d8420179fc27f7b9"
+    },
+    {
+      "path": "verify.py",
+      "sha256": "6e8ee0933a95ec88eef508ab79a1e53a83008acd840388ada7fa67e43a8517d5"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "eligible sensor-springs",
+      "value": 48,
+      "tolerance": 1e-06,
+      "output_file": "results/results.json"
+    },
+    {
+      "metric": "springs",
+      "value": 9,
+      "tolerance": 1e-06,
+      "output_file": "results/results.json"
+    },
+    {
+      "metric": "understory positions",
+      "value": 6,
+      "tolerance": 1e-06,
+      "output_file": "results/results.json"
+    },
+    {
+      "metric": "median of annual median remaining fractions",
+      "value": 0.26069626466888884,
+      "tolerance": 1e-06,
+      "output_file": "results/results.json"
+    },
+    {
+      "metric": "number meeting the 10 percent tolerance",
+      "value": 0,
+      "tolerance": 1e-06,
+      "output_file": "results/results.json"
+    },
+    {
+      "metric": "supported date lags",
+      "value": 47,
+      "tolerance": 1e-06,
+      "output_file": "results/results.json"
+    },
+    {
+      "metric": "median of annual median lags in days",
+      "value": 5.0,
+      "tolerance": 1e-06,
+      "output_file": "results/results.json"
+    },
+    {
+      "metric": "typical same-year between-position difference in fraction",
+      "value": 0.06405153600506708,
+      "tolerance": 1e-06,
+      "output_file": "results/results.json"
+    },
+    {
+      "metric": "typical same-position between-year difference in fraction",
+      "value": 0.10463531263818007,
+      "tolerance": 1e-06,
+      "output_file": "results/results.json"
+    },
+    {
+      "metric": "balanced-panel median remaining fraction",
+      "value": 0.26560638858941293,
+      "tolerance": 1e-06,
+      "output_file": "results/results.json"
+    },
+    {
+      "metric": "median paired event-minus-summer difference in transmission",
+      "value": 0.08387141362827064,
+      "tolerance": 1e-06,
+      "output_file": "results/results.json"
+    }
+  ]
+}

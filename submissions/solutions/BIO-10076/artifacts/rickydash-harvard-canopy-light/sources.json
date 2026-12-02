@@ -1,0 +1,42 @@
+{
+  "above": {
+    "url": "https://harvardforest1.fas.harvard.edu/data/p00/hf004/hf004-01-final.csv",
+    "source": "Munger and Wofsy (2024), Harvard Forest HF004 v36, final measured product",
+    "doi": "10.6073/pasta/56c6fe02a07e8a8aaff44a43a9d9a6a5",
+    "license": "CC0-1.0",
+    "raw_sha256": "3aadde014eb2649c8e96bca066e19ba81a742cd2a2f9cb0c4376457140d9d12a",
+    "raw_bytes": 69028915,
+    "rows": 7875,
+    "selected_sha256": "efde8e71ff1e72ede0db514e291384eb5e5aa34ae39aa46b660b150d43b0a5d7",
+    "metadata": "https://harvardforest1.fas.harvard.edu/exist/apps/datasets/showData.html?id=HF004",
+    "metadata_sha256_at_collection": "d9213a4c44dd9df96db955bd9401f1996a30e4e1f6a0aab1d6324408bca3bd43"
+  },
+  "under": {
+    "url": "https://harvardforest1.fas.harvard.edu/data/p20/hf206/hf206-05-EMS-understory.csv",
+    "source": "Munger and Hadley (2025), Harvard Forest HF206 v30, EMS understory",
+    "doi": "10.6073/pasta/43f37233c7c9ee1513d674ea2a0510c7",
+    "license": "CC0-1.0",
+    "raw_sha256": "704cd9fe1cf7205bc101d46aeef6f3feeaff6c95987eed19013673025ea4e505",
+    "raw_bytes": 140204112,
+    "rows": 15750,
+    "selected_sha256": "d3141a537dac2fc54f6f2d7f93be5f9a8304d74af8ff69375bfe09c51d4eadda",
+    "metadata": "https://harvardforest1.fas.harvard.edu/exist/apps/datasets/showData.html?id=HF206",
+    "metadata_sha256_at_collection": "292541723c6bc3cd65dd0ac866b1209bf40c4d43fbb8bd5c23c49efe946ab968"
+  },
+  "camera": {
+    "url": "https://phenocam.nau.edu/data/archive/harvard/ROI/harvard_DB_0001_1day.csv",
+    "source": "PhenoCam Network, site harvard, deciduous foreground DB_0001, one-day provisional summary; archived raw-byte digest and selected original values",
+    "metadata": "https://phenocam.nau.edu/webcam/roi/harvard/DB_0001/",
+    "license": "CC-BY-4.0",
+    "terms": "https://phenocam.nau.edu/webcam/fairuse_statement/",
+    "raw_sha256": "7d272c5f0f0f8249a0444f1bb1c0f9081ea25dfcea2c374de3ecca4600850dc4",
+    "raw_bytes": 1695119,
+    "rows": 1125,
+    "selected_sha256": "78602acead835873906517080dbccf4d8760c0c913ef118bd8f0a5df086bb91d",
+    "metadata_sha256_at_collection": "b107a342510f9d0f1bceebde0514f94d1a461522975875b278a216a712cece00",
+    "header_creation_date": "2022-07-28",
+    "header_update_date_time": "2026-12-02 10:59:37 (clock as printed)",
+    "credit": "PhenoCam Network and Harvard EMS camera contributors",
+    "modifications": "Selected dates and columns, retained unrounded values and archived the extract using gzip."
+  }
+}

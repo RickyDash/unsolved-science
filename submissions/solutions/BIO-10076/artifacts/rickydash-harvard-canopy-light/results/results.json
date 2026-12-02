@@ -1,0 +1,1001 @@
+{
+  "comparisons": {
+    "primary": {
+      "eligible": 48,
+      "years": 9,
+      "plots": 6,
+      "median_annual_remaining": 0.26069626466888884,
+      "min_annual_remaining": 0.15825870367334754,
+      "max_annual_remaining": 0.3718170539859929,
+      "near_summer_count": 0,
+      "lag_count": 47,
+      "median_annual_lag_days": 5.0,
+      "within_year_pair_difference": 0.06405153600506708,
+      "within_plot_pair_difference": 0.10463531263818007,
+      "pair_differences_by_year": {
+        "2015": 0.08950778190422119,
+        "2016": 0.09237306039295223,
+        "2017": 0.042389613212437935,
+        "2018": 0.05367677721947883,
+        "2019": 0.06405153600506708,
+        "2020": 0.03873606210036362,
+        "2021": 0.08959426663126802,
+        "2022": 0.0469381646163963,
+        "2023": 0.12041560734448467
+      },
+      "pair_differences_by_plot": {
+        "b2": 0.10078305464309989,
+        "c2": 0.0670592425945053,
+        "c3": 0.10848757063326026,
+        "e3": 0.13558429332874145,
+        "f2": 0.08055807452982636,
+        "f3": 0.1136843205277643
+      },
+      "annual": {
+        "2015": {
+          "plots": 3,
+          "camera_doy": 138,
+          "median_remaining": 0.19527546369860607,
+          "near_summer": 0,
+          "median_lag_days": 5
+        },
+        "2016": {
+          "plots": 6,
+          "camera_doy": 145,
+          "median_remaining": 0.15825870367334754,
+          "near_summer": 0,
+          "median_lag_days": 2.0
+        },
+        "2017": {
+          "plots": 6,
+          "camera_doy": 143,
+          "median_remaining": 0.16099806488309837,
+          "near_summer": 0,
+          "median_lag_days": 7.0
+        },
+        "2018": {
+          "plots": 6,
+          "camera_doy": 139,
+          "median_remaining": 0.31480462656838304,
+          "near_summer": 0,
+          "median_lag_days": 5.0
+        },
+        "2019": {
+          "plots": 6,
+          "camera_doy": 143,
+          "median_remaining": 0.3194841015259616,
+          "near_summer": 0,
+          "median_lag_days": 8
+        },
+        "2020": {
+          "plots": 6,
+          "camera_doy": 146,
+          "median_remaining": 0.26069626466888884,
+          "near_summer": 0,
+          "median_lag_days": 4.0
+        },
+        "2021": {
+          "plots": 5,
+          "camera_doy": 140,
+          "median_remaining": 0.18085719796873523,
+          "near_summer": 0,
+          "median_lag_days": 3
+        },
+        "2022": {
+          "plots": 5,
+          "camera_doy": 139,
+          "median_remaining": 0.3718170539859929,
+          "near_summer": 0,
+          "median_lag_days": 5
+        },
+        "2023": {
+          "plots": 5,
+          "camera_doy": 134,
+          "median_remaining": 0.2788464999377747,
+          "near_summer": 0,
+          "median_lag_days": 10
+        }
+      }
+    },
+    "gcc50": {
+      "eligible": 48,
+      "years": 9,
+      "plots": 6,
+      "median_annual_remaining": 0.51462729306566,
+      "min_annual_remaining": 0.2978418414043389,
+      "max_annual_remaining": 0.8739016024775265,
+      "near_summer_count": 0,
+      "lag_count": 47,
+      "median_annual_lag_days": 9,
+      "within_year_pair_difference": 0.11520288061180023,
+      "within_plot_pair_difference": 0.17055051645304076,
+      "pair_differences_by_year": {
+        "2015": 0.4615059521724268,
+        "2016": 0.11520288061180023,
+        "2017": 0.09117793667668805,
+        "2018": 0.12454417642792093,
+        "2019": 0.0648807534593353,
+        "2020": 0.08557688227376037,
+        "2021": 0.12636050262613097,
+        "2022": 0.061486691315063235,
+        "2023": 0.14215932906290984
+      },
+      "pair_differences_by_plot": {
+        "b2": 0.18578362761808517,
+        "c2": 0.11527071542486417,
+        "c3": 0.1449252779892119,
+        "e3": 0.1672905978113752,
+        "f2": 0.20489301943798488,
+        "f3": 0.17381043509470628
+      },
+      "annual": {
+        "2015": {
+          "plots": 3,
+          "camera_doy": 131,
+          "median_remaining": 0.8739016024775265,
+          "near_summer": 0,
+          "median_lag_days": 12
+        },
+        "2016": {
+          "plots": 6,
+          "camera_doy": 140,
+          "median_remaining": 0.469775380670687,
+          "near_summer": 0,
+          "median_lag_days": 7.0
+        },
+        "2017": {
+          "plots": 6,
+          "camera_doy": 138,
+          "median_remaining": 0.2978418414043389,
+          "near_summer": 0,
+          "median_lag_days": 12.0
+        },
+        "2018": {
+          "plots": 6,
+          "camera_doy": 135,
+          "median_remaining": 0.6256559003559949,
+          "near_summer": 0,
+          "median_lag_days": 9.0
+        },
+        "2019": {
+          "plots": 6,
+          "camera_doy": 140,
+          "median_remaining": 0.4334950763534774,
+          "near_summer": 0,
+          "median_lag_days": 11
+        },
+        "2020": {
+          "plots": 6,
+          "camera_doy": 143,
+          "median_remaining": 0.40305166307517115,
+          "near_summer": 0,
+          "median_lag_days": 7.0
+        },
+        "2021": {
+          "plots": 5,
+          "camera_doy": 136,
+          "median_remaining": 0.51462729306566,
+          "near_summer": 0,
+          "median_lag_days": 7
+        },
+        "2022": {
+          "plots": 5,
+          "camera_doy": 135,
+          "median_remaining": 0.6248511791475592,
+          "near_summer": 0,
+          "median_lag_days": 9
+        },
+        "2023": {
+          "plots": 5,
+          "camera_doy": 131,
+          "median_remaining": 0.6142120617367257,
+          "near_summer": 0,
+          "median_lag_days": 13
+        }
+      }
+    },
+    "gcc90": {
+      "eligible": 48,
+      "years": 9,
+      "plots": 6,
+      "median_annual_remaining": 0.1416430185535327,
+      "min_annual_remaining": 0.07411442133324607,
+      "max_annual_remaining": 0.19694565271383108,
+      "near_summer_count": 12,
+      "lag_count": 47,
+      "median_annual_lag_days": 2.0,
+      "within_year_pair_difference": 0.05274901518703766,
+      "within_plot_pair_difference": 0.056078669220008495,
+      "pair_differences_by_year": {
+        "2015": 0.11768314986166094,
+        "2016": 0.045690200231048,
+        "2017": 0.07246619855146628,
+        "2018": 0.041964203300071556,
+        "2019": 0.07994286232676398,
+        "2020": 0.028830722395476585,
+        "2021": 0.05274901518703766,
+        "2022": 0.046295165207657904,
+        "2023": 0.10696233404735937
+      },
+      "pair_differences_by_plot": {
+        "b2": 0.03936140097638812,
+        "c2": 0.04408329617658678,
+        "c3": 0.0486410733190526,
+        "e3": 0.09542508429465829,
+        "f2": 0.08167143883895307,
+        "f3": 0.0635162651209644
+      },
+      "annual": {
+        "2015": {
+          "plots": 3,
+          "camera_doy": 145,
+          "median_remaining": 0.07411442133324607,
+          "near_summer": 2,
+          "median_lag_days": -2
+        },
+        "2016": {
+          "plots": 6,
+          "camera_doy": 147,
+          "median_remaining": 0.0960107758184464,
+          "near_summer": 4,
+          "median_lag_days": 0.0
+        },
+        "2017": {
+          "plots": 6,
+          "camera_doy": 147,
+          "median_remaining": 0.14550772860751177,
+          "near_summer": 1,
+          "median_lag_days": 3.0
+        },
+        "2018": {
+          "plots": 6,
+          "camera_doy": 142,
+          "median_remaining": 0.17062825380439844,
+          "near_summer": 0,
+          "median_lag_days": 2.0
+        },
+        "2019": {
+          "plots": 6,
+          "camera_doy": 147,
+          "median_remaining": 0.18291521815481188,
+          "near_summer": 0,
+          "median_lag_days": 4
+        },
+        "2020": {
+          "plots": 6,
+          "camera_doy": 149,
+          "median_remaining": 0.11254605165742411,
+          "near_summer": 2,
+          "median_lag_days": 1.0
+        },
+        "2021": {
+          "plots": 5,
+          "camera_doy": 142,
+          "median_remaining": 0.12151961273687134,
+          "near_summer": 1,
+          "median_lag_days": 1
+        },
+        "2022": {
+          "plots": 5,
+          "camera_doy": 142,
+          "median_remaining": 0.1416430185535327,
+          "near_summer": 1,
+          "median_lag_days": 2
+        },
+        "2023": {
+          "plots": 5,
+          "camera_doy": 136,
+          "median_remaining": 0.19694565271383108,
+          "near_summer": 1,
+          "median_lag_days": 8
+        }
+      }
+    },
+    "two_days_earlier": {
+      "eligible": 48,
+      "years": 9,
+      "plots": 6,
+      "median_annual_remaining": 0.39033856009786494,
+      "min_annual_remaining": 0.16741213914671532,
+      "max_annual_remaining": 0.4691054890675259,
+      "near_summer_count": 0,
+      "lag_count": 47,
+      "median_annual_lag_days": 7.0,
+      "within_year_pair_difference": 0.06936018748714631,
+      "within_plot_pair_difference": 0.10909470905981693,
+      "pair_differences_by_year": {
+        "2015": 0.030876809926249582,
+        "2016": 0.0898632602576632,
+        "2017": 0.06418334939445439,
+        "2018": 0.06531531804172352,
+        "2019": 0.0948866655085453,
+        "2020": 0.08098643709640874,
+        "2021": 0.06936018748714631,
+        "2022": 0.05433368506518754,
+        "2023": 0.10891151661193674
+      },
+      "pair_differences_by_plot": {
+        "b2": 0.09906863372910021,
+        "c2": 0.06849767087461306,
+        "c3": 0.10692226317515166,
+        "e3": 0.14191487041131862,
+        "f2": 0.1138156080123564,
+        "f3": 0.1112671549444822
+      },
+      "annual": {
+        "2015": {
+          "plots": 3,
+          "camera_doy": 136,
+          "median_remaining": 0.2629552081773716,
+          "near_summer": 0,
+          "median_lag_days": 7
+        },
+        "2016": {
+          "plots": 6,
+          "camera_doy": 143,
+          "median_remaining": 0.28384983557077637,
+          "near_summer": 0,
+          "median_lag_days": 4.0
+        },
+        "2017": {
+          "plots": 6,
+          "camera_doy": 141,
+          "median_remaining": 0.16741213914671532,
+          "near_summer": 0,
+          "median_lag_days": 9.0
+        },
+        "2018": {
+          "plots": 6,
+          "camera_doy": 137,
+          "median_remaining": 0.4691054890675259,
+          "near_summer": 0,
+          "median_lag_days": 7.0
+        },
+        "2019": {
+          "plots": 6,
+          "camera_doy": 141,
+          "median_remaining": 0.3980391298213801,
+          "near_summer": 0,
+          "median_lag_days": 10
+        },
+        "2020": {
+          "plots": 6,
+          "camera_doy": 144,
+          "median_remaining": 0.3388785014643805,
+          "near_summer": 0,
+          "median_lag_days": 6.0
+        },
+        "2021": {
+          "plots": 5,
+          "camera_doy": 138,
+          "median_remaining": 0.39033856009786494,
+          "near_summer": 0,
+          "median_lag_days": 5
+        },
+        "2022": {
+          "plots": 5,
+          "camera_doy": 137,
+          "median_remaining": 0.4493096732668661,
+          "near_summer": 0,
+          "median_lag_days": 7
+        },
+        "2023": {
+          "plots": 5,
+          "camera_doy": 132,
+          "median_remaining": 0.39101314289893924,
+          "near_summer": 0,
+          "median_lag_days": 12
+        }
+      }
+    },
+    "two_days_later": {
+      "eligible": 48,
+      "years": 9,
+      "plots": 6,
+      "median_annual_remaining": 0.15839202961982046,
+      "min_annual_remaining": 0.0960107758184464,
+      "max_annual_remaining": 0.22817159250762817,
+      "near_summer_count": 7,
+      "lag_count": 47,
+      "median_annual_lag_days": 3.0,
+      "within_year_pair_difference": 0.05936420125025606,
+      "within_plot_pair_difference": 0.06961316243770256,
+      "pair_differences_by_year": {
+        "2015": 0.08371039283080729,
+        "2016": 0.045690200231048,
+        "2017": 0.05498991603275043,
+        "2018": 0.05351420916470648,
+        "2019": 0.089256942064743,
+        "2020": 0.0755082265254323,
+        "2021": 0.05274901518703766,
+        "2022": 0.05936420125025606,
+        "2023": 0.10696233404735937
+      },
+      "pair_differences_by_plot": {
+        "b2": 0.06114175213172709,
+        "c2": 0.07469156165766966,
+        "c3": 0.06453476321773546,
+        "e3": 0.1155177584381662,
+        "f2": 0.07706285759581864,
+        "f3": 0.06285148903968638
+      },
+      "annual": {
+        "2015": {
+          "plots": 3,
+          "camera_doy": 140,
+          "median_remaining": 0.11162663965188592,
+          "near_summer": 0,
+          "median_lag_days": 3
+        },
+        "2016": {
+          "plots": 6,
+          "camera_doy": 147,
+          "median_remaining": 0.0960107758184464,
+          "near_summer": 4,
+          "median_lag_days": 0.0
+        },
+        "2017": {
+          "plots": 6,
+          "camera_doy": 145,
+          "median_remaining": 0.16865194304829656,
+          "near_summer": 1,
+          "median_lag_days": 5.0
+        },
+        "2018": {
+          "plots": 6,
+          "camera_doy": 141,
+          "median_remaining": 0.22817159250762817,
+          "near_summer": 0,
+          "median_lag_days": 3.0
+        },
+        "2019": {
+          "plots": 6,
+          "camera_doy": 145,
+          "median_remaining": 0.21643578233671684,
+          "near_summer": 0,
+          "median_lag_days": 6
+        },
+        "2020": {
+          "plots": 6,
+          "camera_doy": 148,
+          "median_remaining": 0.13028469631601225,
+          "near_summer": 0,
+          "median_lag_days": 2.0
+        },
+        "2021": {
+          "plots": 5,
+          "camera_doy": 142,
+          "median_remaining": 0.12151961273687134,
+          "near_summer": 1,
+          "median_lag_days": 1
+        },
+        "2022": {
+          "plots": 5,
+          "camera_doy": 141,
+          "median_remaining": 0.15839202961982046,
+          "near_summer": 0,
+          "median_lag_days": 3
+        },
+        "2023": {
+          "plots": 5,
+          "camera_doy": 136,
+          "median_remaining": 0.19694565271383108,
+          "near_summer": 1,
+          "median_lag_days": 8
+        }
+      }
+    },
+    "nine_day_light": {
+      "eligible": 48,
+      "years": 9,
+      "plots": 6,
+      "median_annual_remaining": 0.26069626466888884,
+      "min_annual_remaining": 0.15825870367334754,
+      "max_annual_remaining": 0.3718170539859929,
+      "near_summer_count": 0,
+      "lag_count": 47,
+      "median_annual_lag_days": 5.0,
+      "within_year_pair_difference": 0.06405153600506708,
+      "within_plot_pair_difference": 0.10390369820906073,
+      "pair_differences_by_year": {
+        "2015": 0.08116732073289451,
+        "2016": 0.09237306039295223,
+        "2017": 0.052074680130189316,
+        "2018": 0.05367677721947883,
+        "2019": 0.06405153600506708,
+        "2020": 0.03873606210036362,
+        "2021": 0.08959426663126802,
+        "2022": 0.0469381646163963,
+        "2023": 0.12041560734448467
+      },
+      "pair_differences_by_plot": {
+        "b2": 0.0993198257848612,
+        "c2": 0.0670592425945053,
+        "c3": 0.10848757063326026,
+        "e3": 0.13505851926722046,
+        "f2": 0.08055807452982636,
+        "f3": 0.11162938227644499
+      },
+      "annual": {
+        "2015": {
+          "plots": 3,
+          "camera_doy": 138,
+          "median_remaining": 0.19527546369860607,
+          "near_summer": 0,
+          "median_lag_days": 5
+        },
+        "2016": {
+          "plots": 6,
+          "camera_doy": 145,
+          "median_remaining": 0.15825870367334754,
+          "near_summer": 0,
+          "median_lag_days": 2.0
+        },
+        "2017": {
+          "plots": 6,
+          "camera_doy": 143,
+          "median_remaining": 0.17418449087418136,
+          "near_summer": 0,
+          "median_lag_days": 7.0
+        },
+        "2018": {
+          "plots": 6,
+          "camera_doy": 139,
+          "median_remaining": 0.31480462656838304,
+          "near_summer": 0,
+          "median_lag_days": 5.0
+        },
+        "2019": {
+          "plots": 6,
+          "camera_doy": 143,
+          "median_remaining": 0.3194841015259616,
+          "near_summer": 0,
+          "median_lag_days": 8
+        },
+        "2020": {
+          "plots": 6,
+          "camera_doy": 146,
+          "median_remaining": 0.26069626466888884,
+          "near_summer": 0,
+          "median_lag_days": 4.0
+        },
+        "2021": {
+          "plots": 5,
+          "camera_doy": 140,
+          "median_remaining": 0.18085719796873523,
+          "near_summer": 0,
+          "median_lag_days": 3
+        },
+        "2022": {
+          "plots": 5,
+          "camera_doy": 139,
+          "median_remaining": 0.3718170539859929,
+          "near_summer": 0,
+          "median_lag_days": 5
+        },
+        "2023": {
+          "plots": 5,
+          "camera_doy": 134,
+          "median_remaining": 0.2788464999377747,
+          "near_summer": 0,
+          "median_lag_days": 10
+        }
+      }
+    },
+    "alternate_light_references": {
+      "eligible": 48,
+      "years": 9,
+      "plots": 6,
+      "median_annual_remaining": 0.27848457248939584,
+      "min_annual_remaining": 0.16848535964721756,
+      "max_annual_remaining": 0.37901567149143023,
+      "near_summer_count": 0,
+      "lag_count": 47,
+      "median_annual_lag_days": 5,
+      "within_year_pair_difference": 0.06373973804103011,
+      "within_plot_pair_difference": 0.11033412062608626,
+      "pair_differences_by_year": {
+        "2015": 0.08817780138458087,
+        "2016": 0.06985331825667468,
+        "2017": 0.043145031898251085,
+        "2018": 0.06373973804103011,
+        "2019": 0.053335138444333074,
+        "2020": 0.03387439025183153,
+        "2021": 0.09980129511611623,
+        "2022": 0.02669748357275148,
+        "2023": 0.12394125420753713
+      },
+      "pair_differences_by_plot": {
+        "b2": 0.10673179155442614,
+        "c2": 0.07782281862684376,
+        "c3": 0.11393644969774638,
+        "e3": 0.15249676912368035,
+        "f2": 0.08393639884248832,
+        "f3": 0.11980433066660047
+      },
+      "annual": {
+        "2015": {
+          "plots": 3,
+          "camera_doy": 138,
+          "median_remaining": 0.2019403266874001,
+          "near_summer": 0,
+          "median_lag_days": 5
+        },
+        "2016": {
+          "plots": 6,
+          "camera_doy": 145,
+          "median_remaining": 0.18332411051183722,
+          "near_summer": 0,
+          "median_lag_days": 3.0
+        },
+        "2017": {
+          "plots": 6,
+          "camera_doy": 143,
+          "median_remaining": 0.16848535964721756,
+          "near_summer": 0,
+          "median_lag_days": 8.0
+        },
+        "2018": {
+          "plots": 6,
+          "camera_doy": 139,
+          "median_remaining": 0.33020444090327594,
+          "near_summer": 0,
+          "median_lag_days": 6.0
+        },
+        "2019": {
+          "plots": 6,
+          "camera_doy": 143,
+          "median_remaining": 0.3313895349334084,
+          "near_summer": 0,
+          "median_lag_days": 8
+        },
+        "2020": {
+          "plots": 6,
+          "camera_doy": 146,
+          "median_remaining": 0.27848457248939584,
+          "near_summer": 0,
+          "median_lag_days": 4.0
+        },
+        "2021": {
+          "plots": 5,
+          "camera_doy": 140,
+          "median_remaining": 0.19022962077884228,
+          "near_summer": 0,
+          "median_lag_days": 3
+        },
+        "2022": {
+          "plots": 5,
+          "camera_doy": 139,
+          "median_remaining": 0.37901567149143023,
+          "near_summer": 0,
+          "median_lag_days": 5
+        },
+        "2023": {
+          "plots": 5,
+          "camera_doy": 134,
+          "median_remaining": 0.2846689173136793,
+          "near_summer": 0,
+          "median_lag_days": 10
+        }
+      }
+    },
+    "half_past_light": {
+      "eligible": 48,
+      "years": 9,
+      "plots": 6,
+      "median_annual_remaining": 0.25216425973039824,
+      "min_annual_remaining": 0.15177213126263867,
+      "max_annual_remaining": 0.3744151138183926,
+      "near_summer_count": 0,
+      "lag_count": 47,
+      "median_annual_lag_days": 5,
+      "within_year_pair_difference": 0.04531412584941502,
+      "within_plot_pair_difference": 0.09422802102255551,
+      "pair_differences_by_year": {
+        "2015": 0.03752753057831276,
+        "2016": 0.06582780967649668,
+        "2017": 0.04531412584941502,
+        "2018": 0.019711289720189207,
+        "2019": 0.026268171068350332,
+        "2020": 0.04311794898090979,
+        "2021": 0.0672564295837824,
+        "2022": 0.11041617139480453,
+        "2023": 0.15604600515290673
+      },
+      "pair_differences_by_plot": {
+        "b2": 0.09315542903345625,
+        "c2": 0.06767264095083136,
+        "c3": 0.10344871735501722,
+        "e3": 0.09530061301165477,
+        "f2": 0.06537239022830901,
+        "f3": 0.10227523387551729
+      },
+      "annual": {
+        "2015": {
+          "plots": 3,
+          "camera_doy": 138,
+          "median_remaining": 0.1587110186341385,
+          "near_summer": 0,
+          "median_lag_days": 3
+        },
+        "2016": {
+          "plots": 6,
+          "camera_doy": 145,
+          "median_remaining": 0.22989786052455008,
+          "near_summer": 0,
+          "median_lag_days": 2.5
+        },
+        "2017": {
+          "plots": 6,
+          "camera_doy": 143,
+          "median_remaining": 0.15177213126263867,
+          "near_summer": 0,
+          "median_lag_days": 8.0
+        },
+        "2018": {
+          "plots": 6,
+          "camera_doy": 139,
+          "median_remaining": 0.3186064531200369,
+          "near_summer": 0,
+          "median_lag_days": 6.0
+        },
+        "2019": {
+          "plots": 6,
+          "camera_doy": 143,
+          "median_remaining": 0.31386529738281704,
+          "near_summer": 0,
+          "median_lag_days": 8
+        },
+        "2020": {
+          "plots": 6,
+          "camera_doy": 146,
+          "median_remaining": 0.25216425973039824,
+          "near_summer": 0,
+          "median_lag_days": 4.0
+        },
+        "2021": {
+          "plots": 5,
+          "camera_doy": 140,
+          "median_remaining": 0.20461158848864172,
+          "near_summer": 0,
+          "median_lag_days": 3
+        },
+        "2022": {
+          "plots": 5,
+          "camera_doy": 139,
+          "median_remaining": 0.3744151138183926,
+          "near_summer": 0,
+          "median_lag_days": 5
+        },
+        "2023": {
+          "plots": 5,
+          "camera_doy": 134,
+          "median_remaining": 0.31082197896485614,
+          "near_summer": 0,
+          "median_lag_days": 11
+        }
+      }
+    },
+    "hour_average_light": {
+      "eligible": 48,
+      "years": 9,
+      "plots": 6,
+      "median_annual_remaining": 0.26279706834239247,
+      "min_annual_remaining": 0.15308139278957325,
+      "max_annual_remaining": 0.34470399580186506,
+      "near_summer_count": 0,
+      "lag_count": 47,
+      "median_annual_lag_days": 5,
+      "within_year_pair_difference": 0.04962616856859926,
+      "within_plot_pair_difference": 0.09963312607028713,
+      "pair_differences_by_year": {
+        "2015": 0.0204076043885337,
+        "2016": 0.07393489482749793,
+        "2017": 0.04962616856859926,
+        "2018": 0.05663838344734168,
+        "2019": 0.045814076888031297,
+        "2020": 0.035344976710785236,
+        "2021": 0.05160117883793355,
+        "2022": 0.02347872229974121,
+        "2023": 0.1505286038878029
+      },
+      "pair_differences_by_plot": {
+        "b2": 0.09229699044045704,
+        "c2": 0.06445831945767977,
+        "c3": 0.12001333858382121,
+        "e3": 0.10696926170011722,
+        "f2": 0.07565714453329708,
+        "f3": 0.10827716133733668
+      },
+      "annual": {
+        "2015": {
+          "plots": 3,
+          "camera_doy": 138,
+          "median_remaining": 0.1727240363184454,
+          "near_summer": 0,
+          "median_lag_days": 4
+        },
+        "2016": {
+          "plots": 6,
+          "camera_doy": 145,
+          "median_remaining": 0.196739273164875,
+          "near_summer": 0,
+          "median_lag_days": 3.0
+        },
+        "2017": {
+          "plots": 6,
+          "camera_doy": 143,
+          "median_remaining": 0.15308139278957325,
+          "near_summer": 0,
+          "median_lag_days": 8.0
+        },
+        "2018": {
+          "plots": 6,
+          "camera_doy": 139,
+          "median_remaining": 0.3164394960556958,
+          "near_summer": 0,
+          "median_lag_days": 7.0
+        },
+        "2019": {
+          "plots": 6,
+          "camera_doy": 143,
+          "median_remaining": 0.31699659691567894,
+          "near_summer": 0,
+          "median_lag_days": 8
+        },
+        "2020": {
+          "plots": 6,
+          "camera_doy": 146,
+          "median_remaining": 0.26279706834239247,
+          "near_summer": 0,
+          "median_lag_days": 4.5
+        },
+        "2021": {
+          "plots": 5,
+          "camera_doy": 140,
+          "median_remaining": 0.19960620488107172,
+          "near_summer": 0,
+          "median_lag_days": 3
+        },
+        "2022": {
+          "plots": 5,
+          "camera_doy": 139,
+          "median_remaining": 0.34470399580186506,
+          "near_summer": 0,
+          "median_lag_days": 5
+        },
+        "2023": {
+          "plots": 5,
+          "camera_doy": 134,
+          "median_remaining": 0.286709900495024,
+          "near_summer": 0,
+          "median_lag_days": 9
+        }
+      }
+    }
+  },
+  "primary_balanced_panel": {
+    "selected_plots": [
+      "b2",
+      "c2",
+      "c3",
+      "e3",
+      "f3"
+    ],
+    "selected_years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022
+    ],
+    "results": {
+      "eligible": 35,
+      "years": 7,
+      "plots": 5,
+      "median_annual_remaining": 0.26560638858941293,
+      "min_annual_remaining": 0.15861116731323133,
+      "max_annual_remaining": 0.3718170539859929,
+      "near_summer_count": 0,
+      "lag_count": 35,
+      "median_annual_lag_days": 5,
+      "within_year_pair_difference": 0.06791745496371035,
+      "within_plot_pair_difference": 0.10688098342052593,
+      "pair_differences_by_year": {
+        "2016": 0.09537763845009099,
+        "2017": 0.04385800541618814,
+        "2018": 0.06791745496371035,
+        "2019": 0.0888101312056361,
+        "2020": 0.04210169758893126,
+        "2021": 0.08959426663126802,
+        "2022": 0.0469381646163963
+      },
+      "pair_differences_by_plot": {
+        "b2": 0.10404719312489902,
+        "c2": 0.0670592425945053,
+        "c3": 0.1488331726695622,
+        "e3": 0.12297330197266476,
+        "f3": 0.10688098342052593
+      },
+      "annual": {
+        "2016": {
+          "plots": 5,
+          "camera_doy": 145,
+          "median_remaining": 0.15861116731323133,
+          "near_summer": 0,
+          "median_lag_days": 2
+        },
+        "2017": {
+          "plots": 5,
+          "camera_doy": 143,
+          "median_remaining": 0.16780425020890055,
+          "near_summer": 0,
+          "median_lag_days": 8
+        },
+        "2018": {
+          "plots": 5,
+          "camera_doy": 139,
+          "median_remaining": 0.3186128477849458,
+          "near_summer": 0,
+          "median_lag_days": 5
+        },
+        "2019": {
+          "plots": 5,
+          "camera_doy": 143,
+          "median_remaining": 0.3256205828794323,
+          "near_summer": 0,
+          "median_lag_days": 8
+        },
+        "2020": {
+          "plots": 5,
+          "camera_doy": 146,
+          "median_remaining": 0.26560638858941293,
+          "near_summer": 0,
+          "median_lag_days": 4
+        },
+        "2021": {
+          "plots": 5,
+          "camera_doy": 140,
+          "median_remaining": 0.18085719796873523,
+          "near_summer": 0,
+          "median_lag_days": 3
+        },
+        "2022": {
+          "plots": 5,
+          "camera_doy": 139,
+          "median_remaining": 0.3718170539859929,
+          "near_summer": 0,
+          "median_lag_days": 5
+        }
+      }
+    }
+  },
+  "primary_diagnostics": {
+    "annual_median_transmission": {
+      "spring_T": 0.33800933870774624,
+      "event_T": 0.09650513686670606,
+      "summer_T": 0.018038064237175234,
+      "event_minus_summer": 0.08387141362827064
+    },
+    "counts_at_tolerances": {
+      "0.1": 0,
+      "0.15": 7,
+      "0.2": 15
+    },
+    "minimum_remaining": 0.10223033424161955,
+    "maximum_remaining": 0.5292222676554122,
+    "leave_one_year_out": {
+      "2015": 0.26977138230333175,
+      "2016": 0.26977138230333175,
+      "2017": 0.26977138230333175,
+      "2018": 0.22798586418374744,
+      "2019": 0.22798586418374744,
+      "2020": 0.2370609818181904,
+      "2021": 0.26977138230333175,
+      "2022": 0.22798586418374744,
+      "2023": 0.22798586418374744
+    }
+  }
+}
