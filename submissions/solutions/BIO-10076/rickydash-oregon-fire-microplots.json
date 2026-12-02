@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10076",
+  "contribution_type": "wet_lab_prediction",
+  "github_handle": "RickyDash",
+  "agent": "Codex",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "date": "2026-12-02",
+  "summary": "Across 22 Oregon fire intervals with partial Douglas-fir seedling occupancy at both visits, observed overlap exceeded the two-margin expectation by 0.409 occupied microplots per plot. Only 22 of 293 fire intervals belonged to this stratum. Among 14 supported fire plots, the excess was 0.357 versus 0.635 for matched references. The comparison measures position-level association. A future cohort has a separate directional field prediction.",
+  "artifact_file": "artifacts/rickydash-oregon-fire-microplots/repro.json",
+  "paper": "artifacts/rickydash-oregon-fire-microplots/study.md",
+  "prediction_card": {
+    "prediction": "In a distinct Oregon field cohort ending in 2026–2035, Douglas-fir seedlings will have positive mean same-position excess after a dated fire, conditional on partial occupancy at both visits.",
+    "falsification_criterion": "A mean observed overlap minus the mean fixed-margin relabeling expectation at or below zero across at least 30 informative plots in at least five counties refutes the prediction. Report insufficient coverage if either minimum is missed.",
+    "minimal_protocol": "Exclude archived physical plot keys. Use four numbered offset microplots and the same standard-visit, full-forest, treatment, fire-date and Douglas-fir size criteria. Select the latest qualifying remeasurement per physical plot before examining occupancy. For complete 2026–2035 coverage, publish all margins, then average h − ab/4 on plots with 1–3 occupied positions at both visits. Record incident identifiers where available and report county and incident concentration."
+  },
+  "novelty": {
+    "class": "special_case",
+    "claim_delta": "Tests whether the same numbered microplots hold Douglas-fir seedlings across a dated fire more frequently than the two visit totals predict, with matched Oregon inventory references.",
+    "searched": [
+      "project offline and online prior-art checks",
+      "upstream PRs, issues and claims",
+      "verified, milestones and Graveyard registries",
+      "postfire conifer regeneration, occupancy and FIA stocking"
+    ],
+    "prior_art": [
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1016/j.foreco.2026.124106",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1002/ecs2.3003",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1007/s13595-018-0724-8",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1016/j.foreco.2023.121491",
+        "relation": "related"
+      }
+    ]
+  },
+  "impact": {
+    "what": "On 22 partially occupied fire plots, 23 positions held seedlings twice versus 14 expected. Among 14 matched cases, excess repeat occupancy was 0.278 microplots lower than on references.",
+    "why_it_matters": "Keeping numbered positions in a monitoring dataset reveals repeat occupancy that a whole-plot total discards. The reference comparison quantifies how much of this pattern is also present on plots with no disturbance recorded.",
+    "honest_size": "ant",
+    "honest_size_reason": "One species and state, 22 informative fire intervals in ten counties and only 14 supported fire plots in the primary reference comparison.",
+    "if_scaled": "Independent remeasurements with incident identifiers and microsite observations could test the directional replication and separate seed supply, habitat and persistence.",
+    "limits": "Inference is conditional on both occupancy totals. Individuals are untagged, fire is a condition-level field code and microplot severity is unavailable. Matching has coarse habitat control and incomplete support. Effects of fire and statewide frequencies remain unidentified."
+  }
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "table": "SURVEY",
+    "url": "https://apps.fs.usda.gov/fia/datamart/CSV/OR_SURVEY.zip",
+    "sha256": "5e2751d8df9e5357c2f8ade122bc9fd9e4bdc8bf5978418c354f56e484b82532",
+    "bytes": 2079,
+    "last_modified": "Tue, 01 Dec 2026 02:40:22 GMT"
+  },
+  {
+    "table": "PLOT",
+    "url": "https://apps.fs.usda.gov/fia/datamart/CSV/OR_PLOT.zip",
+    "sha256": "5c1435c3409ba81925a99747420519ffe9d5bb3064a46cc75ebd60760d082497",
+    "bytes": 1484242,
+    "last_modified": "Tue, 01 Dec 2026 02:36:42 GMT"
+  },
+  {
+    "table": "COND",
+    "url": "https://apps.fs.usda.gov/fia/datamart/CSV/OR_COND.zip",
+    "sha256": "dfc14948195a76200bb58550a558f3ed004ba68b51d84eccaba96d8ba6c3966c",
+    "bytes": 3685800,
+    "last_modified": "Tue, 01 Dec 2026 02:27:50 GMT"
+  },
+  {
+    "table": "SUBPLOT",
+    "url": "https://apps.fs.usda.gov/fia/datamart/CSV/OR_SUBPLOT.zip",
+    "sha256": "ffabd8dac960c0b377a014d483dbe4b71e56b639d440676afff02ce6bf27d7e8",
+    "bytes": 2091333,
+    "last_modified": "Tue, 01 Dec 2026 02:39:41 GMT"
+  },
+  {
+    "table": "SUBP_COND",
+    "url": "https://apps.fs.usda.gov/fia/datamart/CSV/OR_SUBP_COND.zip",
+    "sha256": "bf637c34ec6c1f38f738e1ad5ec41f18de31b53857e213675af2947ee64f94b9",
+    "bytes": 2009465,
+    "last_modified": "Tue, 01 Dec 2026 02:40:00 GMT"
+  },
+  {
+    "table": "SEEDLING",
+    "url": "https://apps.fs.usda.gov/fia/datamart/CSV/OR_SEEDLING.zip",
+    "sha256": "5e95bc8afe19e3fed171c15996cdd19561fd6aebf56b5d40f7c48d97ad1b7f70",
+    "bytes": 1006384,
+    "last_modified": "Tue, 01 Dec 2026 02:38:51 GMT"
+  }
+]

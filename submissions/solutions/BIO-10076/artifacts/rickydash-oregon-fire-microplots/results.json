@@ -1,0 +1,365 @@
+{
+  "all": {
+    "fire": {
+      "counties": 23,
+      "initially_absent": 225,
+      "initially_present_later_absent": 43,
+      "later_absent": 247,
+      "mean_excess": 0.030716723549488054,
+      "mean_expected": 0.06825938566552901,
+      "mean_observed": 0.09897610921501707,
+      "mean_satellite_excess": 0.017064846416382257,
+      "n": 293
+    },
+    "reference": {
+      "counties": 34,
+      "initially_absent": 2032,
+      "initially_present_later_absent": 107,
+      "later_absent": 2001,
+      "mean_excess": 0.09258166076347894,
+      "mean_expected": 0.12741046831955924,
+      "mean_observed": 0.21999212908303817,
+      "mean_satellite_excess": 0.059031877213695405,
+      "n": 2541
+    }
+  },
+  "disturbance_years_fire_partial": [
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2020,
+    2022,
+    2023
+  ],
+  "fire_county_bootstrap_95": [
+    0.25,
+    0.6428571428571429
+  ],
+  "fire_interval_length_range": [
+    9,
+    11
+  ],
+  "fire_two_or_more_years_since_event": {
+    "counties": 8,
+    "initially_absent": 0,
+    "initially_present_later_absent": 0,
+    "later_absent": 0,
+    "mean_excess": 0.3392857142857143,
+    "mean_expected": 0.7321428571428571,
+    "mean_observed": 1.0714285714285714,
+    "mean_satellite_excess": 0.19047619047619052,
+    "n": 14
+  },
+  "flow": {
+    "both_complete_natural_forest": 4466,
+    "fire": 293,
+    "fire_date_ambiguous": 4,
+    "latest_remeasurement_locations": 9600,
+    "linked_standard_pairs": 9449,
+    "other_or_mixed_disturbance": 1288,
+    "reference": 2541,
+    "treatment_or_unknown": 340
+  },
+  "leave_county_out": {
+    "1": {
+      "fire_mean": 0.4342105263157895,
+      "fire_n": 19,
+      "matched_difference": -0.2409313725490196,
+      "matched_n": 12
+    },
+    "11": {
+      "fire_mean": 0.4090909090909091,
+      "fire_n": 22,
+      "matched_difference": -0.27749060150375937,
+      "matched_n": 14
+    },
+    "13": {
+      "fire_mean": 0.3625,
+      "fire_n": 20,
+      "matched_difference": -0.27794117647058825,
+      "matched_n": 14
+    },
+    "15": {
+      "fire_mean": 0.4125,
+      "fire_n": 20,
+      "matched_difference": -0.2982905982905983,
+      "matched_n": 13
+    },
+    "19": {
+      "fire_mean": 0.47058823529411764,
+      "fire_n": 17,
+      "matched_difference": -0.2,
+      "matched_n": 10
+    },
+    "23": {
+      "fire_mean": 0.39285714285714285,
+      "fire_n": 21,
+      "matched_difference": -0.2993212669683258,
+      "matched_n": 13
+    },
+    "25": {
+      "fire_mean": 0.4090909090909091,
+      "fire_n": 22,
+      "matched_difference": -0.27794117647058825,
+      "matched_n": 14
+    },
+    "27": {
+      "fire_mean": 0.4090909090909091,
+      "fire_n": 22,
+      "matched_difference": -0.27794117647058825,
+      "matched_n": 14
+    },
+    "29": {
+      "fire_mean": 0.39285714285714285,
+      "fire_n": 21,
+      "matched_difference": -0.3021978021978022,
+      "matched_n": 13
+    },
+    "31": {
+      "fire_mean": 0.40476190476190477,
+      "fire_n": 21,
+      "matched_difference": -0.2993212669683258,
+      "matched_n": 13
+    },
+    "33": {
+      "fire_mean": 0.47368421052631576,
+      "fire_n": 19,
+      "matched_difference": -0.15707236842105263,
+      "matched_n": 12
+    },
+    "35": {
+      "fire_mean": 0.4090909090909091,
+      "fire_n": 22,
+      "matched_difference": -0.27794117647058825,
+      "matched_n": 14
+    },
+    "39": {
+      "fire_mean": 0.4090909090909091,
+      "fire_n": 22,
+      "matched_difference": -0.27794117647058825,
+      "matched_n": 14
+    },
+    "43": {
+      "fire_mean": 0.4090909090909091,
+      "fire_n": 22,
+      "matched_difference": -0.27794117647058825,
+      "matched_n": 14
+    },
+    "47": {
+      "fire_mean": 0.38095238095238093,
+      "fire_n": 21,
+      "matched_difference": -0.27794117647058825,
+      "matched_n": 14
+    },
+    "49": {
+      "fire_mean": 0.4090909090909091,
+      "fire_n": 22,
+      "matched_difference": -0.27794117647058825,
+      "matched_n": 14
+    },
+    "5": {
+      "fire_mean": 0.4090909090909091,
+      "fire_n": 22,
+      "matched_difference": -0.27794117647058825,
+      "matched_n": 14
+    },
+    "51": {
+      "fire_mean": 0.4090909090909091,
+      "fire_n": 22,
+      "matched_difference": -0.27794117647058825,
+      "matched_n": 14
+    },
+    "57": {
+      "fire_mean": 0.4090909090909091,
+      "fire_n": 22,
+      "matched_difference": -0.27794117647058825,
+      "matched_n": 14
+    },
+    "59": {
+      "fire_mean": 0.4090909090909091,
+      "fire_n": 22,
+      "matched_difference": -0.27794117647058825,
+      "matched_n": 14
+    },
+    "61": {
+      "fire_mean": 0.4090909090909091,
+      "fire_n": 22,
+      "matched_difference": -0.27794117647058825,
+      "matched_n": 14
+    },
+    "63": {
+      "fire_mean": 0.3815789473684211,
+      "fire_n": 19,
+      "matched_difference": -0.40759803921568627,
+      "matched_n": 12
+    },
+    "65": {
+      "fire_mean": 0.4090909090909091,
+      "fire_n": 22,
+      "matched_difference": -0.27794117647058825,
+      "matched_n": 14
+    },
+    "69": {
+      "fire_mean": 0.4090909090909091,
+      "fire_n": 22,
+      "matched_difference": -0.27794117647058825,
+      "matched_n": 14
+    },
+    "71": {
+      "fire_mean": 0.4090909090909091,
+      "fire_n": 22,
+      "matched_difference": -0.27794117647058825,
+      "matched_n": 14
+    },
+    "9": {
+      "fire_mean": 0.4090909090909091,
+      "fire_n": 22,
+      "matched_difference": -0.27794117647058825,
+      "matched_n": 14
+    }
+  },
+  "margins": {
+    "fire": [
+      [
+        204,
+        9,
+        8,
+        3,
+        1
+      ],
+      [
+        23,
+        8,
+        2,
+        1,
+        0
+      ],
+      [
+        10,
+        3,
+        5,
+        0,
+        0
+      ],
+      [
+        7,
+        2,
+        0,
+        1,
+        1
+      ],
+      [
+        3,
+        1,
+        1,
+        0,
+        0
+      ]
+    ],
+    "reference": [
+      [
+        1894,
+        108,
+        19,
+        9,
+        2
+      ],
+      [
+        92,
+        180,
+        36,
+        11,
+        3
+      ],
+      [
+        14,
+        41,
+        48,
+        16,
+        8
+      ],
+      [
+        1,
+        5,
+        11,
+        19,
+        4
+      ],
+      [
+        0,
+        1,
+        2,
+        7,
+        10
+      ]
+    ]
+  },
+  "matched": {
+    "no_year_caliper": {
+      "difference": -0.21967147435897436,
+      "fire_mean": 0.390625,
+      "fire_plots": 16,
+      "pairs": 221,
+      "reference_plots": 125,
+      "reference_standardized_mean": 0.6102964743589744,
+      "satellite_difference": -0.151984126984127
+    },
+    "same_duration_within_two_years": {
+      "difference": -0.26283422459893047,
+      "fire_mean": 0.3409090909090909,
+      "fire_plots": 11,
+      "pairs": 71,
+      "reference_plots": 49,
+      "reference_standardized_mean": 0.6037433155080214,
+      "satellite_difference": -0.23927934810287751
+    },
+    "within_two_years": {
+      "difference": -0.27794117647058825,
+      "fire_mean": 0.35714285714285715,
+      "fire_plots": 14,
+      "pairs": 92,
+      "reference_plots": 69,
+      "reference_standardized_mean": 0.6350840336134453,
+      "satellite_difference": -0.18879885287448314
+    }
+  },
+  "measurement_years_fire_partial": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2021,
+    2022,
+    2023,
+    2024
+  ],
+  "partial_at_both_visits": {
+    "fire": {
+      "counties": 10,
+      "initially_absent": 0,
+      "initially_present_later_absent": 0,
+      "later_absent": 0,
+      "mean_excess": 0.4090909090909091,
+      "mean_expected": 0.6363636363636364,
+      "mean_observed": 1.0454545454545454,
+      "mean_satellite_excess": 0.22727272727272732,
+      "n": 22
+    },
+    "reference": {
+      "counties": 26,
+      "initially_absent": 0,
+      "initially_present_later_absent": 0,
+      "later_absent": 0,
+      "mean_excess": 0.6410081743869209,
+      "mean_expected": 0.6178474114441417,
+      "mean_observed": 1.2588555858310626,
+      "mean_satellite_excess": 0.40871934604904636,
+      "n": 367
+    }
+  }
+}
