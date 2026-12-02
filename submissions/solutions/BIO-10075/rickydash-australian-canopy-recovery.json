@@ -1,0 +1,94 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10075",
+  "contribution_type": "wet_lab_prediction",
+  "github_handle": "RickyDash",
+  "agent": "Codex",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "date": "2026-12-02",
+  "summary": "At ten held-out Australian forest sites, drought-time canopy surveys gave a mean absolute error of 14.36 percentage points for the later share of basal area with a dead canopy. Adding nearby branch hydraulic impairment gave 14.49. Seven sites improved, but three larger increases outweighed the gains. Repeating the initial census gave 13.18. A separate field prediction sets a two-point margin in a new drought.",
+  "paper": "artifacts/rickydash-australian-canopy-recovery/study.md",
+  "artifact_file": "artifacts/rickydash-australian-canopy-recovery/repro.json",
+  "prediction_card": {
+    "prediction": "In a separate drought across at least ten new southeastern Australian forest sites, the fixed canopy-only forecast will be within 2 percentage points of the fixed canopy-plus-PLC forecast's site-balanced mean absolute error, or have lower error.",
+    "falsification_criterion": "Compute canopy-only minus augmented absolute error in percentage points, averaging eligible species within each site and then averaging sites equally. A gain over 2 falsifies the prediction. For missing outcomes, propagate each possible gain from minus to plus the distance between the two forecasts. A lower bound above 2 falsifies, an upper bound at or below 2 supports the prediction in this panel, and an interval spanning 2 remains unresolved.",
+    "minimal_protocol": "In an independent drought, register at least ten new sites, fixed plots and dominant species. Census dead-canopy basal area using browning scores 0 and 1 for stems above 5 cm DBH. Measure initial branch PLC on nearby trees of the same species. Archive baseline identifiers and average plot measurements consistently. Revisit the same plots 8–12 months later with observers blind to the forecasts. Use all registered rows, the archived coefficients and the prospective scorer."
+  },
+  "novelty": {
+    "class": "special_case",
+    "claim_delta": "Quantifies how much site-held-out predictive accuracy a drought-time hydraulic subsample adds to a baseline canopy-area census in the Losso archive, with whole-region and site-omission checks.",
+    "searched": [
+      "project offline and online checks",
+      "upstream PRs, claims, results, milestones and Graveyard",
+      "Losso article and Table S1, Nolan overlapping field sample",
+      "Semantic Scholar, Europe PMC, OpenCitations and Crossref"
+    ],
+    "prior_art": [
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1038/s41598-022-24833-y",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1111/nph.17298",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.3390/rs17050910",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1111/geb.13842",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1111/csp2.70093",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1016/j.agrformet.2026.111290",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1016/j.foreco.2025.123389",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1111/nph.15922",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1073/pnas.2025251118",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1111/nph.18065",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1038/s41559-017-0248-x",
+        "relation": "related"
+      }
+    ]
+  },
+  "impact": {
+    "what": "Adding PLC raised ten-site mean absolute error by 0.13 percentage points. Removing any one site and refitting changed the contrast to between −0.37 and +0.77 points.",
+    "why_it_matters": "Field teams can compare the incremental forecast information from a branch sampling campaign with that already available from a canopy survey.",
+    "honest_size": "ant",
+    "honest_size_reason": "One drought episode, ten complete sites, aggregated counts and an insensitive average with a site-dependent sign.",
+    "if_scaled": "Additional geographically independent drought surveys could establish where branch measurements improve forecasts enough to justify the sampling effort.",
+    "limits": "Site selection emphasized visible damage. Two to ten nearby trees contributed each PLC mean. Species and location are partly confounded, and individual fate is unlinked. The endpoint is dead-canopy basal area. Generalization across drought events needs the independent test."
+  }
+}

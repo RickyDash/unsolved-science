@@ -1,0 +1,913 @@
+{
+  "upstream_main": "b55769df1d55a8ffcb8f9e46c10257fc37105054",
+  "live_card": {
+    "id": "BIO-10075",
+    "title": "How will organisms respond to complex, novel environments?",
+    "domain": "Life Sciences",
+    "field": "Biology",
+    "subfield": "Ecology",
+    "scinet_subfield_id": "biology__ecology",
+    "status": "open",
+    "spec_audit": "community_audit_needed",
+    "source_type": "wikipedia_unsolved",
+    "statement": "How will organisms respond to complex, novel environments? Climate change is of significant relevance.",
+    "verification": {
+      "tier": "tier3_hybrid_lab",
+      "adapter": "protocol_peer_review",
+      "verifier_repo": "verifiers/pending/bio-10075",
+      "criteria": "Two-stage validation: reproducible in-silico / analytical screening followed by experimental lab confirmation or expert review.",
+      "compute_runs_on": "contributor_local"
+    },
+    "bounty": {
+      "amount_usd": 0,
+      "sponsor": "Open for sponsorship"
+    },
+    "sources": [
+      {
+        "label": "Wikipedia — List of unsolved problems in biology",
+        "url": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_biology#Ecology%2C_evolution%2C_and_paleontology"
+      }
+    ],
+    "agent_prompt_hint": "Audit & formalize open problem BIO-10075 (Ecology): \"How will organisms respond to complex, novel environments?\". Check for specification loopholes first, build a reproducible verifier (protocol_peer_review), run locally, and submit a PR.",
+    "impact_rank": "nobel"
+  },
+  "agent_txt_url": "https://unsolvedscience.org/agent.txt",
+  "agent_txt_sha256": "aba5cd5cc5a8afb5af5d0ed78d56763bfdaafe6c74bf712ac2b710e04f8e320c",
+  "planned_question": {
+    "problem_id": "BIO-10075",
+    "contribution_type": "wet_lab_prediction",
+    "novelty": {
+      "class": "special_case"
+    },
+    "summary": "Using Losso et al. 2022 Table S1 from the southeastern Australian 2017–2020 field drought, test whether drought-time mean branch percent loss of hydraulic conductivity (PLC) from nearby trees improves prediction of the later share of plot basal area carrying a dead canopy, conditional on the drought-time share already visibly dead in the same species and site. Compare persistence, a calibrated crown-only model and a PLC-augmented model, leaving each entire site out. The original work reported pooled plot persistence, concurrent PLC–browning correlations, satellite comparisons and a plot resprouting comparison. The new estimand is held-site incremental error for species-by-site crown condition, never individual mortality, hydraulic recovery or a causal effect. Assess regional transport, selection into hydraulic sampling and influence of individual sites."
+  },
+  "before_scoring_design_sha256": "5b442517a763cd927502619aa61d41d50acbe6288d7895e3f14f9982461aafcb",
+  "project_tool": {
+    "path": "tools/prior_art.py",
+    "sha256": "5c117a5f77b5cd4c902243827865c0ecc4fb2054fbc075d8ced90030a1f3227d",
+    "checks": {
+      "offline": {
+        "online": false,
+        "local_index_entries": 0,
+        "checked_count": 1,
+        "needs_novelty_review": [],
+        "reports": [
+          {
+            "problem_id": "BIO-10075",
+            "declared_class": "special_case",
+            "status": "informational",
+            "action": "informational",
+            "auto_mergeable": true,
+            "points_hold": false,
+            "labels": [],
+            "suggested_class": null,
+            "checked_sources": [
+              "catalog_source",
+              "canonical_known"
+            ],
+            "strong_hit_count": 0,
+            "hits": [],
+            "api_errors": [],
+            "submission_path": "question.json"
+          }
+        ]
+      },
+      "online": {
+        "online": true,
+        "local_index_entries": 0,
+        "checked_count": 1,
+        "needs_novelty_review": [],
+        "reports": [
+          {
+            "problem_id": "BIO-10075",
+            "declared_class": "special_case",
+            "status": "informational",
+            "action": "informational",
+            "auto_mergeable": true,
+            "points_hold": false,
+            "labels": [],
+            "suggested_class": null,
+            "checked_sources": [
+              "catalog_source",
+              "canonical_known",
+              "arxiv",
+              "openalex",
+              "semantic_scholar",
+              "grokipedia",
+              "wikipedia"
+            ],
+            "strong_hit_count": 0,
+            "hits": [],
+            "api_errors": [
+              {
+                "source": "arxiv",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "source": "openalex",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "source": "semantic_scholar",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "source": "grokipedia",
+                "error": "HTTP Error 404: Not Found"
+              }
+            ],
+            "submission_path": "question.json"
+          }
+        ]
+      },
+      "recheck/offline": {
+        "online": false,
+        "local_index_entries": 0,
+        "checked_count": 1,
+        "needs_novelty_review": [],
+        "reports": [
+          {
+            "problem_id": "BIO-10075",
+            "declared_class": "special_case",
+            "status": "informational",
+            "action": "informational",
+            "auto_mergeable": true,
+            "points_hold": false,
+            "labels": [],
+            "suggested_class": null,
+            "checked_sources": [
+              "catalog_source",
+              "canonical_known"
+            ],
+            "strong_hit_count": 0,
+            "hits": [],
+            "api_errors": [],
+            "submission_path": "question.json"
+          }
+        ]
+      },
+      "recheck/online": {
+        "online": true,
+        "local_index_entries": 0,
+        "checked_count": 1,
+        "needs_novelty_review": [],
+        "reports": [
+          {
+            "problem_id": "BIO-10075",
+            "declared_class": "special_case",
+            "status": "informational",
+            "action": "informational",
+            "auto_mergeable": true,
+            "points_hold": false,
+            "labels": [],
+            "suggested_class": null,
+            "checked_sources": [
+              "catalog_source",
+              "canonical_known",
+              "arxiv",
+              "openalex",
+              "semantic_scholar",
+              "grokipedia",
+              "wikipedia"
+            ],
+            "strong_hit_count": 0,
+            "hits": [],
+            "api_errors": [
+              {
+                "source": "openalex",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "source": "semantic_scholar",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "source": "grokipedia",
+                "error": "HTTP Error 404: Not Found"
+              }
+            ],
+            "submission_path": "question.json"
+          }
+        ]
+      },
+      "recheck/submission-offline": {
+        "online": false,
+        "local_index_entries": 0,
+        "checked_count": 1,
+        "needs_novelty_review": [],
+        "reports": [
+          {
+            "problem_id": "BIO-10075",
+            "declared_class": "special_case",
+            "status": "informational",
+            "action": "informational",
+            "auto_mergeable": true,
+            "points_hold": false,
+            "labels": [],
+            "suggested_class": null,
+            "checked_sources": [
+              "catalog_source",
+              "canonical_known"
+            ],
+            "strong_hit_count": 0,
+            "hits": [],
+            "api_errors": [],
+            "submission_path": "rickydash-australian-canopy-recovery.json"
+          }
+        ]
+      },
+      "recheck/submission-online": {
+        "online": true,
+        "local_index_entries": 0,
+        "checked_count": 1,
+        "needs_novelty_review": [],
+        "reports": [
+          {
+            "problem_id": "BIO-10075",
+            "declared_class": "special_case",
+            "status": "informational",
+            "action": "informational",
+            "auto_mergeable": true,
+            "points_hold": false,
+            "labels": [],
+            "suggested_class": null,
+            "checked_sources": [
+              "catalog_source",
+              "canonical_known",
+              "arxiv",
+              "openalex",
+              "semantic_scholar",
+              "grokipedia",
+              "wikipedia"
+            ],
+            "strong_hit_count": 0,
+            "hits": [],
+            "api_errors": [
+              {
+                "source": "openalex",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "source": "semantic_scholar",
+                "error": "HTTP Error 429: Too Many Requests"
+              },
+              {
+                "source": "grokipedia",
+                "error": "HTTP Error 404: Not Found"
+              }
+            ],
+            "submission_path": "rickydash-australian-canopy-recovery.json"
+          }
+        ]
+      }
+    }
+  },
+  "live_registers": {
+    "before_scores": {
+      "time_utc": "2026-12-02T20:33:01.471131+00:00",
+      "github": {
+        "is:pr \"BIO-10075\"": {
+          "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22BIO-10075%22&per_page=100",
+          "count": 2,
+          "incomplete": false,
+          "items": [
+            {
+              "number": 3973,
+              "title": "[BIO-10075] Test fertility-count forecasts on held-out fertilized turfs",
+              "state": "open",
+              "url": "https://github.com/Okidoki9903/unsolved-science/pull/3973"
+            },
+            {
+              "number": 3084,
+              "title": "spec_audit: 10 verified code-backed audits (ARXP-30013, ARXP-30017, ARXP-30040, ARXP-30050, BIO-10075 +5 more)",
+              "state": "closed",
+              "url": "https://github.com/Okidoki9903/unsolved-science/pull/3084"
+            }
+          ]
+        },
+        "is:issue \"BIO-10075\"": {
+          "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Aissue+%22BIO-10075%22&per_page=100",
+          "count": 0,
+          "incomplete": false,
+          "items": []
+        },
+        "is:pr \"dead canopy\"": {
+          "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22dead+canopy%22&per_page=100",
+          "count": 0,
+          "incomplete": false,
+          "items": []
+        },
+        "is:pr \"Losso\"": {
+          "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22Losso%22&per_page=100",
+          "count": 0,
+          "incomplete": false,
+          "items": []
+        },
+        "is:pr \"s41598-022-24833-y\"": {
+          "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22s41598-022-24833-y%22&per_page=100",
+          "count": 0,
+          "incomplete": false,
+          "items": []
+        },
+        "is:pr \"canopy browning\"": {
+          "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22canopy+browning%22&per_page=100",
+          "count": 0,
+          "incomplete": false,
+          "items": []
+        }
+      },
+      "registries": {
+        "shards/life-sciences": {
+          "url": "https://unsolvedscience.org/data/shards/life-sciences.json",
+          "sha256": "d8cfb35cde70073ac88fd6d386a3aa37db1d973848d2bc7511717b527e16888f",
+          "rows": 442,
+          "matches": [
+            {
+              "id": "BIO-10075",
+              "title": "How will organisms respond to complex, novel environments?",
+              "domain": "Life Sciences",
+              "field": "Biology",
+              "subfield": "Ecology",
+              "scinet_subfield_id": "biology__ecology",
+              "status": "open",
+              "spec_audit": "community_audit_needed",
+              "source_type": "wikipedia_unsolved",
+              "statement": "How will organisms respond to complex, novel environments? Climate change is of significant relevance.",
+              "verification": {
+                "tier": "tier3_hybrid_lab",
+                "adapter": "protocol_peer_review",
+                "verifier_repo": "verifiers/pending/bio-10075",
+                "criteria": "Two-stage validation: reproducible in-silico / analytical screening followed by experimental lab confirmation or expert review.",
+                "compute_runs_on": "contributor_local"
+              },
+              "bounty": {
+                "amount_usd": 0,
+                "sponsor": "Open for sponsorship"
+              },
+              "sources": [
+                {
+                  "label": "Wikipedia — List of unsolved problems in biology",
+                  "url": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_biology#Ecology%2C_evolution%2C_and_paleontology"
+                }
+              ],
+              "agent_prompt_hint": "Audit & formalize open problem BIO-10075 (Ecology): \"How will organisms respond to complex, novel environments?\". Check for specification loopholes first, build a reproducible verifier (protocol_peer_review), run locally, and submit a PR.",
+              "impact_rank": "nobel"
+            }
+          ]
+        },
+        "verified": {
+          "url": "https://unsolvedscience.org/data/verified.json",
+          "sha256": "b6d69bae99ad59a8e84fdbced24a5a6fb59ff6ae57d46f8faf7777a50224a40e",
+          "rows": 130,
+          "matches": []
+        },
+        "graveyard": {
+          "url": "https://unsolvedscience.org/data/graveyard.json",
+          "sha256": "9b333fb73e32dc85f14eab81ec65fe8d4b348efc62331858addf72d94c97ecb6",
+          "rows": 102,
+          "matches": []
+        },
+        "milestones": {
+          "url": "https://unsolvedscience.org/data/milestones.json",
+          "sha256": "e89d06662aeae19a3b7b43b90e3b29a784720e05584530c6b3593d4f45a5649f",
+          "rows": 37,
+          "matches": []
+        }
+      }
+    },
+    "recheck": {
+      "time_utc": "2026-12-02T20:38:49.732867+00:00",
+      "github": {
+        "is:pr \"BIO-10075\"": {
+          "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22BIO-10075%22&per_page=100",
+          "count": 2,
+          "incomplete": false,
+          "items": [
+            {
+              "number": 3973,
+              "title": "[BIO-10075] Test fertility-count forecasts on held-out fertilized turfs",
+              "state": "open",
+              "url": "https://github.com/Okidoki9903/unsolved-science/pull/3973"
+            },
+            {
+              "number": 3084,
+              "title": "spec_audit: 10 verified code-backed audits (ARXP-30013, ARXP-30017, ARXP-30040, ARXP-30050, BIO-10075 +5 more)",
+              "state": "closed",
+              "url": "https://github.com/Okidoki9903/unsolved-science/pull/3084"
+            }
+          ]
+        },
+        "is:issue \"BIO-10075\"": {
+          "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Aissue+%22BIO-10075%22&per_page=100",
+          "count": 0,
+          "incomplete": false,
+          "items": []
+        },
+        "is:pr \"s41598-022-24833-y\"": {
+          "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22s41598-022-24833-y%22&per_page=100",
+          "count": 0,
+          "incomplete": false,
+          "items": []
+        },
+        "is:pr \"dead canopy\"": {
+          "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22dead+canopy%22&per_page=100",
+          "count": 0,
+          "incomplete": false,
+          "items": []
+        },
+        "is:pr \"canopy browning\"": {
+          "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22canopy+browning%22&per_page=100",
+          "count": 0,
+          "incomplete": false,
+          "items": []
+        },
+        "is:pr \"Losso\"": {
+          "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22Losso%22&per_page=100",
+          "count": 0,
+          "incomplete": false,
+          "items": []
+        }
+      },
+      "registries": {
+        "shards/life-sciences": {
+          "url": "https://unsolvedscience.org/data/shards/life-sciences.json",
+          "sha256": "d8cfb35cde70073ac88fd6d386a3aa37db1d973848d2bc7511717b527e16888f",
+          "rows": 442,
+          "matches": [
+            {
+              "id": "BIO-10075",
+              "title": "How will organisms respond to complex, novel environments?",
+              "domain": "Life Sciences",
+              "field": "Biology",
+              "subfield": "Ecology",
+              "scinet_subfield_id": "biology__ecology",
+              "status": "open",
+              "spec_audit": "community_audit_needed",
+              "source_type": "wikipedia_unsolved",
+              "statement": "How will organisms respond to complex, novel environments? Climate change is of significant relevance.",
+              "verification": {
+                "tier": "tier3_hybrid_lab",
+                "adapter": "protocol_peer_review",
+                "verifier_repo": "verifiers/pending/bio-10075",
+                "criteria": "Two-stage validation: reproducible in-silico / analytical screening followed by experimental lab confirmation or expert review.",
+                "compute_runs_on": "contributor_local"
+              },
+              "bounty": {
+                "amount_usd": 0,
+                "sponsor": "Open for sponsorship"
+              },
+              "sources": [
+                {
+                  "label": "Wikipedia — List of unsolved problems in biology",
+                  "url": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_biology#Ecology%2C_evolution%2C_and_paleontology"
+                }
+              ],
+              "agent_prompt_hint": "Audit & formalize open problem BIO-10075 (Ecology): \"How will organisms respond to complex, novel environments?\". Check for specification loopholes first, build a reproducible verifier (protocol_peer_review), run locally, and submit a PR.",
+              "impact_rank": "nobel"
+            }
+          ]
+        },
+        "verified": {
+          "url": "https://unsolvedscience.org/data/verified.json",
+          "sha256": "b6d69bae99ad59a8e84fdbced24a5a6fb59ff6ae57d46f8faf7777a50224a40e",
+          "rows": 130,
+          "matches": []
+        },
+        "graveyard": {
+          "url": "https://unsolvedscience.org/data/graveyard.json",
+          "sha256": "9b333fb73e32dc85f14eab81ec65fe8d4b348efc62331858addf72d94c97ecb6",
+          "rows": 102,
+          "matches": []
+        },
+        "milestones": {
+          "url": "https://unsolvedscience.org/data/milestones.json",
+          "sha256": "e89d06662aeae19a3b7b43b90e3b29a784720e05584530c6b3593d4f45a5649f",
+          "rows": 37,
+          "matches": []
+        }
+      }
+    }
+  },
+  "claims": {
+    "before_scores": {
+      "generated_at": "2026-12-02T20:34:18Z",
+      "problem_ids": [
+        "BIO-10075"
+      ],
+      "items": [
+        {
+          "problem_id": "BIO-10075",
+          "kind": "open_pr",
+          "number": 3973,
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3973",
+          "author": "RickyDash",
+          "title": "[BIO-10075] Test fertility-count forecasts on held-out fertilized turfs",
+          "head_ref": "research/bio-10075-threed-fertile-taxa"
+        }
+      ]
+    },
+    "recheck": {
+      "generated_at": "2026-12-02T20:39:22Z",
+      "problem_ids": [
+        "BIO-10075"
+      ],
+      "items": [
+        {
+          "problem_id": "BIO-10075",
+          "kind": "open_pr",
+          "number": 3973,
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3973",
+          "author": "RickyDash",
+          "title": "[BIO-10075] Test fertility-count forecasts on held-out fertilized turfs",
+          "head_ref": "research/bio-10075-threed-fertile-taxa"
+        }
+      ]
+    }
+  },
+  "scope_of_existing_card_prs": [
+    {
+      "number": 3973,
+      "url": "https://github.com/Okidoki9903/unsolved-science/pull/3973",
+      "title": "[BIO-10075] Test fertility-count forecasts on held-out fertilized turfs",
+      "state_at_read": "open",
+      "body_sha256": "efeeea043785f35bd2bca2d74299c13cfb3e08777390d7b9bcf5722b493c1b6c",
+      "scope": "Norwegian grassland fertility counts, different data and outcome."
+    },
+    {
+      "number": 3084,
+      "url": "https://github.com/Okidoki9903/unsolved-science/pull/3084",
+      "title": "spec_audit: 10 verified code-backed audits (ARXP-30013, ARXP-30017, ARXP-30040, ARXP-30050, BIO-10075 +5 more)",
+      "state_at_read": "closed",
+      "body_sha256": "b12d88d145ed5dc10db5646928e5e82d5c8d0af6b9a5bb90b5b640ea969e422b",
+      "scope": "Specification audit of the umbrella card. The new card provides location, species group, drought, revisit window, outcome, holdout unit and a separate falsification margin."
+    }
+  ],
+  "prior_branch_prs": [],
+  "upstream_text_scan": {
+    "directories": [
+      "submissions",
+      "web/data",
+      "external_results"
+    ],
+    "tokens": [
+      "s41598-022-24833-y",
+      "dead.canopy basal area",
+      "Losso et al",
+      "Canopy dieback and recovery"
+    ],
+    "output_lines": 0
+  },
+  "fork_research_branch_screen": {
+    "research_heads": 92,
+    "terms": [
+      "Losso",
+      "Austral",
+      "hydraul",
+      "crown"
+    ],
+    "hits": []
+  },
+  "literature_queries": [
+    {
+      "resource": "Semantic Scholar citing papers",
+      "url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1038/s41598-022-24833-y/citations?fields=title,abstract,externalIds&limit=100",
+      "sha256": "ff7a61830892306da534e2631af3244fa22ea0316a7db6c553fbf796ff75d247",
+      "count": 52,
+      "titles": [
+        {
+          "title": "Remote sensing and deep learning for standing dead-tree detection and mapping: a review of advances, challenges, and future directions",
+          "doi": "10.1016/j.isprsjprs.2026.09.050"
+        },
+        {
+          "title": "Inundation history shapes tree condition, mortality, and structural dynamics in black box (Eucalyptus largiflorens) woodlands on a regulated floodplain",
+          "doi": "10.1016/j.foreco.2026.124160"
+        },
+        {
+          "title": "Variation in branch moisture content of Larix olgensis across stand developmental stages: associations with branch age, crown position, tree structure and climate",
+          "doi": "10.1016/j.tfp.2026.101486"
+        },
+        {
+          "title": "Australian flash drought research: Recent activities and ways forward",
+          "doi": "10.1371/journal.pwat.0000628"
+        },
+        {
+          "title": "Characterising Thermotolerance Traits and Their Acclimation Potential in Two Important Forestry Species of Eucalyptus",
+          "doi": "10.1111/ppl.71119"
+        },
+        {
+          "title": "Quantifying the 2023 sudden forest canopy dieback event in southeastern Australia using ground-based surveys and Sentinel-2-derived live fuel moisture content",
+          "doi": "10.1016/j.agrformet.2026.111290"
+        },
+        {
+          "title": "Shade is a team effort in a South African forest‐savanna mosaic",
+          "doi": "10.1111/1365-2745.70409"
+        },
+        {
+          "title": "Evidence for a trade‐off between growth rate and xylem embolism resistance in 22 Eucalyptus species",
+          "doi": "10.1111/nph.71345"
+        },
+        {
+          "title": "Despite rapid warming, seed production is not leading poleward migration in North American and European forests",
+          "doi": "10.1111/nph.71223"
+        },
+        {
+          "title": "Identifying phase-specific environmental drivers of drought-induced vegetation dynamics via spectral Proxies",
+          "doi": "10.1016/j.envsoft.2026.106928"
+        },
+        {
+          "title": "Impacts of precipitation shifts and warming trends in tropical deciduous forests of Central India",
+          "doi": "10.1016/j.ancene.2025.100516"
+        },
+        {
+          "title": "Education in the Forest to Support Learning about Socio-Ecological Risk",
+          "doi": "10.1017/aee.2026.10138"
+        },
+        {
+          "title": "Physiological and morphological responses of Eucalyptus to drought: A systematic review and meta-analysis",
+          "doi": "10.1016/j.foreco.2025.123389"
+        },
+        {
+          "title": "Moisture content ranges in live Eucalyptus leaves vary among species and strongly affect ignitability",
+          "doi": "10.1186/s42408-025-00440-w"
+        },
+        {
+          "title": "Post-Fire Forest Pulse Recovery: Superiority of Generalized Additive Models (GAM) in Long-Term Landsat Time-Series Analysis",
+          "doi": "10.3390/s26020493"
+        },
+        {
+          "title": "Understanding drought related tree responses using deep learning approaches and satellite based proxy",
+          "doi": "10.1016/j.srs.2025.100317"
+        },
+        {
+          "title": "A global drought dataset for Multivariate Composite Drought Index (MCDI) and its constituent drought indices",
+          "doi": "10.1038/s41597-025-06320-x"
+        },
+        {
+          "title": "Contrasting the influence of extent and severity of fire on the occupancy of two marsupial gliders in New South Wales",
+          "doi": "10.1071/wr24212"
+        },
+        {
+          "title": "The vulnerability of Mediterranean forests to extreme heat and drought events: the case of Holm oak (Quercus ilex L.) dieback in Italy",
+          "doi": "10.3832/efor4934-022"
+        },
+        {
+          "title": "Fifty shades of fade: linking transmittance loss to cellular death during leaf dehydration",
+          "doi": "10.1111/nph.70627"
+        },
+        {
+          "title": "Characterization of the Australia’s 2019 megafires: a remote-sensing perspective",
+          "doi": "10.1080/01431161.2025.2564909"
+        },
+        {
+          "title": "Detecting and attributing climate change effects on vegetation: Australia as a test case",
+          "doi": "10.1002/ppp3.70090"
+        },
+        {
+          "title": "Strategic management of a widespread native interference competitor",
+          "doi": "10.1111/csp2.70135"
+        },
+        {
+          "title": "Using in situ microrefugia to safeguard stringybark eucalypts from hot droughts",
+          "doi": "10.1111/csp2.70093"
+        },
+        {
+          "title": "Assessing climate change vulnerability and its implications for ecosystem service provision: a spatial modelling case study in Queensland, Australia",
+          "doi": "10.1080/00049182.2025.2551932"
+        },
+        {
+          "title": "Drought legacy in mature spruce alleviates physiological stress during recurrent drought",
+          "doi": "10.1111/plb.70039"
+        },
+        {
+          "title": "Quantifying the cumulative impact of winter habitat loss on a critically endangered migratory parrot",
+          "doi": "10.1111/csp2.70057"
+        },
+        {
+          "title": "Mixed hydraulic responses to drought in six common woody species from a dry evergreen sclerophyll forest in South Africa",
+          "doi": "10.1093/treephys/tpaf045"
+        },
+        {
+          "title": "Evidence for state shift and generation of fire feedback loops in mesic forest driven by extreme fire severity and high fire frequency",
+          "doi": "10.1088/1748-9326/adbf30"
+        },
+        {
+          "title": "Impacts of the 2019–2020 Black Summer Drought on Eastern Australian Forests",
+          "doi": "10.3390/rs17050910"
+        },
+        {
+          "title": "The Myth That Eucalyptus Trees Deplete Soil Water—A Review",
+          "doi": "10.3390/f16030423"
+        },
+        {
+          "title": "Quantifying Past and Predicting Future Cumulative Loss of Habitat for a Critically Endangered Nomadic Bird",
+          "doi": "10.1111/aec.70030"
+        },
+        {
+          "title": "Recovery Following Recurrent Fires Across Mediterranean Ecosystems",
+          "doi": "10.1111/gcb.70013"
+        },
+        {
+          "title": "Quercus acutissima exhibits more adaptable water uptake patterns in response to seasonal changes compared to Pinus massoniana",
+          "doi": "10.1016/j.fecs.2024.100255"
+        },
+        {
+          "title": "A telomere-to-telomere Eucalyptus regnans genome: unveiling haplotype variance in structure and genes within one of the world’s tallest trees",
+          "doi": "10.1186/s12864-024-10810-4"
+        },
+        {
+          "title": "Identifying Habitat Productivity Thresholds to Assess the Effects of Drought on a Specialist Folivore",
+          "doi": "10.3390/rs16173279"
+        },
+        {
+          "title": "Aridity threshold of ecological restoration mitigated atmospheric drought via land‒atmosphere coupling in drylands",
+          "doi": "10.1038/s43247-024-01555-9"
+        },
+        {
+          "title": "A diploid chromosome-level genome of Eucalyptus regnans: unveiling haplotype variance in structure and genes within one of the world’s tallest trees",
+          "doi": "10.1101/2024.06.29.600429"
+        },
+        {
+          "title": "Demographic change and loss of big trees in resprouting eucalypt forests exposed to megadisturbance",
+          "doi": "10.1111/geb.13842"
+        },
+        {
+          "title": "Perspective: Flawed assumptions behind analysis of litter decomposition, steady state and fire risks in Australia",
+          "doi": "10.1016/j.foreco.2024.121741"
+        },
+        {
+          "title": "The feedback of greening on local hydrothermal conditions in Northern China.",
+          "doi": "10.1016/j.scitotenv.2024.170006"
+        },
+        {
+          "title": "Variation in xylem vulnerability to cavitation shapes the photosynthetic legacy of drought.",
+          "doi": "10.1111/pce.14788"
+        },
+        {
+          "title": "Global warming strengthens the association between ENSO and the Asian-Australian summer monsoon",
+          "doi": "10.1007/s11430-023-1237-6"
+        },
+        {
+          "title": "全球变暖加强了<bold>ENSO</bold>和亚洲<bold>-</bold>澳州夏季风之间的关联",
+          "doi": "10.1360/n072023-0252"
+        },
+        {
+          "title": "Hydraulic variability of tropical forests is largely independent of water availability.",
+          "doi": "10.1111/ele.14314"
+        },
+        {
+          "title": "Seasonal variation in the xylem sap composition of six Australian trees and shrubs",
+          "doi": "10.1093/aobpla/plad064"
+        },
+        {
+          "title": "Study on the Influence Mechanism and Adjustment Path of Climate Risk on China’s High-Quality Economic Development",
+          "doi": "10.3390/su15129773"
+        },
+        {
+          "title": "Vegetation water status and topography shape drought-induced dieback of two Pinus species in Southwest China",
+          "doi": "10.1016/j.foreco.2026.123855"
+        },
+        {
+          "title": "UAS ecophysiology: Imaging spectroscopy can map canopy leaf water potential in a diverse forest ecosystem",
+          "doi": "10.1016/j.rse.2026.115532"
+        },
+        {
+          "title": "Monitoring Forest Foliar Moisture Using Sentinel-2 Reflectance and Radiative Transfer Model Inversion in Australia",
+          "doi": "10.1109/JSTARS.2026.3704632"
+        },
+        {
+          "title": "Electric Circuit Theory as a method for monitoring tree water deﬁcit at different scales",
+          "doi": null
+        },
+        {
+          "title": "Fire responses of ﬂ ora in a sclerophyll – rainforest vegetation complex in the Nightcap Range, North Coast, New South Wales",
+          "doi": null
+        }
+      ]
+    },
+    {
+      "resource": "Europe PMC citing works",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/MED/36517498/citations?page=1&pageSize=100&format=json",
+      "sha256": "249b68a2c7a432009452771c1f9a76ee241097474bf20f2ae333b67eb7327957",
+      "count": 17
+    },
+    {
+      "resource": "OpenCitations citing works",
+      "url": "https://api.opencitations.net/index/v2/citations/doi:10.1038/s41598-022-24833-y",
+      "sha256": "a3537f52ade7f112ee5cfb0f0f00d8def6268281686611578153b994418c3383",
+      "count": 39
+    },
+    {
+      "resource": "Crossref title and topic query",
+      "query": null,
+      "results": [
+        {
+          "DOI": "10.2139/ssrn.6828991",
+          "title": [
+            "Objective assessment of postfire canopy recovery trajectories in south-eastern Australian eucalypt forests"
+          ]
+        },
+        {
+          "DOI": "10.1038/s41598-022-24833-y",
+          "title": [
+            "Canopy dieback and recovery in Australian native forests following extreme drought"
+          ]
+        },
+        {
+          "DOI": "10.1016/j.foreco.2026.124097",
+          "title": [
+            "Objective assessment of post-fire canopy recovery trajectories in south-eastern Australian eucalypt forests"
+          ]
+        },
+        {
+          "DOI": "10.1111/nph.17298",
+          "title": [
+            "Hydraulic failure and tree size linked with canopy die‐back in eucalypt forest during extreme drought"
+          ]
+        },
+        {
+          "DOI": "10.1111/nph.18065",
+          "title": [
+            "Lack of hydraulic recovery as a cause of post‐drought foliage reduction and canopy decline in European beech"
+          ]
+        },
+        {
+          "DOI": "10.1093/treephys/tpac045",
+          "title": [
+            "Recovery of seedling carbon balance despite hydraulic impairment following hot drought"
+          ]
+        },
+        {
+          "DOI": "10.1111/j.1442-9993.1989.tb01423.x",
+          "title": [
+            "Response of eucalypt species to drought"
+          ]
+        },
+        {
+          "DOI": "10.1080/00049158.2001.10676178",
+          "title": [
+            "Eucalypt seed collectors: beware of sampling seedlots from low in the canopy!"
+          ]
+        }
+      ]
+    },
+    {
+      "resource": "DataCite linked DOI query",
+      "doi": "10.1038/s41598-022-24833-y",
+      "matches": 0
+    },
+    {
+      "resource": "Web literature queries",
+      "queries": [
+        "Losso Nolan eastern Australia percent loss hydraulic conductivity canopy recovery drought dead basal area held out prediction site cross validation crown browning recovery subsequent forecast eucalypt",
+        "Canopy dieback and recovery Australian native forests drought PLC predictive model prior canopy basal area Losso subsequent study Australia followup"
+      ]
+    }
+  ],
+  "primary_and_near_literature": [
+    {
+      "url": "https://doi.org/10.1038/s41598-022-24833-y",
+      "scope": "Primary paper and supplement. Its Figure 4 matches PLC to same-census browning, Figure 5 matches site browning to satellite data and Figure 6 regresses post-drought plot basal area with dead canopy on drought-time area. No held-site incremental error on species-by-site records was found in the reported analyses."
+    },
+    {
+      "url": "https://doi.org/10.1111/nph.17298",
+      "scope": "Nolan et al. measured concurrent dieback and branch impairment in three eucalypts. The primary Losso paper discloses reuse of those original drought observations in the Northern Table Lands. The omission sensitivity removes those two sites."
+    },
+    {
+      "url": "https://doi.org/10.3390/rs17050910",
+      "scope": "Eastern Australian Black Summer drought study compares spectral indices and citizen science observations of tree damage. Its scope is remote sensing."
+    },
+    {
+      "url": "https://doi.org/10.1111/geb.13842",
+      "scope": "A different 2020–2023 southeastern Australian drought-and-fire demographic survey compares mortality and resprouting across forest and substrate types."
+    },
+    {
+      "url": "https://doi.org/10.1111/csp2.70093",
+      "scope": "Stringybark drought refugia study relates canopy dieback and regeneration to habitat. Different sampling and endpoint."
+    },
+    {
+      "url": "https://doi.org/10.1016/j.agrformet.2026.111290",
+      "scope": "The title identifies a later 2023 southeastern Australian sudden dieback event and Sentinel-2 live-fuel moisture. Accessible indexed metadata lacked an abstract. No claim about its individual results is made."
+    },
+    {
+      "url": "https://doi.org/10.1016/j.foreco.2025.123389",
+      "scope": "Eucalyptus gas exchange and growth meta-analysis. Different endpoints."
+    },
+    {
+      "url": "https://doi.org/10.1111/nph.15922",
+      "scope": "Separate loblolly pine rewatering experiment measured individual sapling mortality. The published mortality probabilities are not applied to area fractions."
+    },
+    {
+      "url": "https://doi.org/10.1073/pnas.2025251118",
+      "scope": "Swiss spruce pressure trajectories and two conductivity campaigns. The paper already reports hydraulic collapse, contrasts surviving and dying trees and replaced trees after death."
+    },
+    {
+      "url": "https://doi.org/10.1111/nph.18065",
+      "scope": "Swiss mature beech physiological follow-up compared later symptomatic and healthy crowns. Tree death is a different endpoint."
+    },
+    {
+      "url": "https://doi.org/10.1038/s41559-017-0248-x",
+      "scope": "Multispecies synthesis of drought hydraulic damage at mortality. It did not supply a prospective field cutoff for species basal area with dead canopy."
+    }
+  ],
+  "assessment": "No exact earlier comparison of held-site predictive error for a visual census with and without drought-time nearby branch PLC in Losso Table S1 was found in these checks. Existing concurrent hydraulic associations and the original plot persistence comparison are prior work. The online project checker encountered external API rate limits and lookup failures, recorded individually above. Citation services overlap. Some later work was available only as indexed metadata. This is a bounded literature screen."
+}

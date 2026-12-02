@@ -1,0 +1,148 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10075",
+  "title": "Forecasting Australian dead-canopy basal area after drought",
+  "entrypoint": {
+    "script": "analyze.py",
+    "command": "python analyze.py --input input/field-table.csv --out /tmp/australian-canopy-results"
+  },
+  "environment": {
+    "python": "3.12.14",
+    "requirements": "requirements.txt",
+    "hardware": "CPU. NumPy least squares, standard-library DOCX extraction, separate python-docx reader and 45-digit decimal solver."
+  },
+  "random_seed": 0,
+  "deterministic_notes": "All geographic folds are exhaustive with fixed weights and no tuning. SHA-256-pinned fresh downloads reproduced all exported scientific data files byte for byte on the specified environment. verify.py checks numeric output to 1e-9 independently of BLAS.",
+  "datasets": [
+    {
+      "name": "Losso et al., Canopy dieback and recovery in Australian native forests following extreme drought, Supplementary Information 1, Table S1, version 1 of PMC9751299.",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9751299.1/41598_2022_24833_MOESM1_ESM.docx",
+      "version": "Supplementary Information 1, Table S1, version 1 of PMC9751299.",
+      "sha256": "c47d1f5bf6fab3896302f6793797577fd20342cd721ab2739f5f423e3e033810",
+      "license": "CC BY 4.0"
+    },
+    {
+      "name": "Losso et al., Canopy dieback and recovery in Australian native forests following extreme drought, Article XML, Scientific Reports 12, 21608 (14 December 2022).",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9751299/fullTextXML",
+      "version": "Article XML, Scientific Reports 12, 21608 (14 December 2022).",
+      "sha256": "96dc37b0db1d86e5d2533f1f9388ad358a69dfc334b3bafb78da1d41bb5b4ed8",
+      "license": "CC BY 4.0"
+    }
+  ],
+  "files": [
+    {
+      "path": "analyze.py",
+      "sha256": "5070ad143b11bb5d1dd43364152242cb216ecbc111f5736e43fabd915395e785"
+    },
+    {
+      "path": "design.md",
+      "sha256": "5b442517a763cd927502619aa61d41d50acbe6288d7895e3f14f9982461aafcb"
+    },
+    {
+      "path": "extract.py",
+      "sha256": "e68c606a1d2056dddfd2bfd277056af8e7d02477b5f7ebdfc7e3a68a34fbe07c"
+    },
+    {
+      "path": "fetch.py",
+      "sha256": "19db30244d29bfd826639481751d9bac1bf3f5e2ae21c1a3a764463b961b9291"
+    },
+    {
+      "path": "figure.py",
+      "sha256": "579bd2c7bf6fdfa63fbd31b3e3b4a56eeae2102c8cbd1c286abdea033e6c3ea5"
+    },
+    {
+      "path": "input/field-table.csv",
+      "sha256": "6fe963e5d2da559d8856533397782e6d11ade0fa9f041ae995ed96955263ccd0"
+    },
+    {
+      "path": "prior-art.json",
+      "sha256": "04fdfbcb543d7b9c7e61aecbeebd87e17f456c3728f5f57fb7bc26c3879c509b"
+    },
+    {
+      "path": "prospective.py",
+      "sha256": "eb8ad9524ef49065d10cfc0d336b474f2a7964adf63ef1bff9c42beb273fe4c2"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "3b504e748c0c4a328c50bb3d24e06a47f3ae1ee68826919e40743b73059b061e"
+    },
+    {
+      "path": "results/held-region.csv",
+      "sha256": "4f36d15389229e3e4d6689bc954ab76b04e02050fa90f62640a0e9965413ffab"
+    },
+    {
+      "path": "results/held-site.csv",
+      "sha256": "724cc38012a0a7af39ee0a06bdfeab943fb89e1e4c6276a23bda66c8960d6b69"
+    },
+    {
+      "path": "results/scores.json",
+      "sha256": "4d799d2d63ffa1a9aa12305a93671bee409fe400d17eb8cea76acaddf2b704e6"
+    },
+    {
+      "path": "site-errors.png",
+      "sha256": "a3fd8cbdc6d85d09c0bb1ba52b1b8ed9f5d0db370f0ab298e5d42676fa5c2f05"
+    },
+    {
+      "path": "sources.json",
+      "sha256": "4f71044e90e3163dab531a130100305c8c925332a672bddc9eb555f833b25740"
+    },
+    {
+      "path": "study.md",
+      "sha256": "bbce7be8dddc39239ff159ec8590c3a81f921684ca3982bd65a2322f7267566e"
+    },
+    {
+      "path": "verify.py",
+      "sha256": "5ec143ae7a4bdafc64c886d4cf9b6167eb1f449976bf3aca3a4addff79ff1a30"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "held-site MAE in percentage points, persistence",
+      "value": 13.1775,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "held-site MAE in percentage points, canopy",
+      "value": 14.3596915490028,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "held-site MAE in percentage points, canopy_plc",
+      "value": 14.48844570844222,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "complete site–species rows",
+      "value": 22,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "sites with complete rows",
+      "value": 10,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "species with complete rows",
+      "value": 18,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "augmented minus canopy MAE, held site",
+      "value": 0.1287541594394188,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "augmented minus canopy MAE, held region",
+      "value": 0.7950072997080131,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    }
+  ]
+}

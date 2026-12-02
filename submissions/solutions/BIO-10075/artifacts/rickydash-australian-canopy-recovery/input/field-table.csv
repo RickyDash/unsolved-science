@@ -1,0 +1,47 @@
+region,site,species,plc,plc_se,plc_n,initial,initial_se,later,later_se
+Northern Table Lands,"Armidale, NSW",Eucalyptus pauciflora,70.8,8.6,10,54.4,27.2,65.4,32.7
+Northern Table Lands,"Mt Duval, NSW",Eucalyptus dalrympleana,49.2,8.7,10,31.7,31.6,32.0,31.9
+Northern Table Lands,"Mt Duval, NSW",Eucalyptus laevopinea,65.2,6.5,10,15.2,4.7,16.1,14.2
+Greater Sydney,"Yellomundee, NSW",Corymbia eximia,83.6,6.6,4,74.0,,18.0,
+Greater Sydney,"Yellomundee, NSW",Eucalyptus crebra,84.4,3.3,4,3.1,,2.1,
+Greater Sydney,"Yellomundee, NSW",Exocarpos cupressiformis,,,,12.3,,11.4,
+Central West,"Eugowra Nature Reserve, NSW",Acacia doratoxylon,95.1,3.0,3,16.5,4.5,21.8,2.1
+Central West,"Eugowra Nature Reserve, NSW",Allocasuarina verticillata,86.0,8.2,3,80.6,19.4,23.8,23.8
+Central West,"Eugowra Nature Reserve, NSW",Eucalyptus dealbata,90.4,8.1,4,20.3,1.3,22.0,0.3
+Central West,"Peel, NSW",Eucalyptus macrorhyncha,70.5,14.6,3,62.7,23.0,54.2,17.7
+Central West,"Peel, NSW",Eucalyptus melliodora,,,,20.8,7.1,15.2,0
+Central West,"Peel, NSW",Eucalyptus polyanthemos,70.7,11.5,4,30.1,8.7,12.7,12.7
+Central West,"Nangar National Park, NSW",Acacia doratoxylon,,,,1.7,,60.7,
+Central West,"Nangar National Park, NSW",Eucalyptus albens,,,,0,,14.0747541,
+Central West,"Nangar National Park, NSW",Eucalyptus dealbata,,,,13.5566003,,0,
+Central West,"Mud Hut Road, NSW",Angophora floribunda,63.2,10.6,4,62.8,,93.3,
+Central West,"Mud Hut Road, NSW",Eucalyptus blakelyi,39.7,4.6,4,50.1,13.3,23.1,6.7
+Central West,"Mud Hut Road, NSW",Eucalyptus melliodora,,,,0,0,,
+Central West,"Henry Bayly, NSW",Angophora floribunda,,,,29.1,29.1,50.4,41.6
+Central West,"Henry Bayly, NSW",Eucalyptus albens,19.7,4.0,5,6.0,6.0,0,0
+Central West,"Henry Bayly, NSW",Eucalyptus blakelyi,,,,0,,50.8,49.2
+Central West,"Henry Bayly, NSW",Eucalyptus macrorhyncha,56.8,5.5,2,35.7,35.7,35.6,35.6
+Central West,"Munghorn Gap National Park, NSW",Eucalyptus albens,,,,100,,,
+Central West,"Munghorn Gap National Park, NSW",Eucalyptus blakelyi,,,,1.1,1.1,0,0
+Central West,"Munghorn Gap National Park, NSW",Eucalyptus macrorhyncha,,,,0,,0,
+Central West,"Billywillinga, NSW",Eucalyptus albens,,,,50,50,,
+Central West,"Billywillinga, NSW",Eucalyptus blakelyi,,,,9.1,9.1,11.0,11.0
+Central West,"Billywillinga, NSW",Eucalyptus macrorhyncha,,,,80.5,7.1,64.0,12.2
+Central West,"Billywillinga, NSW",Eucalyptus melliodora,,,,0,0,0,0
+Central West,"Billywillinga, NSW",Eucalyptus polyanthemos,,,,15.2,3.3,24.7,24.7
+Central West,"Wattle Flat, NSW",Eucalyptus albens,,,,59.1,,0,
+Central West,"Wattle Flat, NSW",Eucalyptus macrorhyncha,,,,58.5,,35.1,
+Central West,"Wattle Flat, NSW",Eucalyptus melliodora,,,,0,,,
+Central West,"Wattle Flat, NSW",Eucalyptus polyanthemos,,,,0,0,0,0
+Southern Highlands,"Goulburn, NSW",Eucalyptus macrorhyncha,54.0,8.2,5,49.0,27.4,48.3,26.7
+Southern Highlands,"Goulburn, NSW",Eucalyptus mannifera,,,,40.9,7.0,50.0,11.8
+Southern Highlands,"Goulburn, NSW",Eucalyptus rossii,59.1,9.1,4,24.9,12.5,19.2,13.0
+Southern Highlands,"Goulburn, NSW",Exocarpos cupressiformis,59.5,9.2,7,0,,0,
+Southern Highlands,"Mt Ainslie, ACT",Allocasuarina verticillata,34.0,10.2,4,0,0,0,0
+Southern Highlands,"Mt Ainslie, ACT",Eucalyptus macrorhyncha,,,,5.2,,5.1,
+Southern Highlands,"Mt Ainslie, ACT",Eucalyptus mannifera,35.5,8.7,3,50.6,26.5,55.6,39.2
+Southern Highlands,"Mt Ainslie, ACT",Eucalyptus melliodora,66.5,9.4,7,0,,2.1,2.1
+Southern Highlands,"Mt Ainslie, ACT",Eucalyptus rossii,79.7,9.5,4,41.5,41.5,20.5,20.5
+Southern Highlands,"Mt Majura, ACT",Eucalyptus blakelyi,,,,0,,14.2,
+Southern Highlands,"Mt Majura, ACT",Eucalyptus melliodora,,,,8.3,,7.4,
+Southern Highlands,"Mt Alexandra, NSW",Eucalyptus piperita,99.9,0.0,3,51.5,,35.0,31.8

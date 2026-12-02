@@ -1,0 +1,23 @@
+region,site,species,plc,initial,later,persistence,canopy,canopy_plc
+Northern Table Lands,"Armidale, NSW",Eucalyptus pauciflora,70.8,54.4,65.4,54.4,38.35092359401126,38.48013816521038
+Central West,"Eugowra Nature Reserve, NSW",Acacia doratoxylon,95.1,16.5,21.8,16.5,14.23326126413117,8.284098378591858
+Central West,"Eugowra Nature Reserve, NSW",Allocasuarina verticillata,86.0,80.6,23.8,80.6,67.29218351334382,66.1154697691317
+Central West,"Eugowra Nature Reserve, NSW",Eucalyptus dealbata,90.4,20.3,22.0,20.3,17.37871999341367,12.380102389978099
+Southern Highlands,"Goulburn, NSW",Eucalyptus macrorhyncha,54.0,49.0,48.3,49.0,38.349652273085894,40.35309543555992
+Southern Highlands,"Goulburn, NSW",Eucalyptus rossii,59.1,24.9,19.2,24.9,22.019883492507113,22.665483104752376
+Southern Highlands,"Goulburn, NSW",Exocarpos cupressiformis,59.5,0.0,0.0,0.0,5.14804769846514,4.960113480470564
+Central West,"Henry Bayly, NSW",Eucalyptus albens,19.7,6.0,0.0,6.0,9.657349383155397,20.157856533970577
+Central West,"Henry Bayly, NSW",Eucalyptus macrorhyncha,56.8,35.7,35.6,35.7,29.599819148039614,32.591807698294964
+Southern Highlands,"Mt Ainslie, ACT",Allocasuarina verticillata,34.0,0.0,0.0,0.0,5.40892815160265,7.9671216003457355
+Southern Highlands,"Mt Ainslie, ACT",Eucalyptus mannifera,35.5,50.6,55.6,50.6,39.625223395276315,43.306190822736944
+Southern Highlands,"Mt Ainslie, ACT",Eucalyptus melliodora,66.5,0.0,2.1,0.0,5.40892815160265,4.659422736893723
+Southern Highlands,"Mt Ainslie, ACT",Eucalyptus rossii,79.7,41.5,20.5,41.5,33.47169994236267,32.42481990507442
+Southern Highlands,"Mt Alexandra, NSW",Eucalyptus piperita,99.9,51.5,35.0,51.5,41.23487987805558,37.62263309553177
+Northern Table Lands,"Mt Duval, NSW",Eucalyptus dalrympleana,49.2,31.7,32.0,31.7,26.152253478732234,28.24040792957952
+Northern Table Lands,"Mt Duval, NSW",Eucalyptus laevopinea,65.2,15.2,16.1,15.2,14.516039166300523,14.175389638820008
+Central West,"Mud Hut Road, NSW",Angophora floribunda,63.2,62.8,93.3,62.8,44.04196463837661,46.03493415145226
+Central West,"Mud Hut Road, NSW",Eucalyptus blakelyi,39.7,50.1,23.1,50.1,36.417299947890726,40.97712210524548
+Central West,"Peel, NSW",Eucalyptus macrorhyncha,70.5,62.7,54.2,62.7,47.98547812025353,48.399646762158554
+Central West,"Peel, NSW",Eucalyptus polyanthemos,70.7,30.1,12.7,30.1,25.983587182997514,25.3465241315363
+Greater Sydney,"Yellomundee, NSW",Corymbia eximia,83.6,74.0,18.0,74.0,63.81038291338004,63.27901890002479
+Greater Sydney,"Yellomundee, NSW",Eucalyptus crebra,84.4,3.1,2.1,3.1,3.855032995310146,1.0561779922085295

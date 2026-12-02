@@ -1,0 +1,475 @@
+{
+  "source_rows": 46,
+  "source_sites": 15,
+  "coverage": {
+    "complete": {
+      "rows": 22,
+      "sites": 10,
+      "species": 18,
+      "site_balanced_persistence_mae": 13.1775
+    },
+    "missing_drought_plc": {
+      "rows": 20,
+      "sites": 10,
+      "species": 10,
+      "site_balanced_persistence_mae": 12.320211813333332
+    },
+    "missing_crown_census": {
+      "rows": 4,
+      "sites": 4,
+      "species": 2
+    }
+  },
+  "held_site": {
+    "persistence": {
+      "mae": 13.1775,
+      "rmse": 20.522355696491896
+    },
+    "canopy": {
+      "mae": 14.3596915490028,
+      "rmse": 20.324537155805597
+    },
+    "canopy_plc": {
+      "mae": 14.48844570844222,
+      "rmse": 20.396303456242496
+    },
+    "augmented_minus_canopy_mae": 0.1287541594394188
+  },
+  "by_held_site": {
+    "Armidale, NSW": {
+      "persistence": {
+        "mae": 11.000000000000007,
+        "rmse": 11.000000000000007
+      },
+      "canopy": {
+        "mae": 27.049076405988743,
+        "rmse": 27.049076405988743
+      },
+      "canopy_plc": {
+        "mae": 26.91986183478963,
+        "rmse": 26.91986183478963
+      },
+      "augmented_minus_canopy_mae": -0.12921457119911395
+    },
+    "Eugowra Nature Reserve, NSW": {
+      "persistence": {
+        "mae": 21.266666666666662,
+        "rmse": 32.95056903909248
+      },
+      "canopy": {
+        "mae": 18.560067418599658,
+        "rmse": 25.626690453213996
+      },
+      "canopy_plc": {
+        "mae": 21.817089666853917,
+        "rmse": 26.24132242887915
+      },
+      "augmented_minus_canopy_mae": 3.257022248254259
+    },
+    "Goulburn, NSW": {
+      "persistence": {
+        "mae": 2.1333333333333337,
+        "rmse": 3.315619600215521
+      },
+      "canopy": {
+        "mae": 5.972759639295452,
+        "rmse": 6.669921486381755
+      },
+      "canopy_plc": {
+        "mae": 5.457500383221005,
+        "rmse": 5.766731918073658
+      },
+      "augmented_minus_canopy_mae": -0.5152592560744473
+    },
+    "Henry Bayly, NSW": {
+      "persistence": {
+        "mae": 3.0500000000000007,
+        "rmse": 4.2432299018554245
+      },
+      "canopy": {
+        "mae": 7.828765117557892,
+        "rmse": 8.039482799426963
+      },
+      "canopy_plc": {
+        "mae": 11.583024417837807,
+        "rmse": 14.411599511646473
+      },
+      "augmented_minus_canopy_mae": 3.754259300279915
+    },
+    "Mt Ainslie, ACT": {
+      "persistence": {
+        "mae": 7.025,
+        "rmse": 10.844468636129665
+      },
+      "canopy": {
+        "mae": 9.416083212572914,
+        "rmse": 10.766429262146145
+      },
+      "canopy_plc": {
+        "mae": 8.686293354894234,
+        "rmse": 9.53106427945275
+      },
+      "augmented_minus_canopy_mae": -0.7297898576786803
+    },
+    "Mt Alexandra, NSW": {
+      "persistence": {
+        "mae": 16.5,
+        "rmse": 16.5
+      },
+      "canopy": {
+        "mae": 6.23487987805558,
+        "rmse": 6.23487987805558
+      },
+      "canopy_plc": {
+        "mae": 2.622633095531768,
+        "rmse": 2.622633095531768
+      },
+      "augmented_minus_canopy_mae": -3.612246782523812
+    },
+    "Mt Duval, NSW": {
+      "persistence": {
+        "mae": 0.6000000000000014,
+        "rmse": 0.6708203932499385
+      },
+      "canopy": {
+        "mae": 3.715853677483622,
+        "rmse": 4.2839859535071545
+      },
+      "canopy_plc": {
+        "mae": 2.8421012158002377,
+        "rmse": 2.9865245334945723
+      },
+      "augmented_minus_canopy_mae": -0.8737524616833845
+    },
+    "Mud Hut Road, NSW": {
+      "persistence": {
+        "mae": 28.75,
+        "rmse": 28.8032116264836
+      },
+      "canopy": {
+        "mae": 31.287667654757055,
+        "rmse": 36.08118987498216
+      },
+      "canopy_plc": {
+        "mae": 32.571093976896606,
+        "rmse": 35.73218398330425
+      },
+      "augmented_minus_canopy_mae": 1.283426322139551
+    },
+    "Peel, NSW": {
+      "persistence": {
+        "mae": 12.950000000000001,
+        "rmse": 13.693246510597843
+      },
+      "canopy": {
+        "mae": 9.749054531371993,
+        "rmse": 10.370004113840636
+      },
+      "canopy_plc": {
+        "mae": 9.223438684688874,
+        "rmse": 9.83815710113606
+      },
+      "augmented_minus_canopy_mae": -0.5256158466831184
+    },
+    "Yellomundee, NSW": {
+      "persistence": {
+        "mae": 28.5,
+        "rmse": 39.604292696625706
+      },
+      "canopy": {
+        "mae": 23.782707954345092,
+        "rmse": 32.416595468101896
+      },
+      "canopy_plc": {
+        "mae": 23.16142045390813,
+        "rmse": 32.02560785475236
+      },
+      "augmented_minus_canopy_mae": -0.6212875004369636
+    }
+  },
+  "omitted_site_then_refit": {
+    "Armidale, NSW": {
+      "persistence": {
+        "mae": 13.419444444444444,
+        "rmse": 21.319450778138762
+      },
+      "canopy": {
+        "mae": 12.74463260213058,
+        "rmse": 19.346890532609514
+      },
+      "canopy_plc": {
+        "mae": 13.323475267863444,
+        "rmse": 19.43424529088193
+      },
+      "augmented_minus_canopy_mae": 0.5788426657328642
+    },
+    "Eugowra Nature Reserve, NSW": {
+      "persistence": {
+        "mae": 12.278703703703705,
+        "rmse": 18.636674814680546
+      },
+      "canopy": {
+        "mae": 13.5192950623664,
+        "rmse": 19.99227556180583
+      },
+      "canopy_plc": {
+        "mae": 13.37647154143649,
+        "rmse": 19.861570088016883
+      },
+      "augmented_minus_canopy_mae": -0.1428235209299089
+    },
+    "Goulburn, NSW": {
+      "persistence": {
+        "mae": 14.404629629629632,
+        "rmse": 21.604211266427765
+      },
+      "canopy": {
+        "mae": 15.472175655267932,
+        "rmse": 21.460966001281175
+      },
+      "canopy_plc": {
+        "mae": 15.664327395302571,
+        "rmse": 21.64655684324641
+      },
+      "augmented_minus_canopy_mae": 0.19215174003463886
+    },
+    "Henry Bayly, NSW": {
+      "persistence": {
+        "mae": 14.30277777777778,
+        "rmse": 21.58617312935228
+      },
+      "canopy": {
+        "mae": 15.288547136850614,
+        "rmse": 21.31148155708087
+      },
+      "canopy_plc": {
+        "mae": 14.914351863651397,
+        "rmse": 20.878339476288556
+      },
+      "augmented_minus_canopy_mae": -0.3741952731992164
+    },
+    "Mt Ainslie, ACT": {
+      "persistence": {
+        "mae": 13.86111111111111,
+        "rmse": 21.328302358169097
+      },
+      "canopy": {
+        "mae": 15.11579146187248,
+        "rmse": 21.324366926927468
+      },
+      "canopy_plc": {
+        "mae": 15.415574778966885,
+        "rmse": 21.626337304639897
+      },
+      "augmented_minus_canopy_mae": 0.29978331709440553
+    },
+    "Mt Alexandra, NSW": {
+      "persistence": {
+        "mae": 12.808333333333334,
+        "rmse": 20.921601896746004
+      },
+      "canopy": {
+        "mae": 15.299550982740994,
+        "rmse": 21.697875835776355
+      },
+      "canopy_plc": {
+        "mae": 16.071455936345284,
+        "rmse": 22.08751847984875
+      },
+      "augmented_minus_canopy_mae": 0.7719049536042899
+    },
+    "Mt Duval, NSW": {
+      "persistence": {
+        "mae": 14.575000000000001,
+        "rmse": 21.63130661624318
+      },
+      "canopy": {
+        "mae": 15.484504098253296,
+        "rmse": 21.44788416800625
+      },
+      "canopy_plc": {
+        "mae": 15.854986838469294,
+        "rmse": 21.583337445492457
+      },
+      "augmented_minus_canopy_mae": 0.3704827402159978
+    },
+    "Mud Hut Road, NSW": {
+      "persistence": {
+        "mae": 11.447222222222223,
+        "rmse": 19.385119818313488
+      },
+      "canopy": {
+        "mae": 13.00365784863308,
+        "rmse": 17.780413956388685
+      },
+      "canopy_plc": {
+        "mae": 13.241137883125397,
+        "rmse": 18.26009542107063
+      },
+      "augmented_minus_canopy_mae": 0.23748003449231625
+    },
+    "Peel, NSW": {
+      "persistence": {
+        "mae": 13.202777777777778,
+        "rmse": 21.14543773576317
+      },
+      "canopy": {
+        "mae": 15.163912441938221,
+        "rmse": 21.46682097393568
+      },
+      "canopy_plc": {
+        "mae": 15.284890493858788,
+        "rmse": 21.577639514805817
+      },
+      "augmented_minus_canopy_mae": 0.12097805192056654
+    },
+    "Yellomundee, NSW": {
+      "persistence": {
+        "mae": 11.475000000000001,
+        "rmse": 17.13725906170961
+      },
+      "canopy": {
+        "mae": 12.892259480690397,
+        "rmse": 18.5022709585961
+      },
+      "canopy_plc": {
+        "mae": 13.574329781888187,
+        "rmse": 18.803869147163404
+      },
+      "augmented_minus_canopy_mae": 0.6820703011977898
+    }
+  },
+  "held_region": {
+    "persistence": {
+      "mae": 13.177500000000004,
+      "rmse": 20.522355696491896
+    },
+    "canopy": {
+      "mae": 14.250696329568399,
+      "rmse": 19.57957928944437
+    },
+    "canopy_plc": {
+      "mae": 15.045703629276412,
+      "rmse": 20.122956710975867
+    },
+    "augmented_minus_canopy_mae": 0.7950072997080131
+  },
+  "by_held_region": {
+    "Central West": {
+      "persistence": {
+        "mae": 16.504166666666666,
+        "rmse": 23.026479322727564
+      },
+      "canopy": {
+        "mae": 15.825585313694056,
+        "rmse": 21.12527493144614
+      },
+      "canopy_plc": {
+        "mae": 18.832261820190958,
+        "rmse": 22.839555079812108
+      },
+      "augmented_minus_canopy_mae": 3.006676506496902
+    },
+    "Greater Sydney": {
+      "persistence": {
+        "mae": 28.5,
+        "rmse": 39.604292696625706
+      },
+      "canopy": {
+        "mae": 23.782707954345092,
+        "rmse": 32.416595468101896
+      },
+      "canopy_plc": {
+        "mae": 23.16142045390813,
+        "rmse": 32.02560785475236
+      },
+      "augmented_minus_canopy_mae": -0.6212875004369636
+    },
+    "Northern Table Lands": {
+      "persistence": {
+        "mae": 5.800000000000004,
+        "rmse": 7.792624718283313
+      },
+      "canopy": {
+        "mae": 16.49126360681195,
+        "rmse": 19.923095231035347
+      },
+      "canopy_plc": {
+        "mae": 15.98752341634577,
+        "rmse": 19.616719884293172
+      },
+      "augmented_minus_canopy_mae": -0.5037401904661785
+    },
+    "Southern Highlands": {
+      "persistence": {
+        "mae": 8.552777777777777,
+        "rmse": 11.559207489174064
+      },
+      "canopy": {
+        "mae": 7.479795624312925,
+        "rmse": 8.242070510239344
+      },
+      "canopy_plc": {
+        "mae": 6.663840575133527,
+        "rmse": 7.471764772327462
+      },
+      "augmented_minus_canopy_mae": -0.8159550491793981
+    }
+  },
+  "equal_row_weights": {
+    "persistence": {
+      "mae": 12.431818181818182,
+      "rmse": 20.628786153863203
+    },
+    "canopy": {
+      "mae": 13.711151356654666,
+      "rmse": 19.50240805730156
+    },
+    "canopy_plc": {
+      "mae": 14.148158968746309,
+      "rmse": 19.500749232663054
+    },
+    "augmented_minus_canopy_mae": 0.4370076120916426
+  },
+  "unbounded_predictions": {
+    "persistence": {
+      "mae": 13.1775,
+      "rmse": 20.522355696491896
+    },
+    "canopy": {
+      "mae": 14.3596915490028,
+      "rmse": 20.324537155805597
+    },
+    "canopy_plc": {
+      "mae": 14.48844570844222,
+      "rmse": 20.396303456242496
+    },
+    "augmented_minus_canopy_mae": 0.1287541594394188
+  },
+  "without_northern_table_lands": {
+    "persistence": {
+      "mae": 15.021875000000001,
+      "rmse": 22.611448519868574
+    },
+    "canopy": {
+      "mae": 13.42498331757183,
+      "rmse": 20.471985558797158
+    },
+    "canopy_plc": {
+      "mae": 14.358715809552594,
+      "rmse": 20.652445500031227
+    },
+    "augmented_minus_canopy_mae": 0.9337324919807646
+  },
+  "full_sample_coefficients": {
+    "canopy": [
+      4.418399505997179,
+      0.6986130022420196
+    ],
+    "canopy_plc": [
+      11.74463986468354,
+      0.7315643690905937,
+      -0.1271673462578872
+    ]
+  }
+}

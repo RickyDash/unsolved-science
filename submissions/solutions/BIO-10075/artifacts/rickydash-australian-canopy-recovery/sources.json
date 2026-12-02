@@ -1,0 +1,54 @@
+{
+  "primary_publication": "https://doi.org/10.1038/s41598-022-24833-y",
+  "publication_authors": [
+    "Adriano Losso",
+    "Anthea Challis",
+    "Alice Gauthey",
+    "Rachael H. Nolan",
+    "Samuel Hislop",
+    "Adam Roff",
+    "Matthias M. Boer",
+    "Mingkai Jiang",
+    "Belinda E. Medlyn",
+    "Brendan Choat"
+  ],
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "public_source_files": [
+    {
+      "name": "Losso et al., Canopy dieback and recovery in Australian native forests following extreme drought, Supplementary Information 1, Table S1, version 1 of PMC9751299.",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9751299.1/41598_2022_24833_MOESM1_ESM.docx",
+      "version": "Supplementary Information 1, Table S1, version 1 of PMC9751299.",
+      "sha256": "c47d1f5bf6fab3896302f6793797577fd20342cd721ab2739f5f423e3e033810",
+      "license": "CC BY 4.0"
+    },
+    {
+      "name": "Losso et al., Canopy dieback and recovery in Australian native forests following extreme drought, Article XML, Scientific Reports 12, 21608 (14 December 2022).",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9751299/fullTextXML",
+      "version": "Article XML, Scientific Reports 12, 21608 (14 December 2022).",
+      "sha256": "96dc37b0db1d86e5d2533f1f9388ad358a69dfc334b3bafb78da1d41bb5b4ed8",
+      "license": "CC BY 4.0"
+    }
+  ],
+  "source_sizes_bytes": {
+    "losso-table.docx": 2176432,
+    "losso-article.xml": 137218
+  },
+  "table": {
+    "file": "input/field-table.csv",
+    "sha256": "6fe963e5d2da559d8856533397782e6d11ade0fa9f041ae995ed96955263ccd0",
+    "rows": 46,
+    "key": [
+      "site",
+      "species"
+    ],
+    "fields": {
+      "region/site/species": "Table S1 labels. Region and site headings apply to continuing rows. Whitespace stripped.",
+      "plc/plc_se/plc_n": "Drought-time percentage loss of branch hydraulic conductivity, standard error and sampled-tree count. Trees were near the surveyed plots.",
+      "initial/initial_se": "Drought-time percentage of surveyed basal area represented by trees with a dead canopy and reported SE.",
+      "later/later_se": "Post-drought percentage of surveyed basal area represented by trees with a dead canopy and reported SE."
+    },
+    "missingness": "A dash for a mean or an unreported SE is empty in the CSV. Printed zeroes remain zeroes.",
+    "transformations": "Selected and renamed columns of published Supplementary Table S1. Numeric precision is as printed. The measured endpoint is based on a canopy browning score of 0 or 1. Leave-site and leave-region performance comparisons and the figure were computed here."
+  },
+  "paper_coverage": "Full survey covered 15 sites and 24 dominant woody species. Table S1 contains 46 site–species rows from 18 species. No unreleased branch-identity or plot-level measurement was imputed."
+}
