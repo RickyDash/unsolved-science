@@ -1,0 +1,922 @@
+{
+  "cases": {
+    "primary": {
+      "belts": 14,
+      "springs": 6,
+      "near": {
+        "belts": 5,
+        "occupied": 4,
+        "density_mean_ha": 530.0,
+        "density_median_ha": 225.0,
+        "min_area_m2": 400.0,
+        "max_area_m2": 1200.0,
+        "occupied_excluding_lodgepole": 4
+      },
+      "far": {
+        "belts": 9,
+        "occupied": 7,
+        "density_mean_ha": 182.87037037037038,
+        "density_median_ha": 50.0,
+        "min_area_m2": 200.0,
+        "max_area_m2": 1200.0,
+        "occupied_excluding_lodgepole": 6
+      },
+      "matrix": {
+        "true_present": 4,
+        "false_present": 1,
+        "false_empty": 7,
+        "true_empty": 2
+      },
+      "far_occupied_fraction": 0.7777777777777778,
+      "accuracy": 0.42857142857142855,
+      "sensitivity": 0.36363636363636365,
+      "specificity": 0.6666666666666666,
+      "balanced_accuracy": 0.5151515151515151,
+      "always_present_accuracy": 0.7857142857142857,
+      "leave_spring_out_majority_accuracy": 0.7857142857142857,
+      "accuracy_minus_always_present": -0.35714285714285715,
+      "accuracy_minus_heldout_majority": -0.35714285714285715,
+      "spring_weighted_accuracy": 0.5,
+      "spring_weighted_far_occupancy": 0.8,
+      "springs_with_far": 5,
+      "n_imputed": 0,
+      "paired_segment_occupancy": {
+        "both": 4,
+        "margin_only": 2,
+        "outer_only": 0,
+        "neither": 3
+      },
+      "matched_spring_density_difference": {
+        "Black Talus": -33.333333333333336,
+        "Little Hole": 187.5,
+        "Sedge": -375.0
+      },
+      "mean_matched_density_difference": -73.61111111111111
+    },
+    "year_labels_with_ambiguous_site": {
+      "belts": 16,
+      "springs": 7,
+      "near": {
+        "belts": 6,
+        "occupied": 5,
+        "density_mean_ha": 458.3333333333333,
+        "density_median_ha": 162.5,
+        "min_area_m2": 200.0,
+        "max_area_m2": 1200.0,
+        "occupied_excluding_lodgepole": 5
+      },
+      "far": {
+        "belts": 10,
+        "occupied": 8,
+        "density_mean_ha": 499.5833333333333,
+        "density_median_ha": 137.5,
+        "min_area_m2": 200.0,
+        "max_area_m2": 1200.0,
+        "occupied_excluding_lodgepole": 7
+      },
+      "matrix": {
+        "true_present": 5,
+        "false_present": 1,
+        "false_empty": 8,
+        "true_empty": 2
+      },
+      "far_occupied_fraction": 0.8,
+      "accuracy": 0.4375,
+      "sensitivity": 0.38461538461538464,
+      "specificity": 0.6666666666666666,
+      "balanced_accuracy": 0.5256410256410257,
+      "always_present_accuracy": 0.8125,
+      "leave_spring_out_majority_accuracy": 0.8125,
+      "accuracy_minus_always_present": -0.375,
+      "accuracy_minus_heldout_majority": -0.375,
+      "spring_weighted_accuracy": 0.5,
+      "spring_weighted_far_occupancy": 0.8333333333333334,
+      "springs_with_far": 6,
+      "n_imputed": 0,
+      "paired_segment_occupancy": {
+        "both": 5,
+        "margin_only": 2,
+        "outer_only": 0,
+        "neither": 3
+      },
+      "matched_spring_density_difference": {
+        "Black Talus": -33.333333333333336,
+        "Ceanothus": -3250.0,
+        "Little Hole": 187.5,
+        "Sedge": -375.0
+      },
+      "mean_matched_density_difference": -867.7083333333334
+    },
+    "all_high_measured": {
+      "belts": 52,
+      "springs": 21,
+      "near": {
+        "belts": 14,
+        "occupied": 13,
+        "density_mean_ha": 617.8571428571429,
+        "density_median_ha": 550.0,
+        "min_area_m2": 200.0,
+        "max_area_m2": 1200.0,
+        "occupied_excluding_lodgepole": 13
+      },
+      "far": {
+        "belts": 38,
+        "occupied": 31,
+        "density_mean_ha": 410.7456140350877,
+        "density_median_ha": 125.0,
+        "min_area_m2": 100.0,
+        "max_area_m2": 1200.0,
+        "occupied_excluding_lodgepole": 30
+      },
+      "matrix": {
+        "true_present": 13,
+        "false_present": 1,
+        "false_empty": 31,
+        "true_empty": 7
+      },
+      "far_occupied_fraction": 0.8157894736842105,
+      "accuracy": 0.38461538461538464,
+      "sensitivity": 0.29545454545454547,
+      "specificity": 0.875,
+      "balanced_accuracy": 0.5852272727272727,
+      "always_present_accuracy": 0.8461538461538461,
+      "leave_spring_out_majority_accuracy": 0.8461538461538461,
+      "accuracy_minus_always_present": -0.4615384615384615,
+      "accuracy_minus_heldout_majority": -0.4615384615384615,
+      "spring_weighted_accuracy": 0.36507936507936506,
+      "spring_weighted_far_occupancy": 0.8552631578947368,
+      "springs_with_far": 19,
+      "n_imputed": 0,
+      "paired_segment_occupancy": {
+        "both": 13,
+        "margin_only": 13,
+        "outer_only": 3,
+        "neither": 9
+      },
+      "matched_spring_density_difference": {
+        "Black Talus": -33.333333333333336,
+        "Ceanothus": -3250.0,
+        "Hole Complex": -425.0,
+        "Little Hole": 187.5,
+        "Nettle Complex": 1300.0,
+        "North Pioneer": -225.0,
+        "Sedge": -375.0
+      },
+      "mean_matched_density_difference": -402.9761904761905
+    },
+    "all_high_with_no_visible_tree_as_far": {
+      "belts": 69,
+      "springs": 27,
+      "near": {
+        "belts": 14,
+        "occupied": 13,
+        "density_mean_ha": 617.8571428571429,
+        "density_median_ha": 550.0,
+        "min_area_m2": 200.0,
+        "max_area_m2": 1200.0,
+        "occupied_excluding_lodgepole": 13
+      },
+      "far": {
+        "belts": 55,
+        "occupied": 43,
+        "density_mean_ha": 441.06060606060606,
+        "density_median_ha": 250.0,
+        "min_area_m2": 100.0,
+        "max_area_m2": 1200.0,
+        "occupied_excluding_lodgepole": 37
+      },
+      "matrix": {
+        "true_present": 13,
+        "false_present": 1,
+        "false_empty": 43,
+        "true_empty": 12
+      },
+      "far_occupied_fraction": 0.7818181818181819,
+      "accuracy": 0.36231884057971014,
+      "sensitivity": 0.23214285714285715,
+      "specificity": 0.9230769230769231,
+      "balanced_accuracy": 0.5776098901098902,
+      "always_present_accuracy": 0.8115942028985508,
+      "leave_spring_out_majority_accuracy": 0.8115942028985508,
+      "accuracy_minus_always_present": -0.44927536231884063,
+      "accuracy_minus_heldout_majority": -0.44927536231884063,
+      "spring_weighted_accuracy": 0.3765432098765432,
+      "spring_weighted_far_occupancy": 0.79,
+      "springs_with_far": 25,
+      "n_imputed": 17,
+      "paired_segment_occupancy": {
+        "both": 19,
+        "margin_only": 17,
+        "outer_only": 4,
+        "neither": 15
+      },
+      "matched_spring_density_difference": {
+        "Black Talus": -33.333333333333336,
+        "Ceanothus": -3250.0,
+        "Hole Complex": -425.0,
+        "Little Hole": 187.5,
+        "Nettle Complex": 1300.0,
+        "North Pioneer": -225.0,
+        "Sedge": -375.0
+      },
+      "mean_matched_density_difference": -402.9761904761905
+    },
+    "all_high_below_500": {
+      "belts": 50,
+      "springs": 20,
+      "near": {
+        "belts": 14,
+        "occupied": 13,
+        "density_mean_ha": 617.8571428571429,
+        "density_median_ha": 550.0,
+        "min_area_m2": 200.0,
+        "max_area_m2": 1200.0,
+        "occupied_excluding_lodgepole": 13
+      },
+      "far": {
+        "belts": 36,
+        "occupied": 29,
+        "density_mean_ha": 390.50925925925924,
+        "density_median_ha": 125.0,
+        "min_area_m2": 100.0,
+        "max_area_m2": 1200.0,
+        "occupied_excluding_lodgepole": 28
+      },
+      "matrix": {
+        "true_present": 13,
+        "false_present": 1,
+        "false_empty": 29,
+        "true_empty": 7
+      },
+      "far_occupied_fraction": 0.8055555555555556,
+      "accuracy": 0.4,
+      "sensitivity": 0.30952380952380953,
+      "specificity": 0.875,
+      "balanced_accuracy": 0.5922619047619048,
+      "always_present_accuracy": 0.84,
+      "leave_spring_out_majority_accuracy": 0.84,
+      "accuracy_minus_always_present": -0.43999999999999995,
+      "accuracy_minus_heldout_majority": -0.43999999999999995,
+      "spring_weighted_accuracy": 0.3833333333333333,
+      "spring_weighted_far_occupancy": 0.8472222222222222,
+      "springs_with_far": 18,
+      "n_imputed": 0,
+      "paired_segment_occupancy": {
+        "both": 12,
+        "margin_only": 12,
+        "outer_only": 3,
+        "neither": 9
+      },
+      "matched_spring_density_difference": {
+        "Black Talus": -33.333333333333336,
+        "Ceanothus": -3250.0,
+        "Hole Complex": -425.0,
+        "Little Hole": 187.5,
+        "Nettle Complex": 1300.0,
+        "North Pioneer": -225.0,
+        "Sedge": -375.0
+      },
+      "mean_matched_density_difference": -402.9761904761905
+    },
+    "kemp_area_range": {
+      "belts": 10,
+      "springs": 4,
+      "near": {
+        "belts": 3,
+        "occupied": 3,
+        "density_mean_ha": 808.3333333333334,
+        "density_median_ha": 850.0,
+        "min_area_m2": 400.0,
+        "max_area_m2": 400.0,
+        "occupied_excluding_lodgepole": 3
+      },
+      "far": {
+        "belts": 7,
+        "occupied": 5,
+        "density_mean_ha": 225.0,
+        "density_median_ha": 225.0,
+        "min_area_m2": 200.0,
+        "max_area_m2": 400.0,
+        "occupied_excluding_lodgepole": 4
+      },
+      "matrix": {
+        "true_present": 3,
+        "false_present": 0,
+        "false_empty": 5,
+        "true_empty": 2
+      },
+      "far_occupied_fraction": 0.7142857142857143,
+      "accuracy": 0.5,
+      "sensitivity": 0.375,
+      "specificity": 1.0,
+      "balanced_accuracy": 0.6875,
+      "always_present_accuracy": 0.8,
+      "leave_spring_out_majority_accuracy": 0.8,
+      "accuracy_minus_always_present": -0.30000000000000004,
+      "accuracy_minus_heldout_majority": -0.30000000000000004,
+      "spring_weighted_accuracy": 0.625,
+      "spring_weighted_far_occupancy": 0.6666666666666666,
+      "springs_with_far": 3,
+      "n_imputed": 0,
+      "paired_segment_occupancy": {
+        "both": 4,
+        "margin_only": 1,
+        "outer_only": 0,
+        "neither": 2
+      },
+      "matched_spring_density_difference": {
+        "Sedge": -375.0
+      },
+      "mean_matched_density_difference": -375.0
+    },
+    "primary_modal_width": {
+      "belts": 9,
+      "springs": 4,
+      "near": {
+        "belts": 3,
+        "occupied": 3,
+        "density_mean_ha": 808.3333333333334,
+        "density_median_ha": 850.0,
+        "min_area_m2": 400.0,
+        "max_area_m2": 400.0,
+        "occupied_excluding_lodgepole": 3
+      },
+      "far": {
+        "belts": 6,
+        "occupied": 4,
+        "density_mean_ha": 154.16666666666666,
+        "density_median_ha": 137.5,
+        "min_area_m2": 400.0,
+        "max_area_m2": 400.0,
+        "occupied_excluding_lodgepole": 4
+      },
+      "matrix": {
+        "true_present": 3,
+        "false_present": 0,
+        "false_empty": 4,
+        "true_empty": 2
+      },
+      "far_occupied_fraction": 0.6666666666666666,
+      "accuracy": 0.5555555555555556,
+      "sensitivity": 0.42857142857142855,
+      "specificity": 1.0,
+      "balanced_accuracy": 0.7142857142857143,
+      "always_present_accuracy": 0.7777777777777778,
+      "leave_spring_out_majority_accuracy": 0.7777777777777778,
+      "accuracy_minus_always_present": -0.2222222222222222,
+      "accuracy_minus_heldout_majority": -0.2222222222222222,
+      "spring_weighted_accuracy": 0.625,
+      "spring_weighted_far_occupancy": 0.6666666666666666,
+      "springs_with_far": 3,
+      "n_imputed": 0,
+      "paired_segment_occupancy": {
+        "both": 3,
+        "margin_only": 1,
+        "outer_only": 0,
+        "neither": 2
+      },
+      "matched_spring_density_difference": {
+        "Sedge": -375.0
+      },
+      "mean_matched_density_difference": -375.0
+    },
+    "threshold_75": {
+      "belts": 14,
+      "springs": 6,
+      "near": {
+        "belts": 3,
+        "occupied": 3,
+        "density_mean_ha": 366.6666666666667,
+        "density_median_ha": 225.0,
+        "min_area_m2": 400.0,
+        "max_area_m2": 800.0,
+        "occupied_excluding_lodgepole": 3
+      },
+      "far": {
+        "belts": 11,
+        "occupied": 8,
+        "density_mean_ha": 290.530303030303,
+        "density_median_ha": 50.0,
+        "min_area_m2": 200.0,
+        "max_area_m2": 1200.0,
+        "occupied_excluding_lodgepole": 7
+      },
+      "matrix": {
+        "true_present": 3,
+        "false_present": 0,
+        "false_empty": 8,
+        "true_empty": 3
+      },
+      "far_occupied_fraction": 0.7272727272727273,
+      "accuracy": 0.42857142857142855,
+      "sensitivity": 0.2727272727272727,
+      "specificity": 1.0,
+      "balanced_accuracy": 0.6363636363636364,
+      "always_present_accuracy": 0.7857142857142857,
+      "leave_spring_out_majority_accuracy": 0.7857142857142857,
+      "accuracy_minus_always_present": -0.35714285714285715,
+      "accuracy_minus_heldout_majority": -0.35714285714285715,
+      "spring_weighted_accuracy": 0.5,
+      "spring_weighted_far_occupancy": 0.75,
+      "springs_with_far": 6,
+      "n_imputed": 0,
+      "paired_segment_occupancy": {
+        "both": 5,
+        "margin_only": 2,
+        "outer_only": 0,
+        "neither": 4
+      },
+      "matched_spring_density_difference": {
+        "Little Hole": 187.5,
+        "Sedge": -375.0,
+        "West Goat": -700.0
+      },
+      "mean_matched_density_difference": -295.8333333333333
+    },
+    "threshold_115": {
+      "belts": 14,
+      "springs": 6,
+      "near": {
+        "belts": 7,
+        "occupied": 6,
+        "density_mean_ha": 441.07142857142856,
+        "density_median_ha": 225.0,
+        "min_area_m2": 400.0,
+        "max_area_m2": 1200.0,
+        "occupied_excluding_lodgepole": 6
+      },
+      "far": {
+        "belts": 7,
+        "occupied": 5,
+        "density_mean_ha": 172.61904761904762,
+        "density_median_ha": 50.0,
+        "min_area_m2": 200.0,
+        "max_area_m2": 1200.0,
+        "occupied_excluding_lodgepole": 4
+      },
+      "matrix": {
+        "true_present": 6,
+        "false_present": 1,
+        "false_empty": 5,
+        "true_empty": 2
+      },
+      "far_occupied_fraction": 0.7142857142857143,
+      "accuracy": 0.5714285714285714,
+      "sensitivity": 0.5454545454545454,
+      "specificity": 0.6666666666666666,
+      "balanced_accuracy": 0.606060606060606,
+      "always_present_accuracy": 0.7857142857142857,
+      "leave_spring_out_majority_accuracy": 0.7857142857142857,
+      "accuracy_minus_always_present": -0.2142857142857143,
+      "accuracy_minus_heldout_majority": -0.2142857142857143,
+      "spring_weighted_accuracy": 0.6666666666666666,
+      "spring_weighted_far_occupancy": 0.6666666666666666,
+      "springs_with_far": 3,
+      "n_imputed": 0,
+      "paired_segment_occupancy": {
+        "both": 3,
+        "margin_only": 1,
+        "outer_only": 0,
+        "neither": 3
+      },
+      "matched_spring_density_difference": {
+        "Black Talus": -33.333333333333336
+      },
+      "mean_matched_density_difference": -33.333333333333336
+    }
+  },
+  "modal_width_m": 10.0,
+  "source_reconciliation": {
+    "all_springs": 28,
+    "all_belts": 72,
+    "field_high_springs": 27,
+    "field_high_belts": 69,
+    "field_high_stems_by_species": {
+      "PICO": 261,
+      "PIEN": 7,
+      "PIPO": 34,
+      "PSME": 521
+    }
+  },
+  "fire_labels": {
+    "1988": {
+      "belts": 4,
+      "springs": 1,
+      "near": {
+        "belts": 0,
+        "occupied": 0,
+        "density_mean_ha": null,
+        "density_median_ha": null,
+        "min_area_m2": null,
+        "max_area_m2": null,
+        "occupied_excluding_lodgepole": 0
+      },
+      "far": {
+        "belts": 4,
+        "occupied": 4,
+        "density_mean_ha": 293.75,
+        "density_median_ha": 237.5,
+        "min_area_m2": 200.0,
+        "max_area_m2": 400.0,
+        "occupied_excluding_lodgepole": 3
+      },
+      "matrix": {
+        "true_present": 0,
+        "false_present": 0,
+        "false_empty": 4,
+        "true_empty": 0
+      },
+      "far_occupied_fraction": 1.0,
+      "accuracy": 0.0,
+      "sensitivity": 0.0,
+      "specificity": null,
+      "balanced_accuracy": null,
+      "always_present_accuracy": 1.0,
+      "leave_spring_out_majority_accuracy": null,
+      "accuracy_minus_always_present": -1.0,
+      "accuracy_minus_heldout_majority": null,
+      "spring_weighted_accuracy": 0,
+      "spring_weighted_far_occupancy": 1,
+      "springs_with_far": 1,
+      "n_imputed": 0,
+      "paired_segment_occupancy": {
+        "both": 3,
+        "margin_only": 1,
+        "outer_only": 0,
+        "neither": 0
+      },
+      "matched_spring_density_difference": {},
+      "mean_matched_density_difference": null
+    },
+    "2006": {
+      "belts": 10,
+      "springs": 5,
+      "near": {
+        "belts": 5,
+        "occupied": 4,
+        "density_mean_ha": 530.0,
+        "density_median_ha": 225.0,
+        "min_area_m2": 400.0,
+        "max_area_m2": 1200.0,
+        "occupied_excluding_lodgepole": 4
+      },
+      "far": {
+        "belts": 5,
+        "occupied": 3,
+        "density_mean_ha": 94.16666666666667,
+        "density_median_ha": 33.333333333333336,
+        "min_area_m2": 400.0,
+        "max_area_m2": 1200.0,
+        "occupied_excluding_lodgepole": 3
+      },
+      "matrix": {
+        "true_present": 4,
+        "false_present": 1,
+        "false_empty": 3,
+        "true_empty": 2
+      },
+      "far_occupied_fraction": 0.6,
+      "accuracy": 0.6,
+      "sensitivity": 0.5714285714285714,
+      "specificity": 0.6666666666666666,
+      "balanced_accuracy": 0.6190476190476191,
+      "always_present_accuracy": 0.7,
+      "leave_spring_out_majority_accuracy": 0.7,
+      "accuracy_minus_always_present": -0.09999999999999998,
+      "accuracy_minus_heldout_majority": -0.09999999999999998,
+      "spring_weighted_accuracy": 0.6,
+      "spring_weighted_far_occupancy": 0.75,
+      "springs_with_far": 4,
+      "n_imputed": 0,
+      "paired_segment_occupancy": {
+        "both": 1,
+        "margin_only": 1,
+        "outer_only": 0,
+        "neither": 3
+      },
+      "matched_spring_density_difference": {
+        "Black Talus": -33.333333333333336,
+        "Little Hole": 187.5,
+        "Sedge": -375.0
+      },
+      "mean_matched_density_difference": -73.61111111111111
+    }
+  },
+  "omit_one_spring": {
+    "Black Talus": {
+      "belts": 12,
+      "springs": 5,
+      "near": {
+        "belts": 4,
+        "occupied": 4,
+        "density_mean_ha": 662.5,
+        "density_median_ha": 537.5,
+        "min_area_m2": 400.0,
+        "max_area_m2": 800.0,
+        "occupied_excluding_lodgepole": 4
+      },
+      "far": {
+        "belts": 8,
+        "occupied": 6,
+        "density_mean_ha": 201.5625,
+        "density_median_ha": 137.5,
+        "min_area_m2": 200.0,
+        "max_area_m2": 800.0,
+        "occupied_excluding_lodgepole": 5
+      },
+      "matrix": {
+        "true_present": 4,
+        "false_present": 0,
+        "false_empty": 6,
+        "true_empty": 2
+      },
+      "far_occupied_fraction": 0.75,
+      "accuracy": 0.5,
+      "sensitivity": 0.4,
+      "specificity": 1.0,
+      "balanced_accuracy": 0.7,
+      "always_present_accuracy": 0.8333333333333334,
+      "leave_spring_out_majority_accuracy": 0.8333333333333334,
+      "accuracy_minus_always_present": -0.33333333333333337,
+      "accuracy_minus_heldout_majority": -0.33333333333333337,
+      "spring_weighted_accuracy": 0.6,
+      "spring_weighted_far_occupancy": 0.75,
+      "springs_with_far": 4,
+      "n_imputed": 0,
+      "paired_segment_occupancy": {
+        "both": 4,
+        "margin_only": 2,
+        "outer_only": 0,
+        "neither": 2
+      },
+      "matched_spring_density_difference": {
+        "Little Hole": 187.5,
+        "Sedge": -375.0
+      },
+      "mean_matched_density_difference": -93.75
+    },
+    "Equisetum": {
+      "belts": 12,
+      "springs": 5,
+      "near": {
+        "belts": 5,
+        "occupied": 4,
+        "density_mean_ha": 530.0,
+        "density_median_ha": 225.0,
+        "min_area_m2": 400.0,
+        "max_area_m2": 1200.0,
+        "occupied_excluding_lodgepole": 4
+      },
+      "far": {
+        "belts": 7,
+        "occupied": 7,
+        "density_mean_ha": 235.11904761904762,
+        "density_median_ha": 225.0,
+        "min_area_m2": 200.0,
+        "max_area_m2": 1200.0,
+        "occupied_excluding_lodgepole": 6
+      },
+      "matrix": {
+        "true_present": 4,
+        "false_present": 1,
+        "false_empty": 7,
+        "true_empty": 0
+      },
+      "far_occupied_fraction": 1.0,
+      "accuracy": 0.3333333333333333,
+      "sensitivity": 0.36363636363636365,
+      "specificity": 0.0,
+      "balanced_accuracy": 0.18181818181818182,
+      "always_present_accuracy": 0.9166666666666666,
+      "leave_spring_out_majority_accuracy": 0.9166666666666666,
+      "accuracy_minus_always_present": -0.5833333333333333,
+      "accuracy_minus_heldout_majority": -0.5833333333333333,
+      "spring_weighted_accuracy": 0.4,
+      "spring_weighted_far_occupancy": 1,
+      "springs_with_far": 4,
+      "n_imputed": 0,
+      "paired_segment_occupancy": {
+        "both": 4,
+        "margin_only": 2,
+        "outer_only": 0,
+        "neither": 1
+      },
+      "matched_spring_density_difference": {
+        "Black Talus": -33.333333333333336,
+        "Little Hole": 187.5,
+        "Sedge": -375.0
+      },
+      "mean_matched_density_difference": -73.61111111111111
+    },
+    "Little Hole": {
+      "belts": 12,
+      "springs": 5,
+      "near": {
+        "belts": 4,
+        "occupied": 3,
+        "density_mean_ha": 606.25,
+        "density_median_ha": 437.5,
+        "min_area_m2": 400.0,
+        "max_area_m2": 1200.0,
+        "occupied_excluding_lodgepole": 3
+      },
+      "far": {
+        "belts": 8,
+        "occupied": 6,
+        "density_mean_ha": 201.04166666666666,
+        "density_median_ha": 137.5,
+        "min_area_m2": 200.0,
+        "max_area_m2": 1200.0,
+        "occupied_excluding_lodgepole": 5
+      },
+      "matrix": {
+        "true_present": 3,
+        "false_present": 1,
+        "false_empty": 6,
+        "true_empty": 2
+      },
+      "far_occupied_fraction": 0.75,
+      "accuracy": 0.4166666666666667,
+      "sensitivity": 0.3333333333333333,
+      "specificity": 0.6666666666666666,
+      "balanced_accuracy": 0.5,
+      "always_present_accuracy": 0.75,
+      "leave_spring_out_majority_accuracy": 0.75,
+      "accuracy_minus_always_present": -0.3333333333333333,
+      "accuracy_minus_heldout_majority": -0.3333333333333333,
+      "spring_weighted_accuracy": 0.5,
+      "spring_weighted_far_occupancy": 0.75,
+      "springs_with_far": 4,
+      "n_imputed": 0,
+      "paired_segment_occupancy": {
+        "both": 4,
+        "margin_only": 1,
+        "outer_only": 0,
+        "neither": 3
+      },
+      "matched_spring_density_difference": {
+        "Black Talus": -33.333333333333336,
+        "Sedge": -375.0
+      },
+      "mean_matched_density_difference": -204.16666666666666
+    },
+    "Sedge": {
+      "belts": 12,
+      "springs": 5,
+      "near": {
+        "belts": 4,
+        "occupied": 3,
+        "density_mean_ha": 656.25,
+        "density_median_ha": 537.5,
+        "min_area_m2": 400.0,
+        "max_area_m2": 1200.0,
+        "occupied_excluding_lodgepole": 3
+      },
+      "far": {
+        "belts": 8,
+        "occupied": 6,
+        "density_mean_ha": 155.72916666666666,
+        "density_median_ha": 43.75,
+        "min_area_m2": 200.0,
+        "max_area_m2": 1200.0,
+        "occupied_excluding_lodgepole": 5
+      },
+      "matrix": {
+        "true_present": 3,
+        "false_present": 1,
+        "false_empty": 6,
+        "true_empty": 2
+      },
+      "far_occupied_fraction": 0.75,
+      "accuracy": 0.4166666666666667,
+      "sensitivity": 0.3333333333333333,
+      "specificity": 0.6666666666666666,
+      "balanced_accuracy": 0.5,
+      "always_present_accuracy": 0.75,
+      "leave_spring_out_majority_accuracy": 0.75,
+      "accuracy_minus_always_present": -0.3333333333333333,
+      "accuracy_minus_heldout_majority": -0.3333333333333333,
+      "spring_weighted_accuracy": 0.5,
+      "spring_weighted_far_occupancy": 0.75,
+      "springs_with_far": 4,
+      "n_imputed": 0,
+      "paired_segment_occupancy": {
+        "both": 3,
+        "margin_only": 2,
+        "outer_only": 0,
+        "neither": 3
+      },
+      "matched_spring_density_difference": {
+        "Black Talus": -33.333333333333336,
+        "Little Hole": 187.5
+      },
+      "mean_matched_density_difference": 77.08333333333333
+    },
+    "West Goat": {
+      "belts": 12,
+      "springs": 5,
+      "near": {
+        "belts": 3,
+        "occupied": 2,
+        "density_mean_ha": 83.33333333333333,
+        "density_median_ha": 25.0,
+        "min_area_m2": 400.0,
+        "max_area_m2": 1200.0,
+        "occupied_excluding_lodgepole": 2
+      },
+      "far": {
+        "belts": 9,
+        "occupied": 7,
+        "density_mean_ha": 182.87037037037038,
+        "density_median_ha": 50.0,
+        "min_area_m2": 200.0,
+        "max_area_m2": 1200.0,
+        "occupied_excluding_lodgepole": 6
+      },
+      "matrix": {
+        "true_present": 2,
+        "false_present": 1,
+        "false_empty": 7,
+        "true_empty": 2
+      },
+      "far_occupied_fraction": 0.7777777777777778,
+      "accuracy": 0.3333333333333333,
+      "sensitivity": 0.2222222222222222,
+      "specificity": 0.6666666666666666,
+      "balanced_accuracy": 0.4444444444444444,
+      "always_present_accuracy": 0.75,
+      "leave_spring_out_majority_accuracy": 0.75,
+      "accuracy_minus_always_present": -0.4166666666666667,
+      "accuracy_minus_heldout_majority": -0.4166666666666667,
+      "spring_weighted_accuracy": 0.4,
+      "spring_weighted_far_occupancy": 0.8,
+      "springs_with_far": 5,
+      "n_imputed": 0,
+      "paired_segment_occupancy": {
+        "both": 4,
+        "margin_only": 2,
+        "outer_only": 0,
+        "neither": 3
+      },
+      "matched_spring_density_difference": {
+        "Black Talus": -33.333333333333336,
+        "Little Hole": 187.5,
+        "Sedge": -375.0
+      },
+      "mean_matched_density_difference": -73.61111111111111
+    },
+    "Wolf Skull": {
+      "belts": 10,
+      "springs": 5,
+      "near": {
+        "belts": 5,
+        "occupied": 4,
+        "density_mean_ha": 530.0,
+        "density_median_ha": 225.0,
+        "min_area_m2": 400.0,
+        "max_area_m2": 1200.0,
+        "occupied_excluding_lodgepole": 4
+      },
+      "far": {
+        "belts": 5,
+        "occupied": 3,
+        "density_mean_ha": 94.16666666666667,
+        "density_median_ha": 33.333333333333336,
+        "min_area_m2": 400.0,
+        "max_area_m2": 1200.0,
+        "occupied_excluding_lodgepole": 3
+      },
+      "matrix": {
+        "true_present": 4,
+        "false_present": 1,
+        "false_empty": 3,
+        "true_empty": 2
+      },
+      "far_occupied_fraction": 0.6,
+      "accuracy": 0.6,
+      "sensitivity": 0.5714285714285714,
+      "specificity": 0.6666666666666666,
+      "balanced_accuracy": 0.6190476190476191,
+      "always_present_accuracy": 0.7,
+      "leave_spring_out_majority_accuracy": 0.7,
+      "accuracy_minus_always_present": -0.09999999999999998,
+      "accuracy_minus_heldout_majority": -0.09999999999999998,
+      "spring_weighted_accuracy": 0.6,
+      "spring_weighted_far_occupancy": 0.75,
+      "springs_with_far": 4,
+      "n_imputed": 0,
+      "paired_segment_occupancy": {
+        "both": 1,
+        "margin_only": 1,
+        "outer_only": 0,
+        "neither": 3
+      },
+      "matched_spring_density_difference": {
+        "Black Talus": -33.333333333333336,
+        "Little Hole": 187.5,
+        "Sedge": -375.0
+      },
+      "mean_matched_density_difference": -73.61111111111111
+    }
+  }
+}

@@ -1,0 +1,626 @@
+{
+  "screen_time_utc": "2026-12-02T18:32:33.409171+00:00",
+  "recheck_time_utc": "2026-12-02T18:40:36.547591+00:00",
+  "upstream_main": "040bf415dca60f258c82dc7f68e5bd798e65b51a",
+  "agent_txt": {
+    "url": "https://unsolvedscience.org/agent.txt",
+    "sha256": "aba5cd5cc5a8afb5af5d0ed78d56763bfdaafe6c74bf712ac2b710e04f8e320c",
+    "recheck_sha256": "aba5cd5cc5a8afb5af5d0ed78d56763bfdaafe6c74bf712ac2b710e04f8e320c"
+  },
+  "card": {
+    "id": "BIO-10078",
+    "status": "open",
+    "statement": "What determines population density? There is disagreement over which regulatory mechanisms of population are density-dependent, or density-independent.",
+    "verification": {
+      "tier": "tier3_hybrid_lab",
+      "adapter": "protocol_peer_review",
+      "verifier_repo": "verifiers/pending/bio-10078",
+      "criteria": "Two-stage validation: reproducible in-silico / analytical screening followed by experimental lab confirmation or expert review.",
+      "compute_runs_on": "contributor_local"
+    }
+  },
+  "initial_question": {
+    "problem_id": "BIO-10078",
+    "contribution_type": "wet_lab_prediction",
+    "novelty": {
+      "class": "special_case"
+    },
+    "summary": "In high-severity central Idaho fire patches, does the published 95 m seed-source cutoff for detecting any conifer seedling after 5–13 years distinguish later occupied versus empty transects and naturally regenerated stem densities at spring margins? Use Peven et al. 2024 (Zenodo 11659544 / repository springmother/springs-regeneration V2), which independently measured the mean horizontal distance to the ten nearest surviving seed trees as in Kemp et al. 2016 (10.1007/s10980-015-0268-3). Freeze the cutoff, distinguish the 1988 Golden and 2006 Dunce Creek fire-year cohorts from possible overlap in the 2000 Diamond Point Complex, recover explicit zeros from the sampling frame and report sampling area and spring-level clustering. Measure how often a distance-based prediction of persistent absence is wrong and how it compares to an occupancy baseline. Check separate early surviving cohorts only if age and sampling data support that inference. This tests a management interpretation of the published distance threshold at a later census rather than refitting the published continuous-density models or a causal seed-dispersal mechanism."
+  },
+  "revised_scope_after_field_metadata": {
+    "problem_id": "BIO-10078",
+    "contribution_type": "wet_lab_prediction",
+    "novelty": {
+      "class": "special_case"
+    },
+    "summary": "In high-severity central Idaho fire patches, does the published 95 m seed-source cutoff for detecting any conifer seedling after 5–13 years distinguish later occupied versus empty transects and naturally regenerated stem densities at spring margins? Use Peven et al. 2024 (Zenodo 11659544 / repository springmother/springs-regeneration V2), which independently measured the mean horizontal distance to the ten nearest surviving seed trees as in Kemp et al. 2016 (10.1007/s10980-015-0268-3). Freeze the cutoff, distinguish the 1988 Golden and 2006 Dunce Creek fire-year cohorts from possible overlap in the 2000 Diamond Point Complex, recover explicit zeros from the sampling frame and report sampling area and spring-level clustering. Measure how often a distance-based prediction of persistent absence is wrong and how it compares to an occupancy baseline. Check separate early surviving cohorts only if age and sampling data support that inference. This tests a management interpretation of the published distance threshold at a later census rather than refitting the published continuous-density models or a causal seed-dispersal mechanism. Resolve the original Idaho fire histories: the 2006 labels are lower-severity reburns of the 1988 Golden landscape. Exclude any 2000 indicator including Ceanothus from the primary comparison. The field-high subset reproduces the published census totals. Include within-spring density and paired inner/outer segments as diagnostics. No early occupancy reconstructed from height."
+  },
+  "automatic": {
+    "offline": {
+      "online": false,
+      "local_index_entries": 0,
+      "checked_count": 1,
+      "needs_novelty_review": [],
+      "reports": [
+        {
+          "problem_id": "BIO-10078",
+          "declared_class": "special_case",
+          "status": "informational",
+          "action": "informational",
+          "auto_mergeable": true,
+          "points_hold": false,
+          "labels": [],
+          "suggested_class": null,
+          "checked_sources": [
+            "catalog_source",
+            "canonical_known"
+          ],
+          "strong_hit_count": 0,
+          "hits": [],
+          "api_errors": [],
+          "submission_path": "question.json"
+        }
+      ]
+    },
+    "online": {
+      "online": true,
+      "local_index_entries": 0,
+      "checked_count": 1,
+      "needs_novelty_review": [],
+      "reports": [
+        {
+          "problem_id": "BIO-10078",
+          "declared_class": "special_case",
+          "status": "informational",
+          "action": "informational",
+          "auto_mergeable": true,
+          "points_hold": false,
+          "labels": [],
+          "suggested_class": null,
+          "checked_sources": [
+            "catalog_source",
+            "canonical_known",
+            "arxiv",
+            "openalex",
+            "semantic_scholar",
+            "grokipedia",
+            "wikipedia"
+          ],
+          "strong_hit_count": 0,
+          "hits": [],
+          "api_errors": [
+            {
+              "source": "openalex",
+              "error": "HTTP Error 429: Too Many Requests"
+            },
+            {
+              "source": "grokipedia",
+              "error": "HTTP Error 404: Not Found"
+            }
+          ],
+          "submission_path": "question.json"
+        }
+      ]
+    },
+    "clarified-offline": {
+      "online": false,
+      "local_index_entries": 0,
+      "checked_count": 1,
+      "needs_novelty_review": [],
+      "reports": [
+        {
+          "problem_id": "BIO-10078",
+          "declared_class": "special_case",
+          "status": "informational",
+          "action": "informational",
+          "auto_mergeable": true,
+          "points_hold": false,
+          "labels": [],
+          "suggested_class": null,
+          "checked_sources": [
+            "catalog_source",
+            "canonical_known"
+          ],
+          "strong_hit_count": 0,
+          "hits": [],
+          "api_errors": [],
+          "submission_path": "question-clarified.json"
+        }
+      ]
+    },
+    "clarified-online": {
+      "online": true,
+      "local_index_entries": 0,
+      "checked_count": 1,
+      "needs_novelty_review": [],
+      "reports": [
+        {
+          "problem_id": "BIO-10078",
+          "declared_class": "special_case",
+          "status": "informational",
+          "action": "informational",
+          "auto_mergeable": true,
+          "points_hold": false,
+          "labels": [],
+          "suggested_class": null,
+          "checked_sources": [
+            "catalog_source",
+            "canonical_known",
+            "arxiv",
+            "openalex",
+            "semantic_scholar",
+            "grokipedia",
+            "wikipedia"
+          ],
+          "strong_hit_count": 0,
+          "hits": [],
+          "api_errors": [
+            {
+              "source": "openalex",
+              "error": "HTTP Error 429: Too Many Requests"
+            },
+            {
+              "source": "semantic_scholar",
+              "error": "HTTP Error 429: Too Many Requests"
+            },
+            {
+              "source": "grokipedia",
+              "error": "HTTP Error 404: Not Found"
+            }
+          ],
+          "submission_path": "question-clarified.json"
+        }
+      ]
+    },
+    "recheck/offline": {
+      "online": false,
+      "local_index_entries": 0,
+      "checked_count": 1,
+      "needs_novelty_review": [],
+      "reports": [
+        {
+          "problem_id": "BIO-10078",
+          "declared_class": "special_case",
+          "status": "informational",
+          "action": "informational",
+          "auto_mergeable": true,
+          "points_hold": false,
+          "labels": [],
+          "suggested_class": null,
+          "checked_sources": [
+            "catalog_source",
+            "canonical_known"
+          ],
+          "strong_hit_count": 0,
+          "hits": [],
+          "api_errors": [],
+          "submission_path": "question-clarified.json"
+        }
+      ]
+    },
+    "recheck/online": {
+      "online": true,
+      "local_index_entries": 0,
+      "checked_count": 1,
+      "needs_novelty_review": [],
+      "reports": [
+        {
+          "problem_id": "BIO-10078",
+          "declared_class": "special_case",
+          "status": "informational",
+          "action": "informational",
+          "auto_mergeable": true,
+          "points_hold": false,
+          "labels": [],
+          "suggested_class": null,
+          "checked_sources": [
+            "catalog_source",
+            "canonical_known",
+            "arxiv",
+            "openalex",
+            "semantic_scholar",
+            "grokipedia",
+            "wikipedia"
+          ],
+          "strong_hit_count": 0,
+          "hits": [],
+          "api_errors": [
+            {
+              "source": "openalex",
+              "error": "HTTP Error 429: Too Many Requests"
+            },
+            {
+              "source": "semantic_scholar",
+              "error": "HTTP Error 429: Too Many Requests"
+            },
+            {
+              "source": "grokipedia",
+              "error": "HTTP Error 404: Not Found"
+            }
+          ],
+          "submission_path": "question-clarified.json"
+        }
+      ]
+    }
+  },
+  "upstream_prs_and_issues": {
+    "is:pr \"BIO-10078\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22BIO-10078%22&per_page=100",
+      "count": 4,
+      "incomplete": false,
+      "items": [
+        {
+          "number": 3974,
+          "title": "[BIO-10078] Compare sapling ingrowth at persistent forest boundaries",
+          "state": "open",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3974"
+        },
+        {
+          "number": 3892,
+          "title": "BIO-10078: Test density feedback on later Soay sheep censuses",
+          "state": "open",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3892"
+        },
+        {
+          "number": 3496,
+          "title": "spec_audit: 50 verified code-backed audits (ARXB-30007, ARXC-30180, ARXC-30185, ARXC-30190, ARXM-30009 +45 more)",
+          "state": "open",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3496"
+        },
+        {
+          "number": 3085,
+          "title": "spec_audit: 10 verified code-backed audits (ARXC-30185, BIO-10078, FORM-20087, FORM-20210, FORM-20419 +5 more)",
+          "state": "closed",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3085"
+        }
+      ]
+    },
+    "is:issue \"BIO-10078\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Aissue+%22BIO-10078%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"Kemp\" \"conifer\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22Kemp%22+%22conifer%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"Peven\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22Peven%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"seed source\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22seed+source%22&per_page=100",
+      "count": 4,
+      "incomplete": false,
+      "items": [
+        {
+          "number": 3955,
+          "title": "Many fixed-label triangular cacti, including degree-six families (MATH-10213)",
+          "state": "open",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3955"
+        },
+        {
+          "number": 2163,
+          "title": "spec_audit(PHYS-20502): entomology priorities agenda graded as unnamed-baseline benchmark",
+          "state": "closed",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/2163"
+        },
+        {
+          "number": 2122,
+          "title": "[HLTH-20024] Dead end: no counterexample to Conjecture 3.6 (periodic stocking with delay) from Pielou's model; p-cycles can't lose stability through Neimark-Sacker",
+          "state": "open",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/2122"
+        },
+        {
+          "number": 1810,
+          "title": "15 health-science contributions (HLTH-20465 through HLTH-20330)",
+          "state": "open",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/1810"
+        }
+      ]
+    },
+    "is:pr \"postfire regeneration\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22postfire+regeneration%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    }
+  },
+  "recheck_prs_and_issues": {
+    "is:pr \"BIO-10078\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22BIO-10078%22&per_page=100",
+      "count": 4,
+      "incomplete": false,
+      "items": [
+        {
+          "number": 3974,
+          "title": "[BIO-10078] Compare sapling ingrowth at persistent forest boundaries",
+          "state": "open",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3974"
+        },
+        {
+          "number": 3892,
+          "title": "BIO-10078: Test density feedback on later Soay sheep censuses",
+          "state": "open",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3892"
+        },
+        {
+          "number": 3496,
+          "title": "spec_audit: 50 verified code-backed audits (ARXB-30007, ARXC-30180, ARXC-30185, ARXC-30190, ARXM-30009 +45 more)",
+          "state": "open",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3496"
+        },
+        {
+          "number": 3085,
+          "title": "spec_audit: 10 verified code-backed audits (ARXC-30185, BIO-10078, FORM-20087, FORM-20210, FORM-20419 +5 more)",
+          "state": "closed",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3085"
+        }
+      ]
+    },
+    "is:issue \"BIO-10078\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Aissue+%22BIO-10078%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"Kemp\" \"conifer\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22Kemp%22+%22conifer%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"Peven\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22Peven%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"seed source\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22seed+source%22&per_page=100",
+      "count": 4,
+      "incomplete": false,
+      "items": [
+        {
+          "number": 3955,
+          "title": "Many fixed-label triangular cacti, including degree-six families (MATH-10213)",
+          "state": "open",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3955"
+        },
+        {
+          "number": 2163,
+          "title": "spec_audit(PHYS-20502): entomology priorities agenda graded as unnamed-baseline benchmark",
+          "state": "closed",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/2163"
+        },
+        {
+          "number": 2122,
+          "title": "[HLTH-20024] Dead end: no counterexample to Conjecture 3.6 (periodic stocking with delay) from Pielou's model; p-cycles can't lose stability through Neimark-Sacker",
+          "state": "open",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/2122"
+        },
+        {
+          "number": 1810,
+          "title": "15 health-science contributions (HLTH-20465 through HLTH-20330)",
+          "state": "open",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/1810"
+        }
+      ]
+    },
+    "is:pr \"postfire regeneration\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22postfire+regeneration%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    }
+  },
+  "read_back_pr_bodies": [
+    {
+      "number": 1810,
+      "title": "15 health-science contributions (HLTH-20465 through HLTH-20330)",
+      "url": "https://github.com/Okidoki9903/unsolved-science/pull/1810",
+      "body_sha256": "1b5767a1012ecfca953343ff385ca65ee387264d896b79ac882ab7bf465786f3",
+      "exact_terms": []
+    },
+    {
+      "number": 2122,
+      "title": "[HLTH-20024] Dead end: no counterexample to Conjecture 3.6 (periodic stocking with delay) from Pielou's model; p-cycles can't lose stability through Neimark-Sacker",
+      "url": "https://github.com/Okidoki9903/unsolved-science/pull/2122",
+      "body_sha256": "13bb650a0671a39f01759b2c542b07620d38b54018d5309b10497ce7911a86c3",
+      "exact_terms": []
+    },
+    {
+      "number": 2163,
+      "title": "spec_audit(PHYS-20502): entomology priorities agenda graded as unnamed-baseline benchmark",
+      "url": "https://github.com/Okidoki9903/unsolved-science/pull/2163",
+      "body_sha256": "e0f6dccda0521f7dd813979dce4c4f282a1546578b5ae22ff53ca73d0e41f609",
+      "exact_terms": []
+    },
+    {
+      "number": 3085,
+      "title": "spec_audit: 10 verified code-backed audits (ARXC-30185, BIO-10078, FORM-20087, FORM-20210, FORM-20419 +5 more)",
+      "url": "https://github.com/Okidoki9903/unsolved-science/pull/3085",
+      "body_sha256": "c0826fc64eba82d937d6d41e39e3817eb2cfc6292fdf74116c27f625f4e378ff",
+      "exact_terms": []
+    },
+    {
+      "number": 3496,
+      "title": "spec_audit: 50 verified code-backed audits (ARXB-30007, ARXC-30180, ARXC-30185, ARXC-30190, ARXM-30009 +45 more)",
+      "url": "https://github.com/Okidoki9903/unsolved-science/pull/3496",
+      "body_sha256": "5f7a9d49a51f1da31b7c31b6085157cc4003d8a4afcfe2041a2c361039fe5229",
+      "exact_terms": []
+    },
+    {
+      "number": 3892,
+      "title": "BIO-10078: Test density feedback on later Soay sheep censuses",
+      "url": "https://github.com/Okidoki9903/unsolved-science/pull/3892",
+      "body_sha256": "48578d65d68ac8a70d794111ef2470f46d09f5650a7e206a17b38b9ba0f86798",
+      "exact_terms": []
+    },
+    {
+      "number": 3955,
+      "title": "Many fixed-label triangular cacti, including degree-six families (MATH-10213)",
+      "url": "https://github.com/Okidoki9903/unsolved-science/pull/3955",
+      "body_sha256": "0102cbe31b2d8e67da6c3cde5d2bb6f3b44900126361c6f0e616d4ec153d68d4",
+      "exact_terms": []
+    },
+    {
+      "number": 3974,
+      "title": "[BIO-10078] Compare sapling ingrowth at persistent forest boundaries",
+      "url": "https://github.com/Okidoki9903/unsolved-science/pull/3974",
+      "body_sha256": "33421987b096a95a979cff937fe5171102467ae0b9f96f8d52408ce65b6e0d2c",
+      "exact_terms": []
+    }
+  ],
+  "claims": {
+    "generated_at": "2026-12-02T18:33:05Z",
+    "problem_ids": [
+      "BIO-10078"
+    ],
+    "items": [
+      {
+        "problem_id": "BIO-10078",
+        "kind": "open_pr",
+        "number": 3974,
+        "url": "https://github.com/Okidoki9903/unsolved-science/pull/3974",
+        "author": "RickyDash",
+        "title": "[BIO-10078] Compare sapling ingrowth at persistent forest boundaries",
+        "head_ref": "research/bio-10078-fia-edge-ingrowth"
+      }
+    ]
+  },
+  "recheck_claims": {
+    "generated_at": "2026-12-02T18:41:04Z",
+    "problem_ids": [
+      "BIO-10078"
+    ],
+    "items": [
+      {
+        "problem_id": "BIO-10078",
+        "kind": "open_pr",
+        "number": 3974,
+        "url": "https://github.com/Okidoki9903/unsolved-science/pull/3974",
+        "author": "RickyDash",
+        "title": "[BIO-10078] Compare sapling ingrowth at persistent forest boundaries",
+        "head_ref": "research/bio-10078-fia-edge-ingrowth"
+      }
+    ]
+  },
+  "public_registers": {
+    "initial": {
+      "shards/life-sciences": {
+        "rows": 442,
+        "url": "https://unsolvedscience.org/data/shards/life-sciences.json",
+        "sha256": "d8cfb35cde70073ac88fd6d386a3aa37db1d973848d2bc7511717b527e16888f",
+        "matches": 1
+      },
+      "verified": {
+        "rows": 130,
+        "url": "https://unsolvedscience.org/data/verified.json",
+        "sha256": "b6d69bae99ad59a8e84fdbced24a5a6fb59ff6ae57d46f8faf7777a50224a40e",
+        "matches": 0
+      },
+      "graveyard": {
+        "rows": 102,
+        "url": "https://unsolvedscience.org/data/graveyard.json",
+        "sha256": "9b333fb73e32dc85f14eab81ec65fe8d4b348efc62331858addf72d94c97ecb6",
+        "matches": 0
+      },
+      "milestones": {
+        "rows": 37,
+        "url": "https://unsolvedscience.org/data/milestones.json",
+        "sha256": "e89d06662aeae19a3b7b43b90e3b29a784720e05584530c6b3593d4f45a5649f",
+        "matches": 0
+      }
+    },
+    "recheck": {
+      "shards/life-sciences": {
+        "rows": 442,
+        "url": "https://unsolvedscience.org/data/shards/life-sciences.json",
+        "sha256": "d8cfb35cde70073ac88fd6d386a3aa37db1d973848d2bc7511717b527e16888f",
+        "matches": 1
+      },
+      "verified": {
+        "rows": 130,
+        "url": "https://unsolvedscience.org/data/verified.json",
+        "sha256": "b6d69bae99ad59a8e84fdbced24a5a6fb59ff6ae57d46f8faf7777a50224a40e",
+        "matches": 0
+      },
+      "graveyard": {
+        "rows": 102,
+        "url": "https://unsolvedscience.org/data/graveyard.json",
+        "sha256": "9b333fb73e32dc85f14eab81ec65fe8d4b348efc62331858addf72d94c97ecb6",
+        "matches": 0
+      },
+      "milestones": {
+        "rows": 37,
+        "url": "https://unsolvedscience.org/data/milestones.json",
+        "sha256": "e89d06662aeae19a3b7b43b90e3b29a784720e05584530c6b3593d4f45a5649f",
+        "matches": 0
+      }
+    }
+  },
+  "local_source_check": {
+    "paths": [
+      "submissions",
+      "data"
+    ],
+    "terms": [
+      "springmother",
+      "11659544",
+      "Dunce Creek",
+      "ecs2.70009",
+      "s10980-015-0268-3",
+      "Peven"
+    ],
+    "hits": 0
+  },
+  "primary_and_related_sources": [
+    {
+      "ref": "https://doi.org/10.1007/s10980-015-0268-3",
+      "scope": "Kemp et al. give the 95 m distance, with other predictors at medians, averaged over ten surviving seed trees. Their surveys were 5–13 years after 2000 and 2007 fires."
+    },
+    {
+      "ref": "https://doi.org/10.1002/ecs2.70009",
+      "scope": "Peven et al. model continuous Douglas-fir density and spring proximity, include lodgepole pine, and describe age and repeat burning. They do not report the classification errors of the frozen 95 m rule in these later belts."
+    },
+    {
+      "ref": "https://doi.org/10.5281/zenodo.11659544",
+      "scope": "Peven's source data and code V2. Site, transect and tree records and explicit zeros allow reconstruction of late occupancy and effort. The age table has no transect ID."
+    },
+    {
+      "ref": "https://doi.org/10.1073/pnas.2208120120",
+      "scope": "Davis et al. fit broad conifer occurrence models. Field and aerial distance-to-nearest-source measures vary across contributing studies."
+    },
+    {
+      "ref": "https://doi.org/10.5061/dryad.0rxwdbs47",
+      "scope": "Archive of the Davis western-US compilation. Single nearest distances and a ten-tree mean are different measurements. We did not use the pooled dataset."
+    },
+    {
+      "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12698830/",
+      "scope": "The later western-US prioritization tool fits models by species with time since fire, nearest-source distance and cover as predictors."
+    },
+    {
+      "ref": "https://doi.org/10.1002/ecs2.2679",
+      "scope": "A different northern Rockies field study selected sites within 100 m of a seed source, with some sites reused from the earlier Kemp sample."
+    },
+    {
+      "ref": "https://doi.org/10.5061/dryad.9s4mw6mhj",
+      "scope": "A three-year seedling-demography study deliberately restricted sample locations to within 100 m of a source."
+    },
+    {
+      "ref": "https://doi.org/10.25338/B8D07V",
+      "scope": "A very early postfire study examined in-canopy seed survival after two extreme fires, an alternative path to distant recruitment."
+    },
+    {
+      "ref": "https://doi.org/10.1002/ecs2.1594",
+      "scope": "Colorado Front Range research measured juvenile conifer regeneration in relation to seed sources and topography."
+    }
+  ],
+  "limits": "The project had no local index entries. Online sources reported errors recorded in each run. Direct paper reads, the versioned field release, upstream issue and PR searches, claims, verified results, the Graveyard, milestones and the fork handoff were used to supplement the automatic check. The published continuous-distance relationship and nearby spring effect were already known. This targeted search found no score of this specific 95 m persistent-absence rule on the restricted later belts."
+}

@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10078",
+  "contribution_type": "wet_lab_prediction",
+  "github_handle": "RickyDash",
+  "agent": "Codex",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "date": "2026-12-02",
+  "summary": "Seven of nine Idaho spring-centered belts beyond an earlier 95 m seed-source cutoff held live conifers at a later census. The distance-only rule correctly classified 6 of 14 belts versus 11 for predicting presence everywhere. The six springs share one fire landscape. The separate field prediction fixes post-fire source distances before a year-20 census.",
+  "paper": "artifacts/rickydash-idaho-seed-source/study.md",
+  "artifact_file": "artifacts/rickydash-idaho-seed-source/repro.json",
+  "prediction_card": {
+    "prediction": "By year 20 at least four of eight spring-centered belts initially beyond a 95 m mean seed-tree distance will contain a naturally established conifer in at least two of three independent dry mixed-conifer fires.",
+    "falsification_criterion": "For each fire count missing year-20 distant belts as occupied for an upper bound. Fewer than two fires able to reach four occupied belts falsifies the prediction. Two fires with at least four observed occupied belts support it. Other incomplete outcomes remain unresolved.",
+    "minimal_protocol": "Register three independent fires and choose eight near and eight distant 40 by 5 m belts per fire across at least four springs per class before inspecting outcomes. Measure distance to the ten nearest reproductive survivors at year one. Record naturally established stems in four equal belt segments at years 5, 10 and 20, identify planted trees and record repeated burns."
+  },
+  "novelty": {
+    "class": "special_case",
+    "claim_delta": "Transfers an earlier 95 m mean-of-ten-seed-trees distance cutoff to later occupied and empty spring-centered belts, including separate area, fire-history and within-spring checks.",
+    "searched": [
+      "project offline and online prior-art checks",
+      "upstream PR bodies, claims, verified results and Graveyard",
+      "Kemp and Peven articles and primary field releases",
+      "Davis compilation, field follow-ups and fork fire studies"
+    ],
+    "prior_art": [
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1007/s10980-015-0268-3",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1002/ecs2.70009",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.5281/zenodo.11659544",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1073/pnas.2208120120",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.5061/dryad.0rxwdbs47",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12698830/",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1002/ecs2.2679",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.5061/dryad.9s4mw6mhj",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.25338/B8D07V",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1002/ecs2.1594",
+        "relation": "related"
+      }
+    ]
+  },
+  "impact": {
+    "what": "The distance-only decision was correct on 42.9% of 14 belts versus 78.6% for always predicting presence. Six of nine distant belts contained a conifer other than lodgepole pine.",
+    "why_it_matters": "An early-distance rule can inform a reforestation survey. Its measured error decades later helps distinguish an initially seed-limited location from one that has remained empty.",
+    "honest_size": "ant",
+    "honest_size_reason": "Six springs and 14 belts share one Idaho drainage and a severe 1988 fire footprint. Five springs had later lower-severity reburns.",
+    "if_scaled": "Prospective fixed-area remeasurement across independent fires would separate persistent failure from recruitment that occurs between censuses.",
+    "limits": "The later census observes surviving trees and source distances measured in 2023. Variable sampling area affects detection. Source identity, early mortality and original basal area were unmeasured. The result concerns spring-centered habitat in one landscape."
+  }
+}

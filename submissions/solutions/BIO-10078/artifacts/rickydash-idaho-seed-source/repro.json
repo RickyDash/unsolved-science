@@ -1,0 +1,157 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10078",
+  "title": "A seed-tree distance cutoff tested on a later Idaho conifer census",
+  "entrypoint": {
+    "script": "analyze.py",
+    "command": "python analyze.py --input input --out /tmp/idaho-regeneration-results"
+  },
+  "environment": {
+    "python": "3.12.14",
+    "requirements": "requirements.txt",
+    "hardware": "CPU. Python standard library for the primary analysis, NumPy and pandas for independent verification, Matplotlib for the figure."
+  },
+  "random_seed": 0,
+  "deterministic_notes": "Exact field counts and distances. No stochastic estimates. Verify.py reconstructs bin areas and stems from the raw table with a distinct pivot-table algorithm, and independently scores every scenario and spring deletion.",
+  "datasets": [
+    {
+      "name": "Peven, Conifer regeneration at spring ecosystems",
+      "version": "V2 (Zenodo record 11659544, 14 June 2024)",
+      "url": "https://zenodo.org/api/records/11659544/files/springmother/springs-regeneration-V2.zip/content",
+      "sha256": "b9cb63e5d91972983f985bc61a2314e4013d142e1dd3b6114498465e39b5d261",
+      "license": "CC-BY-4.0"
+    }
+  ],
+  "files": [
+    {
+      "path": "analyze.py",
+      "sha256": "1e8675e8551cefd592752cadcdc49666b5deb597927af05a655f26c4198b7ed1"
+    },
+    {
+      "path": "design.md",
+      "sha256": "d54e8ce7af553ba2281d5ec4d0561061ec65569408f20df12d8b37064b25554c"
+    },
+    {
+      "path": "fetch.py",
+      "sha256": "e5f9708d2625375f5453085aa63e14e4facdf46f6b493e93d87158a968273d6a"
+    },
+    {
+      "path": "figure.py",
+      "sha256": "adb8e49f2e4881d8390fd9dc0e3587f4d53e83ba7cc06cd0e77e8a79496b6ba7"
+    },
+    {
+      "path": "idaho-belts.png",
+      "sha256": "88c62aaf1d02df6589278014d81923c5e1932506a9dd2284e9c341b12cc44c24"
+    },
+    {
+      "path": "input/sites.csv",
+      "sha256": "fe52d3b37a444fa05a37ba9d814a40523e70747ca85e15355c0d233fb1555e6d"
+    },
+    {
+      "path": "input/transects.csv",
+      "sha256": "f47eff1857e2fc3cace3bb78c0fbc9331a7594d4c826481537388bb87222392e"
+    },
+    {
+      "path": "prior-art.json",
+      "sha256": "ec0fbfe5267374934dafc9863cd408390d5374997cf9661157444c5feca3351b"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "4a3b8f655b2cbaa5e7a06fea1584c7553e94ef3ff58161798cb4c120fd627c3a"
+    },
+    {
+      "path": "results/belts.csv",
+      "sha256": "c5d6a46f770801fadc304e87e83c3200b11bb77cfd62b701b2e4a7372ac73ae5"
+    },
+    {
+      "path": "results/results.json",
+      "sha256": "50c0c843e95b4765cad859504ce4eb8f3f4e6668ce35e0487e6b1a55b5c68b74"
+    },
+    {
+      "path": "sources.json",
+      "sha256": "417c54a6e8f518bcfce45a26f89523a6d8ce5ab3e2bd3185b669ec385ede673d"
+    },
+    {
+      "path": "study.md",
+      "sha256": "5fab67b3ebd4474037ed7ed0b90fcaaf44dd597cebce23263299c61311801885"
+    },
+    {
+      "path": "verify.py",
+      "sha256": "0d2298898dc7cd4a92b3e7d8e5bb01f9b62c58baab7c01294f3010a449218e19"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "eligible belts",
+      "value": 14,
+      "tolerance": 1e-06,
+      "output_file": "results/results.json"
+    },
+    {
+      "metric": "eligible springs",
+      "value": 6,
+      "tolerance": 1e-06,
+      "output_file": "results/results.json"
+    },
+    {
+      "metric": "occupied distant belts",
+      "value": 7,
+      "tolerance": 1e-06,
+      "output_file": "results/results.json"
+    },
+    {
+      "metric": "total distant belts",
+      "value": 9,
+      "tolerance": 1e-06,
+      "output_file": "results/results.json"
+    },
+    {
+      "metric": "occupied near belts",
+      "value": 4,
+      "tolerance": 1e-06,
+      "output_file": "results/results.json"
+    },
+    {
+      "metric": "total near belts",
+      "value": 5,
+      "tolerance": 1e-06,
+      "output_file": "results/results.json"
+    },
+    {
+      "metric": "distance-alone classification accuracy",
+      "value": 0.42857142857142855,
+      "tolerance": 1e-06,
+      "output_file": "results/results.json"
+    },
+    {
+      "metric": "always-present baseline accuracy",
+      "value": 0.7857142857142857,
+      "tolerance": 1e-06,
+      "output_file": "results/results.json"
+    },
+    {
+      "metric": "balanced accuracy",
+      "value": 0.5151515151515151,
+      "tolerance": 1e-06,
+      "output_file": "results/results.json"
+    },
+    {
+      "metric": "distant occupancy weighted by spring",
+      "value": 0.8,
+      "tolerance": 1e-06,
+      "output_file": "results/results.json"
+    },
+    {
+      "metric": "mean matched near-minus-far density in stems per hectare",
+      "value": -73.61111111111111,
+      "tolerance": 1e-06,
+      "output_file": "results/results.json"
+    },
+    {
+      "metric": "distant belts with both endpoint segments occupied",
+      "value": 4,
+      "tolerance": 1e-06,
+      "output_file": "results/results.json"
+    }
+  ]
+}

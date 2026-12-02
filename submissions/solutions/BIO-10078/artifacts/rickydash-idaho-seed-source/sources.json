@@ -1,0 +1,63 @@
+{
+  "dataset": {
+    "name": "Peven, Conifer regeneration at spring ecosystems",
+    "version": "V2 (Zenodo record 11659544, 14 June 2024)",
+    "url": "https://zenodo.org/api/records/11659544/files/springmother/springs-regeneration-V2.zip/content",
+    "sha256": "b9cb63e5d91972983f985bc61a2314e4013d142e1dd3b6114498465e39b5d261",
+    "license": "CC-BY-4.0"
+  },
+  "doi": "https://doi.org/10.5281/zenodo.11659544",
+  "author": "Grace Peven",
+  "article": "https://doi.org/10.1002/ecs2.70009",
+  "published_md5": "md5:3b1887d92a436f2c8e578aea682adec6",
+  "bytes": 170750,
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source_version": "https://github.com/springmother/springs-regeneration/tree/21298994df83120b582a8b1a51fbbeb5fe65b535",
+  "original_members": {
+    "Sitedata_FINAL.csv": {
+      "git_blob": "d56b075c0e72d103d57b0caa2cedff7c0d1299e2",
+      "sha256": "1ed05ac0124c71cb6690ef7181d1986f10bef61f3bb279f543fd78263fc659d0",
+      "bytes": 15954
+    },
+    "Transectdata_FINAL.csv": {
+      "git_blob": "be3bac3e5cd41ec704b6e281670489621ff5744f",
+      "sha256": "52bd2e752334fe68b79641a1810df98d3e112b2f8c10270b186d75ef6d3a6ae3",
+      "bytes": 116095
+    },
+    "1_data_updates.R": {
+      "git_blob": "2005aed30c34541920a216948975e054db422f7d",
+      "sha256": "20079f3e19e2748598bcc6598f314d6ad97ded8e77da04bb60256f21a0eabc6b",
+      "bytes": 10676
+    },
+    "Age_Height.csv": {
+      "git_blob": "d1dcd00f5e1444c3674985fdfd5dd63da52cac6f",
+      "sha256": "82e067bb743e2278ade6f99875a09733db06c9d527b33b88a3348622e6a17004",
+      "bytes": 7565
+    }
+  },
+  "selected_tables": {
+    "sites.csv": {
+      "sha256": "fe52d3b37a444fa05a37ba9d814a40523e70747ca85e15355c0d233fb1555e6d",
+      "bytes": 1504
+    },
+    "transects.csv": {
+      "sha256": "f47eff1857e2fc3cace3bb78c0fbc9331a7594d4c826481537388bb87222392e",
+      "bytes": 59871
+    }
+  },
+  "transformation": "Select the analysis columns in original row order. Keep original strings and all sampled locations' rows, including field-low/moderate Game Knob. GPS, free text and height/age measurements are unnecessary to these scores. Convert line endings to LF.",
+  "threshold_source": {
+    "paper": "https://doi.org/10.1007/s10980-015-0268-3",
+    "author_copy": "https://files.cfc.umt.edu/phiguera/publications/Kemp_et_al_2016_LandscapeEcology.pdf",
+    "sha256": "a649d48032371688ab66b9dadda57101289d5e08e82075c20d9170a115b45dd3",
+    "scope": "95 m all-conifer cutoff, mean distance to ten surviving reproductive trees. Figure 3 holds other predictors at medians. The original probability threshold was 0.87. Full-model probabilities are not reconstructed."
+  },
+  "field_reference_totals": {
+    "field_high_springs": 27,
+    "PSME": 521,
+    "PICO": 261,
+    "PIPO": 34,
+    "PIEN": 7,
+    "all_stems": 823
+  }
+}

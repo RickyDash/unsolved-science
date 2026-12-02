@@ -1,0 +1,29 @@
+Spring_Name,Fire_Names,No_Burns,Fire_Year,Years_Since_Fire,Severity_sequence,sev_1988,sev_2000,sev_2006,Burn_Severity
+Aspens,Diamond,1,2000,23,,,High,,High
+Big Joe,Diamond,1,2000,23,,,High,,High
+Big Slump,Diamond,1,2000,23,,,High,,High
+Black Talus,"Golden, Dunce",2,2006,17,"High, Low",High,,Low,High
+Bog,"Diamond, Golden",2,2000,23,"Moderate, High",Moderate,High,,High
+Calf,"Diamond, Vinegar",2,2000,23,"High, Low",,,Low,High
+Cave,Diamond,1,2000,23,,,,,High
+Ceanothus,Golden,1,1988,35,,High,High,,High
+Charred Snag,Diamond,1,2000,23,,,High,,High
+East Pioneer,Diamond,1,2000,23,,,High,,High
+Equisetum,"Golden, Dunce",2,2006,17,"High, Moderate",High,,Moderate,High
+Fireweed,Diamond,1,2000,23,,,High,,High
+Game Knob,"Golden, Dunce",2,2006,17,"High, Moderate",High,,Moderate,Low/Moderate
+Gun Shot,Diamond,1,2000,23,,,High,,High
+Helesport,Diamond,1,2000,23,,,High,,High
+Hole Complex,Diamond,1,2000,23,,,High,,High
+Little Hole,"Golden, Dunce",2,2006,17,"High, Moderate",High,,Moderate,High
+Meadow,Diamond,1,2000,23,,,High,,High
+Mountain Alder,Diamond,1,2000,23,,,High,,High
+Nettle Complex,Diamond,1,2000,23,,,High,,High
+North Pioneer,Diamond,1,2000,23,,,High,,High
+Picea,Diamond,1,2000,23,,,High,,High
+Pioneer Complex,Diamond,1,2000,23,,,High,,High
+Salix,Diamond,1,2000,23,,,High,,High
+Sedge,"Golden, Dunce",2,2006,17,"High, Low",High,,Low,High
+West Goat,"Golden, Dunce",2,2006,17,"High, Moderate",High,,Moderate,High
+Wolf Skat,Diamond,1,2000,23,,,High,,High
+Wolf Skull,"Golden, Dunce",1,1988,35,,High,,,High

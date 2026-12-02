@@ -1,0 +1,73 @@
+spring,belt,fire_names,fire_year,years_since_label,fire_sequence,severity_1988,severity_2000,severity_2006,field_high,non2000_year,primary,distance_m,width_m,area_m2,stems,occupied,density_ha,PICO,PIEN,PIPO,PSME,n_0_10,n_10_20,n_20_30,n_30_40
+Aspens,Aspens_20230918_108_1,Diamond,2000,23,,,High,,True,False,False,246.0,5.0,200.0,2,1,100.0,0,0,0,2,1,1,0,0
+Aspens,Aspens_20230918_115_4,Diamond,2000,23,,,High,,True,False,False,229.1666667,10.0,400.0,2,1,50.0,0,0,0,2,1,1,0,0
+Aspens,Aspens_20230918_300_3,Diamond,2000,23,,,High,,True,False,False,250.0,5.0,200.0,0,0,0.0,0,0,0,0,0,0,0,0
+Aspens,Aspens_20230918_308_2,Diamond,2000,23,,,High,,True,False,False,206.6666667,5.0,200.0,1,1,50.0,0,0,0,1,1,0,0,0
+Big Joe,BJ_20231002_155_2,Diamond,2000,23,,,High,,True,False,False,89.6,20.0,800.0,13,1,162.5,0,0,0,13,6,5,1,1
+Big Joe,BJ_20231002_348_1,Diamond,2000,23,,,High,,True,False,False,50.1,20.0,800.0,15,1,187.5,0,0,0,15,1,1,7,6
+Big Slump,BSS_20230622_180_2,Diamond,2000,23,,,High,,True,False,False,,5.0,200.0,33,1,1650.0,27,0,0,6,8,1,8,16
+Big Slump,BSS_20230622_180_4,Diamond,2000,23,,,High,,True,False,False,,5.0,200.0,35,1,1750.0,30,0,0,5,5,2,7,21
+Big Slump,BSS_20230622_348_1,Diamond,2000,23,,,High,,True,False,False,,5.0,200.0,9,1,450.0,8,0,0,1,7,2,0,0
+Big Slump,BSS_20230622_355_3,Diamond,2000,23,,,High,,True,False,False,,5.0,200.0,5,1,250.0,5,0,0,0,0,4,1,0
+Black Talus,BT_20230929_225_1,"Golden, Dunce",2006,17,"High, Low",High,,Low,True,True,True,124.4,30.0,1200.0,4,1,33.333333333333336,0,0,4,0,0,0,4,0
+Black Talus,BT_20230929_55_2,"Golden, Dunce",2006,17,"High, Low",High,,Low,True,True,True,87.0,30.0,1200.0,0,0,0.0,0,0,0,0,0,0,0,0
+Bog,Bog_20230622_172_1,"Diamond, Golden",2000,23,"Moderate, High",Moderate,High,,True,False,False,,5.0,200.0,18,1,900.0,18,0,0,0,3,6,3,6
+Bog,Bog_20230622_230_4,"Diamond, Golden",2000,23,"Moderate, High",Moderate,High,,True,False,False,,5.0,200.0,6,1,300.0,6,0,0,0,5,1,0,0
+Bog,Bog_20230622_310_2,"Diamond, Golden",2000,23,"Moderate, High",Moderate,High,,True,False,False,,5.0,200.0,3,1,150.0,2,1,0,0,2,0,1,0
+Bog,Bog_20230622_330_3,"Diamond, Golden",2000,23,"Moderate, High",Moderate,High,,True,False,False,,5.0,200.0,6,1,300.0,6,0,0,0,5,0,0,1
+Calf,Calf_20230622_100_1,"Diamond, Vinegar",2000,23,"High, Low",,,Low,True,False,False,,5.0,200.0,7,1,350.0,7,0,0,0,0,5,0,2
+Calf,Calf_20230622_267_2,"Diamond, Vinegar",2000,23,"High, Low",,,Low,True,False,False,,5.0,200.0,0,0,0.0,0,0,0,0,0,0,0,0
+Cave,Cave_20230629_167_1,Diamond,2000,23,,,,,True,False,False,427.9,5.0,200.0,2,1,100.0,0,0,0,2,0,2,0,0
+Cave,Cave_20230629_342_2,Diamond,2000,23,,,,,True,False,False,485.0,5.0,200.0,0,0,0.0,0,0,0,0,0,0,0,0
+Ceanothus,Ceanothus_20230919_160_2,Golden,1988,35,,High,High,,True,True,False,103.4,5.0,200.0,67,1,3350.0,18,0,0,49,17,9,23,18
+Ceanothus,Ceanothus_20230919_347_1,Golden,1988,35,,High,High,,True,True,False,69.66666667,5.0,200.0,2,1,100.0,0,0,0,2,1,0,0,1
+Charred Snag,CS_20231007_205_2,Diamond,2000,23,,,High,,True,False,False,500.0,5.0,200.0,30,1,1500.0,27,0,0,3,4,2,11,13
+Charred Snag,CS_20231007_26_1,Diamond,2000,23,,,High,,True,False,False,500.0,5.0,200.0,1,1,50.0,0,0,1,0,1,0,0,0
+East Pioneer,EP_20230703_155_2,Diamond,2000,23,,,High,,True,False,False,,5.0,200.0,0,0,0.0,0,0,0,0,0,0,0,0
+East Pioneer,EP_20230703_327_1,Diamond,2000,23,,,High,,True,False,False,,5.0,200.0,0,0,0.0,0,0,0,0,0,0,0,0
+Equisetum,EQ_20230929_216_1,"Golden, Dunce",2006,17,"High, Moderate",High,,Moderate,True,True,True,203.7,10.0,400.0,0,0,0.0,0,0,0,0,0,0,0,0
+Equisetum,EQ_20230929_58_2,"Golden, Dunce",2006,17,"High, Moderate",High,,Moderate,True,True,True,183.5,10.0,400.0,0,0,0.0,0,0,0,0,0,0,0,0
+Fireweed,FW_20230928_138_1,Diamond,2000,23,,,High,,True,False,False,376.4,10.0,400.0,22,1,550.0,3,0,1,18,6,3,11,2
+Fireweed,FW_20230928_315_2,Diamond,2000,23,,,High,,True,False,False,309.7,10.0,400.0,29,1,725.0,17,0,0,12,8,7,8,6
+Game Knob,GK_20230702_145_2,"Golden, Dunce",2006,17,"High, Moderate",High,,Moderate,False,False,False,35.8,5.0,200.0,42,1,2100.0,0,0,0,42,6,17,14,5
+Game Knob,GK_20230702_315_1,"Golden, Dunce",2006,17,"High, Moderate",High,,Moderate,False,False,False,18.8,5.0,200.0,10,1,500.0,0,0,0,10,3,3,0,4
+Game Knob,GK_20230702_320_3,"Golden, Dunce",2006,17,"High, Moderate",High,,Moderate,False,False,False,45.6,5.0,200.0,4,1,200.0,0,0,0,4,1,1,1,1
+Gun Shot,GS_20231008_115_2,Diamond,2000,23,,,High,,True,False,False,247.7,10.0,400.0,22,1,550.0,0,0,0,22,12,5,5,0
+Gun Shot,GS_20231008_293_1,Diamond,2000,23,,,High,,True,False,False,314.6,20.0,800.0,3,1,37.5,0,0,0,3,1,1,0,1
+Helesport,Helesport_20230629_100_2,Diamond,2000,23,,,High,,True,False,False,285.0,5.0,200.0,10,1,500.0,0,0,0,10,0,4,2,4
+Helesport,Helesport_20230629_108_4,Diamond,2000,23,,,High,,True,False,False,240.0,5.0,200.0,8,1,400.0,1,0,0,7,1,0,3,4
+Helesport,Helesport_20230629_292_3,Diamond,2000,23,,,High,,True,False,False,265.0,5.0,200.0,0,0,0.0,0,0,0,0,0,0,0,0
+Helesport,Helesport_20230629_348_1,Diamond,2000,23,,,High,,True,False,False,300.0,5.0,200.0,0,0,0.0,0,0,0,0,0,0,0,0
+Hole Complex,Hole_20230620_275_3,Diamond,2000,23,,,High,,True,False,False,141.0,2.5,100.0,11,1,1100.0,0,0,0,11,8,3,0,0
+Hole Complex,Hole_20230620_41_1,Diamond,2000,23,,,High,,True,False,False,78.0,5.0,200.0,7,1,350.0,0,0,0,7,1,1,5,0
+Hole Complex,Hole_20230620_55_2,Diamond,2000,23,,,High,,True,False,False,53.5,5.0,200.0,20,1,1000.0,0,0,0,20,3,7,8,2
+Little Hole,LH_20230929_219_2,"Golden, Dunce",2006,17,"High, Moderate",High,,Moderate,True,True,True,69.9,20.0,800.0,18,1,225.0,0,0,1,17,0,2,6,10
+Little Hole,LH_20230929_39_1,"Golden, Dunce",2006,17,"High, Moderate",High,,Moderate,True,True,True,99.9,20.0,800.0,3,1,37.5,0,0,1,2,2,0,1,0
+Meadow,Meadow_20231007_215_2,Diamond,2000,23,,,High,,True,False,False,250.1,10.0,400.0,31,1,775.0,6,0,5,20,8,3,10,10
+Meadow,Meadow_20231007_25_1,Diamond,2000,23,,,High,,True,False,False,268.6,10.0,400.0,1,1,25.0,0,0,1,0,1,0,0,0
+Mountain Alder,Alder_20231002_259_1,Diamond,2000,23,,,High,,True,False,False,206.9,10.0,400.0,26,1,650.0,2,0,0,24,2,11,8,5
+Nettle Complex,Nettle_20230627_225_4,Diamond,2000,23,,,High,,True,False,False,61.7,5.0,200.0,21,1,1050.0,0,0,0,21,15,4,2,0
+Nettle Complex,Nettle_20230627_245_3,Diamond,2000,23,,,High,,True,False,False,79.5,5.0,200.0,32,1,1600.0,0,0,0,32,32,0,0,0
+Nettle Complex,Nettle_20230627_50_1,Diamond,2000,23,,,High,,True,False,False,126.0,5.0,200.0,0,0,0.0,0,0,0,0,0,0,0,0
+Nettle Complex,Nettle_20230627_55_2,Diamond,2000,23,,,High,,True,False,False,126.0,5.0,200.0,1,1,50.0,0,0,0,1,0,0,0,1
+North Pioneer,NPioneer_20230630_245_1,Diamond,2000,23,,,High,,True,False,False,90.4,5.0,200.0,15,1,750.0,6,0,0,9,7,7,0,1
+North Pioneer,NPioneer_20230630_265_4,Diamond,2000,23,,,High,,True,False,False,82.0,5.0,200.0,16,1,800.0,3,0,0,13,5,6,4,1
+North Pioneer,NPioneer_20230630_70_2,Diamond,2000,23,,,High,,True,False,False,138.8,5.0,200.0,26,1,1300.0,2,2,0,22,19,5,0,2
+North Pioneer,NPioneer_20230630_80_3,Diamond,2000,23,,,High,,True,False,False,127.0,5.0,200.0,14,1,700.0,1,0,0,13,8,4,2,0
+Picea,Picea_20230622_04_1,Diamond,2000,23,,,High,,True,False,False,,5.0,200.0,6,1,300.0,2,4,0,0,4,2,0,0
+Picea,Picea_20230622_174_3,Diamond,2000,23,,,High,,True,False,False,,5.0,200.0,26,1,1300.0,25,0,0,1,5,4,12,5
+Picea,Picea_20230622_350_2,Diamond,2000,23,,,High,,True,False,False,,5.0,200.0,19,1,950.0,18,0,0,1,13,3,1,2
+Pioneer Complex,Complex_20230703_152_1,Diamond,2000,23,,,High,,True,False,False,,5.0,200.0,0,0,0.0,0,0,0,0,0,0,0,0
+Pioneer Complex,Complex_20230703_322_2,Diamond,2000,23,,,High,,True,False,False,,5.0,200.0,0,0,0.0,0,0,0,0,0,0,0,0
+Salix,Salix_20230630_100_2,Diamond,2000,23,,,High,,True,False,False,185.75,5.0,200.0,3,1,150.0,0,0,0,3,2,0,1,0
+Salix,Salix_20230630_250_1,Diamond,2000,23,,,High,,True,False,False,143.6666667,5.0,200.0,6,1,300.0,1,0,0,5,0,1,0,5
+Sedge,Sedge_20230919_200_2,"Golden, Dunce",2006,17,"High, Low",High,,Low,True,True,True,97.2,10.0,400.0,16,1,400.0,0,0,0,16,3,6,5,2
+Sedge,Sedge_20230919_48_1,"Golden, Dunce",2006,17,"High, Low",High,,Low,True,True,True,68.9,10.0,400.0,1,1,25.0,0,0,0,1,1,0,0,0
+West Goat,WG_20231005_18_2,"Golden, Dunce",2006,17,"High, Moderate",High,,Moderate,True,True,True,88.1,10.0,400.0,62,1,1550.0,0,0,15,47,5,11,45,1
+West Goat,WG_20231005_197_1,"Golden, Dunce",2006,17,"High, Moderate",High,,Moderate,True,True,True,65.5,10.0,400.0,34,1,850.0,0,0,5,29,23,0,1,10
+Wolf Skat,WS_20231008_100_1,Diamond,2000,23,,,High,,True,False,False,209.4,5.0,200.0,18,1,900.0,0,0,0,18,8,8,2,0
+Wolf Skat,WS_20231008_305_2,Diamond,2000,23,,,High,,True,False,False,209.4,5.0,200.0,1,1,50.0,0,0,0,1,1,0,0,0
+Wolf Skull,WS_20230920_227_4,"Golden, Dunce",1988,35,,High,,,True,True,True,213.4,5.0,200.0,13,1,650.0,13,0,0,0,10,1,0,2
+Wolf Skull,WS_20230920_233_2,"Golden, Dunce",1988,35,,High,,,True,True,True,327.5,10.0,400.0,9,1,225.0,3,0,0,6,5,3,0,1
+Wolf Skull,WS_20230920_43_2,"Golden, Dunce",1988,35,,High,,,True,True,True,301.3,10.0,400.0,2,1,50.0,1,0,0,1,1,1,0,0
+Wolf Skull,WS_20230920_66_1,"Golden, Dunce",1988,35,,High,,,True,True,True,381.0,10.0,400.0,10,1,250.0,3,0,0,7,3,1,1,5
