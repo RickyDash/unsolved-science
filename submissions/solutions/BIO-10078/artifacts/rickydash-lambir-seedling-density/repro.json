@@ -1,0 +1,196 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10078",
+  "title": "Absolute survivors and per-seedling survival in paired Lambir Hills forest plots",
+  "entrypoint": {
+    "script": "analyze.py",
+    "command": "python analyze.py inputs /tmp/lambir-replay"
+  },
+  "environment": {
+    "python": "3.12.14",
+    "requirements": "requirements.txt",
+    "hardware": "CPU"
+  },
+  "random_seed": 0,
+  "deterministic_notes": "No stochastic draws. The primary implementation computes the exact site-bootstrap distribution by discrete convolution. The independent verifier parses Excel XML, aggregates counts in SQLite and enumerates multiplicities of site resamples in each neighborhood.",
+  "datasets": [
+    {
+      "name": "Segnitz_2021_EcoEvo_DataDryad_30NOV21_README.csv",
+      "url": "https://zenodo.org/api/records/7374929/files/Segnitz_2021_EcoEvo_DataDryad_30NOV21_README.csv/content",
+      "sha256": "64607d26b0c7a912aef1865bd72e8d6a497ea810681c7022272b139975e110b2",
+      "version": "Dryad version 3, version ID 208361, file 1949746. Zenodo record 7374929.",
+      "license": "CC0-1.0"
+    },
+    {
+      "name": "Segnitz_2021_EcoEvo_DataDryad_30NOV21.xlsx",
+      "url": "https://zenodo.org/api/records/7374929/files/Segnitz_2021_EcoEvo_DataDryad_30NOV21.xlsx/content",
+      "sha256": "c9757f4c74369f4df34eac51f4dd32814413e5f8c44651cdd799b0d1b6c7768d",
+      "version": "Dryad version 3, version ID 208361, file 1949747. Zenodo record 7374929.",
+      "license": "CC0-1.0"
+    }
+  ],
+  "files": [
+    {
+      "path": "analyze.py",
+      "sha256": "ec460a66a8a563b010714c2f67531863c31cb1d19090c257972c5acf301747d8"
+    },
+    {
+      "path": "density-contrasts.png",
+      "sha256": "56b9fa703a91f492d689c4e6365ac87dcc2f37c5ada5282c523fbfd578d0e6de"
+    },
+    {
+      "path": "design.md",
+      "sha256": "a79134b293272f7ead7d1b447baba56538e89e30d058888b19c1bd0d57c449eb"
+    },
+    {
+      "path": "fetch.py",
+      "sha256": "0656794a6ad7c1448aaa0c5e10d9b428f397ecaee10707a3a80b73c6f341bb8d"
+    },
+    {
+      "path": "figure.py",
+      "sha256": "4b7f1d970795abb7bdb276405274045d32250f3bcbca025dc6c1b57003c89234"
+    },
+    {
+      "path": "inputs/codebook.csv.gz",
+      "sha256": "f116bda17c7e323e8b68f04c5c5b6c07cf7dfb43c0f6b48ea53489cfa9f5702d"
+    },
+    {
+      "path": "inputs/seedlings.xlsx",
+      "sha256": "c9757f4c74369f4df34eac51f4dd32814413e5f8c44651cdd799b0d1b6c7768d"
+    },
+    {
+      "path": "prior-art.json",
+      "sha256": "6f9ca3bb9cb3222fca594c646575c8f3a182a136a387e3007cfca55b40220d16"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "9f063b3f3d11bd4922c3ca0836d5ffb944dd5c898e9cc618493ebae3ccd12413"
+    },
+    {
+      "path": "results/control_histories.csv",
+      "sha256": "833fe3e5bed1a3677821dff4769e5e8e93181ad98d237028aff1b61c267a692a"
+    },
+    {
+      "path": "results/flag_bounds.csv",
+      "sha256": "7cbb1cff521b98cd22e43e1f57a88b7049483267c5799a89970783da93462110"
+    },
+    {
+      "path": "results/omissions.csv",
+      "sha256": "565d4b184b7289dea21a7f77010d0f95cd78d4ed51757a3031d4191db76438f6"
+    },
+    {
+      "path": "results/pairs.csv",
+      "sha256": "2c94c7c8f5ccec305f63cf868bc9b84b3e7b86d837c666a8f86bb5ef3fadd097"
+    },
+    {
+      "path": "results/plots.csv",
+      "sha256": "c6f3ee3b447ef0a3319b8a77db6a9ec44286a752ac180d03f99ba69a0d9ffb6c"
+    },
+    {
+      "path": "results/results.json",
+      "sha256": "b3a43dd3731c3c78fac4db3dd67e68b26230f92335baedccaff4b7b04d2134cc"
+    },
+    {
+      "path": "results/visits.csv",
+      "sha256": "d2a64fdd1905c46c0d5c738dc224638f162cc3bdfd9f9e920b0ed0c3d8ff1c8e"
+    },
+    {
+      "path": "sources.json",
+      "sha256": "c99563e63b8bbe014dc6727f81f7845b87f72a45ca2c8f2bcdf24de0ae25edca"
+    },
+    {
+      "path": "study.md",
+      "sha256": "4acc6f9f76a94e76d5255029e8efa0a6351c99c9d52cb182c642e32b269f9e77"
+    },
+    {
+      "path": "verify.py",
+      "sha256": "e310c84c3a689370f71a5427eec5b5351ee74c8e581b6c39d138ed5807ae0ec7"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "water-control site pairs",
+      "value": 12,
+      "tolerance": 1e-09,
+      "output_file": "results/results.json"
+    },
+    {
+      "metric": "mean high-planting survivor count",
+      "value": 7.5,
+      "tolerance": 1e-09,
+      "output_file": "results/results.json"
+    },
+    {
+      "metric": "mean low-planting survivor count",
+      "value": 4.75,
+      "tolerance": 1e-09,
+      "output_file": "results/results.json"
+    },
+    {
+      "metric": "mean paired survivor-count difference per planted plot",
+      "value": 2.75,
+      "tolerance": 1e-09,
+      "output_file": "results/results.json"
+    },
+    {
+      "metric": "lower 95% site-bootstrap limit",
+      "value": 0.6666666666666666,
+      "tolerance": 1e-09,
+      "output_file": "results/results.json"
+    },
+    {
+      "metric": "upper 95% site-bootstrap limit",
+      "value": 4.916666666666667,
+      "tolerance": 1e-09,
+      "output_file": "results/results.json"
+    },
+    {
+      "metric": "mean paired individual-survival difference in percentage points",
+      "value": -13.622685185185183,
+      "tolerance": 1e-09,
+      "output_file": "results/results.json"
+    },
+    {
+      "metric": "pairs with more final survivors",
+      "value": 10,
+      "tolerance": 1e-09,
+      "output_file": "results/results.json"
+    },
+    {
+      "metric": "pairs tied",
+      "value": 1,
+      "tolerance": 1e-09,
+      "output_file": "results/results.json"
+    },
+    {
+      "metric": "pairs with fewer final survivors",
+      "value": 1,
+      "tolerance": 1e-09,
+      "output_file": "results/results.json"
+    },
+    {
+      "metric": "total tags with a live T59 field flag",
+      "value": 293,
+      "tolerance": 1e-09,
+      "output_file": "results/results.json"
+    },
+    {
+      "metric": "tags with a July growth measurement",
+      "value": 294,
+      "tolerance": 1e-09,
+      "output_file": "results/results.json"
+    },
+    {
+      "metric": "lower flagged-fate bound for the control count difference",
+      "value": 2.4166666666666665,
+      "tolerance": 1e-09,
+      "output_file": "results/results.json"
+    },
+    {
+      "metric": "upper flagged-fate bound for the control count difference",
+      "value": 3.0,
+      "tolerance": 1e-09,
+      "output_file": "results/results.json"
+    }
+  ]
+}

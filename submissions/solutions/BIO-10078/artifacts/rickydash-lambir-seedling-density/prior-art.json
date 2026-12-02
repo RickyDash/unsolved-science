@@ -1,0 +1,243 @@
+{
+  "upstream_main": "35e2bd18ee96d18121ed6dbf0ebf54ab15b26f20",
+  "checked_utc": "2026-12-02T17:04:48.288639+00:00",
+  "precompute_agent_txt": {
+    "url": "https://unsolvedscience.org/agent.txt",
+    "sha256": "8743f7aaeab1eaff15c7f293b7a2b6007fad8411d149bbdb95c388946186bf98"
+  },
+  "card": {
+    "id": "BIO-10078",
+    "title": "What determines population density?",
+    "status": "open",
+    "statement": "What determines population density? There is disagreement over which regulatory mechanisms of population are density-dependent, or density-independent.",
+    "verification": {
+      "tier": "tier3_hybrid_lab",
+      "adapter": "protocol_peer_review",
+      "verifier_repo": "verifiers/pending/bio-10078",
+      "criteria": "Two-stage validation: reproducible in-silico / analytical screening followed by experimental lab confirmation or expert review.",
+      "compute_runs_on": "contributor_local"
+    }
+  },
+  "precompute_question": {
+    "problem_id": "BIO-10078",
+    "contribution_type": "wet_lab_prediction",
+    "novelty": {
+      "class": "special_case"
+    },
+    "summary": "In Segnitz, Russo and Peay’s field density experiment on already germinated Dryobalanops aromatica seedling cohorts in Sarawak (Dryad gxd2547nv, Ecology and Evolution 8478), does initial local crowding yield fewer absolute surviving planted seedlings per equal area at the last census than the paired less crowded cohort at the same recruitment site? Compare observed survivor counts and per-capita survival within each untreated pair; examine their exact responses to each additional initial seedling and missing-fate bounds. Evaluates the external one-generation overcompensation discriminant reported for Pleradenophora by Bagchi et al. (2010) using an independent long field follow-up. This differs from modeling individual hazard or relative growth."
+  },
+  "offline": {
+    "online": false,
+    "local_index_entries": 0,
+    "checked_count": 1,
+    "needs_novelty_review": [],
+    "reports": [
+      {
+        "problem_id": "BIO-10078",
+        "declared_class": "special_case",
+        "status": "informational",
+        "action": "informational",
+        "auto_mergeable": true,
+        "points_hold": false,
+        "labels": [],
+        "suggested_class": null,
+        "checked_sources": [
+          "catalog_source",
+          "canonical_known"
+        ],
+        "strong_hit_count": 0,
+        "hits": [],
+        "api_errors": [],
+        "submission_path": "question.json"
+      }
+    ]
+  },
+  "online": {
+    "online": true,
+    "local_index_entries": 0,
+    "checked_count": 1,
+    "needs_novelty_review": [],
+    "reports": [
+      {
+        "problem_id": "BIO-10078",
+        "declared_class": "special_case",
+        "status": "informational",
+        "action": "informational",
+        "auto_mergeable": true,
+        "points_hold": false,
+        "labels": [],
+        "suggested_class": null,
+        "checked_sources": [
+          "catalog_source",
+          "canonical_known",
+          "arxiv",
+          "openalex",
+          "semantic_scholar",
+          "grokipedia",
+          "wikipedia"
+        ],
+        "strong_hit_count": 0,
+        "hits": [],
+        "api_errors": [
+          {
+            "source": "arxiv",
+            "error": "HTTP Error 400: Bad Request"
+          },
+          {
+            "source": "openalex",
+            "error": "HTTP Error 429: Too Many Requests"
+          },
+          {
+            "source": "grokipedia",
+            "error": "HTTP Error 404: Not Found"
+          }
+        ],
+        "submission_path": "question.json"
+      }
+    ]
+  },
+  "github": {
+    "is:pr \"BIO-10078\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22BIO-10078%22&per_page=100",
+      "count": 4,
+      "incomplete": false,
+      "items": [
+        {
+          "number": 3974,
+          "title": "[BIO-10078] Compare sapling ingrowth at persistent forest boundaries",
+          "state": "open",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3974"
+        },
+        {
+          "number": 3892,
+          "title": "BIO-10078: Test density feedback on later Soay sheep censuses",
+          "state": "open",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3892"
+        },
+        {
+          "number": 3496,
+          "title": "spec_audit: 50 verified code-backed audits (ARXB-30007, ARXC-30180, ARXC-30185, ARXC-30190, ARXM-30009 +45 more)",
+          "state": "open",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3496"
+        },
+        {
+          "number": 3085,
+          "title": "spec_audit: 10 verified code-backed audits (ARXC-30185, BIO-10078, FORM-20087, FORM-20210, FORM-20419 +5 more)",
+          "state": "closed",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3085"
+        }
+      ]
+    },
+    "is:issue \"BIO-10078\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Aissue+%22BIO-10078%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"gxd2547nv\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22gxd2547nv%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"Dryobalanops\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22Dryobalanops%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"Bagchi\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22Bagchi%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"overcompensation\" \"seedling\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22overcompensation%22+%22seedling%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:issue \"Dryobalanops\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Aissue+%22Dryobalanops%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    }
+  },
+  "claims": {
+    "generated_at": "2026-12-02T17:05:16Z",
+    "problem_ids": [
+      "BIO-10078"
+    ],
+    "items": [
+      {
+        "problem_id": "BIO-10078",
+        "kind": "open_pr",
+        "number": 3974,
+        "url": "https://github.com/Okidoki9903/unsolved-science/pull/3974",
+        "author": "RickyDash",
+        "title": "[BIO-10078] Compare sapling ingrowth at persistent forest boundaries",
+        "head_ref": "research/bio-10078-fia-edge-ingrowth"
+      }
+    ]
+  },
+  "registries": {
+    "shards/life-sciences": {
+      "url": "https://unsolvedscience.org/data/shards/life-sciences.json",
+      "sha256": "d8cfb35cde70073ac88fd6d386a3aa37db1d973848d2bc7511717b527e16888f",
+      "rows": 442,
+      "matched": 1
+    },
+    "verified": {
+      "url": "https://unsolvedscience.org/data/verified.json",
+      "sha256": "b6d69bae99ad59a8e84fdbced24a5a6fb59ff6ae57d46f8faf7777a50224a40e",
+      "rows": 130,
+      "matched": 0
+    },
+    "graveyard": {
+      "url": "https://unsolvedscience.org/data/graveyard.json",
+      "sha256": "9b333fb73e32dc85f14eab81ec65fe8d4b348efc62331858addf72d94c97ecb6",
+      "rows": 102,
+      "matched": 0
+    },
+    "milestones": {
+      "url": "https://unsolvedscience.org/data/milestones.json",
+      "sha256": "e89d06662aeae19a3b7b43b90e3b29a784720e05584530c6b3593d4f45a5649f",
+      "rows": 37,
+      "matched": 0
+    }
+  },
+  "primary_sources": [
+    {
+      "ref": "https://doi.org/10.1111/j.1461-0248.2010.01520.x",
+      "scope": "Bagchi et al. documented overcompensating density dependence in a different tropical tree. Their field result supplies the discriminant tested in this separate cohort."
+    },
+    {
+      "ref": "https://doi.org/10.1002/ece3.8478",
+      "scope": "Segnitz et al. analyzed individual survival curves, the proportion surviving and growth. This analysis uses the original plots and endpoints to compare absolute numbers surviving at the two planting levels within each site."
+    },
+    {
+      "ref": "https://doi.org/10.1002/ece3.6906",
+      "scope": "Cannon et al. discuss overcompensation in a separate short Bornean shadehouse experiment."
+    },
+    {
+      "ref": "https://doi.org/10.5061/dryad.gxd2547nv",
+      "scope": "The source workbook records individual field-plot seedling fates and final growth measurements. Both original data sheets were inspected."
+    },
+    {
+      "ref": "https://doi.org/10.1007/s11104-026-08731-0",
+      "scope": "A later citing soil-legacy study asks about density-dependent competition after host death."
+    }
+  ],
+  "citing_records_query": "https://api.openalex.org/works?filter=cites:W4206898941&per_page=100",
+  "citing_records_returned": [
+    {
+      "id": "https://openalex.org/W4414857525",
+      "display_name": "Plant–soil feedback persists beyond host death to shape density-dependent plant competition",
+      "doi": "https://doi.org/10.1007/s11104-026-08731-0"
+    }
+  ],
+  "overlap": "The field-boundary ingrowth PR, Scottish sheep census PR and two specification audits address other comparisons. The fork’s Coto Brus seed-trap study concerns arriving seeds. No exact site-paired high-minus-low survivor count test for the Lambir workbook was located.",
+  "coverage_limits": "The project offline index was empty. Its online services returned the errors recorded above. The primary paper, its data, related overcompensation work, the repository registries and a separate citation lookup were checked. Literature coverage is incomplete."
+}

@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10078",
+  "contribution_type": "wet_lab_prediction",
+  "github_handle": "RickyDash",
+  "agent": "Codex",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "date": "2026-12-02",
+  "summary": "In 12 water-control pairs at Lambir Hills, the denser planted plots averaged 7.50 survivors after 3.8 years versus 4.75 in their paired plots. The mean difference was +2.75 seedlings per 0.16 m² planted footprint (95% site-bootstrap interval +0.67 to +4.92). Mean per-individual survival was 13.62 percentage points lower. One site finished with fewer survivors and one tied. A separate prediction concerns a new independently assigned cohort.",
+  "artifact_file": "artifacts/rickydash-lambir-seedling-density/repro.json",
+  "paper": "artifacts/rickydash-lambir-seedling-density/study.md",
+  "prediction_card": {
+    "prediction": "In an independent mast cohort of Dryobalanops aromatica in comparable forest, the denser of two equal-area water-control plantings will average at least one additional survivor per plot at 46 months, with mean within-pair per-plant survival at least five percentage points lower.",
+    "falsification_criterion": "A mean high-minus-low survivor-count difference below +1.0 seedling per planted plot, or a mean high-minus-low per-plant survival difference above −5.0 percentage points, refutes the joint prediction. Report both contrasts and bounds for any unresolved tags.",
+    "minimal_protocol": "Register 24 sites across the two adult-neighborhood classes. Within each class, allocate two sites to each of the six prespecified dose pairings in the study. Randomize the higher and lower levels to paired 40 × 40 cm water-control plots. Map and tag each seedling at baseline, adjudicate ambiguous fates at 46 months, and publish the count and survival-fraction differences with equal weight per site."
+  },
+  "novelty": {
+    "class": "special_case",
+    "claim_delta": "Applies a published overcompensation discriminant from another tropical tree to absolute surviving cohort counts across 12 paired Lambir sites. Cross-checks temporary status reversals and a discrepancy between two final sheets.",
+    "searched": [
+      "project offline and online checks",
+      "upstream PRs, issues, claims and project result registries",
+      "Lambir primary paper, versioned workbook and citation search",
+      "field and shadehouse overcompensation studies"
+    ],
+    "prior_art": [
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1111/j.1461-0248.2010.01520.x",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1002/ece3.8478",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1002/ece3.6906",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.5061/dryad.gxd2547nv",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1007/s11104-026-08731-0",
+        "relation": "related"
+      }
+    ]
+  },
+  "impact": {
+    "what": "Ten of 12 denser plantings ended with more survivors. Four of six denser plots with lower individual survival still retained more living trees. The only observed count reversal occurred at site A4.",
+    "why_it_matters": "Counting surviving cohort members tests whether losses erased the higher initial planting count, a demographic question that individual survival alone cannot answer.",
+    "honest_size": "ant",
+    "honest_size_reason": "One already-germinated cohort of one dipterocarp at 12 sites in one forest, with two starting numbers per site and a shared mast year.",
+    "if_scaled": "Independent cohorts and field sites could test both predictions with the same footprint, density pairs and endpoint.",
+    "limits": "The footprint excludes variable-sized clearance buffers. Microsites can differ within site. The archive measures transplanted seedlings. Natural recruitment, the mechanism of the one local reversal and long-term population regulation remain unresolved."
+  }
+}

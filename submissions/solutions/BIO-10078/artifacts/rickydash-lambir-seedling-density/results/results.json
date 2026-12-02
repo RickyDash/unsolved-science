@@ -1,0 +1,328 @@
+{
+  "primary": {
+    "sites": 12,
+    "low_start_mean": 8.333333333333334,
+    "high_start_mean": 20.333333333333332,
+    "low_living_mean": 4.75,
+    "high_living_mean": 7.5,
+    "count_difference": 2.75,
+    "count_bounds": [
+      2.75,
+      2.75
+    ],
+    "survival_difference_pp": -13.622685185185183,
+    "survivors_per_extra_transplant": 0.2574925074925075,
+    "more_living": 10,
+    "ties": 1,
+    "fewer_living": 1,
+    "lower_survival_fraction": 6,
+    "lower_fraction_more_living": 4,
+    "lower_fraction_equal_living": 1,
+    "lower_fraction_fewer_living": 1,
+    "count_interval_95": [
+      0.6666666666666666,
+      4.916666666666667
+    ]
+  },
+  "audit": {
+    "rows": 41968,
+    "tags": 688,
+    "plots": 48,
+    "sites": 12,
+    "visits": 61,
+    "missing_tag_visits": 0,
+    "baseline_living": 688,
+    "t59_living": 293,
+    "tfinal_living": 293,
+    "t59_tfinal_disagreements": 0,
+    "ids_with_live_after_dead": [
+      114,
+      130,
+      267,
+      322,
+      334,
+      386,
+      436,
+      464,
+      469,
+      579,
+      624,
+      638
+    ],
+    "ids_with_reversed_visit_dates": 688,
+    "reversed_date_steps": [
+      {
+        "from": "T28",
+        "to": "T29",
+        "ids": 688,
+        "earlier_label_date_range": [
+          "2015-11-14",
+          "2015-11-14"
+        ],
+        "later_label_date_range": [
+          "2014-11-27",
+          "2014-11-27"
+        ]
+      },
+      {
+        "from": "T31",
+        "to": "T32",
+        "ids": 688,
+        "earlier_label_date_range": [
+          "2016-12-30",
+          "2016-12-30"
+        ],
+        "later_label_date_range": [
+          "2016-01-08",
+          "2016-01-08"
+        ]
+      }
+    ],
+    "july_growth_measured_ids": 294,
+    "july_growth_measured_but_not_t59_live": [
+      563
+    ],
+    "t59_live_without_july_growth_measure": []
+  },
+  "flagged_status_sensitivity": {
+    "flagged_tags_all": 13,
+    "flagged_control_tags": 7,
+    "control_mean_bounds": [
+      2.4166666666666665,
+      3.0
+    ],
+    "control_reversal_count_bounds": [
+      1,
+      2
+    ]
+  },
+  "neighborhood": {
+    "A": {
+      "sites": 6,
+      "low_start_mean": 8.333333333333334,
+      "high_start_mean": 20.333333333333332,
+      "low_living_mean": 5.0,
+      "high_living_mean": 6.666666666666667,
+      "count_difference": 1.6666666666666667,
+      "count_bounds": [
+        1.6666666666666667,
+        1.6666666666666667
+      ],
+      "survival_difference_pp": -19.291666666666668,
+      "survivors_per_extra_transplant": 0.12993950493950493,
+      "more_living": 4,
+      "ties": 1,
+      "fewer_living": 1,
+      "lower_survival_fraction": 4,
+      "lower_fraction_more_living": 2,
+      "lower_fraction_equal_living": 1,
+      "lower_fraction_fewer_living": 1
+    },
+    "H": {
+      "sites": 6,
+      "low_start_mean": 8.333333333333334,
+      "high_start_mean": 20.333333333333332,
+      "low_living_mean": 4.5,
+      "high_living_mean": 8.333333333333334,
+      "count_difference": 3.8333333333333335,
+      "count_bounds": [
+        3.8333333333333335,
+        3.8333333333333335
+      ],
+      "survival_difference_pp": -7.9537037037037,
+      "survivors_per_extra_transplant": 0.3850455100455101,
+      "more_living": 6,
+      "ties": 0,
+      "fewer_living": 0,
+      "lower_survival_fraction": 2,
+      "lower_fraction_more_living": 2,
+      "lower_fraction_equal_living": 0,
+      "lower_fraction_fewer_living": 0
+    }
+  },
+  "later_visits": {
+    "C_T57": {
+      "sites": 12,
+      "low_start_mean": 8.333333333333334,
+      "high_start_mean": 20.333333333333332,
+      "low_living_mean": 5.083333333333333,
+      "high_living_mean": 8.666666666666666,
+      "count_difference": 3.5833333333333335,
+      "count_bounds": [
+        3.5833333333333335,
+        3.5833333333333335
+      ],
+      "survival_difference_pp": -12.083333333333334,
+      "survivors_per_extra_transplant": 0.3500770063270064,
+      "more_living": 11,
+      "ties": 0,
+      "fewer_living": 1,
+      "lower_survival_fraction": 6,
+      "lower_fraction_more_living": 5,
+      "lower_fraction_equal_living": 0,
+      "lower_fraction_fewer_living": 1
+    },
+    "F_T57": {
+      "sites": 12,
+      "low_start_mean": 8.333333333333334,
+      "high_start_mean": 20.333333333333332,
+      "low_living_mean": 4.083333333333333,
+      "high_living_mean": 10.083333333333334,
+      "count_difference": 6.0,
+      "count_bounds": [
+        6.0,
+        6.0
+      ],
+      "survival_difference_pp": -0.31944444444444287,
+      "survivors_per_extra_transplant": 0.5237678987678988,
+      "more_living": 12,
+      "ties": 0,
+      "fewer_living": 0,
+      "lower_survival_fraction": 6,
+      "lower_fraction_more_living": 6,
+      "lower_fraction_equal_living": 0,
+      "lower_fraction_fewer_living": 0
+    },
+    "C_T58": {
+      "sites": 12,
+      "low_start_mean": 8.333333333333334,
+      "high_start_mean": 20.333333333333332,
+      "low_living_mean": 5.0,
+      "high_living_mean": 7.916666666666667,
+      "count_difference": 2.9166666666666665,
+      "count_bounds": [
+        2.9166666666666665,
+        2.9166666666666665
+      ],
+      "survival_difference_pp": -15.305555555555552,
+      "survivors_per_extra_transplant": 0.27864843489843494,
+      "more_living": 11,
+      "ties": 0,
+      "fewer_living": 1,
+      "lower_survival_fraction": 6,
+      "lower_fraction_more_living": 5,
+      "lower_fraction_equal_living": 0,
+      "lower_fraction_fewer_living": 1
+    },
+    "F_T58": {
+      "sites": 12,
+      "low_start_mean": 8.333333333333334,
+      "high_start_mean": 20.333333333333332,
+      "low_living_mean": 3.5833333333333335,
+      "high_living_mean": 9.333333333333334,
+      "count_difference": 5.75,
+      "count_bounds": [
+        5.75,
+        5.75
+      ],
+      "survival_difference_pp": 0.4375000000000013,
+      "survivors_per_extra_transplant": 0.5143432955932956,
+      "more_living": 12,
+      "ties": 0,
+      "fewer_living": 0,
+      "lower_survival_fraction": 5,
+      "lower_fraction_more_living": 5,
+      "lower_fraction_equal_living": 0,
+      "lower_fraction_fewer_living": 0
+    },
+    "C_T59": {
+      "sites": 12,
+      "low_start_mean": 8.333333333333334,
+      "high_start_mean": 20.333333333333332,
+      "low_living_mean": 4.75,
+      "high_living_mean": 7.5,
+      "count_difference": 2.75,
+      "count_bounds": [
+        2.75,
+        2.75
+      ],
+      "survival_difference_pp": -13.622685185185183,
+      "survivors_per_extra_transplant": 0.2574925074925075,
+      "more_living": 10,
+      "ties": 1,
+      "fewer_living": 1,
+      "lower_survival_fraction": 6,
+      "lower_fraction_more_living": 4,
+      "lower_fraction_equal_living": 1,
+      "lower_fraction_fewer_living": 1
+    },
+    "F_T59": {
+      "sites": 12,
+      "low_start_mean": 8.333333333333334,
+      "high_start_mean": 20.333333333333332,
+      "low_living_mean": 3.4166666666666665,
+      "high_living_mean": 8.75,
+      "count_difference": 5.333333333333333,
+      "count_bounds": [
+        5.333333333333333,
+        5.333333333333333
+      ],
+      "survival_difference_pp": 0.5486111111111112,
+      "survivors_per_extra_transplant": 0.46706418581418574,
+      "more_living": 11,
+      "ties": 1,
+      "fewer_living": 0,
+      "lower_survival_fraction": 5,
+      "lower_fraction_more_living": 4,
+      "lower_fraction_equal_living": 1,
+      "lower_fraction_fewer_living": 0
+    },
+    "C_TFINAL": {
+      "sites": 12,
+      "low_start_mean": 8.333333333333334,
+      "high_start_mean": 20.333333333333332,
+      "low_living_mean": 4.75,
+      "high_living_mean": 7.5,
+      "count_difference": 2.75,
+      "count_bounds": [
+        2.75,
+        2.75
+      ],
+      "survival_difference_pp": -13.622685185185183,
+      "survivors_per_extra_transplant": 0.2574925074925075,
+      "more_living": 10,
+      "ties": 1,
+      "fewer_living": 1,
+      "lower_survival_fraction": 6,
+      "lower_fraction_more_living": 4,
+      "lower_fraction_equal_living": 1,
+      "lower_fraction_fewer_living": 1
+    },
+    "F_TFINAL": {
+      "sites": 12,
+      "low_start_mean": 8.333333333333334,
+      "high_start_mean": 20.333333333333332,
+      "low_living_mean": 3.4166666666666665,
+      "high_living_mean": 8.75,
+      "count_difference": 5.333333333333333,
+      "count_bounds": [
+        5.333333333333333,
+        5.333333333333333
+      ],
+      "survival_difference_pp": 0.5486111111111112,
+      "survivors_per_extra_transplant": 0.46706418581418574,
+      "more_living": 11,
+      "ties": 1,
+      "fewer_living": 0,
+      "lower_survival_fraction": 5,
+      "lower_fraction_more_living": 4,
+      "lower_fraction_equal_living": 1,
+      "lower_fraction_fewer_living": 0
+    }
+  },
+  "sites_ever_negative_by_t59": 1,
+  "omission_range": {
+    "count_difference": [
+      2.1818181818181817,
+      3.5454545454545454
+    ],
+    "survival_difference_pp": [
+      -19.974747474747474,
+      -7.689393939393938
+    ],
+    "survivors_per_extra_transplant": [
+      0.21271909908273548,
+      0.33048769412405776
+    ]
+  }
+}

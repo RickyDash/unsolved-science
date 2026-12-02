@@ -1,0 +1,41 @@
+{
+  "title": "Interactions with soil fungi alter density-dependence and neighborhood effects in a locally abundant dipterocarp species",
+  "dataset_doi": "https://doi.org/10.5061/dryad.gxd2547nv",
+  "authors_in_dryad_record": [
+    "Kabir Peay",
+    "Richard Segnitz",
+    "Sabrina Russo"
+  ],
+  "dryad_publication_date": "2022-11-28",
+  "dryad_version": 3,
+  "dryad_version_files": "https://datadryad.org/api/v2/versions/208361/files",
+  "zenodo_record": "https://zenodo.org/records/7374929",
+  "license": "https://spdx.org/licenses/CC0-1.0.html",
+  "field_article": "https://doi.org/10.1002/ece3.8478",
+  "retrieved_utc_date": "2026-12-02",
+  "files": [
+    {
+      "name": "Segnitz_2021_EcoEvo_DataDryad_30NOV21_README.csv",
+      "url": "https://zenodo.org/api/records/7374929/files/Segnitz_2021_EcoEvo_DataDryad_30NOV21_README.csv/content",
+      "sha256": "64607d26b0c7a912aef1865bd72e8d6a497ea810681c7022272b139975e110b2",
+      "version": "Dryad version 3, version ID 208361, file 1949746. Zenodo record 7374929.",
+      "license": "CC0-1.0",
+      "dryad_file_record": "https://datadryad.org/api/v2/files/1949746",
+      "zenodo_checksum": "md5:252ed6244ab5c1e0b5c46ad7be7a1eab",
+      "archived_path": "inputs/codebook.csv.gz",
+      "archived_sha256": "f116bda17c7e323e8b68f04c5c5b6c07cf7dfb43c0f6b48ea53489cfa9f5702d"
+    },
+    {
+      "name": "Segnitz_2021_EcoEvo_DataDryad_30NOV21.xlsx",
+      "url": "https://zenodo.org/api/records/7374929/files/Segnitz_2021_EcoEvo_DataDryad_30NOV21.xlsx/content",
+      "sha256": "c9757f4c74369f4df34eac51f4dd32814413e5f8c44651cdd799b0d1b6c7768d",
+      "version": "Dryad version 3, version ID 208361, file 1949747. Zenodo record 7374929.",
+      "license": "CC0-1.0",
+      "dryad_file_record": "https://datadryad.org/api/v2/files/1949747",
+      "zenodo_checksum": "md5:264ced3019a38799300072a150bc4360",
+      "archived_path": "inputs/seedlings.xlsx",
+      "archived_sha256": "c9757f4c74369f4df34eac51f4dd32814413e5f8c44651cdd799b0d1b6c7768d"
+    }
+  ],
+  "storage": "The XLSX is byte-identical to the source. Decompressing the accompanying gzip file recovers the original codebook bytes."
+}
