@@ -1,0 +1,79 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "PHYS-20554",
+  "title": "Session calorie error compared with paired repeat calorimetry",
+  "entrypoint": {
+    "script": "audit.py",
+    "command": "python audit.py /tmp/wallen-s1.xlsx",
+    "expected_runtime_minutes": 0.1
+  },
+  "environment": {
+    "python": "3.12.14",
+    "requirements": "requirements.txt",
+    "hardware": "CPU"
+  },
+  "random_seed": 0,
+  "deterministic_notes": "No stochastic steps. The independent XML recount is described in REPORT.md.",
+  "datasets": [
+    {
+      "name": "PLOS ONE S1 Dataset, Energy_Expenditure worksheet",
+      "url": "https://doi.org/10.1371/journal.pone.0154420.s001",
+      "sha256": "50cae0d20ded94e43b956fc9f86a286cdf227eafe549906442fe21445570fcff",
+      "license": "CC BY 4.0 (PLOS article and supporting information)"
+    }
+  ],
+  "files": [
+    {
+      "path": "audit.py",
+      "sha256": "a7415e7f02ef16138fde47f4eadc3ad03f0365c3611955a9d8b88a417f3025bb"
+    },
+    {
+      "path": "crosscheck.py",
+      "sha256": "21284131f510ea2648074bffe21bba86f73e9ccafcc9134a69b8f0014cfdf0e1"
+    },
+    {
+      "path": "result.json",
+      "sha256": "07a641072ad6adf3ccb795056e1233dab6f91dcecbfd0102022d5b00abca0437"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "5ab8a239c1418483ead11ccd73008173fdd3af6ae97f912357ede24da823b30a"
+    },
+    {
+      "path": "REPORT.md",
+      "sha256": "68c496717ad1ba8f62737ac53194e008a02d7be2253268e5c64394067c513fdc"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "Median absolute between-visit MetaMax difference (kcal, n=22)",
+      "value": 14.5,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Apple Watch strict exceedance count",
+      "value": 21,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Fitbit Charge HR strict exceedance count",
+      "value": 21,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Samsung Gear S strict exceedance count",
+      "value": 14,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Mio Alpha strict exceedance count",
+      "value": 21,
+      "tolerance": 0,
+      "output_file": "result.json"
+    }
+  ]
+}

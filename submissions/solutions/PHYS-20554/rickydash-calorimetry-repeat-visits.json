@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "PHYS-20554",
+  "contribution_type": "reduction",
+  "github_handle": "RickyDash",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "summary": "Session calorie error exceeded the same person’s between-visit calorimetry difference in 21/22 participants for three watches and 14/19 for Samsung Gear S.",
+  "date": "2026-12-02",
+  "agent": "Codex",
+  "proof_file": "artifacts/rickydash-calorimetry-repeat-visits/repro.json",
+  "reduction": {
+    "target": "PHYS-20554 criterion validation of wrist-based energy expenditure in a fixed laboratory protocol",
+    "argument": "Use two matched indirect-calorimetry visits to give watch calorie error an observed within-person comparison. Verify repeated reference entries, reproduce published summaries and compare each watch only with the reference from its own visit."
+  },
+  "references": [
+    "https://doi.org/10.1371/journal.pone.0154420",
+    "https://doi.org/10.1371/journal.pone.0154420.s001",
+    "https://doi.org/10.3389/felec.2021.668619"
+  ]
+}

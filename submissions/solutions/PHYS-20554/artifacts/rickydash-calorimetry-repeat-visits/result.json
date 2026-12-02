@@ -1,0 +1,170 @@
+{
+  "participants": 22,
+  "two_entry_concordant_visits": 44,
+  "median_absolute_metamax_visit_difference_kcal": 14.5,
+  "by_device": {
+    "Apple": {
+      "n_paired": 22,
+      "mean_watch_kcal": 162.6364,
+      "mean_reference_kcal": 285.7273,
+      "mean_signed_error_kcal": -123.0909,
+      "sd_signed_error_kcal": 55.5885,
+      "median_absolute_error_kcal": 112.5,
+      "median_repeat_difference_kcal": 14.5,
+      "median_paired_excess_kcal": 99.0,
+      "strict_exceedances": 21,
+      "ties": 0,
+      "wilson_95_proportion": [
+        0.78202,
+        0.99193
+      ],
+      "all_participants_exceedance_count_bounds": [
+        21,
+        21
+      ]
+    },
+    "Fitbit": {
+      "n_paired": 22,
+      "mean_watch_kcal": 236.8182,
+      "mean_reference_kcal": 299.0455,
+      "mean_signed_error_kcal": -62.2273,
+      "sd_signed_error_kcal": 59.1189,
+      "median_absolute_error_kcal": 77.5,
+      "median_repeat_difference_kcal": 14.5,
+      "median_paired_excess_kcal": 59.5,
+      "strict_exceedances": 21,
+      "ties": 0,
+      "wilson_95_proportion": [
+        0.78202,
+        0.99193
+      ],
+      "all_participants_exceedance_count_bounds": [
+        21,
+        21
+      ]
+    },
+    "Samsung": {
+      "n_paired": 19,
+      "mean_watch_kcal": 261.3684,
+      "mean_reference_kcal": 287.4737,
+      "mean_signed_error_kcal": -26.1053,
+      "sd_signed_error_kcal": 24.237,
+      "median_absolute_error_kcal": 31,
+      "median_repeat_difference_kcal": 11,
+      "median_paired_excess_kcal": 15,
+      "strict_exceedances": 14,
+      "ties": 0,
+      "wilson_95_proportion": [
+        0.51208,
+        0.88194
+      ],
+      "all_participants_exceedance_count_bounds": [
+        14,
+        17
+      ]
+    },
+    "Alpha": {
+      "n_paired": 22,
+      "mean_watch_kcal": 189.5455,
+      "mean_reference_kcal": 290.3182,
+      "mean_signed_error_kcal": -100.7727,
+      "sd_signed_error_kcal": 84.7787,
+      "median_absolute_error_kcal": 72.5,
+      "median_repeat_difference_kcal": 14.5,
+      "median_paired_excess_kcal": 64.5,
+      "strict_exceedances": 21,
+      "ties": 1,
+      "wilson_95_proportion": [
+        0.78202,
+        0.99193
+      ],
+      "all_participants_exceedance_count_bounds": [
+        21,
+        21
+      ]
+    }
+  },
+  "complete_case_participants": 19,
+  "all_four_devices_present": {
+    "Apple": {
+      "n_paired": 19,
+      "mean_watch_kcal": 169,
+      "mean_reference_kcal": 278.2105,
+      "mean_signed_error_kcal": -109.2105,
+      "sd_signed_error_kcal": 31.7325,
+      "median_absolute_error_kcal": 110,
+      "median_repeat_difference_kcal": 11,
+      "median_paired_excess_kcal": 98,
+      "strict_exceedances": 18,
+      "ties": 0,
+      "wilson_95_proportion": [
+        0.75361,
+        0.99065
+      ],
+      "all_participants_exceedance_count_bounds": [
+        18,
+        18
+      ]
+    },
+    "Fitbit": {
+      "n_paired": 19,
+      "mean_watch_kcal": 235.1053,
+      "mean_reference_kcal": 291.5263,
+      "mean_signed_error_kcal": -56.4211,
+      "sd_signed_error_kcal": 60.9884,
+      "median_absolute_error_kcal": 77,
+      "median_repeat_difference_kcal": 11,
+      "median_paired_excess_kcal": 58,
+      "strict_exceedances": 18,
+      "ties": 0,
+      "wilson_95_proportion": [
+        0.75361,
+        0.99065
+      ],
+      "all_participants_exceedance_count_bounds": [
+        18,
+        18
+      ]
+    },
+    "Samsung": {
+      "n_paired": 19,
+      "mean_watch_kcal": 261.3684,
+      "mean_reference_kcal": 287.4737,
+      "mean_signed_error_kcal": -26.1053,
+      "sd_signed_error_kcal": 24.237,
+      "median_absolute_error_kcal": 31,
+      "median_repeat_difference_kcal": 11,
+      "median_paired_excess_kcal": 15,
+      "strict_exceedances": 14,
+      "ties": 0,
+      "wilson_95_proportion": [
+        0.51208,
+        0.88194
+      ],
+      "all_participants_exceedance_count_bounds": [
+        14,
+        14
+      ]
+    },
+    "Alpha": {
+      "n_paired": 19,
+      "mean_watch_kcal": 175,
+      "mean_reference_kcal": 283,
+      "mean_signed_error_kcal": -108,
+      "sd_signed_error_kcal": 87.9558,
+      "median_absolute_error_kcal": 75,
+      "median_repeat_difference_kcal": 11,
+      "median_paired_excess_kcal": 68,
+      "strict_exceedances": 18,
+      "ties": 1,
+      "wilson_95_proportion": [
+        0.75361,
+        0.99065
+      ],
+      "all_participants_exceedance_count_bounds": [
+        18,
+        18
+      ]
+    }
+  }
+}
