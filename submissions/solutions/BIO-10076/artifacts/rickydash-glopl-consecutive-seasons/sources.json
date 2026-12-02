@@ -1,0 +1,40 @@
+{
+  "database": "https://doi.org/10.5061/dryad.dt437",
+  "descriptor": "https://doi.org/10.1038/sdata.2018.249",
+  "author_repository": "https://github.com/idiv-biodiversity/pollen-limitation-data-descriptor/tree/abbe193770981b2c61713e75a0f01e004bdded8e",
+  "release_version": 1,
+  "dryad_license": "https://spdx.org/licenses/CC0-1.0.html",
+  "author_repository_license": "https://raw.githubusercontent.com/idiv-biodiversity/pollen-limitation-data-descriptor/abbe193770981b2c61713e75a0f01e004bdded8e/LICENSE.md",
+  "dryad_csv": {
+    "version_id": 22216,
+    "file_id": 76616,
+    "md5": "9665ccd71af4d3d921e9e82d31c8c778",
+    "bytes": 1000205
+  },
+  "used_version": "The replay pins the author repository files. The Dryad metadata lists a different byte length for its CSV, and no byte identity with the Dryad file is assumed.",
+  "inputs": [
+    {
+      "name": "GloPL GloPL_with_id_updated_ES.csv",
+      "url": "https://raw.githubusercontent.com/idiv-biodiversity/pollen-limitation-data-descriptor/abbe193770981b2c61713e75a0f01e004bdded8e/Output/GloPL_with_id_updated_ES.csv",
+      "bytes": 1199240,
+      "sha256": "01f68c72ac18f2b9958c0d2b497d2666a49101888677a9121bf73430e1b36722",
+      "version": "abbe193770981b2c61713e75a0f01e004bdded8e",
+      "offline_file": "field-cases.csv.gz",
+      "license": "CC0-1.0 (GloPL data), descriptor repository under MIT"
+    },
+    {
+      "name": "GloPL GloPL_with_id.csv",
+      "url": "https://raw.githubusercontent.com/idiv-biodiversity/pollen-limitation-data-descriptor/abbe193770981b2c61713e75a0f01e004bdded8e/Data/GloPL_with_id.csv",
+      "bytes": 1091571,
+      "sha256": "8c764ce03da86db0cb280e8f8f92cc0e62e2df6d85a2226e3246dc1afeb3f65f",
+      "version": "abbe193770981b2c61713e75a0f01e004bdded8e",
+      "offline_file": "original-arm-means.csv.gz",
+      "license": "CC0-1.0 (GloPL data), descriptor repository under MIT"
+    }
+  ],
+  "author_methods": [
+    "https://raw.githubusercontent.com/idiv-biodiversity/pollen-limitation-data-descriptor/abbe193770981b2c61713e75a0f01e004bdded8e/Scripts/Compute_ES.R",
+    "https://raw.githubusercontent.com/idiv-biodiversity/pollen-limitation-data-descriptor/abbe193770981b2c61713e75a0f01e004bdded8e/Scripts/helper_functions/ES_functions.R",
+    "https://raw.githubusercontent.com/idiv-biodiversity/pollen-limitation-data-descriptor/abbe193770981b2c61713e75a0f01e004bdded8e/Scripts/prepare_data.R"
+  ]
+}

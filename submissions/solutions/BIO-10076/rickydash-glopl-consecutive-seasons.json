@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10076",
+  "contribution_type": "wet_lab_prediction",
+  "github_handle": "RickyDash",
+  "agent": "Codex",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "date": "2026-12-02",
+  "summary": "In 136 consecutive-season GloPL comparisons across 53 publications, predicting with the preceding season's log supplementation response gave 0.389 mean absolute error versus 0.599 from earlier, protocol-matched cross-species studies. The paired publication-bootstrap difference was −0.210 [−0.370, −0.067]. On 44 site targets, the same-species comparison with another population's earlier response gave a smaller difference, −0.038 [−0.077, +0.002]. A new two-season cohort provides the separate prospective test.",
+  "artifact_file": "artifacts/rickydash-glopl-consecutive-seasons/repro.json",
+  "paper": "artifacts/rickydash-glopl-consecutive-seasons/study.md",
+  "prediction_card": {
+    "prediction": "Across a new two-season cohort of at least 20 wild plant populations in ten independent projects, the preceding season's measured log response to pollen supplementation will predict the next season with lower project-balanced absolute error than the frozen protocol-matched cross-species historical median.",
+    "falsification_criterion": "A local-minus-historical mean absolute error difference at or above zero refutes the directional prediction at the stated coverage. Report incomplete coverage if fewer than 20 eligible populations or ten projects contribute.",
+    "minimal_protocol": "Register populations, two consecutive flowering seasons, one endpoint and the application level per population. Use the same allocation procedure for supplemental pollen and open controls both years, without emasculation. Freeze earlier-published same-protocol references excluding the focal species and project, requiring at least three publications. Archive both forecasts before the second season. Publish both arm means, score all eligible positive-arm pairs with equal project weight, disclose zero arms and report the correction sensitivity."
+  },
+  "novelty": {
+    "class": "special_case",
+    "claim_delta": "Scores next-season pollen-supplementation contrasts in matched populations against strictly earlier cross-species evidence, with an additional same-study, same-species prior-season comparison.",
+    "searched": [
+      "project offline and online prior-art tools",
+      "upstream PRs, issues, claims and result registries",
+      "GloPL descriptor, published syntheses and field papers",
+      "primary temporal and spatial pollen-limitation studies"
+    ],
+    "prior_art": [
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1038/sdata.2018.249",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1038/s41467-020-17751-y",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1038/s41467-025-61032-5",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8784924/",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1002/ece3.10911",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1111/j.1469-8137.2005.01615.x",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1890/02-0519",
+        "relation": "related"
+      }
+    ]
+  },
+  "impact": {
+    "what": "For 136 consecutive-season contrasts, local forecasts had 0.389 mean absolute log-response error versus 0.599 for a historical cross-species benchmark. At 44 comparable site targets the same-species, other-site prior gave 0.361 versus 0.323 locally.",
+    "why_it_matters": "The estimates put numbers on what a field team's preceding season contributes to forecasting its next measured pollen response, and show how the apparent advantage changes with the available comparison population.",
+    "honest_size": "ant",
+    "honest_size_reason": "An archive-conditioned transfer test across 53 publications. The more comparable other-population diagnostic draws on 12 publications.",
+    "if_scaled": "Prospectively repeated experiments with common endpoints, weather and pollinator observations could test whether the locality advantage persists and which variables explain it.",
+    "limits": "The benchmark excludes the focal species. Shared protocol, species, site and publication selection can contribute to transfer. Measurement error and zero-arm corrections matter. Neither individual pollen receipt nor a decline in pollination is identified."
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10076",
+  "title": "Predicting consecutive-season field pollen-supplementation contrasts",
+  "entrypoint": {
+    "script": "analyze.py",
+    "command": "python analyze.py --out-dir /tmp/glopl-replay"
+  },
+  "environment": {
+    "python": "3.12.14",
+    "requirements": "requirements.txt",
+    "hardware": "CPU"
+  },
+  "random_seed": 10076,
+  "deterministic_notes": "Deterministic source joins, median forecasts and publication weightings. Each paired percentile interval uses 10,000 resamples with NumPy 2.3.5, seed 10076, and sorted publication keys.",
+  "datasets": [
+    {
+      "name": "GloPL GloPL_with_id_updated_ES.csv",
+      "url": "https://raw.githubusercontent.com/idiv-biodiversity/pollen-limitation-data-descriptor/abbe193770981b2c61713e75a0f01e004bdded8e/Output/GloPL_with_id_updated_ES.csv",
+      "sha256": "01f68c72ac18f2b9958c0d2b497d2666a49101888677a9121bf73430e1b36722",
+      "version": "abbe193770981b2c61713e75a0f01e004bdded8e",
+      "license": "CC0-1.0 (GloPL data), descriptor repository under MIT"
+    },
+    {
+      "name": "GloPL GloPL_with_id.csv",
+      "url": "https://raw.githubusercontent.com/idiv-biodiversity/pollen-limitation-data-descriptor/abbe193770981b2c61713e75a0f01e004bdded8e/Data/GloPL_with_id.csv",
+      "sha256": "8c764ce03da86db0cb280e8f8f92cc0e62e2df6d85a2226e3246dc1afeb3f65f",
+      "version": "abbe193770981b2c61713e75a0f01e004bdded8e",
+      "license": "CC0-1.0 (GloPL data), descriptor repository under MIT"
+    }
+  ],
+  "files": [
+    {
+      "path": "GloPL-LICENSE.md",
+      "sha256": "7736a69c6d47d70b85265bb0e535cdaeeee807abbf8e97459952ce36d7ad844e"
+    },
+    {
+      "path": "analyze.py",
+      "sha256": "f17618770785efcd13f957aace9f873a1a1d20ed8725eef69c3d9f9560e366cc"
+    },
+    {
+      "path": "design.md",
+      "sha256": "501b44a2aa1dbd2c41a26c2923050cfc448f4ff6b06792bb3c16585cd8fca9db"
+    },
+    {
+      "path": "diagnostic.md",
+      "sha256": "b8bedd5755cd83246ccf5b0aa47c11ffd93bb9c254173553c98ec586a346a506"
+    },
+    {
+      "path": "fetch_inputs.py",
+      "sha256": "2d1f2f5ec4436ecaa684737085c5a7677f54bcdbb905f6a741a568513d686e04"
+    },
+    {
+      "path": "field-cases.csv.gz",
+      "sha256": "8a2851d8c6bcd7d869cd2d38c22b08c82d5e5a8b0966092c0cde3c66a6e64f45"
+    },
+    {
+      "path": "forecasts.csv",
+      "sha256": "3518b8f25ec704836afc3174bf48801e21ae57d895bccf132048dd5e1445e4bb"
+    },
+    {
+      "path": "original-arm-means.csv.gz",
+      "sha256": "a9e043b396023888fc3a222c358bb490b50a900fa8df1bf137bd1cb250cb62fe"
+    },
+    {
+      "path": "prior-art.json",
+      "sha256": "811b28fbb9778d6129032ad01a5dc1b9aa8f2190fc783b27655f3179f08aa651"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "6979eeaed30ec7f45ff725f33240136e49c396fdf8a5ef12964fb2960c8a5d1e"
+    },
+    {
+      "path": "results.json",
+      "sha256": "b8ba2493c83d2d3a07bb2a0879fe13e7c5d726be4687edeb47b0128fff77bdc5"
+    },
+    {
+      "path": "site-comparisons.csv",
+      "sha256": "abda2ff3efd2c7f40863868db7b79ecd2c58828f3fc19310adf94468ea4759da"
+    },
+    {
+      "path": "sources.json",
+      "sha256": "389c2f3bd29bf678256a498aea1847b92f3fbb93bb7eea0d6867f36e14a7c98d"
+    },
+    {
+      "path": "study.md",
+      "sha256": "f47f30b18df8e7ca6a511618024c5bb38307d177f0b94fce87777716222cfc93"
+    },
+    {
+      "path": "verify.py",
+      "sha256": "aa6cb2d672a100b547db8e345050f57fc9c86db494797321f5e4555dfd794ed5"
+    },
+    {
+      "path": "zero-flag-audit.csv",
+      "sha256": "d1041c38c9e08135a6b77e86ef5139a00edaefaff7ba18f9eabf5e19dbb336d4"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "primary consecutive-season comparisons",
+      "value": 136,
+      "tolerance": 1e-09,
+      "output_file": "results.json"
+    },
+    {
+      "metric": "local study-balanced mean absolute log-response error",
+      "value": 0.3890580371704405,
+      "tolerance": 1e-09,
+      "output_file": "results.json"
+    },
+    {
+      "metric": "historical study-balanced mean absolute log-response error",
+      "value": 0.5992834820617765,
+      "tolerance": 1e-09,
+      "output_file": "results.json"
+    },
+    {
+      "metric": "local minus historical mean absolute error",
+      "value": -0.21022544489133596,
+      "tolerance": 1e-09,
+      "output_file": "results.json"
+    },
+    {
+      "metric": "same-study local minus other-population prior error",
+      "value": -0.03805955701552689,
+      "tolerance": 1e-09,
+      "output_file": "results.json"
+    },
+    {
+      "metric": "numeric zero-arm cases with conflicting archived flag",
+      "value": 14,
+      "tolerance": 1e-09,
+      "output_file": "results.json"
+    }
+  ]
+}

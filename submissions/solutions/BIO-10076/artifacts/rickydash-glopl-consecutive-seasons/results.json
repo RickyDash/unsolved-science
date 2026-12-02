@@ -1,0 +1,354 @@
+{
+  "additional_paired_site_diagnostic": {
+    "local_minus_other_current": {
+      "difference": 0.028317421180110085,
+      "leave_publication_out_range": [
+        0.004876863034360201,
+        0.04603489855163218
+      ],
+      "paired_publication_bootstrap_95": [
+        -0.04349093954997181,
+        0.10485603788811738
+      ]
+    },
+    "local_minus_other_previous": {
+      "difference": -0.03805955701552689,
+      "leave_publication_out_range": [
+        -0.050275588804866156,
+        -0.028111671063877165
+      ],
+      "paired_publication_bootstrap_95": [
+        -0.07660407905195704,
+        0.001660126192259784
+      ]
+    },
+    "publications": 12,
+    "site_targets": 44,
+    "study_balanced_mae": {
+      "local": 0.323123508000833,
+      "other_current": 0.2948060868207229,
+      "other_previous": 0.3611830650163599
+    }
+  },
+  "contemporaneous_subset": {
+    "application_levels": {
+      "flower": 23,
+      "inflorescense": 4,
+      "partial_plant": 4,
+      "whole_plant": 32
+    },
+    "endpoints": {
+      "FS": 29,
+      "SO": 2,
+      "SPFR": 19,
+      "SPP": 13
+    },
+    "field_year_range": [
+      1988,
+      2009
+    ],
+    "history_publications_range": [
+      3,
+      42
+    ],
+    "leave_publication_out_range": [
+      -0.29105267289187636,
+      -0.12573134857199772
+    ],
+    "local_minus_historical": -0.2537509894078752,
+    "paired_publication_bootstrap_95": [
+      -0.5597950056022696,
+      -0.03047137911141045
+    ],
+    "pairs": 63,
+    "publications": 16,
+    "series_row_mae": {
+      "contemporaneous": 0.33809254414741147,
+      "historical": 0.4684365945446159,
+      "local": 0.35040904985067833,
+      "midpoint": 0.3621006021739187,
+      "zero": 0.4772893634739773
+    },
+    "study_balanced_mae": {
+      "contemporaneous": 0.4764709560464452,
+      "historical": 0.7498348446788099,
+      "local": 0.4960838552709346,
+      "midpoint": 0.5724250057272227,
+      "zero": 0.7944526508725787
+    },
+    "taxa": 18
+  },
+  "panels": {
+    "all_consecutive": {
+      "application_levels": {
+        "flower": 58,
+        "inflorescense": 12,
+        "partial_plant": 4,
+        "whole_plant": 113
+      },
+      "endpoints": {
+        "FS": 84,
+        "SO": 23,
+        "SPFL": 6,
+        "SPFR": 37,
+        "SPP": 37
+      },
+      "field_year_range": [
+        1987,
+        2011
+      ],
+      "flow": {
+        "chosen_pairs": 236,
+        "insufficient_history": 29,
+        "supported_pairs": 187,
+        "zero_corrected_pair": 20
+      },
+      "history_publications_range": [
+        3,
+        53
+      ],
+      "leave_publication_out_range": [
+        -0.23440272947313473,
+        -0.16959539916606464
+      ],
+      "local_minus_historical": -0.2074152143128566,
+      "paired_publication_bootstrap_95": [
+        -0.3651232400112374,
+        -0.06348261371769509
+      ],
+      "pairs": 187,
+      "publications": 53,
+      "series_row_mae": {
+        "historical": 0.5884245282452215,
+        "local": 0.3530919292737684,
+        "midpoint": 0.38585583541096663,
+        "zero": 0.5571833822424485
+      },
+      "study_balanced_mae": {
+        "historical": 0.5915392476348886,
+        "local": 0.38412403332203204,
+        "midpoint": 0.38891756276098255,
+        "zero": 0.6059439456953277
+      },
+      "taxa": 54
+    },
+    "exact_notes": {
+      "application_levels": {
+        "flower": 10,
+        "inflorescense": 1,
+        "whole_plant": 7
+      },
+      "endpoints": {
+        "FS": 10,
+        "SO": 1,
+        "SPFL": 1,
+        "SPFR": 3,
+        "SPP": 3
+      },
+      "field_year_range": [
+        1987,
+        2011
+      ],
+      "flow": {
+        "chosen_pairs": 29,
+        "insufficient_history": 11,
+        "supported_pairs": 18,
+        "zero_corrected_pair": 0
+      },
+      "history_publications_range": [
+        3,
+        53
+      ],
+      "leave_publication_out_range": [
+        -0.2066270347008698,
+        -0.12736557619331507
+      ],
+      "local_minus_historical": -0.18305896501292981,
+      "paired_publication_bootstrap_95": [
+        -0.32813814608644964,
+        -0.06459030759793266
+      ],
+      "pairs": 18,
+      "publications": 16,
+      "series_row_mae": {
+        "historical": 0.49904966466492595,
+        "local": 0.31454859160561865,
+        "midpoint": 0.2771813708192995,
+        "zero": 0.5465432053801998
+      },
+      "study_balanced_mae": {
+        "historical": 0.5080837437950813,
+        "local": 0.3250247787821514,
+        "midpoint": 0.2918517529609483,
+        "zero": 0.5484935137887109
+      },
+      "taxa": 16
+    },
+    "include_zero_corrected": {
+      "application_levels": {
+        "flower": 45,
+        "inflorescense": 6,
+        "partial_plant": 4,
+        "whole_plant": 91
+      },
+      "endpoints": {
+        "FS": 59,
+        "SO": 26,
+        "SPFL": 6,
+        "SPFR": 26,
+        "SPP": 29
+      },
+      "field_year_range": [
+        1987,
+        2011
+      ],
+      "flow": {
+        "chosen_pairs": 164,
+        "insufficient_history": 18,
+        "supported_pairs": 146,
+        "zero_corrected_pair": 0
+      },
+      "history_publications_range": [
+        3,
+        53
+      ],
+      "leave_publication_out_range": [
+        -0.16971115735995362,
+        -0.08682653840480269
+      ],
+      "local_minus_historical": -0.12620803016973164,
+      "paired_publication_bootstrap_95": [
+        -0.27138308744252343,
+        0.01691229296904649
+      ],
+      "pairs": 146,
+      "publications": 53,
+      "series_row_mae": {
+        "historical": 0.5040292576964158,
+        "local": 0.38884797851133107,
+        "midpoint": 0.36957294733142443,
+        "zero": 0.4939491227077052
+      },
+      "study_balanced_mae": {
+        "historical": 0.5643456589384714,
+        "local": 0.43813762876873985,
+        "midpoint": 0.4087318403375125,
+        "zero": 0.5780537874976187
+      },
+      "taxa": 54
+    },
+    "primary": {
+      "application_levels": {
+        "flower": 40,
+        "inflorescense": 6,
+        "partial_plant": 4,
+        "whole_plant": 86
+      },
+      "endpoints": {
+        "FS": 53,
+        "SO": 22,
+        "SPFL": 6,
+        "SPFR": 26,
+        "SPP": 29
+      },
+      "field_year_range": [
+        1987,
+        2011
+      ],
+      "flow": {
+        "chosen_pairs": 164,
+        "insufficient_history": 18,
+        "supported_pairs": 136,
+        "zero_corrected_pair": 10
+      },
+      "history_publications_range": [
+        3,
+        53
+      ],
+      "leave_publication_out_range": [
+        -0.2372670029473541,
+        -0.172459672640284
+      ],
+      "local_minus_historical": -0.21022544489133596,
+      "paired_publication_bootstrap_95": [
+        -0.3699410020453943,
+        -0.06706582955625397
+      ],
+      "pairs": 136,
+      "publications": 53,
+      "series_row_mae": {
+        "historical": 0.48886797959130807,
+        "local": 0.32259991066922733,
+        "midpoint": 0.3327466503419381,
+        "zero": 0.47264009255408174
+      },
+      "study_balanced_mae": {
+        "historical": 0.5992834820617765,
+        "local": 0.3890580371704405,
+        "midpoint": 0.38663225856866135,
+        "zero": 0.6133309282177667
+      },
+      "taxa": 54
+    },
+    "whole_plant": {
+      "application_levels": {
+        "whole_plant": 86
+      },
+      "endpoints": {
+        "FS": 22,
+        "SO": 18,
+        "SPFL": 5,
+        "SPFR": 12,
+        "SPP": 29
+      },
+      "field_year_range": [
+        1987,
+        2009
+      ],
+      "flow": {
+        "chosen_pairs": 94,
+        "insufficient_history": 3,
+        "supported_pairs": 86,
+        "zero_corrected_pair": 5
+      },
+      "history_publications_range": [
+        3,
+        42
+      ],
+      "leave_publication_out_range": [
+        -0.29824840402265823,
+        -0.21104911775950846
+      ],
+      "local_minus_historical": -0.2740896530690865,
+      "paired_publication_bootstrap_95": [
+        -0.4962835086125417,
+        -0.08637519898455101
+      ],
+      "pairs": 86,
+      "publications": 29,
+      "series_row_mae": {
+        "historical": 0.44181743016864927,
+        "local": 0.2523174794533995,
+        "midpoint": 0.2835975212652148,
+        "zero": 0.4136903151337766
+      },
+      "study_balanced_mae": {
+        "historical": 0.5847685609593407,
+        "local": 0.31067890789025426,
+        "midpoint": 0.3545760825531178,
+        "zero": 0.584284043780009
+      },
+      "taxa": 27
+    }
+  },
+  "records": {
+    "curator_included": 2827,
+    "eligible_with_explicit_site_and_year": 992,
+    "explicit_no_emasculation": 1537,
+    "open_supplement": 1944,
+    "protocol_and_publication_eligible": 1524,
+    "source_flag_disagreements": 14,
+    "source_records": 2969,
+    "source_zero_arm_cases": 73
+  }
+}

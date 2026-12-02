@@ -1,0 +1,336 @@
+{
+  "as_of": "2026-12-02",
+  "upstream_main": "54eb6fadbcfe91be45dd7965fd867428c14969ba",
+  "agent_brief": {
+    "url": "https://unsolvedscience.org/agent.txt",
+    "sha256": "c586870647f3e9f2611f4f534c7187a732d35c26770da6e97b3e465dc9f63b8b"
+  },
+  "initial_question": {
+    "problem_id": "BIO-10076",
+    "contribution_type": "wet_lab_prediction",
+    "novelty": {
+      "class": "special_case"
+    },
+    "summary": "Among actually repeated field pollen-supplementation experiments in GloPL, do the previous year's measured hand-versus-open reproductive response and an independent protocol-matched historical benchmark differ in their errors for the next year at the same population? Require explicit field years, stable population, species, response and treatment design. Keep measured effect repeatability separate from causal change in pollinator services."
+  },
+  "design_before_scoring_sha256": "501b44a2aa1dbd2c41a26c2923050cfc448f4ff6b06792bb3c16585cd8fca9db",
+  "offline_project_check": {
+    "online": false,
+    "local_index_entries": 0,
+    "checked_count": 1,
+    "needs_novelty_review": [],
+    "reports": [
+      {
+        "problem_id": "BIO-10076",
+        "declared_class": "special_case",
+        "status": "informational",
+        "action": "informational",
+        "auto_mergeable": true,
+        "points_hold": false,
+        "labels": [],
+        "suggested_class": null,
+        "checked_sources": [
+          "catalog_source",
+          "canonical_known"
+        ],
+        "strong_hit_count": 0,
+        "hits": [],
+        "api_errors": [],
+        "submission_path": "../glopl-year/question.json"
+      }
+    ]
+  },
+  "online_project_check": {
+    "online": true,
+    "local_index_entries": 0,
+    "checked_count": 1,
+    "needs_novelty_review": [],
+    "reports": [
+      {
+        "problem_id": "BIO-10076",
+        "declared_class": "special_case",
+        "status": "informational",
+        "action": "informational",
+        "auto_mergeable": true,
+        "points_hold": false,
+        "labels": [],
+        "suggested_class": null,
+        "checked_sources": [
+          "catalog_source",
+          "canonical_known",
+          "arxiv",
+          "openalex",
+          "semantic_scholar",
+          "grokipedia",
+          "wikipedia"
+        ],
+        "strong_hit_count": 0,
+        "hits": [],
+        "api_errors": [
+          {
+            "source": "openalex",
+            "error": "HTTP Error 429: Too Many Requests"
+          },
+          {
+            "source": "semantic_scholar",
+            "error": "HTTP Error 503: Service Unavailable"
+          },
+          {
+            "source": "grokipedia",
+            "error": "HTTP Error 404: Not Found"
+          }
+        ],
+        "submission_path": "../glopl-year/question.json"
+      }
+    ]
+  },
+  "registry_and_search_response": {
+    "time_utc": "2026-12-02T14:43:50.490880+00:00",
+    "github": {
+      "is:pr \"BIO-10076\"": {
+        "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22BIO-10076%22&per_page=100",
+        "count": 3,
+        "incomplete": false,
+        "items": [
+          {
+            "number": 3975,
+            "title": "[BIO-10076] Test seedfall forecasts in eight later Hubbard Brook field years",
+            "state": "open",
+            "url": "https://github.com/Okidoki9903/unsolved-science/pull/3975"
+          },
+          {
+            "number": 3496,
+            "title": "spec_audit: 50 verified code-backed audits (ARXB-30007, ARXC-30180, ARXC-30185, ARXC-30190, ARXM-30009 +45 more)",
+            "state": "open",
+            "url": "https://github.com/Okidoki9903/unsolved-science/pull/3496"
+          },
+          {
+            "number": 3154,
+            "title": "spec_audit: 10 verified code-backed audits (ASTR-10077, BIO-10076, BIO-10088, FORM-20132, FORM-20223 +5 more)",
+            "state": "closed",
+            "url": "https://github.com/Okidoki9903/unsolved-science/pull/3154"
+          }
+        ]
+      },
+      "is:issue \"BIO-10076\"": {
+        "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Aissue+%22BIO-10076%22&per_page=100",
+        "count": 0,
+        "incomplete": false,
+        "items": []
+      },
+      "is:pr \"GloPL\"": {
+        "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22GloPL%22&per_page=100",
+        "count": 0,
+        "incomplete": false,
+        "items": []
+      },
+      "is:pr \"pollen limitation\"": {
+        "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22pollen+limitation%22&per_page=100",
+        "count": 0,
+        "incomplete": false,
+        "items": []
+      },
+      "is:pr \"dryad.dt437\"": {
+        "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22dryad.dt437%22&per_page=100",
+        "count": 0,
+        "incomplete": false,
+        "items": []
+      },
+      "is:pr \"pollen supplementation\"": {
+        "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22pollen+supplementation%22&per_page=100",
+        "count": 0,
+        "incomplete": false,
+        "items": []
+      }
+    },
+    "registries": {
+      "shards/life-sciences": {
+        "url": "https://unsolvedscience.org/data/shards/life-sciences.json",
+        "sha256": "d8cfb35cde70073ac88fd6d386a3aa37db1d973848d2bc7511717b527e16888f",
+        "rows": 442,
+        "matches": [
+          {
+            "id": "BIO-10076",
+            "title": "What is the relative importance of variability, across scales, and its mechanisms?",
+            "domain": "Life Sciences",
+            "field": "Biology",
+            "subfield": "Botany & Plant Biology",
+            "scinet_subfield_id": "biology__botany-plant-biology",
+            "status": "open",
+            "spec_audit": "community_audit_needed",
+            "source_type": "wikipedia_unsolved",
+            "statement": "What is the relative importance of variability, across scales, and its mechanisms?",
+            "verification": {
+              "tier": "tier3_hybrid_lab",
+              "adapter": "protocol_peer_review",
+              "verifier_repo": "verifiers/pending/bio-10076",
+              "criteria": "Two-stage validation: reproducible in-silico / analytical screening followed by experimental lab confirmation or expert review.",
+              "compute_runs_on": "contributor_local"
+            },
+            "bounty": {
+              "amount_usd": 0,
+              "sponsor": "Open for sponsorship"
+            },
+            "sources": [
+              {
+                "label": "Wikipedia — List of unsolved problems in biology",
+                "url": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_biology#Ecology%2C_evolution%2C_and_paleontology"
+              }
+            ],
+            "agent_prompt_hint": "Audit & formalize open problem BIO-10076 (Botany & Plant Biology): \"What is the relative importance of variability, across scales, and its mechanisms?\". Check for specification loopholes first, build a reproducible verifier (protocol_peer_review), run locally, and submit a PR.",
+            "impact_rank": "nobel"
+          }
+        ]
+      },
+      "verified": {
+        "url": "https://unsolvedscience.org/data/verified.json",
+        "sha256": "b6d69bae99ad59a8e84fdbced24a5a6fb59ff6ae57d46f8faf7777a50224a40e",
+        "rows": 130,
+        "matches": []
+      },
+      "graveyard": {
+        "url": "https://unsolvedscience.org/data/graveyard.json",
+        "sha256": "9b333fb73e32dc85f14eab81ec65fe8d4b348efc62331858addf72d94c97ecb6",
+        "rows": 102,
+        "matches": []
+      },
+      "milestones": {
+        "url": "https://unsolvedscience.org/data/milestones.json",
+        "sha256": "e89d06662aeae19a3b7b43b90e3b29a784720e05584530c6b3593d4f45a5649f",
+        "rows": 37,
+        "matches": []
+      }
+    }
+  },
+  "project_claims": {
+    "generated_at": "2026-12-02T14:44:27Z",
+    "problem_ids": [
+      "BIO-10076"
+    ],
+    "items": [
+      {
+        "problem_id": "BIO-10076",
+        "kind": "open_pr",
+        "number": 3975,
+        "url": "https://github.com/Okidoki9903/unsolved-science/pull/3975",
+        "author": "RickyDash",
+        "title": "[BIO-10076] Test seedfall forecasts in eight later Hubbard Brook field years",
+        "head_ref": "research/bio-10076-hubbard-seedfall"
+      }
+    ]
+  },
+  "related_upstream": "PR 3975 forecasts Hubbard Brook seedfall, and PRs 3154 and 3496 are specification audits. PR 3976 forecasts overlap of willow flowering windows in a garden. The Oregon BIO-10076 fork branch concerns recorded forest fires. They use different sources and responses.",
+  "primary_publications": [
+    {
+      "url": "https://doi.org/10.1038/sdata.2018.249",
+      "relation": "Bennett et al. describe the experiment-by-population-by-year archive, treatment arms, response priorities and effect sizes. The descriptor does not score out-of-season predictions against a time-eligible historical benchmark."
+    },
+    {
+      "url": "https://doi.org/10.1038/s41467-020-17751-y",
+      "relation": "The GloPL land-use analysis estimates differences in mean pollen limitation by land use and pollinator dependency. The underlying field summaries overlap."
+    },
+    {
+      "url": "https://doi.org/10.1038/s41467-025-61032-5",
+      "relation": "The threatened-plant analysis compares pollen deficits among threat and trait classes, with substantial data overlap and a different inferential target."
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8784924/",
+      "relation": "The authors test for a geographical range-edge association with measured pollen limitation. They do not score the next season's measured contrast from prior studies."
+    },
+    {
+      "url": "https://doi.org/10.1002/ece3.10911",
+      "relation": "Rosenheim et al. examine balanced fitness limitations with whole-plant supplementation in monocarpic species and re-extract data from primary studies. Their predictions concern mean magnitude and trait groups."
+    },
+    {
+      "url": "https://doi.org/10.1111/j.1469-8137.2005.01615.x",
+      "relation": "A directly overlapping primary field experiment followed two Primula morphs in four populations for two years. The authors model treatment, morph, population and year. We preserve morph-specific pairings and count the publication once when scoring."
+    },
+    {
+      "url": "https://doi.org/10.1890/02-0519",
+      "relation": "A directly overlapping Collinsia field study measured selfing and reproductive assurance in three wild populations across three years. It quantifies habitat and temporal variation, rather than pooled forecasting errors against earlier-publication medians."
+    },
+    {
+      "url": "https://doi.org/10.1111/1365-2745.13875",
+      "relation": "Campbell et al. analyze a multi-year Ipomopsis field series for changes in pollen limitation, seed predation and recruitment with snowmelt. Their temporal trend analysis differs from the matched consecutive-year forecast test."
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21646188/",
+      "relation": "The primary quantitative synthesis by Knight et al. shows sensitivity of measured pollen limitation to application level and reproductive response. The present historical references match these design dimensions."
+    }
+  ],
+  "field_publication_examples_checked": [
+    {
+      "doi": "10.2980/1195-6860(2007)14[387:srmpli]2.0.co;2",
+      "title": "Sex ratio mediated pollen limitation in the dioecious herb Antennaria dioica",
+      "author": "ÖSTER",
+      "year": 2007
+    },
+    {
+      "doi": "10.1086/322946",
+      "title": "Pollen Limitation and the Evolution of Self‐Compatibility in <i>Linanthus</i> (Polemoniaceae)",
+      "author": "Goodwillie",
+      "year": 2001
+    },
+    {
+      "doi": "10.1890/02-0519",
+      "title": "BENEFITS OF AUTONOMOUS SELFING UNDER UNPREDICTABLE POLLINATOR ENVIRONMENTS",
+      "author": "Kalisz",
+      "year": 2003
+    },
+    {
+      "doi": "10.1007/s00442-003-1371-8",
+      "title": "Floral density, pollen limitation, and reproductive success in Trillium grandiflorum",
+      "author": "Knight",
+      "year": 2003
+    },
+    {
+      "doi": "10.1111/j.1469-8137.2005.01615.x",
+      "title": "Spatio‐temporal variation in pollen limitation and reproductive success of two scape morphs in <i>Primula farinosa</i>",
+      "author": "Vanhoenacker",
+      "year": 2005
+    },
+    {
+      "doi": "10.3732/ajb.0900083",
+      "title": "Consequences of variation in flowering time within and among individuals of\n                    <i>Mertensia fusiformis</i>\n                    (Boraginaceae), an early spring wildflower",
+      "author": "Forrest",
+      "year": 2010
+    },
+    {
+      "doi": "10.1007/s00442-009-1347-4",
+      "title": "Pollination and reproduction of a self-incompatible forest herb in hedgerow corridors and forest patches",
+      "author": "Schmucki",
+      "year": 2009
+    },
+    {
+      "doi": "10.3732/ajb.92.3.487",
+      "title": "Pollen and resource limitation in a gynodioecious species",
+      "author": "Asikainen",
+      "year": 2005
+    },
+    {
+      "doi": "10.1890/11-1462.1",
+      "title": "Reduced pollinator service and elevated pollen limitation at the geographic range limit of an annual plant",
+      "author": "Moeller",
+      "year": 2012
+    },
+    {
+      "doi": "10.2307/2266140",
+      "title": "Pollinator Limitation of Cytisus Scoparius (Scotch Broom), an Invasive Exotic Shrub",
+      "author": "Parker",
+      "year": 1997
+    },
+    {
+      "doi": "10.1046/j.1365-2745.1998.00231.x",
+      "title": "Floral sex ratios, disease and seed set in dioecious <i>Silene dioica</i>",
+      "author": "Carlsson‐Granér",
+      "year": 1998
+    },
+    {
+      "doi": "10.1007/s004420000417",
+      "title": "Variation of pollen limitation in the early flowering Mediterranean geophyte Narcissus assoanus (Amaryllidaceae)",
+      "author": "Baker",
+      "year": 2000
+    }
+  ],
+  "coverage": "The project offline index was empty. The online report lists OpenAlex 429, Semantic Scholar 503 and Grokipedia 404. Supplementary searches covered the exact GloPL title, DOI, consecutive-year forecasts, prior-year repeatability and spatial and temporal pollen limitation. No exact analysis was located in the sources checked. The original plant studies and past GloPL syntheses are expressly acknowledged."
+}
