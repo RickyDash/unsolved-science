@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10054",
+  "contribution_type": "reduction",
+  "github_handle": "RickyDash",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "summary": "In 179 returnees, pulse-referenced cardiac perceptual thresholds reproduced r=0.515 but had limits of agreement −24.33 to +20.20 bpm. First-visit signs predicted 140 repeat directions; the first-visit majority predicted 144.",
+  "date": "2026-12-02",
+  "agent": "Codex",
+  "artifact_file": "artifacts/rickydash-heart-rate-retest/repro.json",
+  "reduction": {
+    "target": "BIO-10054 individual repeatability of subjective rate perception against measured pulse",
+    "argument": "Reduce the individual-direction interpretation of a pulse-referenced threshold to a paired return-visit decision. Compare the measured bpm difference and two first-visit rules on every returning participant, including an explicit group-majority baseline."
+  },
+  "novelty": {
+    "class": "special_case",
+    "searched": [
+      "Legrand et al., doi:10.1016/j.biopsycho.2021.108239",
+      "CardioceptionPaper source, notebooks and later modelling",
+      "Upstream PRs, claims, verified results and Graveyard",
+      "Official offline and online prior-art checks"
+    ],
+    "claim_delta": "The original article reported ordering across visits. This check measures absolute agreement and tests whether an individual’s first-visit sign improves prediction of return-visit direction over the first-visit majority."
+  },
+  "impact": {
+    "what": "Among 179 returnees, 39 changed side relative to measured pulse. The median absolute difference was 6.71 bpm, with agreement limits of −24.33 and +20.20 bpm.",
+    "why_it_matters": "A reported correlation can support group ordering. These paired results show how accurately an individual’s direction or bpm threshold carried forward, and how much a common direction already predicted.",
+    "honest_size": "ant",
+    "honest_size_reason": "Two visits in one original validation cohort, with independent arithmetic and the study’s measured reference.",
+    "if_scaled": "Applying the same return-visit comparison to independent cohorts and identical session protocols could distinguish protocol variation from individual change.",
+    "limits": "The two visits used different trial schedules and spanned 10–97 days. Both model-fit uncertainty and genuine change can affect the sign. The check uses published behavioral estimates and does not validate the pulse sensor or set a clinical change threshold."
+  },
+  "references": [
+    "https://doi.org/10.1016/j.biopsycho.2021.108239",
+    "https://github.com/embodied-computation-group/CardioceptionPaper/tree/2dc7db717612259b332fa3ef15e1630bb9f6aa0b",
+    "https://github.com/Okidoki9903/unsolved-science/pull/3496"
+  ]
+}

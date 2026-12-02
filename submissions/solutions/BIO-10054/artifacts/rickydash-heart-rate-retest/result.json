@@ -1,0 +1,57 @@
+{
+  "source_commit": "2dc7db717612259b332fa3ef15e1630bb9f6aa0b",
+  "seed": 108239,
+  "participant_bootstrap_replicates": 9999,
+  "first_visit_finite": 206,
+  "second_visit_finite": 191,
+  "paired_finite": 179,
+  "agreement": {
+    "pearson_r": 0.51533028,
+    "mean_difference_visit2_minus_visit1_bpm": -2.06194972,
+    "sd_difference_bpm": 11.35975127,
+    "limits_of_agreement_bpm": [
+      -24.32706221,
+      20.20316277
+    ],
+    "lower_limit_bootstrap_95": [
+      -28.46547637,
+      -20.47812296
+    ],
+    "upper_limit_bootstrap_95": [
+      17.12021458,
+      23.08403113
+    ],
+    "empirical_central_95_differences_bpm": [
+      -25.35935,
+      17.98015
+    ],
+    "median_absolute_difference_bpm": 6.707
+  },
+  "direction": {
+    "paired_nonzero": 179,
+    "pairs_with_exact_zero": 0,
+    "first_under_second_under": 118,
+    "first_under_second_over": 13,
+    "first_over_second_under": 26,
+    "first_over_second_over": 22,
+    "sign_changes": 39,
+    "sign_change_proportion": 0.21787709,
+    "sign_change_exact_95": [
+      0.15975515,
+      0.28558676
+    ],
+    "first_visit_nonzero_for_majority": 206,
+    "first_visit_under_for_majority": 150,
+    "majority_rule_under_predictions": 179,
+    "personal_sign_correct": 140,
+    "majority_sign_correct": 144,
+    "personal_only_correct": 22,
+    "majority_only_correct": 26,
+    "accuracy_gain_personal_minus_majority": -0.02234637,
+    "accuracy_gain_paired_bootstrap_95": [
+      -0.10055866,
+      0.05586592
+    ],
+    "paired_mcnemar_exact_two_sided_p": 0.66546581
+  }
+}
