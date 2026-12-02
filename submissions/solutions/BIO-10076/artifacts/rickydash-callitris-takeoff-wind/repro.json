@@ -1,0 +1,183 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10076",
+  "title": "Individual takeoff wind and first-landing predictions for Callitris verrucosa",
+  "entrypoint": {
+    "script": "analyze.py",
+    "command": "python analyze.py --input input/releases.csv --out /tmp/callitris-replay/results"
+  },
+  "environment": {
+    "python": "3.12.14",
+    "requirements": "requirements.txt",
+    "hardware": "CPU. The primary scoring and prospective decision rule use the Python standard library. XML plus pandas and NumPy provide a second, independent calculation."
+  },
+  "random_seed": 0,
+  "deterministic_notes": "No simulation or shuffling. Fixed date grouping, spring-only calibration and subsequent two-season scoring. study.md describes the exact source replay, independent numerical check, plot and prospective decision controls.",
+  "datasets": [
+    {
+      "name": "EData_PublicationsSeed_dispersalDataSeed_release_Callitris.xlsx",
+      "url": "https://shared.tern.org.au/attachment/4dff8108-e92f-4e83-b5c8-9b29e7842f0e/EData_PublicationsSeed_dispersalDataSeed_release_Callitris.xlsx",
+      "sha256": "876ea2a47d984b0d02f62b1cc43d1fb20eed523a5fed8b2c873440ce373a7103",
+      "version": "TERN 2017 original attachment",
+      "license": "CC BY 4.0"
+    },
+    {
+      "name": "Sampling_locations.csv",
+      "url": "https://shared.tern.org.au/attachment/4dff8108-e92f-4e83-b5c8-9b29e7842f0e/Sampling_locations.csv",
+      "sha256": "bbaa9dea4baff416a62d4ff107e5521ff05204f7627963f75aca57a118a8a107",
+      "version": "TERN 2017 original attachment",
+      "license": "CC BY 4.0"
+    },
+    {
+      "name": "dunker-thesis.pdf",
+      "url": "https://flex.flinders.edu.au/file/a305ae18-2a16-4f20-93c6-feb30800293e/1/THESISDunker2015.pdf",
+      "sha256": "bb1f179517e6524b45ea7c4c565103b78015104713cace41979895139475f2f0",
+      "version": "2015 Flinders University thesis, public file version 1",
+      "license": "Author thesis, publicly readable. Referenced by URL only."
+    }
+  ],
+  "files": [
+    {
+      "path": "analyze.py",
+      "sha256": "aa8e6bbacf05ff7fb93585b99fbd95d17bd25c34954a292420b27bf6291d5344"
+    },
+    {
+      "path": "extract.py",
+      "sha256": "565db4b7ca7d3e4c98f0a06202ca3a85ccc47534e1ed83d6e7dba29b20860774"
+    },
+    {
+      "path": "fetch.py",
+      "sha256": "85ccb5b5234bc5a2890b6b86b74329c90e1e288443ce4831a92f27ed0237aa6e"
+    },
+    {
+      "path": "verify.py",
+      "sha256": "1e43483dda24a49bf008fbc37f0da02ffb1acba5f9f0b93635ca249347dd0d33"
+    },
+    {
+      "path": "prospective.py",
+      "sha256": "fbf06007d6d47b5714d02576fb8eb974025c9746f6caa6f8835b70f27fb056b6"
+    },
+    {
+      "path": "test_prospective.py",
+      "sha256": "67f4fa19384633d949f6fa698e1e6213e0aa27b4bb79704bf4010db63e814b46"
+    },
+    {
+      "path": "plot.py",
+      "sha256": "52864b49b9280a3d412025040b4fe60526f2a41951603b90c29136c317db6ebc"
+    },
+    {
+      "path": "study.md",
+      "sha256": "237fefa3f6d9e362e2d878622946f83d3a7850f5267b555a90ef09a75a1d5f17"
+    },
+    {
+      "path": "design.md",
+      "sha256": "299dadf0e6d222bd8e28d145e09158040fa821a34729c6a75dac0d4b85078263"
+    },
+    {
+      "path": "sources.json",
+      "sha256": "a9bef9a0e148e61bebf359a6a7b560fd671473d8e898a767dc93c4c674483596"
+    },
+    {
+      "path": "prior-art.json",
+      "sha256": "4634e5541cfaa5fecad146f685858b4df45fb403551cbee9e52e4f0270ed7606"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "e7bf33027fc7d177202d8f3a91158751e65b95a22f52e49e570d14d2cf45018a"
+    },
+    {
+      "path": "input/releases.csv",
+      "sha256": "f680ee8e71089a355e03b252ee4187355d99283038281ffd34146e2ac3d31d83"
+    },
+    {
+      "path": "results/predictions.csv",
+      "sha256": "7a7df0ec28b5475218cbbc9b8aefff236f07eff5e674e053b9c0d51438380221"
+    },
+    {
+      "path": "results/groups.csv",
+      "sha256": "b90167315b726636d47ed639fe464454823fdda7a53e23556b588ee11402b54d"
+    },
+    {
+      "path": "results/scores.json",
+      "sha256": "c8c71f833f5d2955ab69f2f3ef71963b7e6831fad94c7fbbebc62fc1c22a212d"
+    },
+    {
+      "path": "results/landing-errors.png",
+      "sha256": "8bc0f1b3e0f65bd6e795b3f83164cbde65fb6aa7e8d945029fd089a89dfd55a5"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "Later landings with peer winds",
+      "value": 719,
+      "tolerance": 1e-07,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "Later date-location-height groups",
+      "value": 48,
+      "tolerance": 1e-07,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "Later groups with lower individual squared loss",
+      "value": 25,
+      "tolerance": 1e-07,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "Coefficient fitted only on spring launches",
+      "value": 0.5548128372,
+      "tolerance": 1e-07,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "Later individual RMSE in metres",
+      "value": 1.0120857799,
+      "tolerance": 1e-07,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "Later peer-wind RMSE in metres",
+      "value": 1.0627383366,
+      "tolerance": 1e-07,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "Later relative RMSE improvement",
+      "value": 0.0476623031,
+      "tolerance": 1e-07,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "Summer relative RMSE improvement",
+      "value": 0.1083202177,
+      "tolerance": 1e-07,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "Autumn relative RMSE improvement",
+      "value": -0.0205896514,
+      "tolerance": 1e-07,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "Later spring-adjusted RMSE in metres",
+      "value": 0.9661912718,
+      "tolerance": 1e-07,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "Records in documented wind band, all seasons",
+      "value": 534,
+      "tolerance": 1e-07,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "Later relative improvement with 2.4 m/s fall rate",
+      "value": -0.0046891121,
+      "tolerance": 1e-07,
+      "output_file": "results/scores.json"
+    }
+  ]
+}

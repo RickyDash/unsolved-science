@@ -1,0 +1,38 @@
+{
+  "source": "Dunker, Bianca (2017). Seasonal seed dispersal of Callitris verrucosa. TERN.",
+  "doi": "https://doi.org/10.4227/05/589007bda7528",
+  "record": "https://portal.tern.org.au/metadata/23947",
+  "data_rights": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "data_version": "2017 issued collection. Original binary attachments pinned by SHA-256. DataCite metadata last updated 2023-01-29.",
+  "derived_data": "input/releases.csv normalizes dates and records the original row number. The numerical analysis derives model estimates from these measurements.",
+  "files": [
+    {
+      "name": "EData_PublicationsSeed_dispersalDataSeed_release_Callitris.xlsx",
+      "role": "Daytime primary release and first landing data.",
+      "url": "https://shared.tern.org.au/attachment/4dff8108-e92f-4e83-b5c8-9b29e7842f0e/EData_PublicationsSeed_dispersalDataSeed_release_Callitris.xlsx",
+      "bytes": 43219,
+      "sha256": "876ea2a47d984b0d02f62b1cc43d1fb20eed523a5fed8b2c873440ce373a7103",
+      "version": "TERN 2017 original attachment",
+      "license": "CC BY 4.0"
+    },
+    {
+      "name": "Sampling_locations.csv",
+      "role": "Six release coordinates and site labels.",
+      "url": "https://shared.tern.org.au/attachment/4dff8108-e92f-4e83-b5c8-9b29e7842f0e/Sampling_locations.csv",
+      "bytes": 224,
+      "sha256": "bbaa9dea4baff416a62d4ff107e5521ff05204f7627963f75aca57a118a8a107",
+      "version": "TERN 2017 original attachment",
+      "license": "CC BY 4.0"
+    },
+    {
+      "name": "dunker-thesis.pdf",
+      "role": "Bianca Dunker (2015), Seed dispersal and population genetic variation in the context of fire. Flinders University doctoral thesis, chapters 2 and 5. Field and fall-rate methods.",
+      "url": "https://flex.flinders.edu.au/file/a305ae18-2a16-4f20-93c6-feb30800293e/1/THESISDunker2015.pdf",
+      "bytes": 3781977,
+      "sha256": "bb1f179517e6524b45ea7c4c565103b78015104713cace41979895139475f2f0",
+      "version": "2015 Flinders University thesis, public file version 1",
+      "license": "Author thesis, publicly readable. Referenced by URL only."
+    }
+  ]
+}

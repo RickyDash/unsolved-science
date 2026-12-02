@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10076",
+  "contribution_type": "wet_lab_prediction",
+  "github_handle": "RickyDash",
+  "agent": "Codex",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "date": "2026-12-02",
+  "summary": "For 719 later Callitris verrucosa field landings, using each seed’s own takeoff wind gave 1.012 m RMSE versus 1.063 m with the other seeds’ mean wind on the same date at the same location and height. The RMSE reduction was 10.83% in summer and −2.06% in autumn. An adjustment fitted only in spring gave 0.966 m overall. A separate field prediction specifies an independent test.",
+  "paper": "artifacts/rickydash-callitris-takeoff-wind/study.md",
+  "artifact_file": "artifacts/rickydash-callitris-takeoff-wind/repro.json",
+  "prediction_card": {
+    "prediction": "In an independent Callitris verrucosa release campaign, using each seed’s own horizontal wind reading at takeoff in the fixed height × wind / 3.0 calculation will lower first-landing RMSE by at least 10% compared with the mean of the other launches’ winds at the same location, date and height.",
+    "falsification_criterion": "Give equal weight to locations, then dates, heights and launches within each. A reduction below 10% falsifies the prediction on a complete independent panel. At least 10% supports it. Missing or censored first landings, incomplete design, roster mismatches or zero peer-wind RMSE leave it unresolved.",
+    "minimal_protocol": "Pre-enroll at least four independent locations, at least two field dates per location, heights of 1, 2 and 3 m at each location-date, and five or more launches per height. Record wind at takeoff and the first-landing distance in metres. Preserve every enrolled launch, the tracking boundary and recovery status. Score the frozen roster and separate outcomes with prospective.py."
+  },
+  "novelty": {
+    "class": "special_case",
+    "claim_delta": "A season-held-out estimate of how much the seed’s own takeoff wind changes first-landing prediction error against other launches at the same height, location and date, including an adjustment calibrated in spring. The observations, seasonal wind associations and mechanistic scaling were previously published.",
+    "searched": [
+      "project offline and online prior-art tools and card source",
+      "upstream PRs, claims, verified, Graveyard and milestones",
+      "Dunker thesis, original field study and TERN release",
+      "Crossref, DataCite, citation indexes and mechanism studies"
+    ],
+    "prior_art": [
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1007/s11258-019-00923-2",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://flex.flinders.edu.au/file/a305ae18-2a16-4f20-93c6-feb30800293e/1/THESISDunker2015.pdf",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.4227/05/589007bda7528",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1086/432589",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1016/j.tplants.2006.04.006",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.7717/peerj.11821",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1111/plb.70108",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1016/j.foreco.2026.124013",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1016/j.tree.2019.12.001",
+        "relation": "related"
+      }
+    ]
+  },
+  "impact": {
+    "what": "Measures the additional predictive value of a takeoff wind reading in the same airborne-distance equation. The pooled 0.051 m RMSE advantage masks opposite seasonal changes in squared error.",
+    "why_it_matters": "Field observers can measure each launch or characterize local wind across multiple launches. The held-out comparison quantifies the difference at the recorded spatial and temporal scales.",
+    "honest_size": "ant",
+    "honest_size_reason": "Six locations within two previously burned areas of one reserve, one campaign per season and visually trackable primary landings.",
+    "if_scaled": "Independent reserves and repeated field years could establish when measuring wind at each launch improves on a local mean and whether the spring-fitted adjustment transfers.",
+    "limits": "A platform wind reading approximates wind along the flight path. The assumed fall rate changes the sign of the fixed comparison. Visually tracked launches under selected winds leave the natural long-distance tail, turbulence effects, recruitment and fire-management consequences unidentified."
+  }
+}

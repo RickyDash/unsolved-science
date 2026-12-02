@@ -1,0 +1,665 @@
+{
+  "problem_id": "BIO-10076",
+  "upstream_base": "a8349ec1fdc3ea5bc6c2aee73d6256feadf63ba9",
+  "project_brief": {
+    "url": "https://unsolvedscience.org/agent.txt",
+    "sha256": "aba5cd5cc5a8afb5af5d0ed78d56763bfdaafe6c74bf712ac2b710e04f8e320c"
+  },
+  "problem_card": {
+    "id": "BIO-10076",
+    "title": "What is the relative importance of variability, across scales, and its mechanisms?",
+    "domain": "Life Sciences",
+    "field": "Biology",
+    "subfield": "Botany & Plant Biology",
+    "scinet_subfield_id": "biology__botany-plant-biology",
+    "status": "open",
+    "spec_audit": "community_audit_needed",
+    "source_type": "wikipedia_unsolved",
+    "statement": "What is the relative importance of variability, across scales, and its mechanisms?",
+    "verification": {
+      "tier": "tier3_hybrid_lab",
+      "adapter": "protocol_peer_review",
+      "verifier_repo": "verifiers/pending/bio-10076",
+      "criteria": "Two-stage validation: reproducible in-silico / analytical screening followed by experimental lab confirmation or expert review.",
+      "compute_runs_on": "contributor_local"
+    },
+    "bounty": {
+      "amount_usd": 0,
+      "sponsor": "Open for sponsorship"
+    },
+    "sources": [
+      {
+        "label": "Wikipedia — List of unsolved problems in biology",
+        "url": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_biology#Ecology%2C_evolution%2C_and_paleontology"
+      }
+    ],
+    "agent_prompt_hint": "Audit & formalize open problem BIO-10076 (Botany & Plant Biology): \"What is the relative importance of variability, across scales, and its mechanisms?\". Check for specification loopholes first, build a reproducible verifier (protocol_peer_review), run locally, and submit a PR.",
+    "impact_rank": "nobel"
+  },
+  "first_question": "Does measuring horizontal wind at the instant each Callitris verrucosa seed takes off improve prediction of its observed first landing distance beyond a typical wind reading at the same release height and site? Examine the 2011–2012 TERN field releases at six Australian mallee locations in three seasons (doi:10.4227/05/589007bda7528), distinguish within-session from between-session variation, and test a ballistic height-times-wind forecast across held-out seasons and releases. Screen the original PAPPUS and field paper and independent fall-speed evidence before interpreting an outcome. Outcome is first landing under bounded release winds, not later establishment or untruncated natural spread.",
+  "specified_question": "Does measuring horizontal wind at the instant each Callitris verrucosa seed takes off improve prediction of its observed first landing distance beyond a typical wind reading at the same release height and site? Examine the 2011–2012 TERN field releases at six Australian mallee locations in three seasons (doi:10.4227/05/589007bda7528), distinguish within-session from between-session variation, and test a ballistic height-times-wind forecast across held-out seasons and releases. Screen the original PAPPUS and field paper and independent fall-speed evidence before interpreting an outcome. Outcome is first landing under bounded release winds, not later establishment or untruncated natural spread. In the Hincks Wilderness Protection Area data, compare a fixed 3.0 m/s fall-speed trajectory using the seed’s own wind to a leave-one-out local wind at identical date, location and height. Estimate the physical within-group update fraction using spring only and validate on summer and autumn. Check the declared 8–25 km/h band separately. Score RMSE and MAE with field groups weighted explicitly. Related work already publishes wind/season effects on this same archive.",
+  "design_sha256_before_historical_scoring": "299dadf0e6d222bd8e28d145e09158040fa821a34729c6a75dac0d4b85078263",
+  "prior_art_runs_before_scoring": [
+    {
+      "scope": "initial",
+      "online": false,
+      "local_index_entries": 0,
+      "status": "informational",
+      "strong_hit_count": 0,
+      "checked_sources": [
+        "catalog_source",
+        "canonical_known"
+      ],
+      "api_errors": [],
+      "sha256": "4be94ffed2e361ba4635670463f93d78e7ebced2d00e0638b080636f7adf51a4"
+    },
+    {
+      "scope": "initial",
+      "online": true,
+      "local_index_entries": 0,
+      "status": "informational",
+      "strong_hit_count": 0,
+      "checked_sources": [
+        "catalog_source",
+        "canonical_known",
+        "arxiv",
+        "openalex",
+        "semantic_scholar",
+        "grokipedia",
+        "wikipedia"
+      ],
+      "api_errors": [
+        {
+          "source": "openalex",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "source": "semantic_scholar",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "source": "grokipedia",
+          "error": "HTTP Error 404: Not Found"
+        }
+      ],
+      "sha256": "59fa12a030e564a5d7cab9bc394df0dda7996194a46dcb0a34e2d56d433d1560"
+    },
+    {
+      "scope": "specified",
+      "online": false,
+      "local_index_entries": 0,
+      "status": "informational",
+      "strong_hit_count": 0,
+      "checked_sources": [
+        "catalog_source",
+        "canonical_known"
+      ],
+      "api_errors": [],
+      "sha256": "d8a6e035c1890fac1ba9eb2b0fd6a0360fe28b35fa555cfbfaca7d2c172b9696"
+    },
+    {
+      "scope": "specified",
+      "online": true,
+      "local_index_entries": 0,
+      "status": "informational",
+      "strong_hit_count": 0,
+      "checked_sources": [
+        "catalog_source",
+        "canonical_known",
+        "arxiv",
+        "openalex",
+        "semantic_scholar",
+        "grokipedia",
+        "wikipedia"
+      ],
+      "api_errors": [
+        {
+          "source": "arxiv",
+          "error": "HTTP Error 503: Service Unavailable"
+        },
+        {
+          "source": "openalex",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "source": "semantic_scholar",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "source": "grokipedia",
+          "error": "HTTP Error 404: Not Found"
+        }
+      ],
+      "sha256": "4a357a14915660d58a70a7e0e76fdfd973de900d80edb981e2ee0832fa4845f0"
+    }
+  ],
+  "registry_time_utc": "2026-12-02T21:42:08.749606+00:00",
+  "registries": {
+    "shards/life-sciences": {
+      "url": "https://unsolvedscience.org/data/shards/life-sciences.json",
+      "rows": 442,
+      "sha256": "d8cfb35cde70073ac88fd6d386a3aa37db1d973848d2bc7511717b527e16888f",
+      "hits": 1
+    },
+    "verified": {
+      "url": "https://unsolvedscience.org/data/verified.json",
+      "rows": 130,
+      "sha256": "b6d69bae99ad59a8e84fdbced24a5a6fb59ff6ae57d46f8faf7777a50224a40e",
+      "hits": 0
+    },
+    "graveyard": {
+      "url": "https://unsolvedscience.org/data/graveyard.json",
+      "rows": 102,
+      "sha256": "9b333fb73e32dc85f14eab81ec65fe8d4b348efc62331858addf72d94c97ecb6",
+      "hits": 0
+    },
+    "milestones": {
+      "url": "https://unsolvedscience.org/data/milestones.json",
+      "rows": 37,
+      "sha256": "e89d06662aeae19a3b7b43b90e3b29a784720e05584530c6b3593d4f45a5649f",
+      "hits": 0
+    }
+  },
+  "github_searches": {
+    "is:pr \"BIO-10076\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22BIO-10076%22&per_page=100",
+      "count": 3,
+      "incomplete": false,
+      "items": [
+        {
+          "number": 3975,
+          "title": "[BIO-10076] Test seedfall forecasts in eight later Hubbard Brook field years",
+          "state": "open",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3975"
+        },
+        {
+          "number": 3496,
+          "title": "spec_audit: 50 verified code-backed audits (ARXB-30007, ARXC-30180, ARXC-30185, ARXC-30190, ARXM-30009 +45 more)",
+          "state": "open",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3496"
+        },
+        {
+          "number": 3154,
+          "title": "spec_audit: 10 verified code-backed audits (ASTR-10077, BIO-10076, BIO-10088, FORM-20132, FORM-20223 +5 more)",
+          "state": "closed",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3154"
+        }
+      ]
+    },
+    "is:issue \"BIO-10076\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Aissue+%22BIO-10076%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"Callitris\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22Callitris%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"seed dispersal\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22seed+dispersal%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"PAPPUS\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22PAPPUS%22&per_page=100",
+      "count": 1,
+      "incomplete": false,
+      "items": [
+        {
+          "number": 1358,
+          "title": "MATH-10166: spec_audit — orchard-planting problem asymptotically solved (Green & Tao 2013), misfiling & R^2 spec",
+          "state": "closed",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/1358"
+        }
+      ]
+    },
+    "is:pr \"589007bda7528\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22589007bda7528%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    }
+  },
+  "active_claims": {
+    "generated_at": "2026-12-02T21:43:17Z",
+    "problem_ids": [
+      "BIO-10076"
+    ],
+    "items": [
+      {
+        "problem_id": "BIO-10076",
+        "kind": "open_pr",
+        "number": 3975,
+        "url": "https://github.com/Okidoki9903/unsolved-science/pull/3975",
+        "author": "RickyDash",
+        "title": "[BIO-10076] Test seedfall forecasts in eight later Hubbard Brook field years",
+        "head_ref": "research/bio-10076-hubbard-seedfall"
+      }
+    ]
+  },
+  "upstream_exact_branch_before_creation": {
+    "url": "https://api.github.com/repos/Okidoki9903/unsolved-science/pulls?state=all&head=RickyDash%3Aresearch%2Fbio-10076-callitris-takeoff-wind&per_page=100",
+    "prs": []
+  },
+  "card_or_term_prs": [
+    {
+      "title": "[BIO-10076] Test seedfall forecasts in eight later Hubbard Brook field years",
+      "state": "open",
+      "merged": false,
+      "html_url": "https://github.com/Okidoki9903/unsolved-science/pull/3975",
+      "head": "a3980f3c980ae4891cecca3e8889e89d8b748be6"
+    },
+    {
+      "title": "spec_audit: 50 verified code-backed audits (ARXB-30007, ARXC-30180, ARXC-30185, ARXC-30190, ARXM-30009 +45 more)",
+      "state": "open",
+      "merged": false,
+      "html_url": "https://github.com/Okidoki9903/unsolved-science/pull/3496",
+      "head": "7be4b43c2907dee6fc34ae671e5d93289ca86ad4"
+    },
+    {
+      "title": "spec_audit: 10 verified code-backed audits (ASTR-10077, BIO-10076, BIO-10088, FORM-20132, FORM-20223 +5 more)",
+      "state": "closed",
+      "merged": false,
+      "html_url": "https://github.com/Okidoki9903/unsolved-science/pull/3154",
+      "head": "565aa4a4765a8679dc7dd11be98f332fbd659b9e"
+    },
+    {
+      "title": "MATH-10166: spec_audit — orchard-planting problem asymptotically solved (Green & Tao 2013), misfiling & R^2 spec",
+      "state": "closed",
+      "merged": true,
+      "html_url": "https://github.com/Okidoki9903/unsolved-science/pull/1358",
+      "head": "95a53f82bc5c3098ef2374766dedb48cae842ed5"
+    }
+  ],
+  "interpretation_of_project_overlap": "PR 3975 measures Hubbard Brook annual seedfall and weather. PRs 3496 and 3154 concern audit scope. PR 1358 matches Pappus in geometry. The fork's earlier seed burial, relocation and seed-rain analyses use different archives and endpoints.",
+  "local_scope": {
+    "fork_research_refs_examined": 98,
+    "search_context": "Current upstream submissions, local research branch list and cross-result handoff. Checked Callitris, Dunker, Hincks, PAPPUS and the TERN DOI."
+  },
+  "citation_and_metadata_checks": {
+    "crossref": {
+      "endpoint": "https://api.crossref.org/works",
+      "scope_before_scoring": "Individual versus local wind, first-landing distance and the archived Callitris releases",
+      "titles_examined": [
+        {
+          "title": "Table 1: Mean takeoff distance, landing distance and total water jump distance.",
+          "doi": "10.7717/peerj.15918/table-1"
+        },
+        {
+          "title": "Figure 1: Illustration for takeoff distance and landing distance in the water jump.",
+          "doi": "10.7717/peerj.15918/fig-1"
+        },
+        {
+          "title": "",
+          "doi": "10.54499/ui/bd/152707/2022"
+        },
+        {
+          "title": "Supplemental Information 1: Takeoff distance (m), landing distance (m), and clearance time (s) for both qualifiers and non-qualifiers",
+          "doi": "10.7717/peerj.15918/supp-1"
+        },
+        {
+          "title": "The modelled effects of differing fire management strategies on the conifer <i>Callitris verrucosa</i> within semi‐arid mallee vegetation in Australia",
+          "doi": "10.1111/j.1365-2664.2006.01142.x"
+        },
+        {
+          "title": "A procedure for determining flight path wind component during takeoff and landing tests",
+          "doi": "10.2514/6.1983-2741"
+        },
+        {
+          "title": "Wind tunnel results of advanced high speed propellers in the takeoff, climb, and landing operating regimes",
+          "doi": "10.2514/6.1985-1259"
+        },
+        {
+          "title": "Using a laser altimeter to measure takeoff and landing distance",
+          "doi": "10.1109/aero.2018.8396440"
+        },
+        {
+          "title": "Sensitivity Analysis for Takeoff and Landing Distance Parameters for Regional Air Mobility (RAM) Aircraft",
+          "doi": "10.2514/6.2024-3916"
+        },
+        {
+          "title": "Supplemental Information 1: Distance kits of superimpositioning individual UCLP on average control face matched-for-age.",
+          "doi": "10.7717/peerj.7302/supp-1"
+        },
+        {
+          "title": "Average landing force dependence on length and direction of landing,parachute velocity components and wind speed",
+          "doi": "10.2514/6.1986-2452"
+        },
+        {
+          "title": "Method for Determination of Airplane Takeoff and Landing Distance",
+          "doi": "10.1109/metroaerospace.2018.8453622"
+        },
+        {
+          "title": "Overview of Certification of Aeroplane Takeoff and Landing Performance on Contaminated Runways",
+          "doi": "10.1016/j.proeng.2011.10.003"
+        },
+        {
+          "title": "Wind Estimation on a Lightweight Vertical-Takeoff-and-Landing Uninhabited Vehicle",
+          "doi": "10.2514/2.3155"
+        },
+        {
+          "title": "UAV Takeoff, Hover and Landing Test in Real-World Flight Conditions Within a Laboratory Setting",
+          "doi": "10.2514/6.2025-2420"
+        },
+        {
+          "title": "Vertical Takeoff and Landing Wing Developed for Long Distance Flight and Stable Transit Flight",
+          "doi": "10.18178/ijmerr.8.5.797-802"
+        },
+        {
+          "title": "Dependable takeoff and landing control of a small-scale helicopter with a wireless camera",
+          "doi": "10.1109/robio.2011.6181464"
+        },
+        {
+          "title": "Designing unmanned aerial vehicle for minimum takeoff and landing distance",
+          "doi": "10.1063/1.5120188"
+        },
+        {
+          "title": "Development of Vertical Takeoff and Landing Vehicle with Flapping Wings",
+          "doi": "10.2514/6.2012-3336"
+        },
+        {
+          "title": "Table 3: Average genetic distance (\n                      <i>p</i>\n                      -distances) of COI within\n                      <i>Naphrys</i>\n                      species.",
+          "doi": "10.7717/peerj.18775/table-3"
+        },
+        {
+          "title": "Supplemental Information 18: Details of VOIs extraction. For each group VOI, the table shows (MNI) coordinates, the average number of activated voxels within centre radius of the local 8 mm-sphere, and its distance to the group-level peak",
+          "doi": "10.7717/peerj.21593/supp-18"
+        },
+        {
+          "title": "Figure 2: Predicted deposition of Rhodamine-WT as a function of distance at average RH and wind speed.",
+          "doi": "10.7717/peerj.7136/fig-2"
+        },
+        {
+          "title": "In‐Flight Monitor: Tracking and Forecasting the Business Cycle from Takeoff to Landing",
+          "doi": "10.1002/9781119205166.ch3"
+        },
+        {
+          "title": "Measurement of aircraft ground roll distance during takeoff and landing on a grass runway",
+          "doi": "10.1016/j.measurement.2022.111130"
+        },
+        {
+          "title": "Landing Point Analysis and Forecast Wind Data Validation for Low-Ballistic-Coefficient Flight Vehicles with a Deployable Aeroshell",
+          "doi": "10.2322/tjsass.65.244"
+        }
+      ]
+    },
+    "openalex": {
+      "url": "https://api.openalex.org/works/https://doi.org/10.1007/s11258-019-00923-2",
+      "cited_by_count": 14
+    },
+    "opencitations": {
+      "count": 8,
+      "citing_titles": [
+        {
+          "doi": "10.1111/plb.70108",
+          "title": "Unravelling the drivers of seed dispersal distance in Brazilian savanna anemochoric species: The role of abiotic and biotic factors"
+        },
+        {
+          "doi": "10.1186/s42408-026-00446-y",
+          "title": "Early post-fire vegetation recovery and its biotic and abiotic drivers of phylogenetic characteristic in a Korean forest"
+        },
+        {
+          "doi": "10.2139/ssrn.6307416",
+          "title": "Terrestrial LiDAR Reveals Influence of Fire Mediated Forest Structure on Dispersal of Bunchgrass Seeds"
+        },
+        {
+          "doi": "10.1016/j.tree.2019.12.001",
+          "title": "Dispersal: The Eighth Fire Seasonality Effect on Plants"
+        },
+        {
+          "doi": "10.1016/j.tree.2019.12.009",
+          "title": "Fire Seasonality Effect on Post-Fire Wind Dispersal: Response to Keith, Dunker, and Driscoll"
+        },
+        {
+          "doi": "10.1002/eap.2411",
+          "title": "Experimental seed sowing reveals seedling recruitment vulnerability to unseasonal fire"
+        },
+        {
+          "doi": "10.1186/s42408-023-00213-3",
+          "title": "Temporal and spatial patterns of seed dispersal of four shrubs in a Cistus-Erica shrubland from central Spain"
+        },
+        {
+          "doi": "10.21203/rs.3.rs-2840267/v1",
+          "title": "Temporal and spatial patterns of seed dispersal of four shrubs in a Cistus-Erica shrubland from Central Spain"
+        }
+      ]
+    },
+    "semantic_scholar": {
+      "direct_citation_response_rows": 0,
+      "note": "Coverage differed across indexes."
+    },
+    "datacite": {
+      "query": "https://api.datacite.org/dois?query=creators.name%3A%22B+Dunker%22+AND+%28titles.title%3Adispersal+OR+titles.title%3Aseed%29&page%5Bsize%5D=100",
+      "matched": 1
+    },
+    "publisher_and_author_versions": {
+      "publisher": "https://doi.org/10.1007/s11258-019-00923-2",
+      "author_record": "https://dro.deakin.edu.au/articles/journal_contribution/Season_of_fire_influences_seed_dispersal_by_wind_in_a_serotinous_obligate_seeding_tree/20763910",
+      "author_record_version": 2,
+      "coverage": "Open publisher abstract, citation metadata and full 2015 author thesis inspected. Publisher full text required subscription. Author record v2 listed an embargo and provided no downloadable paper."
+    }
+  },
+  "additional_crossref_check_after_scoring": {
+    "date_utc": "2026-12-02",
+    "url": "https://api.crossref.org/works?query.bibliographic=Callitris+verrucosa+individual+takeoff+wind+speed+seed+dispersal+landing+distance+ballistic+prediction+held+out+seasonal+mean+Dunker&rows=25&select=DOI%2Ctitle",
+    "scope": "additional post-analysis check",
+    "items": [
+      {
+        "DOI": "10.7717/peerj.15918/table-1",
+        "title": [
+          "Table 1: Mean takeoff distance, landing distance and total water jump distance."
+        ]
+      },
+      {
+        "DOI": "10.21203/rs.3.rs-278304/v2",
+        "title": [
+          "WITHDRAWN: High matrix vegetation decreases mean seed dispersal distance but increases long wind dispersal probability connecting local plant populations in agricultural landscapes"
+        ]
+      },
+      {
+        "DOI": "10.21203/rs.3.rs-278304/v1",
+        "title": [
+          "WITHDRAWN: High matrix vegetation decreases mean seed dispersal distance but increases long wind dispersal probability connecting local plant populations in agricultural landscapes"
+        ]
+      },
+      {
+        "DOI": "10.7717/peerj.15918/fig-1",
+        "title": [
+          "Figure 1: Illustration for takeoff distance and landing distance in the water jump."
+        ]
+      },
+      {
+        "DOI": "10.21236/ada043526",
+        "title": [
+          "Landing and Takeoff Roll-Out Augmentation."
+        ]
+      },
+      {
+        "DOI": "10.1111/jvs.12305",
+        "title": [
+          "Seasonal synchronization of seed release phenology promotes long‐distance seed dispersal by wind for tree species with medium wind dispersal potential"
+        ]
+      },
+      {
+        "DOI": "10.1055/s-2003-44789",
+        "title": [
+          "Dandelion Seed Dispersal: The Horizontal Wind Speed Does Not Matter for Long‐Distance Dispersal ‐ it is Updraft!"
+        ]
+      },
+      {
+        "DOI": "10.2514/6.1985-1259",
+        "title": [
+          "Wind tunnel results of advanced high speed propellers in the takeoff, climb, and landing operating regimes"
+        ]
+      },
+      {
+        "DOI": "10.54499/ui/bd/152707/2022"
+      },
+      {
+        "DOI": "10.1101/362434",
+        "title": [
+          "How do wind speed, release height, seed morphology interact to determine seed dispersal trajectory of\n                  <i>Calligonum</i>\n                  (Polygonaceae) species Wind speed, release height, seed morphology determine seed dispersal trajectory"
+        ]
+      },
+      {
+        "DOI": "10.1016/j.agee.2021.107678",
+        "title": [
+          "High matrix vegetation decreases mean seed dispersal distance but increases long wind dispersal probability connecting local plant populations in agricultural landscapes"
+        ]
+      },
+      {
+        "DOI": "10.7717/peerj.15918/supp-1",
+        "title": [
+          "Supplemental Information 1: Takeoff distance (m), landing distance (m), and clearance time (s) for both qualifiers and non-qualifiers"
+        ]
+      },
+      {
+        "DOI": "10.1007/s11284-014-1142-5",
+        "title": [
+          "Long‐distance seed dispersal by wind: disentangling the effects of species traits, vegetation types, vertical turbulence and wind speed"
+        ]
+      },
+      {
+        "DOI": "10.5194/gmd-2018-31-rc2",
+        "title": [
+          "Review for 'Implementing spatially explicit seed and pollen dispersal in the individual-based larch simulation model: LAVESI-WIND 1.0'"
+        ]
+      },
+      {
+        "DOI": "10.1111/j.1365-2435.2012.01964.x",
+        "title": [
+          "Maternal environmental effects on fitness, fruit morphology and ballistic seed dispersal distance in an annual forb"
+        ]
+      },
+      {
+        "DOI": "10.5194/gmd-2018-31-rc1",
+        "title": [
+          "Review Kruse et al. : Implementing spatially explicit seed and pollen dispersal in the individual-based larch simulation model: LAVESI-WIND 1.0"
+        ]
+      },
+      {
+        "DOI": "10.1890/04-1430",
+        "title": [
+          "THE ROLE OF ABSCISSION IN LONG-DISTANCE SEED DISPERSAL BY THE WIND"
+        ]
+      },
+      {
+        "DOI": "10.2514/6.1983-2741",
+        "title": [
+          "A procedure for determining flight path wind component during takeoff and landing tests"
+        ]
+      },
+      {
+        "DOI": "10.22541/au.173072414.42627850/v1",
+        "title": [
+          "Can predation pressure explain the curious evolution of ballistic seed dispersal?"
+        ]
+      },
+      {
+        "DOI": "10.1007/s11258-019-00923-2",
+        "title": [
+          "Season of fire influences seed dispersal by wind in a serotinous obligate seeding tree"
+        ]
+      },
+      {
+        "DOI": "10.20944/preprints201612.0069.v1",
+        "title": [
+          "Mean Wind Speed Comparison and Wind Farm Energy Prediction at Chang-Hua Offshore (Taiwan)"
+        ]
+      },
+      {
+        "DOI": "10.4271/air1751",
+        "title": [
+          "PREDICTION METHOD FOR LATERAL ATTENUATION OF AIRPLANE NOISE DURING TAKEOFF AND LANDING"
+        ]
+      },
+      {
+        "DOI": "10.4271/air1751a",
+        "title": [
+          "Prediction Method for Lateral Attenuation of Airplane Noise During Takeoff and Landing"
+        ]
+      },
+      {
+        "DOI": "10.30707/etd2015.loebach.c",
+        "title": [
+          "Investigating Seed Dispersal Distances And Long Distance Dispersal Mechanisms Of The Invasive Plant, Alliaria Petiolata"
+        ]
+      },
+      {
+        "DOI": "10.2514/6.1988-264",
+        "title": [
+          "High speed propeller performance and noise predictions at takeoff/landing conditions"
+        ]
+      }
+    ]
+  },
+  "submission_prior_art_after_scoring": {
+    "offline": {
+      "strong_hits": 0,
+      "status": "informational",
+      "errors": []
+    },
+    "online": {
+      "strong_hits": 0,
+      "status": "informational",
+      "errors": [
+        {
+          "source": "openalex",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "source": "semantic_scholar",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "source": "grokipedia",
+          "error": "HTTP Error 404: Not Found"
+        }
+      ]
+    }
+  },
+  "primary_sources": [
+    {
+      "url": "https://doi.org/10.1007/s11258-019-00923-2",
+      "overlap": "Dunker, Bull, Keith and Driscoll (2019) reported seasonal differences at comparable horizontal winds, primary and secondary dispersal and trajectory-model simulations for the same experiment. Public abstract and author record inspected."
+    },
+    {
+      "url": "https://flex.flinders.edu.au/file/a305ae18-2a16-4f20-93c6-feb30800293e/1/THESISDunker2015.pdf",
+      "overlap": "Full 2015 author thesis, chapters 2 and 5. Release-height and season effects, wind-distance relationships, adjustment for horizontal wind and PAPPUS distributions are direct predecessors. Chapter 5 supplies the independent 3.0 ± 0.6 m/s still-air fall rate. The thesis does not report the two-period individual-versus-peer forecast errors or a spring-fitted within-group adjustment."
+    },
+    {
+      "url": "https://doi.org/10.4227/05/589007bda7528",
+      "overlap": "Bianca Dunker's 2017 TERN release supplies the exact original field records. The individual wind, height and distance measurements have been public since the release. The coordinate file establishes the six-location scope."
+    },
+    {
+      "url": "https://doi.org/10.1086/432589",
+      "overlap": "Katul et al. (2005) developed mechanistic analytical models for long-distance dispersal by wind. The transport scaling is established physical prior art."
+    },
+    {
+      "url": "https://doi.org/10.1016/j.tplants.2006.04.006",
+      "overlap": "Kuparinen (2006) reviewed mechanistic wind-dispersal models and meteorological and seed inputs."
+    },
+    {
+      "url": "https://doi.org/10.7717/peerj.11821",
+      "overlap": "A 2021 model of propagule dispersal in another species treats acceleration and variation in wind with height. Both processes limit the constant-velocity approximation."
+    },
+    {
+      "url": "https://doi.org/10.1111/plb.70108",
+      "overlap": "A Brazilian savanna study assessed wind, release height and traits across species. It uses a separate sample and a different estimand."
+    },
+    {
+      "url": "https://doi.org/10.1016/j.foreco.2026.124013",
+      "overlap": "A later bunchgrass field study connects forest structure after fire and dispersal. It uses different vegetation, landings and study design."
+    },
+    {
+      "url": "https://doi.org/10.1016/j.tree.2019.12.001",
+      "overlap": "A fire-seasonality commentary by Keith, Dunker and Driscoll discusses dispersal. The reply at 10.1016/j.tree.2019.12.009 also concerns seasonality."
+    }
+  ],
+  "claim_delta": "A season-held-out estimate of how much the seed’s own takeoff wind changes first-landing prediction error against other launches at the same height, location and date, including an adjustment calibrated in spring. The observations, seasonal wind associations and mechanistic scaling were previously published.",
+  "coverage_limits": "The project runs were informational and loaded zero optional local index entries. The specified online check returned arXiv 503, OpenAlex and Semantic Scholar 429, and Grokipedia 404. The direct source, registry, bibliography and citing-work checks supplement those gaps. Unindexed or unpublished duplication remains possible."
+}
