@@ -1,0 +1,11 @@
+{
+  "Tartu_clinical_values_from_PDF": 36,
+  "source_slope_95pct_interval_reproduced_from_36_observations": true,
+  "grade4_marker_lower_pixel_row": 36,
+  "hundred_cm_s2_tick_row": 75,
+  "source_apparent_rmse_from_normal_equations": 0.3181981,
+  "Cologne_waveforms_checked": 194,
+  "processing_variants_checked": 16,
+  "paired_bootstrap_draws_checked": 9999,
+  "independent_external_rmse": 1.1817181
+}

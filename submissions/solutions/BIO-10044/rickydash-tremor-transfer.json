@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10044",
+  "contribution_type": "reduction",
+  "github_handle": "RickyDash",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "summary": "Tartu’s published wrist-signal regression and 36 clinical grades determine a frozen score predictor. Applied to 194 independent Cologne Parkinson’s disease wrist trials, it overpredicted severity by 1.01 points and had RMSE 1.182 versus 1.162 for the Tartu training mean.",
+  "date": "2026-12-02",
+  "agent": "Codex",
+  "artifact_file": "artifacts/rickydash-tremor-transfer/repro.json",
+  "reduction": {
+    "target": "Cross-clinic absolute calibration of measured wrist acceleration against observed clinical resting-tremor severity in Parkinson’s disease",
+    "argument": "Reduce a clinically oriented external test to source sufficient statistics. Forward OLS coefficients, R² and clinical-grade mean determine the reverse regression. Table 3 grade dispersion bounds the log-scale ambiguity using Figure 2c. Apply that fixed regression to the external measured wrist traces without fitting Cologne labels."
+  },
+  "novelty": {
+    "class": "special_case",
+    "searched": [
+      "Keba and van der Linden studies, public figure and raw data",
+      "Tartu and Cologne citing works and calibration literature",
+      "All-state PRs, claims, verified, milestones and Graveyard",
+      "Project offline and online checks with partial coverage"
+    ],
+    "claim_delta": "Reconstructs a fixed score-on-wrist calibration from published Tartu statistics and tests it against independent Parkinson’s disease clinical grades recorded with a different wrist device in Cologne."
+  },
+  "impact": {
+    "what": "A source r of 0.970 translated to RMSE 1.182 points and mean overprediction 1.011 in 194 external wrist trials. The source mean had RMSE 1.162. None of 48 grade-zero trials received a rounded zero.",
+    "why_it_matters": "Researchers using a wrist sensor to grade tremor can distinguish within-study association from external error on the clinical score scale, and can reproduce the test without private training waveforms.",
+    "honest_size": "brick",
+    "honest_size_reason": "Two independently recruited clinical cohorts support a frozen calibration test with a measured reference, a source-scale certificate and a separately implemented replay.",
+    "if_scaled": "Additional cohorts with aligned record duration, clinical ratings and sensor placements could separate acquisition differences from calibration error and test portability.",
+    "limits": "Eighteen training patients and 11 local target codes in two selected clinics. The original three curated ten-second epochs cannot be matched. Sensor, protocol and population change together. The target bootstrap conditions on the rounded source summaries."
+  },
+  "references": [
+    "https://doi.org/10.3390/jcm14062073",
+    "https://doi.org/10.3390/s23208621",
+    "https://doi.org/10.17605/OSF.IO/MP5HA",
+    "https://github.com/RickyDash/unsolved-science/tree/research/bio-10044-rest-tremor-wrist"
+  ]
+}

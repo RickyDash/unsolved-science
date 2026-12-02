@@ -1,0 +1,36 @@
+{
+  "documents": {
+    "ValidationData_RestingTremor.csv": {
+      "url": "https://osf.io/download/u5r6s/?version=1",
+      "sha256": "bfb78d71f7d039cab6e2668e71b9c15d9bcd16017ff2b29a76cf0a53f1e5ddac"
+    },
+    "license.txt": {
+      "url": "https://osf.io/download/z9t6d/?version=1",
+      "sha256": "3b557fc40e7aa57f11ee7e5964155d3ab7108bb264597ad12a89abbc6115b2e9"
+    },
+    "cologne.xml": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10611060.1/PMC10611060.1.xml",
+      "sha256": "0e9eb7b27c553f46825161beb7fe73507a1776ada485c67074e0e50acdf202ac"
+    },
+    "tartu.xml": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11942689.1/PMC11942689.1.xml",
+      "sha256": "3c3d15d3d20b954441a870924ecad450a6be94320deef6a76a06d66d4775f514"
+    },
+    "tartu.pdf": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11942689.1/PMC11942689.1.pdf",
+      "sha256": "abc16e592a77cc006ab9be085436aea2c218cc0fd4f412eac08014f17ce81146"
+    },
+    "figure2b.jpg": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11942689.1/jcm-14-02073-g002b.jpg",
+      "sha256": "8165711b962d6a5c746ba856ee4a56e0239f236fc211de9be39e29545f575b32"
+    }
+  },
+  "collections": {
+    "validation": {
+      "metadata": "ValidationData_RestingTremor.csv",
+      "archive": "https://files.de-1.osf.io/v1/resources/mp5ha/providers/osfstorage/6515a4ee3d9bde03b98d8883/?zip=",
+      "traces": 194,
+      "member_digest": "00d4eb482662c0e63a67c034f7667231b90529f59a11102def485e0697bd15fc"
+    }
+  }
+}

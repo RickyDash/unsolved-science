@@ -1,0 +1,136 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10044",
+  "title": "Transport of a fixed wrist tremor calibration between independent clinical cohorts",
+  "entrypoint": {
+    "script": "transfer.py",
+    "command": "python transfer.py /tmp/tremor-transfer-source --fetch --out /tmp/transfer-result.json",
+    "expected_runtime_minutes": 6
+  },
+  "environment": {
+    "python": "3.12",
+    "requirements": "requirements.txt",
+    "hardware": "CPU. Independent source extraction uses Poppler pdftotext."
+  },
+  "random_seed": 10044,
+  "deterministic_notes": "Cologne OSF waveform version-1 hashes and file IDs appear in waveforms.tsv. sources.json pins the exact used members and Table 3\u20134 source documents. The primary model and all sensitivity settings use Tartu quantities only. The cluster bootstrap holds the training coefficients fixed. The XML and PDF source extractions, reverse OLS solutions and target filters are independently implemented.",
+  "datasets": [
+    {
+      "name": "ValidationData_RestingTremor.csv",
+      "url": "https://osf.io/download/u5r6s/?version=1",
+      "sha256": "bfb78d71f7d039cab6e2668e71b9c15d9bcd16017ff2b29a76cf0a53f1e5ddac",
+      "version": "OSF mp5ha/u5r6s file version 1, 10.17605/OSF.IO/MP5HA",
+      "license": "CC BY-NC-SA 4.0 (archive license.txt)"
+    },
+    {
+      "name": "cologne.xml",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10611060.1/PMC10611060.1.xml",
+      "sha256": "0e9eb7b27c553f46825161beb7fe73507a1776ada485c67074e0e50acdf202ac",
+      "version": "PMC10611060.1, Sensors 2023, 10.3390/s23208621",
+      "license": "CC BY 4.0"
+    },
+    {
+      "name": "tartu.xml",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11942689.1/PMC11942689.1.xml",
+      "sha256": "3c3d15d3d20b954441a870924ecad450a6be94320deef6a76a06d66d4775f514",
+      "version": "PMC11942689.1, J Clin Med 2025, 10.3390/jcm14062073",
+      "license": "CC BY 4.0"
+    },
+    {
+      "name": "tartu.pdf",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11942689.1/PMC11942689.1.pdf",
+      "sha256": "abc16e592a77cc006ab9be085436aea2c218cc0fd4f412eac08014f17ce81146",
+      "version": "PMC11942689.1, J Clin Med 2025, 10.3390/jcm14062073",
+      "license": "CC BY 4.0"
+    },
+    {
+      "name": "figure2b.jpg",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11942689.1/jcm-14-02073-g002b.jpg",
+      "sha256": "8165711b962d6a5c746ba856ee4a56e0239f236fc211de9be39e29545f575b32",
+      "version": "PMC11942689.1, J Clin Med 2025, 10.3390/jcm14062073",
+      "license": "CC BY 4.0"
+    }
+  ],
+  "files": [
+    {
+      "path": "transfer.py",
+      "sha256": "4ce8744b6d7742bd9fb6d6e3518db50f56e0367bdeb4429033706e961295e9db"
+    },
+    {
+      "path": "independent.py",
+      "sha256": "4f6d906b3ebcf8f3a5a405d9ce49a1b21f3418607081baf5f0bc0a9ba4182a9e"
+    },
+    {
+      "path": "sources.py",
+      "sha256": "8621430d042f29c0b4f93501ae6366a40fbb2f0ff326323497bd3f44da42e4d8"
+    },
+    {
+      "path": "sources.json",
+      "sha256": "fd36ccbfb1faaa5a5401c62a020cbdd0d9a82197b0a91096ca06ca87d034c8f3"
+    },
+    {
+      "path": "waveforms.tsv",
+      "sha256": "4e90abd5e0714c6ae55be28d8bc81ed48eccd16d7ac5e5b4aa1e35d46f28712c"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "c671d53773b037fa8598a15110d6082bdc2c397350648837560954eb307d9dd7"
+    },
+    {
+      "path": "result.json",
+      "sha256": "23873aee0362bc660a0426ccbff5d6901f5fabbfa4d2ec15d1393eb6d36c20b7"
+    },
+    {
+      "path": "crosscheck.json",
+      "sha256": "9d386457d202dfe35fcf1f61d9144745a648dbe2f61a1ac3caa0d358d736b400"
+    },
+    {
+      "path": "REPORT.md",
+      "sha256": "146b8cba4073805a56e17db60e153812d965c08d06b92bed38dec5928b580e33"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "Paired external Parkinson disease wrist trials",
+      "value": 194,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "External RMSE with Tartu reverse regression (grade points)",
+      "value": 1.1817181,
+      "tolerance": 2e-06,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "External RMSE with the Tartu training mean",
+      "value": 1.1617779,
+      "tolerance": 2e-06,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "External mean signed error for the transported regression (prediction minus grade)",
+      "value": 1.010968,
+      "tolerance": 2e-06,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "External scores matching the clinician after rounding and clipping",
+      "value": 45,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Source apparent reverse regression RMSE reconstructed from 36 grades",
+      "value": 0.3181981,
+      "tolerance": 2e-06,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Largest possible grade-4 acceleration in cm/s\u00b2 if source had used natural log",
+      "value": 42.4931868,
+      "tolerance": 2e-05,
+      "output_file": "result.json"
+    }
+  ]
+}
