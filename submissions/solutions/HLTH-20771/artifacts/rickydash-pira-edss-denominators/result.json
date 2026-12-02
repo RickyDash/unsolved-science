@@ -1,0 +1,620 @@
+{
+  "source_sha256": "98d6241eab10e0f393164a26de4f951c586464b76e6fab11c4eae45d97685cbd",
+  "caption": {
+    "eligible": 29410,
+    "reached_edss_6": 4401,
+    "prevalence": 0.14964297857871472
+  },
+  "definitions": 18,
+  "definitions_compatible_at_caption_counts": 0,
+  "definitions_internally_feasible_at_some_prevalence": 18,
+  "envelope_of_feasible_prevalences": [
+    0.2490453269659691,
+    0.38536402162523065
+  ],
+  "common_prevalence_for_all_rows": null,
+  "common_prevalence_by_baseline_and_confirmation": {
+    "Bfix-24w": [
+      0.3008551240003816,
+      0.3018222689879472
+    ],
+    "Bfix-48w": [
+      0.30478711678507475,
+      0.30549594003234837
+    ],
+    "Bfix-Sust": [
+      0.38434161699510927,
+      0.38498529411764704
+    ],
+    "Brov-24w": [
+      0.24933880198173153,
+      0.2500517928286853
+    ],
+    "Brov-48w": [
+      0.25210426149741016,
+      0.25264055199017255
+    ],
+    "Brov-Sust": [
+      0.3254714285714286,
+      0.326190349531509
+    ]
+  },
+  "rows": {
+    "Bfix-24w-90d": {
+      "printed_percent": {
+        "Sensitivity": 66.7,
+        "Specificity": 32.9,
+        "NPV": 69.6,
+        "PPV": 30.0,
+        "Accuracy": 43.1
+      },
+      "compatible_integer_tables_at_caption_counts": 0,
+      "all_metric_prevalence_range": [
+        0.3008198992443325,
+        0.3018222689879472
+      ],
+      "exact_prevalence_fractions": [
+        "238851/794000",
+        "12621/41816"
+      ],
+      "implied_by_caption_counts_and_reported_sensitivity_specificity": {
+        "NPV": [
+          0.8484973665186409,
+          0.8491343775762572
+        ],
+        "PPV": [
+          0.14873016677649922,
+          0.14904090124835076
+        ],
+        "Accuracy": [
+          0.3791227473648419,
+          0.38004080244814686
+        ]
+      }
+    },
+    "Bfix-24w-180d": {
+      "printed_percent": {
+        "Sensitivity": 54.9,
+        "Specificity": 42.3,
+        "NPV": 68.5,
+        "PPV": 29.1,
+        "Accuracy": 46.1
+      },
+      "compatible_integer_tables_at_caption_counts": 0,
+      "all_metric_prevalence_range": [
+        0.30084247648902823,
+        0.3018664419057271
+      ],
+      "exact_prevalence_fractions": [
+        "3071/10208",
+        "838783/2778656"
+      ],
+      "implied_by_caption_counts_and_reported_sensitivity_specificity": {
+        "NPV": [
+          0.8417237533853752,
+          0.8422936217591857
+        ],
+        "PPV": [
+          0.14321309919316563,
+          0.1436208125445474
+        ],
+        "Accuracy": [
+          0.44138048282896974,
+          0.44233253995239713
+        ]
+      }
+    },
+    "Bfix-24w-ABS": {
+      "printed_percent": {
+        "Sensitivity": 39.4,
+        "Specificity": 62.2,
+        "NPV": 70.4,
+        "PPV": 31.0,
+        "Accuracy": 55.3
+      },
+      "compatible_integer_tables_at_caption_counts": 0,
+      "all_metric_prevalence_range": [
+        0.3008551240003816,
+        0.3018653596219914
+      ],
+      "exact_prevalence_fractions": [
+        "365829/1215964",
+        "119849/397028"
+      ],
+      "implied_by_caption_counts_and_reported_sensitivity_specificity": {
+        "NPV": [
+          0.8534563224070719,
+          0.8538364503921461
+        ],
+        "PPV": [
+          0.15468429043493792,
+          0.15531895857564643
+        ],
+        "Accuracy": [
+          0.5874192451547093,
+          0.5883713022781367
+        ]
+      }
+    },
+    "Bfix-48w-90d": {
+      "printed_percent": {
+        "Sensitivity": 66.7,
+        "Specificity": 33.6,
+        "NPV": 69.7,
+        "PPV": 30.6,
+        "Accuracy": 43.7
+      },
+      "compatible_integer_tables_at_caption_counts": 0,
+      "all_metric_prevalence_range": [
+        0.3044933850497602,
+        0.30549594003234837
+      ],
+      "exact_prevalence_fractions": [
+        "282769/928654",
+        "372091/1217990"
+      ],
+      "implied_by_caption_counts_and_reported_sensitivity_specificity": {
+        "NPV": [
+          0.8511868533171029,
+          0.851806863042818
+        ],
+        "PPV": [
+          0.15006137479541734,
+          0.15037632481695765
+        ],
+        "Accuracy": [
+          0.3850731043862632,
+          0.3859911594695682
+        ]
+      }
+    },
+    "Bfix-48w-180d": {
+      "printed_percent": {
+        "Sensitivity": 54.9,
+        "Specificity": 42.1,
+        "NPV": 68.0,
+        "PPV": 29.4,
+        "Accuracy": 46.0
+      },
+      "compatible_integer_tables_at_caption_counts": 0,
+      "all_metric_prevalence_range": [
+        0.3046712407420531,
+        0.30569680108562935
+      ],
+      "exact_prevalence_fractions": [
+        "842639/2765732",
+        "377549/1235044"
+      ],
+      "implied_by_caption_counts_and_reported_sensitivity_specificity": {
+        "NPV": [
+          0.8410908509277031,
+          0.8416640051101885
+        ],
+        "PPV": [
+          0.14278954217437595,
+          0.1431955466066564
+        ],
+        "Accuracy": [
+          0.4396803808228494,
+          0.44063243794627677
+        ]
+      }
+    },
+    "Bfix-48w-ABS": {
+      "printed_percent": {
+        "Sensitivity": 39.4,
+        "Specificity": 62.6,
+        "NPV": 70.2,
+        "PPV": 31.7,
+        "Accuracy": 55.6
+      },
+      "compatible_integer_tables_at_caption_counts": 0,
+      "all_metric_prevalence_range": [
+        0.30478711678507475,
+        0.3056879358777054
+      ],
+      "exact_prevalence_fractions": [
+        "157617/517138",
+        "106863/349582"
+      ],
+      "implied_by_caption_counts_and_reported_sensitivity_specificity": {
+        "NPV": [
+          0.8542565390706056,
+          0.854633720613102
+        ],
+        "PPV": [
+          0.15607821933855998,
+          0.15672113388101472
+        ],
+        "Accuracy": [
+          0.5908194491669501,
+          0.5917715062903774
+        ]
+      }
+    },
+    "Bfix-Sust-90d": {
+      "printed_percent": {
+        "Sensitivity": 69.0,
+        "Specificity": 26.0,
+        "NPV": 57.3,
+        "PPV": 36.8,
+        "Accuracy": 42.5
+      },
+      "compatible_integer_tables_at_caption_counts": 0,
+      "all_metric_prevalence_range": [
+        0.38394653288282055,
+        0.38498529411764704
+      ],
+      "exact_prevalence_fractions": [
+        "904287/2355242",
+        "26179/68000"
+      ],
+      "implied_by_caption_counts_and_reported_sensitivity_specificity": {
+        "NPV": [
+          0.8261201629327902,
+          0.8269645804240193
+        ],
+        "PPV": [
+          0.14080913055581332,
+          0.1410857753215994
+        ],
+        "Accuracy": [
+          0.32386943216592995,
+          0.32478748724923495
+        ]
+      }
+    },
+    "Bfix-Sust-180d": {
+      "printed_percent": {
+        "Sensitivity": 57.8,
+        "Specificity": 34.5,
+        "NPV": 56.7,
+        "PPV": 35.6,
+        "Accuracy": 43.5
+      },
+      "compatible_integer_tables_at_caption_counts": 0,
+      "all_metric_prevalence_range": [
+        0.38434161699510927,
+        0.38536402162523065
+      ],
+      "exact_prevalence_fractions": [
+        "615015/1600178",
+        "83113/215674"
+      ],
+      "implied_by_caption_counts_and_reported_sensitivity_specificity": {
+        "NPV": [
+          0.8225298329355608,
+          0.823170731707317
+        ],
+        "PPV": [
+          0.1342487457090045,
+          0.1345564132388707
+        ],
+        "Accuracy": [
+          0.37939476368582115,
+          0.38031281876912615
+        ]
+      }
+    },
+    "Bfix-Sust-ABS": {
+      "printed_percent": {
+        "Sensitivity": 41.0,
+        "Specificity": 58.4,
+        "NPV": 61.3,
+        "PPV": 38.1,
+        "Accuracy": 51.7
+      },
+      "compatible_integer_tables_at_caption_counts": 0,
+      "all_metric_prevalence_range": [
+        0.38401517987815253,
+        0.38502032779712314
+      ],
+      "exact_prevalence_fractions": [
+        "45131/117524",
+        "84475/219404"
+      ],
+      "implied_by_caption_counts_and_reported_sensitivity_specificity": {
+        "NPV": [
+          0.8488744110290268,
+          0.8492330931907971
+        ],
+        "PPV": [
+          0.14755708323103364,
+          0.14805705853418594
+        ],
+        "Accuracy": [
+          0.5574974498469908,
+          0.5584155049302958
+        ]
+      }
+    },
+    "Brov-24w-90d": {
+      "printed_percent": {
+        "Sensitivity": 66.7,
+        "Specificity": 31.2,
+        "NPV": 73.8,
+        "PPV": 24.4,
+        "Accuracy": 40.1
+      },
+      "compatible_integer_tables_at_caption_counts": 0,
+      "all_metric_prevalence_range": [
+        0.2492090909090909,
+        0.2502186711522288
+      ],
+      "exact_prevalence_fractions": [
+        "27413/110000",
+        "29751/118900"
+      ],
+      "implied_by_caption_counts_and_reported_sensitivity_specificity": {
+        "NPV": [
+          0.8415424497731692,
+          0.8422243776268995
+        ],
+        "PPV": [
+          0.14559348947995235,
+          0.14589439173414137
+        ],
+        "Accuracy": [
+          0.3646718803128188,
+          0.3655899353961238
+        ]
+      }
+    },
+    "Brov-24w-180d": {
+      "printed_percent": {
+        "Sensitivity": 54.9,
+        "Specificity": 39.7,
+        "NPV": 72.6,
+        "PPV": 23.3,
+        "Accuracy": 43.5
+      },
+      "compatible_integer_tables_at_caption_counts": 0,
+      "all_metric_prevalence_range": [
+        0.24933880198173153,
+        0.250263515713073
+      ],
+      "exact_prevalence_fractions": [
+        "254355/1020118",
+        "478179/1910702"
+      ],
+      "implied_by_caption_counts_and_reported_sensitivity_specificity": {
+        "NPV": [
+          0.8330813172043011,
+          0.8336967460583696
+        ],
+        "PPV": [
+          0.13789557865874558,
+          0.13828205421480042
+        ],
+        "Accuracy": [
+          0.41927915674940497,
+          0.42023121387283235
+        ]
+      }
+    },
+    "Brov-24w-ABS": {
+      "printed_percent": {
+        "Sensitivity": 39.4,
+        "Specificity": 59.2,
+        "NPV": 74.6,
+        "PPV": 24.3,
+        "Accuracy": 54.2
+      },
+      "compatible_integer_tables_at_caption_counts": 0,
+      "all_metric_prevalence_range": [
+        0.2490453269659691,
+        0.2500517928286853
+      ],
+      "exact_prevalence_fractions": [
+        "750131/3012026",
+        "62763/251000"
+      ],
+      "implied_by_caption_counts_and_reported_sensitivity_specificity": {
+        "NPV": [
+          0.8471538197228267,
+          0.847557487701636
+        ],
+        "PPV": [
+          0.14496149983260798,
+          0.14553990610328638
+        ],
+        "Accuracy": [
+          0.5618837130227814,
+          0.5628357701462088
+        ]
+      }
+    },
+    "Brov-48w-90d": {
+      "printed_percent": {
+        "Sensitivity": 66.7,
+        "Specificity": 32.3,
+        "NPV": 74.2,
+        "PPV": 25.0,
+        "Accuracy": 41.0
+      },
+      "compatible_integer_tables_at_caption_counts": 0,
+      "all_metric_prevalence_range": [
+        0.25210426149741016,
+        0.25310682338648116
+      ],
+      "exact_prevalence_fractions": [
+        "51397/203872",
+        "753335/2976352"
+      ],
+      "implied_by_caption_counts_and_reported_sensitivity_specificity": {
+        "NPV": [
+          0.8461135004720445,
+          0.8467657525643709
+        ],
+        "PPV": [
+          0.14760778789555767,
+          0.14791498791297342
+        ],
+        "Accuracy": [
+          0.37402244134648077,
+          0.3749404964297858
+        ]
+      }
+    },
+    "Brov-48w-180d": {
+      "printed_percent": {
+        "Sensitivity": 54.9,
+        "Specificity": 39.6,
+        "NPV": 72.3,
+        "PPV": 23.5,
+        "Accuracy": 43.5
+      },
+      "compatible_integer_tables_at_caption_counts": 0,
+      "all_metric_prevalence_range": [
+        0.25174326663263147,
+        0.25264055199017255
+      ],
+      "exact_prevalence_fractions": [
+        "80869/321236",
+        "88023/348412"
+      ],
+      "implied_by_caption_counts_and_reported_sensitivity_specificity": {
+        "NPV": [
+          0.8327300277801162,
+          0.8333473401126145
+        ],
+        "PPV": [
+          0.1376989333181222,
+          0.13808463251670378
+        ],
+        "Accuracy": [
+          0.4184291057463448,
+          0.4193811628697722
+        ]
+      }
+    },
+    "Brov-48w-ABS": {
+      "printed_percent": {
+        "Sensitivity": 39.4,
+        "Specificity": 60.0,
+        "NPV": 74.6,
+        "PPV": 25.0,
+        "Accuracy": 54.8
+      },
+      "compatible_integer_tables_at_caption_counts": 0,
+      "all_metric_prevalence_range": [
+        0.2519303044094247,
+        0.25290713221785743
+      ],
+      "exact_prevalence_fractions": [
+        "450597/1788578",
+        "756599/2991608"
+      ],
+      "implied_by_caption_counts_and_reported_sensitivity_specificity": {
+        "NPV": [
+          0.8488846110293286,
+          0.8492817554575274
+        ],
+        "PPV": [
+          0.1474293496765407,
+          0.1480218281036835
+        ],
+        "Accuracy": [
+          0.5686841210472628,
+          0.5696361781706902
+        ]
+      }
+    },
+    "Brov-Sust-90d": {
+      "printed_percent": {
+        "Sensitivity": 69.4,
+        "Specificity": 24.3,
+        "NPV": 62.1,
+        "PPV": 30.7,
+        "Accuracy": 39.0
+      },
+      "compatible_integer_tables_at_caption_counts": 0,
+      "all_metric_prevalence_range": [
+        0.3254714285714286,
+        0.3264851776002149
+      ],
+      "exact_prevalence_fractions": [
+        "22783/70000",
+        "155595/476576"
+      ],
+      "implied_by_caption_counts_and_reported_sensitivity_specificity": {
+        "NPV": [
+          0.8181572912451099,
+          0.819074522464353
+        ],
+        "PPV": [
+          0.1387916534072828,
+          0.13906079359301055
+        ],
+        "Accuracy": [
+          0.31003060183611014,
+          0.31094865691941515
+        ]
+      }
+    },
+    "Brov-Sust-180d": {
+      "printed_percent": {
+        "Sensitivity": 58.4,
+        "Specificity": 32.0,
+        "NPV": 61.4,
+        "PPV": 29.3,
+        "Accuracy": 40.6
+      },
+      "compatible_integer_tables_at_caption_counts": 0,
+      "all_metric_prevalence_range": [
+        0.3251366459627329,
+        0.326190349531509
+      ],
+      "exact_prevalence_fractions": [
+        "52347/161000",
+        "453751/1391062"
+      ],
+      "implied_by_caption_counts_and_reported_sensitivity_specificity": {
+        "NPV": [
+          0.8134161237785016,
+          0.8142015440877692
+        ],
+        "PPV": [
+          0.13111406106402532,
+          0.1314525196769907
+        ],
+        "Accuracy": [
+          0.35902754165249917,
+          0.35997959877592656
+        ]
+      }
+    },
+    "Brov-Sust-ABS": {
+      "printed_percent": {
+        "Sensitivity": 41.3,
+        "Specificity": 55.3,
+        "NPV": 66.1,
+        "PPV": 30.9,
+        "Accuracy": 50.8
+      },
+      "compatible_integer_tables_at_caption_counts": 0,
+      "all_metric_prevalence_range": [
+        0.3254148423988408,
+        0.3264334925897756
+      ],
+      "exact_prevalence_fractions": [
+        "417709/1283620",
+        "884119/2708420"
+      ],
+      "implied_by_caption_counts_and_reported_sensitivity_specificity": {
+        "NPV": [
+          0.8424068767908309,
+          0.8427910375060886
+        ],
+        "PPV": [
+          0.13961712923810257,
+          0.14007392576620978
+        ],
+        "Accuracy": [
+          0.5315878952737164,
+          0.5325059503570214
+        ]
+      }
+    }
+  }
+}

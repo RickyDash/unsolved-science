@@ -1,0 +1,86 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "HLTH-20771",
+  "title": "Patient-level compatibility of the stated EDSS-6 denominator with 18 published PIRA definitions",
+  "entrypoint": {
+    "script": "audit.py",
+    "command": "python audit.py /tmp/portaccio-pira.xml --fetch --out /tmp/portaccio-pira-result.json",
+    "expected_runtime_minutes": 0.2
+  },
+  "environment": {
+    "python": "3.12.14",
+    "requirements": "requirements.txt",
+    "hardware": "CPU"
+  },
+  "random_seed": 0,
+  "deterministic_notes": "All integer 2x2 candidates consistent with rounded sensitivity and specificity are enumerated. Prevalence extrema are computed exactly as fractions; an independent HTML/HiGHS implementation checks them.",
+  "datasets": [
+    {
+      "name": "Portaccio et al. Neurology 2025, Table 1 and clinical milestone caption",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12477792/fullTextXML",
+      "version": "PMC12477792, PMID 40982769, doi:10.1212/WNL.0000000000213977, published September 2025",
+      "sha256": "98d6241eab10e0f393164a26de4f951c586464b76e6fab11c4eae45d97685cbd",
+      "license": "CC BY 4.0"
+    }
+  ],
+  "files": [
+    {
+      "path": "audit.py",
+      "sha256": "fbb246d462ea91cd118f59d0ce4fa6fb1cd1991197489f5db8ca02350cd72061"
+    },
+    {
+      "path": "crosscheck.py",
+      "sha256": "75e3d554263f6c4f83c3d8909edc934340b60e6a1a4e8a6ce9e7620116e97a7c"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "55fd7bd620a2459c61ab127ffbe05e77b079ece31f983ada42fb7967b8ec8baf"
+    },
+    {
+      "path": "REPORT.md",
+      "sha256": "7cfe84f57ce25b5433940352c15820b2d4822db6cbee60956499976b5f57c410"
+    },
+    {
+      "path": "result.json",
+      "sha256": "018b578a75a7e8b0f8d744281f106700404d0d7a6719d46e1ad323625b5f1abc"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "Definitions audited",
+      "value": 18,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Whole-caption-cohort compatible definitions",
+      "value": 0,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Rows individually feasible at some prevalence",
+      "value": 18,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "EDSS-6 proportion in the caption",
+      "value": 0.14964297857871472,
+      "tolerance": 1e-09,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Lower feasible prevalence for recommended definition",
+      "value": 0.2492090909090909,
+      "tolerance": 1e-09,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Upper feasible prevalence for recommended definition",
+      "value": 0.2502186711522288,
+      "tolerance": 1e-09,
+      "output_file": "result.json"
+    }
+  ]
+}

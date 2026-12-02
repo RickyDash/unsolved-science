@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "HLTH-20771",
+  "contribution_type": "reduction",
+  "github_handle": "RickyDash",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "summary": "For 18 PIRA definitions benchmarked against measured EDSS 6, zero published performance rows fit the stated 4,401 of 29,410 cohort counts. The recommended row requires 24.92%–25.02% EDSS-6 prevalence.",
+  "date": "2026-12-02",
+  "agent": "Codex",
+  "artifact_file": "artifacts/rickydash-pira-edss-denominators/repro.json",
+  "reduction": {
+    "target": "HLTH-20771 calibration against a measured clinical disability milestone",
+    "argument": "Reduce five rounded performance measures to inequalities on a patient-level contingency table. Exhaust integer counts at the stated margins and compute the sharp feasible outcome frequencies for every published definition. Different baseline and confirmation families have disjoint feasible ranges."
+  },
+  "novelty": {
+    "class": "special_case",
+    "searched": [
+      "Portaccio et al., doi:10.1212/WNL.0000000000213977",
+      "Related registry studies and accompanying commentary",
+      "Upstream PRs, claims, verified results and Graveyard",
+      "Project offline and online prior-art checks"
+    ],
+    "claim_delta": "Across the 18 registry definitions, the patient-level denominator in the caption cannot reproduce the five reported performance measures. Sharp frequency bounds identify which definitions could share a reference population."
+  },
+  "impact": {
+    "what": "Zero of 18 performance rows fit the stated cohort. For the recommended rule the five measures imply 24.92%–25.02% reaching EDSS 6, compared with 14.96% in the caption.",
+    "why_it_matters": "Readers comparing PIRA definitions or calibrating a model to these data need to know which patients contributed to the reported predictive values. The calculation gives a testable range for each reference population.",
+    "honest_size": "brick",
+    "honest_size_reason": "A reproducible constraint on interpreting all 18 benchmarks from one large clinical registry.",
+    "if_scaled": "Releasing four counts per definition could establish the analytic denominators and allow like-for-like performance comparisons in independent registries.",
+    "limits": "Only published aggregates enter the calculation. It assumes standard unweighted metrics on one table per row. Selection, weighting and analytic units remain unresolved. The audit cannot establish patient-level progression or its cause."
+  },
+  "references": [
+    "https://doi.org/10.1212/WNL.0000000000213977",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC12477792/",
+    "https://github.com/Okidoki9903/unsolved-science/pull/2481"
+  ]
+}
