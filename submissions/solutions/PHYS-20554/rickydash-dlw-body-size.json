@@ -18,5 +18,22 @@
     "https://doi.org/10.25532/opara-1565",
     "https://opara.zih.tu-dresden.de/items/5d25a28e-a9f7-4b05-8671-12fa52424dfe/full",
     "https://doi.org/10.3389/felec.2021.668619"
-  ]
+  ],
+  "novelty": {
+    "class": "new_result",
+    "claim_delta": "The authors report raw errors and correlations with doubly labelled water. We test the added held-out information beyond fat-free mass, both on each sensor's cohort and on the same complete cohort.",
+    "searched": [
+      "OPARA-1565 data, variable dictionary and study abstract",
+      "Free-living wrist energy validation against DLW",
+      "Upstream PRs, claims, verified, milestones and Graveyard"
+    ]
+  },
+  "impact": {
+    "what": "Adding Garmin to fat-free mass reduced held-out energy error by 86 kcal/day in 47 adults and by 23 in the 28 with every sensor output.",
+    "why_it_matters": "Wearable estimates can correlate with expenditure partly through body size. The additional held-out error reduction quantifies what that specific output contributes.",
+    "honest_size": "ant",
+    "honest_size_reason": "A small internally cross-validated analysis of one released cohort.",
+    "if_scaled": "A new cohort could test whether wearable outputs improve prediction beyond body-size measurements across different wear protocols.",
+    "limits": "Ten-day averages from 56 adults with different missing data by device. Internal cross-validation, model choice and complete-case selection limit transfer."
+  }
 }

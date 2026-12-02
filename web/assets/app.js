@@ -1426,6 +1426,14 @@ function renderProblemModal(p) {
 
     ${externalSolvedBox(p)}
 
+    ${p.toy_risk ? `<div class="dead-box" style="margin-bottom:1rem"><div class="dead-box-lbl">Toy-risk warning · small cases earn 0 points</div>${(p.do_not || []).map(x => `<p style="margin:0.25rem 0">${esc(x)}</p>`).join("")}</div>` : ""}
+
+    ${p.frontier ? `<div class="plain-box" style="margin-bottom:1rem"><div class="plain-box-lbl">Frontier record · beat this</div><p class="plain-box-txt"><strong>Current record:</strong> ${esc(p.frontier.best_known)} (${esc(p.frontier.quantity)}; as of ${esc(p.frontier.as_of)})</p><p class="plain-box-txt"><strong>Beat this:</strong> ${esc(p.frontier.beat_this)}</p><p class="lb-note" style="margin:0.25rem 0 0">Source: ${esc(p.frontier.source)}${p.frontier.checker ? ` · Checker: <code>${esc(p.frontier.checker)}</code>` : ""}</p></div>` : ""}
+
+    ${Array.isArray(p.bounties) && p.bounties.length ? `<div class="plain-box" style="margin-bottom:1rem"><div class="plain-box-lbl">Third-party bounties (external)</div>${p.bounties.map(b => `<p class="plain-box-txt"><strong>${esc(b.funder)} · ${esc(b.amount)}:</strong> ${esc(b.condition)} · <a href="${esc(b.url)}" target="_blank" rel="noopener">View bounty ↗</a></p><p class="lb-note" style="margin:0 0 0.4rem">${esc(b.attribution)}</p>`).join("")}</div>` : ""}
+
+    ${(verifiedEntries().filter(v => v.problem_id === p.id && v.impact).slice(0, 2).map(v => vfImpactBlock(v)).join(""))}
+
     <div class="plain-box">
       <div class="plain-box-lbl">${tr.plain_box_lbl}</div>
       <p class="plain-box-txt">${esc(plain)}</p>
@@ -1805,7 +1813,7 @@ let state = {
   empiricalTrack: { counts: { computational_candidates: 0, wet_lab_ready: 0, experimentally_confirmed: 0, experimentally_refuted: 0, predictions: 0, confirmations: 0, problems_in_track: 0 }, problems: [], predictions: [], confirmations: [] },
   loadedShards: new Set(), shardPromises: {}, flagship: [], byDomain: {}, allLoaded: [],
   streaming: false, activeProblem: null, activeProfile: null, ready: false,
-  gyQ: "", gyCat: "", vfKind: "all", vfDomain: "", verified: { counts: { lean4: 0, machine: 0, total: 0, problems: 0 }, entries: [] }
+  gyQ: "", gyCat: "", vfKind: "all", vfNovelty: "discovery", vfDomain: "", verified: { counts: { lean4: 0, machine: 0, total: 0, problems: 0 }, entries: [] }
 };
 if (!I18N[state.lang]) state.lang = "en";
 
@@ -1827,7 +1835,7 @@ const SOURCES = {
 };
 const NEEDS = {
   home: ["stats", "manifest", "narratives", "impactContext", "flagship", "graveyard", "milestones", "externalResults", "swarm", "leanLibs", "insilico", "verified", "empiricalTrack"],
-  problems: ["stats", "manifest", "narratives", "impactContext", "flagship", "graveyard", "milestones", "externalResults", "leanLibs", "insilico", "empiricalTrack"],
+  problems: ["stats", "manifest", "narratives", "impactContext", "flagship", "graveyard", "milestones", "externalResults", "leanLibs", "insilico", "verified", "empiricalTrack"],
   map: ["stats", "manifest", "narratives", "impactContext", "flagship", "subfields", "graveyard", "milestones", "externalResults", "leanLibs", "insilico"],
   graveyard: ["graveyard"],
   leaderboard: ["leaderboard"],
@@ -2213,13 +2221,54 @@ function citeVerified(btn, text) {
     copyText(btn, text);
   }
 }
+const VF_NOVELTY_LABELS = {
+  new_result: "New result",
+  record_improvement: "Beats the record",
+  contested_claim_check: "Checks a disputed claim",
+  special_case: "Small case",
+  known_reformalization: "Known result, re-checked",
+  reproduction: "Reproduction",
+  assumed_core_step: "Assumes the hard step",
+  unlabeled: "Pending novelty audit"
+};
+const VF_DISCOVERY_CLASSES = new Set(["new_result", "record_improvement", "contested_claim_check"]);
+function vfNoveltyBadge(e) {
+  const cls = (e && e.novelty_class) || "unlabeled";
+  const lbl = VF_NOVELTY_LABELS[cls] || e.novelty_label || cls;
+  const rung = e && e.display_rung === "checks a reduction only"
+    ? ' <span class="vf-review-chip vf-review-disputed">Checks a reduction only</span>'
+    : "";
+  return `<span class="vf-review-chip vf-nov-${esc(cls)}">${esc(lbl)}</span>${rung}`;
+}
+
+const HONEST_SIZE_META = {
+  ant: { label: "Ant · small case/bound", svg: '<svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><circle cx="4" cy="8" r="2"/><circle cx="8" cy="8" r="2.2"/><circle cx="12.2" cy="8" r="2.4"/></svg>' },
+  brick: { label: "Brick · reusable piece", svg: '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="2" y="5" width="12" height="6" rx="1"/></svg>' },
+  wall: { label: "Wall · record or question answered", svg: '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><rect x="2" y="3" width="12" height="10" rx="1"/><path d="M2 8h12M8 3v5M5 8v5M11 8v5"/></svg>' },
+  landmark: { label: "Landmark · expert-confirmed", svg: '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 2l5 4v7H3V6l5-4zM6 13V9h4v4"/></svg>' }
+};
+function vfImpactBlock(e) {
+  const imp = e && e.impact;
+  if (!imp || !imp.what) return "";
+  const rawSize = imp.displayed_size || (imp.honest_size === "landmark" && (e.tier_rank || 1) < 4 ? "wall" : imp.honest_size) || "ant";
+  const meta = HONEST_SIZE_META[rawSize] || HONEST_SIZE_META.ant;
+  const pending = imp.landmark_pending_expert_confirmation ? " (landmark pending T4+ review)" : "";
+  const authorNote = imp.author ? ` · <em>${esc(imp.author)}</em>` : "";
+  return `<div class="vf-impact-box" style="margin:0.55rem 0;padding:0.6rem 0.75rem;border:1px solid var(--border,rgba(255,255,255,.12));border-radius:8px;font-size:0.88rem">
+    <div style="display:flex;align-items:center;gap:0.4rem;margin-bottom:0.3rem;font-weight:600">${meta.svg}<span>${esc(meta.label)}${esc(pending)}</span><span style="font-weight:400;opacity:0.75">${authorNote}</span></div>
+    <p style="margin:0 0 0.3rem"><strong>Plain summary:</strong> ${esc(imp.what)}</p>
+    ${imp.if_scaled ? `<p style="margin:0 0 0.25rem;opacity:0.9"><strong>If scaled:</strong> ${esc(imp.if_scaled)}</p>` : ""}
+    ${imp.limits ? `<p style="margin:0;opacity:0.8"><strong>Limits:</strong> ${esc(imp.limits)}</p>` : ""}
+  </div>`;
+}
+
 function renderVfRow(e, u, compact) {
   const title = e.title || e.problem_id;
   if (compact) {
     return `<li class="vf-home-row">
       <div class="vf-id"><a href="${esc(e.problem_path)}">${esc(e.problem_id)}</a></div>
       <h3 class="vf-home-title"><a href="${esc(e.problem_path)}">${esc(title)}</a></h3>
-      <div class="vf-home-side">${vfBadge(e, u)}<a class="vf-handle" href="${esc(e.handle_url)}" target="_blank" rel="noopener">@${esc(e.handle)}</a></div>
+      <div class="vf-home-side">${vfNoveltyBadge(e)}${vfBadge(e, u)}<a class="vf-handle" href="${esc(e.handle_url)}" target="_blank" rel="noopener">@${esc(e.handle)}</a></div>
     </li>`;
   }
   const summary = e.summary ? `<p class="vf-summary">${esc(e.summary)}</p>` : "";
@@ -2227,8 +2276,10 @@ function renderVfRow(e, u, compact) {
     <div class="vf-id"><a href="${esc(e.problem_path)}">${esc(e.problem_id)}</a></div>
     <div>
       <h3 class="vf-title"><a href="${esc(e.problem_path)}">${esc(title)}</a></h3>
+      ${vfImpactBlock(e)}
       ${summary}
       <div class="vf-meta">
+        ${vfNoveltyBadge(e)}
         ${credibilityTierBadge(e.tier || "T1", e.tier_label)}
         ${vfBadge(e, u)}
         ${vfEvidenceBadge(e, u)}
@@ -2271,12 +2322,20 @@ function renderVerifiedHome() {
   if (!host) return;
   const u = ui();
   const c = verifiedCounts();
-  const list = verifiedEntries().slice(0, 6);
+  const all = verifiedEntries();
+  const discovery = all.filter(e => VF_DISCOVERY_CLASSES.has(e.novelty_class));
+  const rechecked = all.filter(e => !VF_DISCOVERY_CLASSES.has(e.novelty_class));
+  const list = (discovery.length ? discovery : all).slice(0, 6);
+  const splitNote = `<p class="lb-note" style="margin:0 0 0.75rem"><strong>${discovery.length.toLocaleString()}</strong> new or record result${discovery.length === 1 ? "" : "s"} · <strong>${rechecked.length.toLocaleString()}</strong> re-checked, known, small-case, or pending novelty audit (of ${(c.total || all.length).toLocaleString()} machine-checked).</p>`;
   host.innerHTML = list.length
-    ? `<ol class="vf-home-list">${list.map(e => renderVfRow(e, u, true)).join("")}</ol>`
+    ? `${splitNote}<ol class="vf-home-list">${list.map(e => renderVfRow(e, u, true)).join("")}</ol>`
     : `<p class="vf-empty">${esc(u.vf_empty)}</p>`;
   const cta = $("vf-home-cta");
-  if (cta) cta.innerHTML = `${esc(u.vf_cta)} <span class="cta-count">${(c.total || 0).toLocaleString()}</span> <span aria-hidden="true">→</span>`;
+  if (cta) cta.innerHTML = `${esc(u.vf_cta)} <span class="cta-count">${discovery.length.toLocaleString()} new · ${(c.total || 0).toLocaleString()} total</span> <span aria-hidden="true">→</span>`;
+}
+function setVfNovelty(mode) {
+  state.vfNovelty = mode;
+  renderVerified();
 }
 function setVfFilter(kind) {
   state.vfKind = kind;
@@ -2300,14 +2359,19 @@ function renderVerified() {
   const u = ui();
   const c = verifiedCounts();
   const kind = state.vfKind || "all";
+  const novMode = state.vfNovelty || "discovery";
   const evFilter = state.vfEvidence || "all";
   const minTier = state.vfMinTier || 0;
   const domain = state.vfDomain || "";
   const all = verifiedEntries();
+  const newOrRecordCount = all.filter(e => VF_DISCOVERY_CLASSES.has(e.novelty_class)).length;
+  const recheckedCount = all.length - newOrRecordCount;
   const rows = all
     .filter(e => {
       const rank = typeof e.tier_rank === "number" ? e.tier_rank : credibilityTierRank(e.tier || "T1");
-      return (kind === "all" || e.kind === kind) &&
+      const novOk = novMode === "all" || VF_DISCOVERY_CLASSES.has(e.novelty_class);
+      return novOk &&
+        (kind === "all" || e.kind === kind) &&
         (evFilter === "all" || vfEvidenceLevel(e) === evFilter) &&
         rank >= minTier &&
         (!domain || e.domain === domain);
@@ -2323,12 +2387,16 @@ function renderVerified() {
   const presentEv = evLevels.filter(lvl => all.some(e => vfEvidenceLevel(e) === lvl));
   const loc = state.lang;
   host.innerHTML = `
-    <div class="vf-counts" aria-label="${esc(u.vf_showing(c.total, c.total))}">
+    <div class="vf-counts" aria-label="${esc(u.vf_showing(rows.length, all.length))}">
+      <div class="vf-count"><span class="vf-count-num">${newOrRecordCount.toLocaleString(loc)}</span><span class="vf-count-lbl">New or record</span></div>
+      <div class="vf-count"><span class="vf-count-num">${recheckedCount.toLocaleString(loc)}</span><span class="vf-count-lbl">Re-checked / known / other</span></div>
       <div class="vf-count"><span class="vf-count-num">${(c.lean4 || 0).toLocaleString(loc)}</span><span class="vf-count-lbl">${esc(u.vf_count_lean4)}</span></div>
       <div class="vf-count"><span class="vf-count-num">${(c.machine || 0).toLocaleString(loc)}</span><span class="vf-count-lbl">${esc(u.vf_count_machine)}</span></div>
       <div class="vf-count"><span class="vf-count-num">${(c.problems || 0).toLocaleString(loc)}</span><span class="vf-count-lbl">${esc(u.vf_count_problems)}</span></div>
     </div>
     <div class="vf-filters" role="toolbar" aria-label="${esc(u.vf_title)}">
+      ${[["discovery", `New or record (${newOrRecordCount})`], ["all", `All machine-checked (${all.length})`]].map(([m, label]) =>
+        `<button type="button" class="vf-chip${novMode === m ? " is-on" : ""}" aria-pressed="${novMode === m}" onclick="setVfNovelty('${m}')">${esc(label)}</button>`).join("")}
       ${[["all", u.vf_all], ["lean4", u.vf_filter_lean4], ["machine", u.vf_filter_machine]].map(([k, label]) =>
         `<button type="button" class="vf-chip${kind === k ? " is-on" : ""}" aria-pressed="${kind === k}" onclick="setVfFilter('${k}')">${esc(label)}</button>`).join("")}
       ${[[0, "All tiers"], [2, "T2+ only"], [4, "T4+ only"]].map(([rank, lbl]) =>
@@ -2338,7 +2406,7 @@ function renderVerified() {
       ${domains.map(d => `<button type="button" class="vf-chip${domain === d ? " is-on" : ""}" aria-pressed="${domain === d}" onclick="setVfDomain(${JSON.stringify(domain === d ? "" : d)})">${esc(t().domains[d] || d)}</button>`).join("")}
     </div>
     <p class="page-sub" style="margin:0 0 1rem">${esc(u.vf_showing(rows.length, all.length))}</p>
-    ${rows.length ? `<ol class="vf-list">${rows.map(e => renderVfRow(e, u, false)).join("")}</ol>` : `<p class="vf-empty">${esc(u.vf_empty)}</p>`}
+    ${rows.length ? `<ol class="vf-list">${rows.map(e => renderVfRow(e, u, false)).join("")}</ol>` : `<p class="vf-empty">No entries in "New or record" match this filter yet. Toggle "All machine-checked" to view re-checked, known, and small-case entries.</p>`}
   `;
 }
 
