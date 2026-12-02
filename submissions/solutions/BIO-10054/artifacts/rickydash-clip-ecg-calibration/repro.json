@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10054",
+  "title": "Transferring a fingertip-clip heartbeat-counting correction to a held-out ECG-scored study",
+  "entrypoint": {
+    "script": "calibrate.py",
+    "command": "python calibrate.py /tmp/murphy-count-source --fetch --out /tmp/murphy-count-result.json",
+    "expected_runtime_minutes": 1
+  },
+  "environment": {
+    "python": "3.12",
+    "requirements": "requirements.txt",
+    "hardware": "CPU"
+  },
+  "random_seed": 20772,
+  "deterministic_notes": "Fixed OSF file hashes, all 67 and 31 paired rows in archive order, independent study-wise resampling. NumPy PCG64 draws the 9,999 training index rows, then the 9,999 test index rows. Stored numbers rounded to eight decimals.",
+  "datasets": [
+    {
+      "name": "Murphy et al., Study One SPSS participant condition scores",
+      "url": "https://osf.io/download/4mknq/?direct&mode=render",
+      "sha256": "285cca831cd7ad6e81b8393d3e659eb41e99ebc6a87b0d888c79fdb2e520e2b7",
+      "version": "OSF version 1, 2019-08-14, 23483 bytes",
+      "license": "Public OSF release. The project leaves the dataset license unspecified."
+    },
+    {
+      "name": "Murphy et al., Study Two SPSS participant condition scores",
+      "url": "https://osf.io/download/wkv4q/?direct&mode=render",
+      "sha256": "68de723817640c9cfb6f8ba99d8a8419cc69281d8c9cf96654fa132a8c31a3b2",
+      "version": "OSF version 1, 2019-08-14, 13164 bytes",
+      "license": "Public OSF release. The project leaves the dataset license unspecified."
+    }
+  ],
+  "files": [
+    {
+      "path": "calibrate.py",
+      "sha256": "28f8c9e3b6ffb7db37c45718a913e82ec4f42a6c4551709518c48c461b381b33"
+    },
+    {
+      "path": "crosscheck.py",
+      "sha256": "a91aa71712efad1c304379fc4e521bf88c87b41ea7d6acbe43f30634ec7547be"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "f4dd1dffaad3e321207123a5a03448d48226656c3f211c880cc84dbfe9ad9d48"
+    },
+    {
+      "path": "result.json",
+      "sha256": "227964e7105de077cde1789f0ff24d8cc7f8ea7538446cd697bb45d2dc7d6cfd"
+    },
+    {
+      "path": "REPORT.md",
+      "sha256": "a111f775d0b410b78d43c0651d7ac80f8565403d598c12c1945d4083128aafe0"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "Held-out raw minus offset RMSE, score points",
+      "value": 5.20720935,
+      "tolerance": 1e-06,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Number closer to ECG-only score after correction",
+      "value": 18,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Study Two hard vs ECG-only paired d_z",
+      "value": 0.69166511,
+      "tolerance": 1e-06,
+      "output_file": "result.json"
+    }
+  ]
+}

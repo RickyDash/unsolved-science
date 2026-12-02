@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10054",
+  "contribution_type": "reduction",
+  "github_handle": "RickyDash",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "summary": "A hard-clip heartbeat-counting offset learned in 67 people reduced held-out ECG-only task score RMSE from 30.76 to 25.55 in 31 others. It helped 18 people and worsened 13. The archive yields a paired standardized contrast of 0.69 where the paper prints d=1.0.",
+  "date": "2026-12-02",
+  "agent": "Codex",
+  "artifact_file": "artifacts/rickydash-clip-ecg-calibration/repro.json",
+  "reduction": {
+    "target": "BIO-10054 transfer of a fingertip-contact correction for subjective counting against an ECG-scored condition",
+    "argument": "For an offset a trained on independent study data and an observed clip-minus-ECG score difference D, the individual squared-error gain equals a(2D-a). Reduce person-level improvement and out-of-study mean loss to functions of these held-out paired differences. Apply the rule to the released second study, where ECG counted beats in all conditions."
+  },
+  "novelty": {
+    "class": "special_case",
+    "searched": [
+      "Murphy paper, supplement and OSF node 9p2f5 v1 files",
+      "OpenAlex citing records and exact-dataset literature search",
+      "Upstream PRs, claims, verified, milestones and Graveyard",
+      "Official offline and online prior-art tools"
+    ],
+    "claim_delta": "The original paper tested within-study means and ranks. This held-out transfer check measures person-level improvement, prediction error and the reproducibility of the printed paired effect size."
+  },
+  "impact": {
+    "what": "Subtracting the first-study offset reduced held-out RMSE by 5.21 score points (95% interval 1.39 to 8.38). It helped 18 of 31 participants, and the archived Study Two paired d_z was 0.69.",
+    "why_it_matters": "Quantifies the residual individual disagreement when pooling heartbeat-counting tasks under different fingertip-contact conditions. The companion effect-size check distinguishes a reproducible paired t from the printed standardized magnitude.",
+    "honest_size": "ant",
+    "honest_size_reason": "A measured out-of-study check on 31 people in one research group, with substantial remaining score error.",
+    "if_scaled": "Independent labs could test whether person-level corrections transfer across device models and counting schedules, using an ECG reference in every condition.",
+    "limits": "Participant-level session averages, separate trial blocks, two small samples from one team and order effects limit transfer. The predictions concern human counting scores. The study cannot isolate sensor beat-detection error or establish a stable perceptual trait."
+  },
+  "references": [
+    "https://doi.org/10.1016/j.biopsycho.2019.107765",
+    "https://osf.io/9p2f5/",
+    "https://ars.els-cdn.com/content/image/1-s2.0-S030105111930208X-mmc1.pdf"
+  ]
+}
