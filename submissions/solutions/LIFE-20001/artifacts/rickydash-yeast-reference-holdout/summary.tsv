@@ -1,0 +1,5 @@
+release	database	focal	all_focal_positive_cc_rows	focal_direct_rows	focal_rows_with_other_pmid	products	terms	target_pairs	exact_retained	exact_without_support	same_context_retained	ontology_compatible_retained
+2024-01-17	sgd	PMID:14562095	1956	1956	0	1472	23	1946	684	1262	676	961
+2024-01-17	pombase	PMID:16823372	6552	6552	0	4056	21	6550	527	6023	421	1027
+2026-05-19	sgd	PMID:14562095	2052	1942	0	1467	22	1932	718	1214	708	989
+2026-05-19	pombase	PMID:16823372	6611	6280	0	3939	21	6279	548	5731	432	1062

@@ -1,0 +1,88 @@
+release	database	focal	term	term_name	target_pairs	exact_retained	exact_without_support	same_context_retained	ontology_compatible_retained
+2024-01-17	sgd	PMID:14562095	GO:0000324	fungal-type vacuole	56	27	29	27	33
+2024-01-17	sgd	PMID:14562095	GO:0000329	fungal-type vacuole membrane	24	18	6	18	18
+2024-01-17	sgd	PMID:14562095	GO:0000922	spindle pole	1	0	1	0	0
+2024-01-17	sgd	PMID:14562095	GO:0005634	nucleus	536	147	389	144	190
+2024-01-17	sgd	PMID:14562095	GO:0005730	nucleolus	50	24	26	23	26
+2024-01-17	sgd	PMID:14562095	GO:0005737	cytoplasm	880	220	660	218	408
+2024-01-17	sgd	PMID:14562095	GO:0005739	mitochondrion	183	139	44	139	151
+2024-01-17	sgd	PMID:14562095	GO:0005768	endosome	14	4	10	4	6
+2024-01-17	sgd	PMID:14562095	GO:0005777	peroxisome	3	2	1	2	3
+2024-01-17	sgd	PMID:14562095	GO:0005783	endoplasmic reticulum	103	76	27	76	81
+2024-01-17	sgd	PMID:14562095	GO:0005794	Golgi apparatus	12	2	10	2	4
+2024-01-17	sgd	PMID:14562095	GO:0005811	lipid droplet	9	6	3	4	6
+2024-01-17	sgd	PMID:14562095	GO:0005816	spindle pole body	5	0	5	0	0
+2024-01-17	sgd	PMID:14562095	GO:0005829	cytosol	2	0	2	0	0
+2024-01-17	sgd	PMID:14562095	GO:0005874	microtubule	1	0	1	0	1
+2024-01-17	sgd	PMID:14562095	GO:0005886	plasma membrane	1	0	1	0	0
+2024-01-17	sgd	PMID:14562095	GO:0005933	cellular bud	13	1	12	1	9
+2024-01-17	sgd	PMID:14562095	GO:0005935	cellular bud neck	24	17	7	17	18
+2024-01-17	sgd	PMID:14562095	GO:0015629	actin cytoskeleton	1	0	1	0	1
+2024-01-17	sgd	PMID:14562095	GO:0015630	microtubule cytoskeleton	1	0	1	0	1
+2024-01-17	sgd	PMID:14562095	GO:0030136	clathrin-coated vesicle	16	0	16	0	4
+2024-01-17	sgd	PMID:14562095	GO:0030137	COPI-coated vesicle	10	0	10	0	0
+2024-01-17	sgd	PMID:14562095	GO:0034399	nuclear periphery	1	1	0	1	1
+2024-01-17	pombase	PMID:16823372	GO:0000324	fungal-type vacuole	35	2	33	1	5
+2024-01-17	pombase	PMID:16823372	GO:0000329	fungal-type vacuole membrane	41	4	37	4	4
+2024-01-17	pombase	PMID:16823372	GO:0005628	prospore membrane	2	0	2	0	0
+2024-01-17	pombase	PMID:16823372	GO:0005634	nucleus	2103	267	1836	222	560
+2024-01-17	pombase	PMID:16823372	GO:0005635	nuclear envelope	79	4	75	4	22
+2024-01-17	pombase	PMID:16823372	GO:0005730	nucleolus	219	14	205	13	20
+2024-01-17	pombase	PMID:16823372	GO:0005737	cytoplasm	446	39	407	22	107
+2024-01-17	pombase	PMID:16823372	GO:0005739	mitochondrion	421	51	370	47	64
+2024-01-17	pombase	PMID:16823372	GO:0005783	endoplasmic reticulum	366	11	355	10	32
+2024-01-17	pombase	PMID:16823372	GO:0005789	endoplasmic reticulum membrane	2	0	2	0	0
+2024-01-17	pombase	PMID:16823372	GO:0005794	Golgi apparatus	205	19	186	19	23
+2024-01-17	pombase	PMID:16823372	GO:0005829	cytosol	2110	23	2087	18	31
+2024-01-17	pombase	PMID:16823372	GO:0005938	cell cortex	10	0	10	0	2
+2024-01-17	pombase	PMID:16823372	GO:0012505	endomembrane system	2	0	2	0	0
+2024-01-17	pombase	PMID:16823372	GO:0015630	microtubule cytoskeleton	12	2	10	2	11
+2024-01-17	pombase	PMID:16823372	GO:0031966	mitochondrial membrane	1	0	1	0	0
+2024-01-17	pombase	PMID:16823372	GO:0032153	cell division site	217	39	178	29	68
+2024-01-17	pombase	PMID:16823372	GO:0044732	mitotic spindle pole body	105	39	66	22	42
+2024-01-17	pombase	PMID:16823372	GO:0051286	cell tip	118	10	108	8	31
+2024-01-17	pombase	PMID:16823372	GO:0072686	mitotic spindle	53	3	50	0	5
+2024-01-17	pombase	PMID:16823372	GO:1990578	perinuclear endoplasmic reticulum membrane	3	0	3	0	0
+2026-05-19	sgd	PMID:14562095	GO:0000324	fungal-type vacuole	56	27	29	27	34
+2026-05-19	sgd	PMID:14562095	GO:0000329	fungal-type vacuole membrane	24	18	6	18	18
+2026-05-19	sgd	PMID:14562095	GO:0000922	spindle pole	1	0	1	0	0
+2026-05-19	sgd	PMID:14562095	GO:0005634	nucleus	540	161	379	157	200
+2026-05-19	sgd	PMID:14562095	GO:0005730	nucleolus	50	26	24	25	27
+2026-05-19	sgd	PMID:14562095	GO:0005737	cytoplasm	886	230	656	227	421
+2026-05-19	sgd	PMID:14562095	GO:0005739	mitochondrion	182	140	42	140	151
+2026-05-19	sgd	PMID:14562095	GO:0005768	endosome	13	9	4	9	10
+2026-05-19	sgd	PMID:14562095	GO:0005777	peroxisome	3	2	1	2	3
+2026-05-19	sgd	PMID:14562095	GO:0005783	endoplasmic reticulum	103	76	27	76	82
+2026-05-19	sgd	PMID:14562095	GO:0005794	Golgi apparatus	12	2	10	2	4
+2026-05-19	sgd	PMID:14562095	GO:0005811	lipid droplet	9	7	2	5	7
+2026-05-19	sgd	PMID:14562095	GO:0005829	cytosol	2	0	2	0	0
+2026-05-19	sgd	PMID:14562095	GO:0005874	microtubule	1	0	1	0	1
+2026-05-19	sgd	PMID:14562095	GO:0005886	plasma membrane	1	0	1	0	0
+2026-05-19	sgd	PMID:14562095	GO:0005933	cellular bud	13	2	11	2	10
+2026-05-19	sgd	PMID:14562095	GO:0005935	cellular bud neck	24	17	7	17	18
+2026-05-19	sgd	PMID:14562095	GO:0015629	actin cytoskeleton	1	0	1	0	1
+2026-05-19	sgd	PMID:14562095	GO:0015630	microtubule cytoskeleton	1	0	1	0	1
+2026-05-19	sgd	PMID:14562095	GO:0030136	clathrin-coated vesicle	6	0	6	0	0
+2026-05-19	sgd	PMID:14562095	GO:0030137	COPI-coated vesicle	3	0	3	0	0
+2026-05-19	sgd	PMID:14562095	GO:0034399	nuclear periphery	1	1	0	1	1
+2026-05-19	pombase	PMID:16823372	GO:0000324	fungal-type vacuole	33	2	31	1	5
+2026-05-19	pombase	PMID:16823372	GO:0000329	fungal-type vacuole membrane	35	4	31	4	4
+2026-05-19	pombase	PMID:16823372	GO:0005628	prospore membrane	2	0	2	0	0
+2026-05-19	pombase	PMID:16823372	GO:0005634	nucleus	2003	276	1727	227	584
+2026-05-19	pombase	PMID:16823372	GO:0005635	nuclear envelope	79	4	75	4	20
+2026-05-19	pombase	PMID:16823372	GO:0005730	nucleolus	218	15	203	14	29
+2026-05-19	pombase	PMID:16823372	GO:0005737	cytoplasm	414	37	377	20	98
+2026-05-19	pombase	PMID:16823372	GO:0005739	mitochondrion	404	53	351	46	61
+2026-05-19	pombase	PMID:16823372	GO:0005783	endoplasmic reticulum	345	13	332	11	38
+2026-05-19	pombase	PMID:16823372	GO:0005789	endoplasmic reticulum membrane	2	0	2	0	0
+2026-05-19	pombase	PMID:16823372	GO:0005794	Golgi apparatus	190	19	171	19	23
+2026-05-19	pombase	PMID:16823372	GO:0005829	cytosol	2043	29	2014	22	37
+2026-05-19	pombase	PMID:16823372	GO:0005938	cell cortex	10	0	10	0	2
+2026-05-19	pombase	PMID:16823372	GO:0012505	endomembrane system	2	0	2	0	0
+2026-05-19	pombase	PMID:16823372	GO:0015630	microtubule cytoskeleton	12	2	10	2	11
+2026-05-19	pombase	PMID:16823372	GO:0031966	mitochondrial membrane	1	0	1	0	1
+2026-05-19	pombase	PMID:16823372	GO:0032153	cell division site	212	41	171	32	70
+2026-05-19	pombase	PMID:16823372	GO:0044732	mitotic spindle pole body	103	39	64	22	42
+2026-05-19	pombase	PMID:16823372	GO:0051286	cell tip	117	11	106	8	32
+2026-05-19	pombase	PMID:16823372	GO:0072686	mitotic spindle	50	3	47	0	5
+2026-05-19	pombase	PMID:16823372	GO:1990578	perinuclear endoplasmic reticulum membrane	4	0	4	0	0

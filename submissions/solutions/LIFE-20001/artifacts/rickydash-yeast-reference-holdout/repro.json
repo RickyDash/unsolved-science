@@ -1,0 +1,141 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "LIFE-20001",
+  "title": "Publication holdout for direct-assay localization labels in two yeast reference databases",
+  "entrypoint": {
+    "script": "audit.py",
+    "command": "python audit.py --data-dir cache --out run && python verify.py cache run",
+    "expected_runtime_minutes": 1
+  },
+  "environment": {
+    "python": "3.12.14",
+    "requirements": "requirements.txt",
+    "hardware": "CPU and curl for downloading source archives"
+  },
+  "random_seed": 0,
+  "deterministic_notes": "Exhaustive joins and ontology traversal within each release. No sampling or random parameter.",
+  "datasets": [
+    {
+      "name": "2024-01-17-sgd.gaf.gz",
+      "url": "https://release.geneontology.org/2024-01-17/annotations/sgd.gaf.gz",
+      "version": "2024-01-17",
+      "sha256": "002a73e23bebe59a5f0a7941fff071e030ba004f6cf7458353192239b8bc87d8",
+      "license": "CC BY 4.0, Gene Ontology Consortium and contributing annotation databases"
+    },
+    {
+      "name": "2024-01-17-pombase.gaf.gz",
+      "url": "https://release.geneontology.org/2024-01-17/annotations/pombase.gaf.gz",
+      "version": "2024-01-17",
+      "sha256": "f8434ffe7173b70330be991dbbd3c82bdbd6256b3273afc95c7ba3b9585db302",
+      "license": "CC BY 4.0, Gene Ontology Consortium and contributing annotation databases"
+    },
+    {
+      "name": "2024-01-17-go-basic.obo",
+      "url": "https://release.geneontology.org/2024-01-17/ontology/go-basic.obo",
+      "version": "2024-01-17",
+      "sha256": "e078d5406cc78976941578e984e0e3809bc6f4642f8fce404990f5f7c19b0c07",
+      "license": "CC BY 4.0, Gene Ontology Consortium and contributing annotation databases"
+    },
+    {
+      "name": "2026-05-19-sgd.gaf.gz",
+      "url": "https://release.geneontology.org/2026-05-19/annotations/sgd.gaf.gz",
+      "version": "2026-05-19",
+      "sha256": "f9c603d5fc358d7a2fa3dc6cd8d354d0723a13e1dfa92e608091d11943d4559e",
+      "license": "CC BY 4.0, Gene Ontology Consortium and contributing annotation databases"
+    },
+    {
+      "name": "2026-05-19-pombase.gaf.gz",
+      "url": "https://release.geneontology.org/2026-05-19/annotations/pombase.gaf.gz",
+      "version": "2026-05-19",
+      "sha256": "174c236b98191d378bd0f6335625fed6fd33364f9c3095f375b16bedbcd20b1d",
+      "license": "CC BY 4.0, Gene Ontology Consortium and contributing annotation databases"
+    },
+    {
+      "name": "2026-05-19-go-basic.obo",
+      "url": "https://release.geneontology.org/2026-05-19/ontology/go-basic.obo",
+      "version": "2026-05-19",
+      "sha256": "923645000afcb1df0e72e252b64950b1c2bcc98c9393fec8c1dd1a0f7c9d4d77",
+      "license": "CC BY 4.0, Gene Ontology Consortium and contributing annotation databases"
+    }
+  ],
+  "files": [
+    {
+      "path": "audit.py",
+      "sha256": "da52e10414131496d1a09ecfeba44e12693f861585b8debb462dad244a42bf12"
+    },
+    {
+      "path": "protocol.md",
+      "sha256": "5dc298e3449440d65935912a25217aefbb629e0e3ba807f5e6f7550a23b4d485"
+    },
+    {
+      "path": "report.md",
+      "sha256": "4b5d6a91bb183ddfc031465e5f20d5451a0e814d0b8fd1fc1e8b4bb7bf91b608"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "1668a3152e33680d94637b13421c15e68bd97cd8701f7f555c691f5bc5c0b9f3"
+    },
+    {
+      "path": "summary.tsv",
+      "sha256": "f348a594b3f74190dff001fda44934f3d2ca9ca22e7da2c2ba6094b2f6ea9f67"
+    },
+    {
+      "path": "terms.tsv",
+      "sha256": "d8dcbf6fcfd060e9c713ba952c1a9a4ce0b9c34d2cc84b229dd525b26bb184a5"
+    },
+    {
+      "path": "verify.py",
+      "sha256": "efb29cc30bb21b28e1ec597d9142f52c00022086c461364443379e7180b7fe8e"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "2024-01-17 SGD source pairs",
+      "value": 1946,
+      "tolerance": 0,
+      "output_file": "summary.tsv"
+    },
+    {
+      "metric": "2024-01-17 SGD pairs with other exact direct-assay publication",
+      "value": 684,
+      "tolerance": 0,
+      "output_file": "summary.tsv"
+    },
+    {
+      "metric": "2024-01-17 PomBase source pairs",
+      "value": 6550,
+      "tolerance": 0,
+      "output_file": "summary.tsv"
+    },
+    {
+      "metric": "2024-01-17 PomBase pairs with other exact direct-assay publication",
+      "value": 527,
+      "tolerance": 0,
+      "output_file": "summary.tsv"
+    },
+    {
+      "metric": "2026-05-19 SGD source pairs",
+      "value": 1932,
+      "tolerance": 0,
+      "output_file": "summary.tsv"
+    },
+    {
+      "metric": "2026-05-19 SGD pairs with other exact direct-assay publication",
+      "value": 718,
+      "tolerance": 0,
+      "output_file": "summary.tsv"
+    },
+    {
+      "metric": "2026-05-19 PomBase source pairs",
+      "value": 6279,
+      "tolerance": 0,
+      "output_file": "summary.tsv"
+    },
+    {
+      "metric": "2026-05-19 PomBase pairs with other exact direct-assay publication",
+      "value": 548,
+      "tolerance": 0,
+      "output_file": "summary.tsv"
+    }
+  ]
+}

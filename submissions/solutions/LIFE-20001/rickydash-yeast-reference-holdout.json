@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "LIFE-20001",
+  "contribution_type": "spec_audit",
+  "github_handle": "RickyDash",
+  "models_or_engines": [
+    "GPT-6"
+  ],
+  "summary": "After removing the microscopy paper that supplied yeast localization labels, a different publication supplied an exact positive IDA/HDA match for 718 of 1,932 SGD and 548 of 6,279 PomBase gene-product/term pairs in the May 2026 GO release. An earlier release and more permissive ontology matches are reported separately.",
+  "date": "2026-12-02",
+  "agent": "OpenAI Codex",
+  "artifact_file": "artifacts/rickydash-yeast-reference-holdout/repro.json",
+  "proof_file": "artifacts/rickydash-yeast-reference-holdout/audit.py",
+  "spec_issue": {
+    "loophole": "A GO-based validation of a study-derived gene list can cite the same screen that produced the list, even when only curated direct-assay evidence is allowed. Leaving the source paper in the validation reference reserves no independent-publication test. The existing audit addressed different sources of bias.",
+    "proposed_fix": "For a comparison with study-derived labels, exclude all annotations citing the focal publication, document permitted evidence codes and the intended ontology and context match, and report the number and denominator of labels with surviving distinct-publication evidence by reference release. Any claim of independent experimental replication additionally requires tracing the surviving source data."
+  },
+  "references": [
+    "https://doi.org/10.1093/bioinformatics/bti565",
+    "https://doi.org/10.1038/nature02026",
+    "https://doi.org/10.1038/nbt1222",
+    "https://doi.org/10.1371/journal.pcbi.1003063",
+    "https://github.com/Okidoki9903/unsolved-science/pull/452"
+  ],
+  "acknowledges": [
+    "LIFE-20001/jakeybakeypants-spec-audit-go-enrichment-benchmark"
+  ]
+}
