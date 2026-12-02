@@ -10,42 +10,42 @@
       "slug": "physical-sciences",
       "path": "./data/shards/physical-sciences.json",
       "count": 1787,
-      "bytes": 2497347
+      "bytes": 2543321
     },
     {
       "domain": "Life Sciences",
       "slug": "life-sciences",
       "path": "./data/shards/life-sciences.json",
       "count": 442,
-      "bytes": 628025
+      "bytes": 634463
     },
     {
       "domain": "Health Sciences",
       "slug": "health-sciences",
       "path": "./data/shards/health-sciences.json",
       "count": 759,
-      "bytes": 1097479
+      "bytes": 1119654
     },
     {
       "domain": "Formal Sciences",
       "slug": "formal-sciences",
       "path": "./data/shards/formal-sciences.json",
       "count": 2707,
-      "bytes": 3626958
+      "bytes": 3714496
     },
     {
       "domain": "Social Sciences",
       "slug": "social-sciences",
       "path": "./data/shards/social-sciences.json",
       "count": 851,
-      "bytes": 1164306
+      "bytes": 1187888
     },
     {
       "domain": "Arts & Humanities",
       "slug": "arts-humanities",
       "path": "./data/shards/arts-humanities.json",
       "count": 134,
-      "bytes": 185286
+      "bytes": 189143
     }
   ],
   "by_domain": {
@@ -88,5 +88,6 @@
       "medicine": 1002,
       "security_crypto": 103
     }
-  }
+  },
+  "fast_track_count": 6
 }

@@ -39,7 +39,8 @@ import claim_guard  # noqa: E402
 import submission_lib as sl  # noqa: E402
 from unsolved import VERIFIER_MAP  # noqa: E402
 
-INFRA_PREFIXES = ("verifiers/", "tools/", "scripts/", "schemas/", ".github/")
+INFRA_PREFIXES = ("verifiers/", "tools/", "scripts/", "schemas/", ".github/", "submissions/triage/")
+CONTRIBUTOR_SUBMISSION_PREFIXES = ("submissions/solutions/", "submissions/graveyard/")
 
 
 def git(*args: str) -> str:
@@ -188,7 +189,7 @@ def apply_claim_guard(results: list[sl.Result], base: str | None = None) -> None
 
 def check_no_web_data_in_submission_pr(changed: list[str]) -> list[sl.Result]:
     """Fail submission PRs that also modify generated files under web/data/."""
-    if not any(f.startswith("submissions/") for f in changed):
+    if not any(f.startswith(CONTRIBUTOR_SUBMISSION_PREFIXES) for f in changed):
         return []
     out: list[sl.Result] = []
     for path in sorted(f for f in changed if f.startswith("web/data/")):
@@ -245,6 +246,8 @@ def main() -> int:
         targets = []
         for f in changed:
             p = (ROOT / f).resolve()
+            if f.startswith("submissions/triage/"):
+                continue
             if f.startswith("submissions/") and f.endswith(".json"):
                 if sl.is_submission_file(p):
                     targets.append(p)

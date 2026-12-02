@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://unsolvedscience.org/schemas/novelty-overrides.schema.json",
+  "title": "Maintainer novelty relabeling overlay (reversible, non-destructive)",
+  "description": "Reversible maintainer metadata assigning novelty classes (and optional drafted impact text) to merged submissions without editing or deleting contributor files.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "note", "overrides"],
+  "properties": {
+    "schema_version": {"const": "1.0"},
+    "note": {"type": "string", "minLength": 20, "maxLength": 1000},
+    "overrides": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["submission_path", "class", "reason", "source", "reviewer", "date"],
+        "properties": {
+          "submission_path": {"type": "string", "pattern": "^submissions/solutions/[A-Z]{2,5}-[0-9]{4,6}/[A-Za-z0-9._-]+\\.json$"},
+          "class": {"enum": ["record_improvement", "new_result", "contested_claim_check", "special_case", "reproduction", "known_reformalization", "assumed_core_step"]},
+          "reason": {"type": "string", "minLength": 12, "maxLength": 600},
+          "source": {"type": "string", "minLength": 4, "maxLength": 300},
+          "reviewer": {"type": "string", "minLength": 3, "maxLength": 80},
+          "date": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"},
+          "impact": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["what", "why_it_matters", "honest_size", "honest_size_reason", "if_scaled", "limits"],
+            "properties": {
+              "what": {"type": "string", "minLength": 10, "maxLength": 280},
+              "why_it_matters": {"type": "string", "minLength": 10, "maxLength": 400},
+              "honest_size": {"enum": ["ant", "brick", "wall", "landmark"]},
+              "honest_size_reason": {"type": "string", "minLength": 8, "maxLength": 240},
+              "if_scaled": {"type": "string", "minLength": 10, "maxLength": 400},
+              "limits": {"type": "string", "minLength": 10, "maxLength": 300},
+              "author": {"type": "string", "minLength": 3, "maxLength": 80}
+            }
+          }
+        }
+      }
+    }
+  }
+}

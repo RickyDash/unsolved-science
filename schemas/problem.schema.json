@@ -144,6 +144,57 @@
         }
       }
     },
+    "frontier": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["quantity", "direction", "best_known", "source", "as_of", "beat_this"],
+      "description": "Recorded best-known frontier target for this problem (Pivot A3).",
+      "properties": {
+        "quantity": {"type": "string", "minLength": 3, "maxLength": 240},
+        "direction": {"type": "string", "enum": ["min", "max"]},
+        "best_known": {"type": "string", "minLength": 1, "maxLength": 160},
+        "bounds": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "lower": {"type": "string", "maxLength": 120},
+            "upper": {"type": "string", "maxLength": 120}
+          }
+        },
+        "source": {"type": "string", "minLength": 4, "maxLength": 300},
+        "as_of": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"},
+        "beat_this": {"type": "string", "minLength": 8, "maxLength": 400},
+        "checker": {"type": "string", "maxLength": 240},
+        "record_table": {"type": "string", "pattern": "^https?://"}
+      }
+    },
+    "bounties": {
+      "type": "array",
+      "maxItems": 10,
+      "description": "Optional third-party bounties displayed with attribution and non-endorsement.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["funder", "amount", "condition", "url", "attribution"],
+        "properties": {
+          "funder": {"type": "string", "minLength": 2, "maxLength": 120},
+          "amount": {"type": "string", "minLength": 2, "maxLength": 80},
+          "condition": {"type": "string", "minLength": 5, "maxLength": 300},
+          "url": {"type": "string", "pattern": "^https?://"},
+          "attribution": {"type": "string", "minLength": 15, "maxLength": 300}
+        }
+      }
+    },
+    "toy_risk": {
+      "type": "boolean",
+      "description": "True on famous problems where toy/small-parameter work is common and earns 0 points below the known frontier."
+    },
+    "do_not": {
+      "type": "array",
+      "maxItems": 12,
+      "items": {"type": "string", "minLength": 5, "maxLength": 300},
+      "description": "Short per-problem list of low-value or toy approaches to avoid."
+    },
     "sources": {
       "type": "array",
       "items": {
@@ -217,6 +268,34 @@
           "type": "string"
         }
       }
+    },
+    "fast_track": {
+      "type": "boolean",
+      "description": "True when this problem is a curated Fast-Track / Verifiable Now target wired directly to a domain verifier plugin."
+    },
+    "verifier_plugin": {
+      "type": "string",
+      "description": "Name of the registered domain verifier plugin under verifiers/ (e.g., math_lean, cs_algorithms, physics_quantum, chem_materials, bio_cellgemma, climate_earth)."
+    },
+    "record_threshold": {
+      "type": "number",
+      "description": "Exact numeric or binary record threshold that a submission must strictly beat to transition the problem to Solved."
+    },
+    "higher_is_better": {
+      "type": "boolean",
+      "description": "Whether strictly beating record_threshold requires a larger value (true) or a smaller value (false)."
+    },
+    "verifier_command": {
+      "type": "string",
+      "description": "Exact local CLI command to run the System-1 Triage + domain verifier pipeline."
+    },
+    "canonical_theorem_name": {
+      "type": "string",
+      "description": "Canonical Lean 4 theorem identifier for math_lean AST statement-matching."
+    },
+    "canonical_signature": {
+      "type": "string",
+      "description": "Canonical Lean 4 theorem signature enforced under the Golden Rule."
     }
   }
 }

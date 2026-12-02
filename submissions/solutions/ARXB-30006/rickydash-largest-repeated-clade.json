@@ -39,5 +39,27 @@
     "fixed_size_law": "If E[N_n(m)] sqrt(S_m) -> u in (0,infinity) for increasing m=n^o(1), the matching-pair count tends in total variation to Poisson(u^2/2). Every such u is realizable."
   },
   "artifact_file": "artifacts/rickydash-largest-repeated-clade/proof.md",
-  "proof_file": "artifacts/rickydash-largest-repeated-clade/Birthday.lean"
+  "proof_file": "artifacts/rickydash-largest-repeated-clade/Birthday.lean",
+  "novelty": {
+    "class": "new_result",
+    "claim_delta": "Brandenberger, Chin and Mossel bound the logarithmic order. This identifies the exact first-order coefficient for both conventions and the Poisson limit for matching pairs at one critical size.",
+    "searched": [
+      "upstream_pull_requests",
+      "site_claims",
+      "site_verified",
+      "site_graveyard",
+      "primary_source_papers",
+      "mathlib",
+      "formal_conjectures",
+      "arxiv"
+    ]
+  },
+  "impact": {
+    "what": "The largest branching pattern that occurs twice has a size proportional to the logarithm of the number of leaves. Its coefficient is about 1.548 with ordered children and 2.381 with unordered children.",
+    "why_it_matters": "These constants quantify how much repeated branching structure can arise by chance in one critical beta-splitting tree.",
+    "honest_size": "brick",
+    "honest_size_reason": "The result identifies the first-order constant in two versions of a published open problem and establishes a fluctuation law at a specified size.",
+    "if_scaled": "Control of dependence across neighboring sizes could yield the fluctuations of the largest repeated shape.",
+    "limits": "The Poisson law concerns a single specified size. The distribution of the centered maximum across sizes remains open. Lean checks finite inequalities and arithmetic. The limiting arguments are written proofs."
+  }
 }

@@ -67,8 +67,11 @@ class VerifiedSolvedCountTests(unittest.TestCase):
                 self.assertEqual(people[h]["points"], 0, h)
                 self.assertEqual(people[h]["solved_count"], 0, h)
                 self.assertEqual(people[h]["claimed_unverified_count"], 1, h)
-            for h in ("u5", "u6"):
-                self.assertEqual(people[h]["points"], 500, h)
+            # u5 is a verified Lean solution (1.0x -> 500 pts); u6 carries
+            # record_status="new_record" -> record_improvement (1.5x -> 750 pts).
+            expected_pts = {"u5": 500, "u6": 750}
+            for h, pts in expected_pts.items():
+                self.assertEqual(people[h]["points"], pts, h)
                 self.assertEqual(people[h]["solved_count"], 1, h)
                 self.assertEqual(people[h]["claimed_unverified_count"], 0, h)
 
