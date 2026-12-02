@@ -39,3 +39,26 @@ curl -fLsS 'https://datadryad.org/api/v2/versions/371187/download' -o addition.z
 python analyze.py rain.zip addition.zip > rerun.json
 diff -u results.json rerun.json
 ```
+
+## Standing stems at the same plots
+
+A third field campaign mapped established stems across the same 12 restoration plots in June–July 2022, during the trap study. We tested whether a taxon with no seed captured but at least one surviving sown seedling was also recorded as a standing sapling or tree. The match uses the same seven named taxa and the same 84 site-by-treatment-by-species combinations as the primary comparison. All seven binomials in Joyce et al.'s documentation agree with the census species dictionary. [Schubert et al. field study](https://doi.org/10.1002/eap.3053) · [Census data, Dryad version 414438](https://doi.org/10.5061/dryad.s7h44j1gc)
+
+| Among trap-zero combinations with a surviving sown seedling | Tree islands | Natural regeneration |
+| --- | ---: | ---: |
+| Qualifying species-by-site combinations | 23 | 30 |
+| At least one census sapling or tree, ≥1 cm diameter at breast height | **9/23** | **7/30** |
+| At least one census tree, ≥5 cm diameter at breast height | 1/23 | 1/30 |
+| At least one census individual, including seedlings ≥20 cm tall | 19/23 | 19/30 |
+
+The census surveyed 2,142–2,304 m² per plot. Each trap array sampled 8 m². Summing the reported number of individuals, we included only observations classified by the authors as empirical and of recruit origin. Every surveyed plot and all seven taxon names are checked before filling an unrepresented species-size combination with a zero. The archive has one zero-count tree row for *Trophis mexicana* with a recorded diameter of 13.3 cm in tree islands at MM. We use its reported count of zero. Counting it as one would add a sapling-or-tree detection and a tree detection to a trap-positive combination. Every result in the table above would be unchanged. [Cell-level results and site breakdown](standing_results.json)
+
+This comparison establishes standing presence on the census date at the specified size thresholds. Stem ages and parentage are unknown. The census was taken during the seed-addition campaign, and identifiers cannot link its individual stems to the sowing stations. The small-seedling sensitivity is particularly open to overlap. Trap zeros indicate local non-detection during the two-year collection period. A standing stem may have arrived years earlier. The three outcomes describe different samples and cannot yield a cohort recruitment rate.
+
+With the two ZIPs downloaded above, run the following additional check in the same directory. It uses the same standard-library implementation of the seed panel and verifies the digests of the three census files.
+
+```sh
+curl -fLsS 'https://datadryad.org/api/v2/versions/414438/download' -o census.zip
+python standing.py rain.zip addition.zip census.zip > census-rerun.json
+cmp census-rerun.json standing_results.json
+```

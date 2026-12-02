@@ -1,0 +1,1024 @@
+{
+  "by_treatment": {
+    "AN": {
+      "all_cells": {
+        "any_stem_ge1cm_dbh": 23,
+        "any_stem_ge20cm_height": 35,
+        "any_tree_ge5cm_dbh": 7,
+        "n": 42
+      },
+      "strata": {
+        "caught_0_survivor_0": {
+          "any_stem_ge1cm_dbh": 1,
+          "any_stem_ge20cm_height": 1,
+          "any_tree_ge5cm_dbh": 0,
+          "n": 3
+        },
+        "caught_0_survivor_1": {
+          "any_stem_ge1cm_dbh": 9,
+          "any_stem_ge20cm_height": 19,
+          "any_tree_ge5cm_dbh": 1,
+          "n": 23
+        },
+        "caught_1_survivor_0": {
+          "any_stem_ge1cm_dbh": 2,
+          "any_stem_ge20cm_height": 2,
+          "any_tree_ge5cm_dbh": 2,
+          "n": 3
+        },
+        "caught_1_survivor_1": {
+          "any_stem_ge1cm_dbh": 11,
+          "any_stem_ge20cm_height": 13,
+          "any_tree_ge5cm_dbh": 4,
+          "n": 13
+        }
+      }
+    },
+    "NR": {
+      "all_cells": {
+        "any_stem_ge1cm_dbh": 13,
+        "any_stem_ge20cm_height": 30,
+        "any_tree_ge5cm_dbh": 3,
+        "n": 42
+      },
+      "strata": {
+        "caught_0_survivor_0": {
+          "any_stem_ge1cm_dbh": 1,
+          "any_stem_ge20cm_height": 2,
+          "any_tree_ge5cm_dbh": 0,
+          "n": 3
+        },
+        "caught_0_survivor_1": {
+          "any_stem_ge1cm_dbh": 7,
+          "any_stem_ge20cm_height": 19,
+          "any_tree_ge5cm_dbh": 1,
+          "n": 30
+        },
+        "caught_1_survivor_0": {
+          "any_stem_ge1cm_dbh": 0,
+          "any_stem_ge20cm_height": 0,
+          "any_tree_ge5cm_dbh": 0,
+          "n": 0
+        },
+        "caught_1_survivor_1": {
+          "any_stem_ge1cm_dbh": 5,
+          "any_stem_ge20cm_height": 9,
+          "any_tree_ge5cm_dbh": 2,
+          "n": 9
+        }
+      }
+    }
+  },
+  "cells": [
+    {
+      "caught": false,
+      "n_all": 18,
+      "n_ge1cm_dbh": 0,
+      "n_ge5cm_dbh": 0,
+      "site": "EC",
+      "sown_survivor": true,
+      "species": "LAC_AGG",
+      "treatment": "AN"
+    },
+    {
+      "caught": true,
+      "n_all": 107,
+      "n_ge1cm_dbh": 16,
+      "n_ge5cm_dbh": 0,
+      "site": "EC",
+      "sown_survivor": true,
+      "species": "OCO_PUB",
+      "treatment": "AN"
+    },
+    {
+      "caught": false,
+      "n_all": 3,
+      "n_ge1cm_dbh": 0,
+      "n_ge5cm_dbh": 0,
+      "site": "EC",
+      "sown_survivor": true,
+      "species": "OTO_NOV",
+      "treatment": "AN"
+    },
+    {
+      "caught": true,
+      "n_all": 778,
+      "n_ge1cm_dbh": 9,
+      "n_ge5cm_dbh": 0,
+      "site": "EC",
+      "sown_survivor": true,
+      "species": "PAL_PAD",
+      "treatment": "AN"
+    },
+    {
+      "caught": false,
+      "n_all": 67,
+      "n_ge1cm_dbh": 0,
+      "n_ge5cm_dbh": 0,
+      "site": "EC",
+      "sown_survivor": true,
+      "species": "PSE_MOL",
+      "treatment": "AN"
+    },
+    {
+      "caught": false,
+      "n_all": 1,
+      "n_ge1cm_dbh": 0,
+      "n_ge5cm_dbh": 0,
+      "site": "EC",
+      "sown_survivor": true,
+      "species": "QUE_BEN",
+      "treatment": "AN"
+    },
+    {
+      "caught": false,
+      "n_all": 0,
+      "n_ge1cm_dbh": 0,
+      "n_ge5cm_dbh": 0,
+      "site": "EC",
+      "sown_survivor": true,
+      "species": "TRO_MEX",
+      "treatment": "AN"
+    },
+    {
+      "caught": false,
+      "n_all": 17,
+      "n_ge1cm_dbh": 0,
+      "n_ge5cm_dbh": 0,
+      "site": "EC",
+      "sown_survivor": true,
+      "species": "LAC_AGG",
+      "treatment": "NR"
+    },
+    {
+      "caught": true,
+      "n_all": 16,
+      "n_ge1cm_dbh": 0,
+      "n_ge5cm_dbh": 0,
+      "site": "EC",
+      "sown_survivor": true,
+      "species": "OCO_PUB",
+      "treatment": "NR"
+    },
+    {
+      "caught": false,
+      "n_all": 1,
+      "n_ge1cm_dbh": 0,
+      "n_ge5cm_dbh": 0,
+      "site": "EC",
+      "sown_survivor": true,
+      "species": "OTO_NOV",
+      "treatment": "NR"
+    },
+    {
+      "caught": true,
+      "n_all": 101,
+      "n_ge1cm_dbh": 1,
+      "n_ge5cm_dbh": 0,
+      "site": "EC",
+      "sown_survivor": true,
+      "species": "PAL_PAD",
+      "treatment": "NR"
+    },
+    {
+      "caught": false,
+      "n_all": 8,
+      "n_ge1cm_dbh": 0,
+      "n_ge5cm_dbh": 0,
+      "site": "EC",
+      "sown_survivor": true,
+      "species": "PSE_MOL",
+      "treatment": "NR"
+    },
+    {
+      "caught": false,
+      "n_all": 0,
+      "n_ge1cm_dbh": 0,
+      "n_ge5cm_dbh": 0,
+      "site": "EC",
+      "sown_survivor": true,
+      "species": "QUE_BEN",
+      "treatment": "NR"
+    },
+    {
+      "caught": false,
+      "n_all": 3,
+      "n_ge1cm_dbh": 0,
+      "n_ge5cm_dbh": 0,
+      "site": "EC",
+      "sown_survivor": true,
+      "species": "TRO_MEX",
+      "treatment": "NR"
+    },
+    {
+      "caught": false,
+      "n_all": 4,
+      "n_ge1cm_dbh": 0,
+      "n_ge5cm_dbh": 0,
+      "site": "JG",
+      "sown_survivor": true,
+      "species": "LAC_AGG",
+      "treatment": "AN"
+    },
+    {
+      "caught": false,
+      "n_all": 101,
+      "n_ge1cm_dbh": 6,
+      "n_ge5cm_dbh": 0,
+      "site": "JG",
+      "sown_survivor": true,
+      "species": "OCO_PUB",
+      "treatment": "AN"
+    },
+    {
+      "caught": false,
+      "n_all": 72,
+      "n_ge1cm_dbh": 9,
+      "n_ge5cm_dbh": 0,
+      "site": "JG",
+      "sown_survivor": true,
+      "species": "OTO_NOV",
+      "treatment": "AN"
+    },
+    {
+      "caught": true,
+      "n_all": 812,
+      "n_ge1cm_dbh": 273,
+      "n_ge5cm_dbh": 16,
+      "site": "JG",
+      "sown_survivor": false,
+      "species": "PAL_PAD",
+      "treatment": "AN"
+    },
+    {
+      "caught": false,
+      "n_all": 3,
+      "n_ge1cm_dbh": 0,
+      "n_ge5cm_dbh": 0,
+      "site": "JG",
+      "sown_survivor": true,
+      "species": "PSE_MOL",
+      "treatment": "AN"
+    },
+    {
+      "caught": true,
+      "n_all": 0,
+      "n_ge1cm_dbh": 0,
+      "n_ge5cm_dbh": 0,
+      "site": "JG",
+      "sown_survivor": false,
+      "species": "QUE_BEN",
+      "treatment": "AN"
+    },
+    {
+      "caught": true,
+      "n_all": 17,
+      "n_ge1cm_dbh": 0,
+      "n_ge5cm_dbh": 0,
+      "site": "JG",
+      "sown_survivor": true,
+      "species": "TRO_MEX",
+      "treatment": "AN"
+    },
+    {
+      "caught": false,
+      "n_all": 19,
+      "n_ge1cm_dbh": 0,
+      "n_ge5cm_dbh": 0,
+      "site": "JG",
+      "sown_survivor": true,
+      "species": "LAC_AGG",
+      "treatment": "NR"
+    },
+    {
+      "caught": false,
+      "n_all": 15,
+      "n_ge1cm_dbh": 0,
+      "n_ge5cm_dbh": 0,
+      "site": "JG",
+      "sown_survivor": true,
+      "species": "OCO_PUB",
+      "treatment": "NR"
+    },
+    {
+      "caught": true,
+      "n_all": 44,
+      "n_ge1cm_dbh": 7,
+      "n_ge5cm_dbh": 1,
+      "site": "JG",
+      "sown_survivor": true,
+      "species": "OTO_NOV",
+      "treatment": "NR"
+    },
+    {
+      "caught": true,
+      "n_all": 614,
+      "n_ge1cm_dbh": 104,
+      "n_ge5cm_dbh": 7,
+      "site": "JG",
+      "sown_survivor": true,
+      "species": "PAL_PAD",
+      "treatment": "NR"
+    },
+    {
+      "caught": false,
+      "n_all": 0,
+      "n_ge1cm_dbh": 0,
+      "n_ge5cm_dbh": 0,
+      "site": "JG",
+      "sown_survivor": true,
+      "species": "PSE_MOL",
+      "treatment": "NR"
+    },
+    {
+      "caught": false,
+      "n_all": 0,
+      "n_ge1cm_dbh": 0,
+      "n_ge5cm_dbh": 0,
+      "site": "JG",
+      "sown_survivor": true,
+      "species": "QUE_BEN",
+      "treatment": "NR"
+    },
+    {
+      "caught": false,
+      "n_all": 6,
+      "n_ge1cm_dbh": 0,
+      "n_ge5cm_dbh": 0,
+      "site": "JG",
+      "sown_survivor": true,
+      "species": "TRO_MEX",
+      "treatment": "NR"
+    },
+    {
+      "caught": false,
+      "n_all": 8,
+      "n_ge1cm_dbh": 0,
+      "n_ge5cm_dbh": 0,
+      "site": "LL",
+      "sown_survivor": true,
+      "species": "LAC_AGG",
+      "treatment": "AN"
+    },
+    {
+      "caught": true,
+      "n_all": 383,
+      "n_ge1cm_dbh": 32,
+      "n_ge5cm_dbh": 2,
+      "site": "LL",
+      "sown_survivor": true,
+      "species": "OCO_PUB",
+      "treatment": "AN"
+    },
+    {
+      "caught": false,
+      "n_all": 6,
+      "n_ge1cm_dbh": 1,
+      "n_ge5cm_dbh": 0,
+      "site": "LL",
+      "sown_survivor": true,
+      "species": "OTO_NOV",
+      "treatment": "AN"
+    },
+    {
+      "caught": true,
+      "n_all": 48,
+      "n_ge1cm_dbh": 3,
+      "n_ge5cm_dbh": 0,
+      "site": "LL",
+      "sown_survivor": true,
+      "species": "PAL_PAD",
+      "treatment": "AN"
+    },
+    {
+      "caught": false,
+      "n_all": 5,
+      "n_ge1cm_dbh": 0,
+      "n_ge5cm_dbh": 0,
+      "site": "LL",
+      "sown_survivor": true,
+      "species": "PSE_MOL",
+      "treatment": "AN"
+    },
+    {
+      "caught": false,
+      "n_all": 0,
+      "n_ge1cm_dbh": 0,
+      "n_ge5cm_dbh": 0,
+      "site": "LL",
+      "sown_survivor": true,
+      "species": "QUE_BEN",
+      "treatment": "AN"
+    },
+    {
+      "caught": false,
+      "n_all": 2,
+      "n_ge1cm_dbh": 0,
+      "n_ge5cm_dbh": 0,
+      "site": "LL",
+      "sown_survivor": true,
+      "species": "TRO_MEX",
+      "treatment": "AN"
+    },
+    {
+      "caught": false,
+      "n_all": 1,
+      "n_ge1cm_dbh": 0,
+      "n_ge5cm_dbh": 0,
+      "site": "LL",
+      "sown_survivor": true,
+      "species": "LAC_AGG",
+      "treatment": "NR"
+    },
+    {
+      "caught": true,
+      "n_all": 41,
+      "n_ge1cm_dbh": 0,
+      "n_ge5cm_dbh": 0,
+      "site": "LL",
+      "sown_survivor": true,
+      "species": "OCO_PUB",
+      "treatment": "NR"
+    },
+    {
+      "caught": false,
+      "n_all": 0,
+      "n_ge1cm_dbh": 0,
+      "n_ge5cm_dbh": 0,
+      "site": "LL",
+      "sown_survivor": true,
+      "species": "OTO_NOV",
+      "treatment": "NR"
+    },
+    {
+      "caught": false,
+      "n_all": 51,
+      "n_ge1cm_dbh": 1,
+      "n_ge5cm_dbh": 0,
+      "site": "LL",
+      "sown_survivor": true,
+      "species": "PAL_PAD",
+      "treatment": "NR"
+    },
+    {
+      "caught": false,
+      "n_all": 1,
+      "n_ge1cm_dbh": 0,
+      "n_ge5cm_dbh": 0,
+      "site": "LL",
+      "sown_survivor": true,
+      "species": "PSE_MOL",
+      "treatment": "NR"
+    },
+    {
+      "caught": false,
+      "n_all": 0,
+      "n_ge1cm_dbh": 0,
+      "n_ge5cm_dbh": 0,
+      "site": "LL",
+      "sown_survivor": false,
+      "species": "QUE_BEN",
+      "treatment": "NR"
+    },
+    {
+      "caught": false,
+      "n_all": 0,
+      "n_ge1cm_dbh": 0,
+      "n_ge5cm_dbh": 0,
+      "site": "LL",
+      "sown_survivor": true,
+      "species": "TRO_MEX",
+      "treatment": "NR"
+    },
+    {
+      "caught": false,
+      "n_all": 1,
+      "n_ge1cm_dbh": 0,
+      "n_ge5cm_dbh": 0,
+      "site": "MM",
+      "sown_survivor": true,
+      "species": "LAC_AGG",
+      "treatment": "AN"
+    },
+    {
+      "caught": true,
+      "n_all": 232,
+      "n_ge1cm_dbh": 30,
+      "n_ge5cm_dbh": 2,
+      "site": "MM",
+      "sown_survivor": false,
+      "species": "OCO_PUB",
+      "treatment": "AN"
+    },
+    {
+      "caught": true,
+      "n_all": 15,
+      "n_ge1cm_dbh": 1,
+      "n_ge5cm_dbh": 0,
+      "site": "MM",
+      "sown_survivor": true,
+      "species": "OTO_NOV",
+      "treatment": "AN"
+    },
+    {
+      "caught": true,
+      "n_all": 20,
+      "n_ge1cm_dbh": 2,
+      "n_ge5cm_dbh": 0,
+      "site": "MM",
+      "sown_survivor": true,
+      "species": "PAL_PAD",
+      "treatment": "AN"
+    },
+    {
+      "caught": false,
+      "n_all": 0,
+      "n_ge1cm_dbh": 0,
+      "n_ge5cm_dbh": 0,
+      "site": "MM",
+      "sown_survivor": false,
+      "species": "PSE_MOL",
+      "treatment": "AN"
+    },
+    {
+      "caught": false,
+      "n_all": 0,
+      "n_ge1cm_dbh": 0,
+      "n_ge5cm_dbh": 0,
+      "site": "MM",
+      "sown_survivor": false,
+      "species": "QUE_BEN",
+      "treatment": "AN"
+    },
+    {
+      "caught": true,
+      "n_all": 10,
+      "n_ge1cm_dbh": 0,
+      "n_ge5cm_dbh": 0,
+      "site": "MM",
+      "sown_survivor": true,
+      "species": "TRO_MEX",
+      "treatment": "AN"
+    },
+    {
+      "caught": false,
+      "n_all": 4,
+      "n_ge1cm_dbh": 1,
+      "n_ge5cm_dbh": 0,
+      "site": "MM",
+      "sown_survivor": true,
+      "species": "LAC_AGG",
+      "treatment": "NR"
+    },
+    {
+      "caught": false,
+      "n_all": 34,
+      "n_ge1cm_dbh": 6,
+      "n_ge5cm_dbh": 2,
+      "site": "MM",
+      "sown_survivor": true,
+      "species": "OCO_PUB",
+      "treatment": "NR"
+    },
+    {
+      "caught": false,
+      "n_all": 7,
+      "n_ge1cm_dbh": 4,
+      "n_ge5cm_dbh": 0,
+      "site": "MM",
+      "sown_survivor": true,
+      "species": "OTO_NOV",
+      "treatment": "NR"
+    },
+    {
+      "caught": true,
+      "n_all": 188,
+      "n_ge1cm_dbh": 21,
+      "n_ge5cm_dbh": 0,
+      "site": "MM",
+      "sown_survivor": true,
+      "species": "PAL_PAD",
+      "treatment": "NR"
+    },
+    {
+      "caught": false,
+      "n_all": 0,
+      "n_ge1cm_dbh": 0,
+      "n_ge5cm_dbh": 0,
+      "site": "MM",
+      "sown_survivor": true,
+      "species": "PSE_MOL",
+      "treatment": "NR"
+    },
+    {
+      "caught": false,
+      "n_all": 0,
+      "n_ge1cm_dbh": 0,
+      "n_ge5cm_dbh": 0,
+      "site": "MM",
+      "sown_survivor": true,
+      "species": "QUE_BEN",
+      "treatment": "NR"
+    },
+    {
+      "caught": true,
+      "n_all": 14,
+      "n_ge1cm_dbh": 0,
+      "n_ge5cm_dbh": 0,
+      "site": "MM",
+      "sown_survivor": true,
+      "species": "TRO_MEX",
+      "treatment": "NR"
+    },
+    {
+      "caught": false,
+      "n_all": 68,
+      "n_ge1cm_dbh": 22,
+      "n_ge5cm_dbh": 0,
+      "site": "OM",
+      "sown_survivor": true,
+      "species": "LAC_AGG",
+      "treatment": "AN"
+    },
+    {
+      "caught": true,
+      "n_all": 104,
+      "n_ge1cm_dbh": 23,
+      "n_ge5cm_dbh": 1,
+      "site": "OM",
+      "sown_survivor": true,
+      "species": "OCO_PUB",
+      "treatment": "AN"
+    },
+    {
+      "caught": false,
+      "n_all": 16,
+      "n_ge1cm_dbh": 5,
+      "n_ge5cm_dbh": 0,
+      "site": "OM",
+      "sown_survivor": true,
+      "species": "OTO_NOV",
+      "treatment": "AN"
+    },
+    {
+      "caught": true,
+      "n_all": 47,
+      "n_ge1cm_dbh": 11,
+      "n_ge5cm_dbh": 0,
+      "site": "OM",
+      "sown_survivor": true,
+      "species": "PAL_PAD",
+      "treatment": "AN"
+    },
+    {
+      "caught": true,
+      "n_all": 62,
+      "n_ge1cm_dbh": 3,
+      "n_ge5cm_dbh": 0,
+      "site": "OM",
+      "sown_survivor": true,
+      "species": "PSE_MOL",
+      "treatment": "AN"
+    },
+    {
+      "caught": false,
+      "n_all": 0,
+      "n_ge1cm_dbh": 0,
+      "n_ge5cm_dbh": 0,
+      "site": "OM",
+      "sown_survivor": true,
+      "species": "QUE_BEN",
+      "treatment": "AN"
+    },
+    {
+      "caught": false,
+      "n_all": 31,
+      "n_ge1cm_dbh": 1,
+      "n_ge5cm_dbh": 0,
+      "site": "OM",
+      "sown_survivor": true,
+      "species": "TRO_MEX",
+      "treatment": "AN"
+    },
+    {
+      "caught": false,
+      "n_all": 4,
+      "n_ge1cm_dbh": 0,
+      "n_ge5cm_dbh": 0,
+      "site": "OM",
+      "sown_survivor": true,
+      "species": "LAC_AGG",
+      "treatment": "NR"
+    },
+    {
+      "caught": false,
+      "n_all": 3,
+      "n_ge1cm_dbh": 0,
+      "n_ge5cm_dbh": 0,
+      "site": "OM",
+      "sown_survivor": true,
+      "species": "OCO_PUB",
+      "treatment": "NR"
+    },
+    {
+      "caught": false,
+      "n_all": 2,
+      "n_ge1cm_dbh": 0,
+      "n_ge5cm_dbh": 0,
+      "site": "OM",
+      "sown_survivor": true,
+      "species": "OTO_NOV",
+      "treatment": "NR"
+    },
+    {
+      "caught": true,
+      "n_all": 4,
+      "n_ge1cm_dbh": 0,
+      "n_ge5cm_dbh": 0,
+      "site": "OM",
+      "sown_survivor": true,
+      "species": "PAL_PAD",
+      "treatment": "NR"
+    },
+    {
+      "caught": false,
+      "n_all": 15,
+      "n_ge1cm_dbh": 1,
+      "n_ge5cm_dbh": 0,
+      "site": "OM",
+      "sown_survivor": true,
+      "species": "PSE_MOL",
+      "treatment": "NR"
+    },
+    {
+      "caught": false,
+      "n_all": 0,
+      "n_ge1cm_dbh": 0,
+      "n_ge5cm_dbh": 0,
+      "site": "OM",
+      "sown_survivor": true,
+      "species": "QUE_BEN",
+      "treatment": "NR"
+    },
+    {
+      "caught": false,
+      "n_all": 14,
+      "n_ge1cm_dbh": 2,
+      "n_ge5cm_dbh": 0,
+      "site": "OM",
+      "sown_survivor": false,
+      "species": "TRO_MEX",
+      "treatment": "NR"
+    },
+    {
+      "caught": false,
+      "n_all": 77,
+      "n_ge1cm_dbh": 20,
+      "n_ge5cm_dbh": 0,
+      "site": "SG",
+      "sown_survivor": true,
+      "species": "LAC_AGG",
+      "treatment": "AN"
+    },
+    {
+      "caught": true,
+      "n_all": 8,
+      "n_ge1cm_dbh": 3,
+      "n_ge5cm_dbh": 1,
+      "site": "SG",
+      "sown_survivor": true,
+      "species": "OCO_PUB",
+      "treatment": "AN"
+    },
+    {
+      "caught": false,
+      "n_all": 15,
+      "n_ge1cm_dbh": 9,
+      "n_ge5cm_dbh": 2,
+      "site": "SG",
+      "sown_survivor": true,
+      "species": "OTO_NOV",
+      "treatment": "AN"
+    },
+    {
+      "caught": true,
+      "n_all": 197,
+      "n_ge1cm_dbh": 31,
+      "n_ge5cm_dbh": 1,
+      "site": "SG",
+      "sown_survivor": true,
+      "species": "PAL_PAD",
+      "treatment": "AN"
+    },
+    {
+      "caught": false,
+      "n_all": 27,
+      "n_ge1cm_dbh": 6,
+      "n_ge5cm_dbh": 0,
+      "site": "SG",
+      "sown_survivor": true,
+      "species": "PSE_MOL",
+      "treatment": "AN"
+    },
+    {
+      "caught": false,
+      "n_all": 7,
+      "n_ge1cm_dbh": 1,
+      "n_ge5cm_dbh": 0,
+      "site": "SG",
+      "sown_survivor": false,
+      "species": "QUE_BEN",
+      "treatment": "AN"
+    },
+    {
+      "caught": false,
+      "n_all": 0,
+      "n_ge1cm_dbh": 0,
+      "n_ge5cm_dbh": 0,
+      "site": "SG",
+      "sown_survivor": true,
+      "species": "TRO_MEX",
+      "treatment": "AN"
+    },
+    {
+      "caught": false,
+      "n_all": 12,
+      "n_ge1cm_dbh": 2,
+      "n_ge5cm_dbh": 0,
+      "site": "SG",
+      "sown_survivor": true,
+      "species": "LAC_AGG",
+      "treatment": "NR"
+    },
+    {
+      "caught": false,
+      "n_all": 0,
+      "n_ge1cm_dbh": 0,
+      "n_ge5cm_dbh": 0,
+      "site": "SG",
+      "sown_survivor": true,
+      "species": "OCO_PUB",
+      "treatment": "NR"
+    },
+    {
+      "caught": false,
+      "n_all": 4,
+      "n_ge1cm_dbh": 1,
+      "n_ge5cm_dbh": 0,
+      "site": "SG",
+      "sown_survivor": true,
+      "species": "OTO_NOV",
+      "treatment": "NR"
+    },
+    {
+      "caught": true,
+      "n_all": 565,
+      "n_ge1cm_dbh": 37,
+      "n_ge5cm_dbh": 0,
+      "site": "SG",
+      "sown_survivor": true,
+      "species": "PAL_PAD",
+      "treatment": "NR"
+    },
+    {
+      "caught": false,
+      "n_all": 0,
+      "n_ge1cm_dbh": 0,
+      "n_ge5cm_dbh": 0,
+      "site": "SG",
+      "sown_survivor": true,
+      "species": "PSE_MOL",
+      "treatment": "NR"
+    },
+    {
+      "caught": false,
+      "n_all": 2,
+      "n_ge1cm_dbh": 0,
+      "n_ge5cm_dbh": 0,
+      "site": "SG",
+      "sown_survivor": false,
+      "species": "QUE_BEN",
+      "treatment": "NR"
+    },
+    {
+      "caught": false,
+      "n_all": 0,
+      "n_ge1cm_dbh": 0,
+      "n_ge5cm_dbh": 0,
+      "site": "SG",
+      "sown_survivor": true,
+      "species": "TRO_MEX",
+      "treatment": "NR"
+    }
+  ],
+  "seed_panel_census_names": {
+    "LAC_AGG": "Lacistema aggregatum",
+    "OCO_PUB": "Ocotea puberula",
+    "OTO_NOV": "Otoba novogranatensis",
+    "PAL_PAD": "Palicourea padifolia",
+    "PSE_MOL": "Pseudolmedia mollis",
+    "QUE_BEN": "Quercus benthamii",
+    "TRO_MEX": "Trophis mexicana"
+  },
+  "surveyed_census_area_m2": {
+    "ECAN": 2304,
+    "ECNR": 2295,
+    "JGAN": 2295,
+    "JGNR": 2268,
+    "LLAN": 2160,
+    "LLNR": 2304,
+    "MMAN": 2304,
+    "MMNR": 2304,
+    "OMAN": 2304,
+    "OMNR": 2304,
+    "SGAN": 2304,
+    "SGNR": 2142
+  },
+  "trap_zero_and_sown_survivor_by_site": {
+    "AN": {
+      "EC": {
+        "any_stem_ge1cm_dbh": 0,
+        "any_stem_ge20cm_height": 4,
+        "any_tree_ge5cm_dbh": 0,
+        "n": 5
+      },
+      "JG": {
+        "any_stem_ge1cm_dbh": 2,
+        "any_stem_ge20cm_height": 4,
+        "any_tree_ge5cm_dbh": 0,
+        "n": 4
+      },
+      "LL": {
+        "any_stem_ge1cm_dbh": 1,
+        "any_stem_ge20cm_height": 4,
+        "any_tree_ge5cm_dbh": 0,
+        "n": 5
+      },
+      "MM": {
+        "any_stem_ge1cm_dbh": 0,
+        "any_stem_ge20cm_height": 1,
+        "any_tree_ge5cm_dbh": 0,
+        "n": 1
+      },
+      "OM": {
+        "any_stem_ge1cm_dbh": 3,
+        "any_stem_ge20cm_height": 3,
+        "any_tree_ge5cm_dbh": 0,
+        "n": 4
+      },
+      "SG": {
+        "any_stem_ge1cm_dbh": 3,
+        "any_stem_ge20cm_height": 3,
+        "any_tree_ge5cm_dbh": 1,
+        "n": 4
+      }
+    },
+    "NR": {
+      "EC": {
+        "any_stem_ge1cm_dbh": 0,
+        "any_stem_ge20cm_height": 4,
+        "any_tree_ge5cm_dbh": 0,
+        "n": 5
+      },
+      "JG": {
+        "any_stem_ge1cm_dbh": 0,
+        "any_stem_ge20cm_height": 3,
+        "any_tree_ge5cm_dbh": 0,
+        "n": 5
+      },
+      "LL": {
+        "any_stem_ge1cm_dbh": 1,
+        "any_stem_ge20cm_height": 3,
+        "any_tree_ge5cm_dbh": 0,
+        "n": 5
+      },
+      "MM": {
+        "any_stem_ge1cm_dbh": 3,
+        "any_stem_ge20cm_height": 3,
+        "any_tree_ge5cm_dbh": 1,
+        "n": 5
+      },
+      "OM": {
+        "any_stem_ge1cm_dbh": 1,
+        "any_stem_ge20cm_height": 4,
+        "any_tree_ge5cm_dbh": 0,
+        "n": 5
+      },
+      "SG": {
+        "any_stem_ge1cm_dbh": 2,
+        "any_stem_ge20cm_height": 2,
+        "any_tree_ge5cm_dbh": 0,
+        "n": 5
+      }
+    }
+  },
+  "zero_abundance_census_rows": [
+    {
+      "class": "tree",
+      "reported_dbh": "13.3",
+      "site": "MM",
+      "species": "TRO_MEX",
+      "treatment": "AN"
+    }
+  ]
+}
