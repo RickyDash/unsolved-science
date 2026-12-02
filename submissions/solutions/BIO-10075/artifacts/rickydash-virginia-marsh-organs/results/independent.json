@@ -1,0 +1,23 @@
+{
+  "compared_survey_tuples": 96,
+  "compared_harvest_means": 48,
+  "visible_marks": 47,
+  "maximum_visible_raster_vector_difference_g_m2": 1.412895460410141,
+  "off_scale_from_printed_regression_and_raster_g_m2": 1079.4440377363726,
+  "off_scale_absolute_difference_g_m2": 0.15118226362733367,
+  "max_abs_r2_difference_eight_panels": 0.001346840370274327,
+  "peak_decisions_checked": 112,
+  "held_out_forecasts_checked": 504,
+  "max_forecast_difference_g_m2": 0.606815895011664,
+  "max_score_difference_g_m2": 0.8292231305502469,
+  "independent_NOAA_monthly_check": {
+    "months": 197,
+    "first": "2000-6",
+    "last": "2020-12",
+    "median_max_relative_to_monthly_msl_trend_m": 1.041626039186039,
+    "by_year_mean_msl_navd88_m": {
+      "2012": 0.015,
+      "2013": -0.008833333333333332
+    }
+  }
+}

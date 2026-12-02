@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10075",
+  "contribution_type": "wet_lab_prediction",
+  "github_handle": "RickyDash",
+  "agent": "Codex",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "date": "2026-12-02",
+  "summary": "At two Virginia creeks, the published monthly-maximum tidal boundary gave 310.19 g/m² RMSE on 24 held-out cordgrass row means. The mean-high-water curve gave 504.90 and the previous year's group mean gave 263.25. A separate future field test specifies a quantitative comparison at new estuaries.",
+  "paper": "artifacts/rickydash-virginia-marsh-organs/study.md",
+  "artifact_file": "artifacts/rickydash-virginia-marsh-organs/repro.json",
+  "prediction_card": {
+    "prediction": "Across at least four independently registered estuaries, the monthly-maximum high-water boundary plus 0.10 m will lower second-year RMSE for live August cordgrass biomass by at least 10% versus the mean-high-water boundary, after separate first-year scale calibration.",
+    "falsification_criterion": "A reduction below 10% in an eligible complete trial falsifies this prediction. Score row means within estuaries and give estuaries equal weight. Missing registered measurements, insufficient coverage or zero comparison RMSE leave the test inconclusive.",
+    "minimal_protocol": "Register two consecutive seasons, pretrial tidal series, local datum, six or more shared planted heights and at least three planting units per height and season. Match planting and August live-shoot harvest protocols, dry and weigh each unit. Fit both amplitudes in year one and apply them unchanged in year two. Record the constant benchmark and run prospective.py."
+  },
+  "novelty": {
+    "class": "special_case",
+    "claim_delta": "Transfers the published Wachapreague tidal limits to two years of independently archived Virginia cordgrass transplants, fits biomass scale in 2012 only, and scores all 24 next-year row means against mean high water and the same training groups' constant means.",
+    "searched": [
+      "Project offline and online prior-art checks",
+      "Claims, upstream PRs, verified results, Graveyard, fork",
+      "Burns, Mariotti and Zapp, North Inlet and Mississippi",
+      "Crossref, DataCite, VCR LTER and NOAA"
+    ],
+    "prior_art": [
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.18130/v3bw9s",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1029/2022JF006665",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1890/0012-9658(2002)083[2869:ROCWTR]2.0.CO;2",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1007/s12237-023-01313-8",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.3390/w17101504",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://tidesandcurrents.noaa.gov/datums.html?id=8631044",
+        "relation": "related"
+      }
+    ]
+  },
+  "impact": {
+    "what": "Using the monthly-maximum boundary cut error by 38.6% relative to mean high water but exceeded the previous-year mean's RMSE by 17.8%. Mean high water predicted zero on 14 positive held-out row means.",
+    "why_it_matters": "Separates the choice between two tidal boundaries from whether either boundary improves a future harvest forecast over a simple local baseline.",
+    "honest_size": "ant",
+    "honest_size_reason": "Four creek-origin combinations share two receiving creeks, four arrays and a single later harvest. The field means are digitized; the gauge is a regional proxy.",
+    "if_scaled": "Pretrial tide records and replicated two-season field trials in separate estuaries could test whether the monthly-maximum boundary improves biomass forecasts under common measurement and planting schedules.",
+    "limits": "Regional tide levels, different planting dates, selected second-year heights, starting material and local sediments restrict transfer. The observations measure August shoot biomass and cannot establish a causal flood mechanism or a continuous natural growth limit."
+  }
+}

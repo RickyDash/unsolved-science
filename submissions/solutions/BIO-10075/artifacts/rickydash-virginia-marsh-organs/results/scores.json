@@ -1,0 +1,3257 @@
+{
+  "primary": {
+    "datum_addition_by_year_m": {
+      "2012": 0.1060000000000001,
+      "2013": 0.1060000000000001
+    },
+    "lower_m_msl": -0.1,
+    "monthly_upper_m_msl": 1.1500000000000001,
+    "mean_upper_m_msl": 0.5770000000000002,
+    "scores": {
+      "monthly_max": {
+        "all": {
+          "n": 24,
+          "rmse": 310.19402928655506,
+          "mae": 248.57735324509704,
+          "bias": -227.12857056922834
+        },
+        "shared_heights": {
+          "n": 16,
+          "rmse": 316.5935390050885,
+          "mae": 244.78293877514471,
+          "bias": -212.60976476134167
+        },
+        "new_heights": {
+          "n": 8,
+          "rmse": 296.9815979746077,
+          "mae": 256.16618218500173,
+          "bias": -256.16618218500173
+        }
+      },
+      "mean_high": {
+        "all": {
+          "n": 24,
+          "rmse": 504.8984497647502,
+          "mae": 444.2878771185168,
+          "bias": -419.7743576444671
+        },
+        "shared_heights": {
+          "n": 16,
+          "rmse": 451.0160523376692,
+          "mae": 375.33871005277524,
+          "bias": -338.56843084170066
+        },
+        "new_heights": {
+          "n": 8,
+          "rmse": 598.2778407997689,
+          "mae": 582.18621125,
+          "bias": -582.18621125
+        }
+      },
+      "year_one_mean": {
+        "all": {
+          "n": 24,
+          "rmse": 263.25329728540595,
+          "mae": 219.93062708333332,
+          "bias": -197.11810791666667
+        },
+        "shared_heights": {
+          "n": 16,
+          "rmse": 277.48578598628626,
+          "mae": 231.55341270833333,
+          "bias": -201.14215958333335
+        },
+        "new_heights": {
+          "n": 8,
+          "rmse": 232.18564285084645,
+          "mae": 196.6850558333333,
+          "bias": -189.07000458333331
+        }
+      }
+    },
+    "group_scores": {
+      "Indiantown organ, Indiantown origin": {
+        "monthly_max": {
+          "n": 6,
+          "rmse": 178.528814822106,
+          "mae": 145.09457839745852,
+          "bias": -145.09457839745852
+        },
+        "mean_high": {
+          "n": 6,
+          "rmse": 404.9959283799872,
+          "mae": 344.98668590146684,
+          "bias": -344.98668590146684
+        },
+        "year_one_mean": {
+          "n": 6,
+          "rmse": 111.31336366154409,
+          "mae": 89.79216166666667,
+          "bias": -65.9976516666667
+        }
+      },
+      "Indiantown organ, Phillips origin": {
+        "monthly_max": {
+          "n": 6,
+          "rmse": 323.58027525746013,
+          "mae": 283.35269076276717,
+          "bias": -283.35269076276717
+        },
+        "mean_high": {
+          "n": 6,
+          "rmse": 591.0563618675715,
+          "mae": 529.1122116671263,
+          "bias": -529.1122116671263
+        },
+        "year_one_mean": {
+          "n": 6,
+          "rmse": 246.06852084231915,
+          "mae": 220.18866277777778,
+          "bias": -200.01835833333334
+        }
+      },
+      "Phillips organ, Indiantown origin": {
+        "monthly_max": {
+          "n": 6,
+          "rmse": 210.23316376644843,
+          "mae": 182.54283130946445,
+          "bias": -96.74770060598966
+        },
+        "mean_high": {
+          "n": 6,
+          "rmse": 427.7530965774627,
+          "mae": 373.50856706196004,
+          "bias": -275.4544891657613
+        },
+        "year_one_mean": {
+          "n": 6,
+          "rmse": 220.07034959465793,
+          "mae": 194.04577888888886,
+          "bias": -146.76051666666666
+        }
+      },
+      "Phillips organ, Phillips origin": {
+        "monthly_max": {
+          "n": 6,
+          "rmse": 451.7816151808115,
+          "mae": 383.31931251069807,
+          "bias": -383.31931251069807
+        },
+        "mean_high": {
+          "n": 6,
+          "rmse": 568.6367397199081,
+          "mae": 529.5440438435139,
+          "bias": -529.5440438435139
+        },
+        "year_one_mean": {
+          "n": 6,
+          "rmse": 394.76303458741467,
+          "mae": 375.695905,
+          "bias": -375.695905
+        }
+      }
+    },
+    "amplitudes": [
+      {
+        "site": "Indiantown",
+        "origin": "Indiantown",
+        "model": "monthly_max",
+        "n_train": 6,
+        "scale_g_m2": 438.75003771742996
+      },
+      {
+        "site": "Indiantown",
+        "origin": "Indiantown",
+        "model": "mean_high",
+        "n_train": 6,
+        "scale_g_m2": 359.832199081609
+      },
+      {
+        "site": "Indiantown",
+        "origin": "Indiantown",
+        "model": "year_one_mean",
+        "n_train": 6,
+        "scale_g_m2": 384.247555
+      },
+      {
+        "site": "Indiantown",
+        "origin": "Phillips",
+        "model": "monthly_max",
+        "n_train": 6,
+        "scale_g_m2": 521.3130383728823
+      },
+      {
+        "site": "Indiantown",
+        "origin": "Phillips",
+        "model": "mean_high",
+        "n_train": 6,
+        "scale_g_m2": 399.3341294667413
+      },
+      {
+        "site": "Indiantown",
+        "origin": "Phillips",
+        "model": "year_one_mean",
+        "n_train": 6,
+        "scale_g_m2": 445.90752333333336
+      },
+      {
+        "site": "Phillips",
+        "origin": "Indiantown",
+        "model": "monthly_max",
+        "n_train": 6,
+        "scale_g_m2": 702.8694783459458
+      },
+      {
+        "site": "Phillips",
+        "origin": "Indiantown",
+        "model": "mean_high",
+        "n_train": 6,
+        "scale_g_m2": 662.9300895351256
+      },
+      {
+        "site": "Phillips",
+        "origin": "Indiantown",
+        "model": "year_one_mean",
+        "n_train": 6,
+        "scale_g_m2": 402.34426833333333
+      },
+      {
+        "site": "Phillips",
+        "origin": "Phillips",
+        "model": "monthly_max",
+        "n_train": 6,
+        "scale_g_m2": 516.3909380039747
+      },
+      {
+        "site": "Phillips",
+        "origin": "Phillips",
+        "model": "mean_high",
+        "n_train": 6,
+        "scale_g_m2": 450.8775890805061
+      },
+      {
+        "site": "Phillips",
+        "origin": "Phillips",
+        "model": "year_one_mean",
+        "n_train": 6,
+        "scale_g_m2": 339.96548
+      }
+    ],
+    "peak_rows": [
+      {
+        "year": 2012,
+        "site": "Indiantown",
+        "origin": "Indiantown",
+        "model": "monthly_max",
+        "predicted_rows": [
+          3
+        ],
+        "observed_rows": [
+          1
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 123.20690000000002
+      },
+      {
+        "year": 2013,
+        "site": "Indiantown",
+        "origin": "Indiantown",
+        "model": "monthly_max",
+        "predicted_rows": [
+          2
+        ],
+        "observed_rows": [
+          2
+        ],
+        "correct": true,
+        "missed_biomass_g_m2": 0.0
+      },
+      {
+        "year": 2012,
+        "site": "Indiantown",
+        "origin": "Indiantown",
+        "model": "mean_high",
+        "predicted_rows": [
+          5
+        ],
+        "observed_rows": [
+          1
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 212.23646000000002
+      },
+      {
+        "year": 2013,
+        "site": "Indiantown",
+        "origin": "Indiantown",
+        "model": "mean_high",
+        "predicted_rows": [
+          6
+        ],
+        "observed_rows": [
+          2
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 224.30518999999998
+      },
+      {
+        "year": 2012,
+        "site": "Indiantown",
+        "origin": "Phillips",
+        "model": "monthly_max",
+        "predicted_rows": [
+          3
+        ],
+        "observed_rows": [
+          3
+        ],
+        "correct": true,
+        "missed_biomass_g_m2": 0.0
+      },
+      {
+        "year": 2013,
+        "site": "Indiantown",
+        "origin": "Phillips",
+        "model": "monthly_max",
+        "predicted_rows": [
+          2
+        ],
+        "observed_rows": [
+          0
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 113.01578999999992
+      },
+      {
+        "year": 2012,
+        "site": "Indiantown",
+        "origin": "Phillips",
+        "model": "mean_high",
+        "predicted_rows": [
+          5
+        ],
+        "observed_rows": [
+          3
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 333.29744
+      },
+      {
+        "year": 2013,
+        "site": "Indiantown",
+        "origin": "Phillips",
+        "model": "mean_high",
+        "predicted_rows": [
+          6
+        ],
+        "observed_rows": [
+          0
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 408.25411999999994
+      },
+      {
+        "year": 2012,
+        "site": "Phillips",
+        "origin": "Indiantown",
+        "model": "monthly_max",
+        "predicted_rows": [
+          1
+        ],
+        "observed_rows": [
+          3
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 736.92058
+      },
+      {
+        "year": 2013,
+        "site": "Phillips",
+        "origin": "Indiantown",
+        "model": "monthly_max",
+        "predicted_rows": [
+          1
+        ],
+        "observed_rows": [
+          1
+        ],
+        "correct": true,
+        "missed_biomass_g_m2": 0.0
+      },
+      {
+        "year": 2012,
+        "site": "Phillips",
+        "origin": "Indiantown",
+        "model": "mean_high",
+        "predicted_rows": [
+          2
+        ],
+        "observed_rows": [
+          3
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 569.8455299999999
+      },
+      {
+        "year": 2013,
+        "site": "Phillips",
+        "origin": "Indiantown",
+        "model": "mean_high",
+        "predicted_rows": [
+          2
+        ],
+        "observed_rows": [
+          1
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 397.17819000000003
+      },
+      {
+        "year": 2012,
+        "site": "Phillips",
+        "origin": "Phillips",
+        "model": "monthly_max",
+        "predicted_rows": [
+          1
+        ],
+        "observed_rows": [
+          1
+        ],
+        "correct": true,
+        "missed_biomass_g_m2": 0.0
+      },
+      {
+        "year": 2013,
+        "site": "Phillips",
+        "origin": "Phillips",
+        "model": "monthly_max",
+        "predicted_rows": [
+          1
+        ],
+        "observed_rows": [
+          1
+        ],
+        "correct": true,
+        "missed_biomass_g_m2": 0.0
+      },
+      {
+        "year": 2012,
+        "site": "Phillips",
+        "origin": "Phillips",
+        "model": "mean_high",
+        "predicted_rows": [
+          2
+        ],
+        "observed_rows": [
+          1
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 40.483029999999985
+      },
+      {
+        "year": 2013,
+        "site": "Phillips",
+        "origin": "Phillips",
+        "model": "mean_high",
+        "predicted_rows": [
+          2
+        ],
+        "observed_rows": [
+          1
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 245.0794199999999
+      }
+    ]
+  },
+  "caption_msl": {
+    "datum_addition_by_year_m": {
+      "2012": 0.0,
+      "2013": 0.0
+    },
+    "lower_m_msl": -0.1,
+    "monthly_upper_m_msl": 1.1500000000000001,
+    "mean_upper_m_msl": 0.5770000000000002,
+    "scores": {
+      "monthly_max": {
+        "all": {
+          "n": 24,
+          "rmse": 295.48808686045743,
+          "mae": 220.87839887391766,
+          "bias": -188.14925113233275
+        },
+        "shared_heights": {
+          "n": 16,
+          "rmse": 336.7934221944054,
+          "mae": 256.059186738855,
+          "bias": -227.62117307317286
+        },
+        "new_heights": {
+          "n": 8,
+          "rmse": 187.29658289067007,
+          "mae": 150.516823144043,
+          "bias": -109.20540725065251
+        }
+      },
+      "mean_high": {
+        "all": {
+          "n": 24,
+          "rmse": 485.97388658447693,
+          "mae": 425.12591159456514,
+          "bias": -398.8403094568522
+        },
+        "shared_heights": {
+          "n": 16,
+          "rmse": 433.5469138440582,
+          "mae": 356.1195611179085,
+          "bias": -316.6911579113391
+        },
+        "new_heights": {
+          "n": 8,
+          "rmse": 576.7026983798947,
+          "mae": 563.1386125478783,
+          "bias": -563.1386125478783
+        }
+      },
+      "year_one_mean": {
+        "all": {
+          "n": 24,
+          "rmse": 263.25329728540595,
+          "mae": 219.93062708333332,
+          "bias": -197.11810791666667
+        },
+        "shared_heights": {
+          "n": 16,
+          "rmse": 277.48578598628626,
+          "mae": 231.55341270833333,
+          "bias": -201.14215958333335
+        },
+        "new_heights": {
+          "n": 8,
+          "rmse": 232.18564285084645,
+          "mae": 196.6850558333333,
+          "bias": -189.07000458333331
+        }
+      }
+    },
+    "group_scores": {
+      "Indiantown organ, Indiantown origin": {
+        "monthly_max": {
+          "n": 6,
+          "rmse": 115.5704274031982,
+          "mae": 101.50311075673093,
+          "bias": -101.50311075673093
+        },
+        "mean_high": {
+          "n": 6,
+          "rmse": 374.7162197655945,
+          "mae": 312.9880101359167,
+          "bias": -312.9880101359167
+        },
+        "year_one_mean": {
+          "n": 6,
+          "rmse": 111.31336366154409,
+          "mae": 89.79216166666667,
+          "bias": -65.9976516666667
+        }
+      },
+      "Indiantown organ, Phillips origin": {
+        "monthly_max": {
+          "n": 6,
+          "rmse": 243.41168619470687,
+          "mae": 228.0075722469203,
+          "bias": -228.0075722469203
+        },
+        "mean_high": {
+          "n": 6,
+          "rmse": 546.9550228831756,
+          "mae": 479.36502239711155,
+          "bias": -479.36502239711155
+        },
+        "year_one_mean": {
+          "n": 6,
+          "rmse": 246.06852084231915,
+          "mae": 220.18866277777778,
+          "bias": -200.01835833333334
+        }
+      },
+      "Phillips organ, Indiantown origin": {
+        "monthly_max": {
+          "n": 6,
+          "rmse": 244.7534338508983,
+          "mae": 197.95013873484675,
+          "bias": -67.03354776850705
+        },
+        "mean_high": {
+          "n": 6,
+          "rmse": 422.07392982989,
+          "mae": 381.73451918445323,
+          "bias": -276.59211063360135
+        },
+        "year_one_mean": {
+          "n": 6,
+          "rmse": 220.07034959465793,
+          "mae": 194.04577888888886,
+          "bias": -146.76051666666666
+        }
+      },
+      "Phillips organ, Phillips origin": {
+        "monthly_max": {
+          "n": 6,
+          "rmse": 465.55646473623204,
+          "mae": 356.0527737571727,
+          "bias": -356.0527737571727
+        },
+        "mean_high": {
+          "n": 6,
+          "rmse": 571.8076854270927,
+          "mae": 526.4160946607791,
+          "bias": -526.4160946607791
+        },
+        "year_one_mean": {
+          "n": 6,
+          "rmse": 394.76303458741467,
+          "mae": 375.695905,
+          "bias": -375.695905
+        }
+      }
+    },
+    "amplitudes": [
+      {
+        "site": "Indiantown",
+        "origin": "Indiantown",
+        "model": "monthly_max",
+        "n_train": 6,
+        "scale_g_m2": 472.8220078207797
+      },
+      {
+        "site": "Indiantown",
+        "origin": "Indiantown",
+        "model": "mean_high",
+        "n_train": 6,
+        "scale_g_m2": 414.3397272615672
+      },
+      {
+        "site": "Indiantown",
+        "origin": "Indiantown",
+        "model": "year_one_mean",
+        "n_train": 6,
+        "scale_g_m2": 384.247555
+      },
+      {
+        "site": "Indiantown",
+        "origin": "Phillips",
+        "model": "monthly_max",
+        "n_train": 6,
+        "scale_g_m2": 566.6106170788792
+      },
+      {
+        "site": "Indiantown",
+        "origin": "Phillips",
+        "model": "mean_high",
+        "n_train": 6,
+        "scale_g_m2": 502.79899886151816
+      },
+      {
+        "site": "Indiantown",
+        "origin": "Phillips",
+        "model": "year_one_mean",
+        "n_train": 6,
+        "scale_g_m2": 445.90752333333336
+      },
+      {
+        "site": "Phillips",
+        "origin": "Indiantown",
+        "model": "monthly_max",
+        "n_train": 6,
+        "scale_g_m2": 812.6778927893981
+      },
+      {
+        "site": "Phillips",
+        "origin": "Indiantown",
+        "model": "mean_high",
+        "n_train": 6,
+        "scale_g_m2": 680.2730112615493
+      },
+      {
+        "site": "Phillips",
+        "origin": "Indiantown",
+        "model": "year_one_mean",
+        "n_train": 6,
+        "scale_g_m2": 402.34426833333333
+      },
+      {
+        "site": "Phillips",
+        "origin": "Phillips",
+        "model": "monthly_max",
+        "n_train": 6,
+        "scale_g_m2": 606.2298387518291
+      },
+      {
+        "site": "Phillips",
+        "origin": "Phillips",
+        "model": "mean_high",
+        "n_train": 6,
+        "scale_g_m2": 472.4127559404323
+      },
+      {
+        "site": "Phillips",
+        "origin": "Phillips",
+        "model": "year_one_mean",
+        "n_train": 6,
+        "scale_g_m2": 339.96548
+      }
+    ],
+    "peak_rows": [
+      {
+        "year": 2012,
+        "site": "Indiantown",
+        "origin": "Indiantown",
+        "model": "monthly_max",
+        "predicted_rows": [
+          2
+        ],
+        "observed_rows": [
+          1
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 7.173140000000046
+      },
+      {
+        "year": 2013,
+        "site": "Indiantown",
+        "origin": "Indiantown",
+        "model": "monthly_max",
+        "predicted_rows": [
+          2
+        ],
+        "observed_rows": [
+          2
+        ],
+        "correct": true,
+        "missed_biomass_g_m2": 0.0
+      },
+      {
+        "year": 2012,
+        "site": "Indiantown",
+        "origin": "Indiantown",
+        "model": "mean_high",
+        "predicted_rows": [
+          4
+        ],
+        "observed_rows": [
+          1
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 117.72167000000002
+      },
+      {
+        "year": 2013,
+        "site": "Indiantown",
+        "origin": "Indiantown",
+        "model": "mean_high",
+        "predicted_rows": [
+          4
+        ],
+        "observed_rows": [
+          2
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 143.21524999999997
+      },
+      {
+        "year": 2012,
+        "site": "Indiantown",
+        "origin": "Phillips",
+        "model": "monthly_max",
+        "predicted_rows": [
+          2
+        ],
+        "observed_rows": [
+          3
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 27.19912999999997
+      },
+      {
+        "year": 2013,
+        "site": "Indiantown",
+        "origin": "Phillips",
+        "model": "monthly_max",
+        "predicted_rows": [
+          2
+        ],
+        "observed_rows": [
+          0
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 113.01578999999992
+      },
+      {
+        "year": 2012,
+        "site": "Indiantown",
+        "origin": "Phillips",
+        "model": "mean_high",
+        "predicted_rows": [
+          4
+        ],
+        "observed_rows": [
+          3
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 63.46470999999997
+      },
+      {
+        "year": 2013,
+        "site": "Indiantown",
+        "origin": "Phillips",
+        "model": "mean_high",
+        "predicted_rows": [
+          4
+        ],
+        "observed_rows": [
+          0
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 41.904669999999896
+      },
+      {
+        "year": 2012,
+        "site": "Phillips",
+        "origin": "Indiantown",
+        "model": "monthly_max",
+        "predicted_rows": [
+          1
+        ],
+        "observed_rows": [
+          3
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 736.92058
+      },
+      {
+        "year": 2013,
+        "site": "Phillips",
+        "origin": "Indiantown",
+        "model": "monthly_max",
+        "predicted_rows": [
+          0
+        ],
+        "observed_rows": [
+          1
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 47.53108000000009
+      },
+      {
+        "year": 2012,
+        "site": "Phillips",
+        "origin": "Indiantown",
+        "model": "mean_high",
+        "predicted_rows": [
+          2
+        ],
+        "observed_rows": [
+          3
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 569.8455299999999
+      },
+      {
+        "year": 2013,
+        "site": "Phillips",
+        "origin": "Indiantown",
+        "model": "mean_high",
+        "predicted_rows": [
+          2
+        ],
+        "observed_rows": [
+          1
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 397.17819000000003
+      },
+      {
+        "year": 2012,
+        "site": "Phillips",
+        "origin": "Phillips",
+        "model": "monthly_max",
+        "predicted_rows": [
+          1
+        ],
+        "observed_rows": [
+          1
+        ],
+        "correct": true,
+        "missed_biomass_g_m2": 0.0
+      },
+      {
+        "year": 2013,
+        "site": "Phillips",
+        "origin": "Phillips",
+        "model": "monthly_max",
+        "predicted_rows": [
+          0
+        ],
+        "observed_rows": [
+          1
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 122.53971000000001
+      },
+      {
+        "year": 2012,
+        "site": "Phillips",
+        "origin": "Phillips",
+        "model": "mean_high",
+        "predicted_rows": [
+          2
+        ],
+        "observed_rows": [
+          1
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 40.483029999999985
+      },
+      {
+        "year": 2013,
+        "site": "Phillips",
+        "origin": "Phillips",
+        "model": "mean_high",
+        "predicted_rows": [
+          2
+        ],
+        "observed_rows": [
+          1
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 245.0794199999999
+      }
+    ]
+  },
+  "left_organ": {
+    "datum_addition_by_year_m": {
+      "2012": 0.1060000000000001,
+      "2013": 0.1060000000000001
+    },
+    "lower_m_msl": -0.1,
+    "monthly_upper_m_msl": 1.1500000000000001,
+    "mean_upper_m_msl": 0.5770000000000002,
+    "scores": {
+      "monthly_max": {
+        "all": {
+          "n": 24,
+          "rmse": 302.61259502630986,
+          "mae": 249.65146431812684,
+          "bias": -228.69144096551474
+        },
+        "shared_heights": {
+          "n": 16,
+          "rmse": 308.56133623027694,
+          "mae": 240.2516954960008,
+          "bias": -208.81166046708265
+        },
+        "new_heights": {
+          "n": 8,
+          "rmse": 290.34970565379285,
+          "mae": 268.451001962379,
+          "bias": -268.451001962379
+        }
+      },
+      "mean_high": {
+        "all": {
+          "n": 24,
+          "rmse": 505.51417685759634,
+          "mae": 443.7492531979941,
+          "bias": -424.13294832370366
+        },
+        "shared_heights": {
+          "n": 16,
+          "rmse": 452.04942994102197,
+          "mae": 374.53077417199114,
+          "bias": -345.10631686055547
+        },
+        "new_heights": {
+          "n": 8,
+          "rmse": 598.2778407997689,
+          "mae": 582.18621125,
+          "bias": -582.18621125
+        }
+      },
+      "year_one_mean": {
+        "all": {
+          "n": 24,
+          "rmse": 263.25329728540595,
+          "mae": 219.93062708333332,
+          "bias": -197.11810791666667
+        },
+        "shared_heights": {
+          "n": 16,
+          "rmse": 277.48578598628626,
+          "mae": 231.55341270833333,
+          "bias": -201.14215958333335
+        },
+        "new_heights": {
+          "n": 8,
+          "rmse": 232.18564285084645,
+          "mae": 196.6850558333333,
+          "bias": -189.07000458333331
+        }
+      }
+    },
+    "group_scores": {
+      "Indiantown organ, Indiantown origin": {
+        "monthly_max": {
+          "n": 6,
+          "rmse": 150.06190195578847,
+          "mae": 126.46786849956766,
+          "bias": -126.46786849956766
+        },
+        "mean_high": {
+          "n": 6,
+          "rmse": 403.11685226328717,
+          "mae": 342.3533007617843,
+          "bias": -342.3533007617843
+        },
+        "year_one_mean": {
+          "n": 6,
+          "rmse": 111.31336366154409,
+          "mae": 89.79216166666667,
+          "bias": -65.9976516666667
+        }
+      },
+      "Indiantown organ, Phillips origin": {
+        "monthly_max": {
+          "n": 6,
+          "rmse": 287.78861468020824,
+          "mae": 259.33997615917303,
+          "bias": -259.33997615917303
+        },
+        "mean_high": {
+          "n": 6,
+          "rmse": 582.9683855850968,
+          "mae": 519.584909639806,
+          "bias": -519.584909639806
+        },
+        "year_one_mean": {
+          "n": 6,
+          "rmse": 246.06852084231915,
+          "mae": 220.18866277777778,
+          "bias": -200.01835833333334
+        }
+      },
+      "Phillips organ, Indiantown origin": {
+        "monthly_max": {
+          "n": 6,
+          "rmse": 223.58692591223544,
+          "mae": 208.81353749964316,
+          "bias": -124.97344408919476
+        },
+        "mean_high": {
+          "n": 6,
+          "rmse": 433.0168474948726,
+          "mae": 371.18759542982593,
+          "bias": -292.72237593266414
+        },
+        "year_one_mean": {
+          "n": 6,
+          "rmse": 220.07034959465793,
+          "mae": 194.04577888888886,
+          "bias": -146.76051666666666
+        }
+      },
+      "Phillips organ, Phillips origin": {
+        "monthly_max": {
+          "n": 6,
+          "rmse": 459.30986934443735,
+          "mae": 403.98447511412354,
+          "bias": -403.98447511412354
+        },
+        "mean_high": {
+          "n": 6,
+          "rmse": 576.4715141542555,
+          "mae": 541.8712069605601,
+          "bias": -541.8712069605601
+        },
+        "year_one_mean": {
+          "n": 6,
+          "rmse": 394.76303458741467,
+          "mae": 375.695905,
+          "bias": -375.695905
+        }
+      }
+    },
+    "amplitudes": [
+      {
+        "site": "Indiantown",
+        "origin": "Indiantown",
+        "model": "monthly_max",
+        "n_train": 6,
+        "scale_g_m2": 455.33598182041993
+      },
+      {
+        "site": "Indiantown",
+        "origin": "Indiantown",
+        "model": "mean_high",
+        "n_train": 6,
+        "scale_g_m2": 367.8131950060096
+      },
+      {
+        "site": "Indiantown",
+        "origin": "Indiantown",
+        "model": "year_one_mean",
+        "n_train": 6,
+        "scale_g_m2": 384.247555
+      },
+      {
+        "site": "Indiantown",
+        "origin": "Phillips",
+        "model": "monthly_max",
+        "n_train": 6,
+        "scale_g_m2": 543.6652047319778
+      },
+      {
+        "site": "Indiantown",
+        "origin": "Phillips",
+        "model": "mean_high",
+        "n_train": 6,
+        "scale_g_m2": 430.7077179851876
+      },
+      {
+        "site": "Indiantown",
+        "origin": "Phillips",
+        "model": "year_one_mean",
+        "n_train": 6,
+        "scale_g_m2": 445.90752333333336
+      },
+      {
+        "site": "Phillips",
+        "origin": "Indiantown",
+        "model": "monthly_max",
+        "n_train": 6,
+        "scale_g_m2": 657.1346183615144
+      },
+      {
+        "site": "Phillips",
+        "origin": "Indiantown",
+        "model": "mean_high",
+        "n_train": 6,
+        "scale_g_m2": 648.2687511217955
+      },
+      {
+        "site": "Phillips",
+        "origin": "Indiantown",
+        "model": "year_one_mean",
+        "n_train": 6,
+        "scale_g_m2": 402.34426833333333
+      },
+      {
+        "site": "Phillips",
+        "origin": "Phillips",
+        "model": "monthly_max",
+        "n_train": 6,
+        "scale_g_m2": 482.9015624974147
+      },
+      {
+        "site": "Phillips",
+        "origin": "Phillips",
+        "model": "mean_high",
+        "n_train": 6,
+        "scale_g_m2": 439.4324169302606
+      },
+      {
+        "site": "Phillips",
+        "origin": "Phillips",
+        "model": "year_one_mean",
+        "n_train": 6,
+        "scale_g_m2": 339.96548
+      }
+    ],
+    "peak_rows": [
+      {
+        "year": 2012,
+        "site": "Indiantown",
+        "origin": "Indiantown",
+        "model": "monthly_max",
+        "predicted_rows": [
+          2
+        ],
+        "observed_rows": [
+          1
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 7.173140000000046
+      },
+      {
+        "year": 2013,
+        "site": "Indiantown",
+        "origin": "Indiantown",
+        "model": "monthly_max",
+        "predicted_rows": [
+          2
+        ],
+        "observed_rows": [
+          2
+        ],
+        "correct": true,
+        "missed_biomass_g_m2": 0.0
+      },
+      {
+        "year": 2012,
+        "site": "Indiantown",
+        "origin": "Indiantown",
+        "model": "mean_high",
+        "predicted_rows": [
+          5
+        ],
+        "observed_rows": [
+          1
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 212.23646000000002
+      },
+      {
+        "year": 2013,
+        "site": "Indiantown",
+        "origin": "Indiantown",
+        "model": "mean_high",
+        "predicted_rows": [
+          4
+        ],
+        "observed_rows": [
+          2
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 143.21524999999997
+      },
+      {
+        "year": 2012,
+        "site": "Indiantown",
+        "origin": "Phillips",
+        "model": "monthly_max",
+        "predicted_rows": [
+          2
+        ],
+        "observed_rows": [
+          3
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 27.19912999999997
+      },
+      {
+        "year": 2013,
+        "site": "Indiantown",
+        "origin": "Phillips",
+        "model": "monthly_max",
+        "predicted_rows": [
+          2
+        ],
+        "observed_rows": [
+          0
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 113.01578999999992
+      },
+      {
+        "year": 2012,
+        "site": "Indiantown",
+        "origin": "Phillips",
+        "model": "mean_high",
+        "predicted_rows": [
+          5
+        ],
+        "observed_rows": [
+          3
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 333.29744
+      },
+      {
+        "year": 2013,
+        "site": "Indiantown",
+        "origin": "Phillips",
+        "model": "mean_high",
+        "predicted_rows": [
+          4
+        ],
+        "observed_rows": [
+          0
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 41.904669999999896
+      },
+      {
+        "year": 2012,
+        "site": "Phillips",
+        "origin": "Indiantown",
+        "model": "monthly_max",
+        "predicted_rows": [
+          1
+        ],
+        "observed_rows": [
+          3
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 736.92058
+      },
+      {
+        "year": 2013,
+        "site": "Phillips",
+        "origin": "Indiantown",
+        "model": "monthly_max",
+        "predicted_rows": [
+          1
+        ],
+        "observed_rows": [
+          1
+        ],
+        "correct": true,
+        "missed_biomass_g_m2": 0.0
+      },
+      {
+        "year": 2012,
+        "site": "Phillips",
+        "origin": "Indiantown",
+        "model": "mean_high",
+        "predicted_rows": [
+          3
+        ],
+        "observed_rows": [
+          3
+        ],
+        "correct": true,
+        "missed_biomass_g_m2": 0.0
+      },
+      {
+        "year": 2013,
+        "site": "Phillips",
+        "origin": "Indiantown",
+        "model": "mean_high",
+        "predicted_rows": [
+          2
+        ],
+        "observed_rows": [
+          1
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 397.17819000000003
+      },
+      {
+        "year": 2012,
+        "site": "Phillips",
+        "origin": "Phillips",
+        "model": "monthly_max",
+        "predicted_rows": [
+          1
+        ],
+        "observed_rows": [
+          1
+        ],
+        "correct": true,
+        "missed_biomass_g_m2": 0.0
+      },
+      {
+        "year": 2013,
+        "site": "Phillips",
+        "origin": "Phillips",
+        "model": "monthly_max",
+        "predicted_rows": [
+          1
+        ],
+        "observed_rows": [
+          1
+        ],
+        "correct": true,
+        "missed_biomass_g_m2": 0.0
+      },
+      {
+        "year": 2012,
+        "site": "Phillips",
+        "origin": "Phillips",
+        "model": "mean_high",
+        "predicted_rows": [
+          3
+        ],
+        "observed_rows": [
+          1
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 104.42779999999999
+      },
+      {
+        "year": 2013,
+        "site": "Phillips",
+        "origin": "Phillips",
+        "model": "mean_high",
+        "predicted_rows": [
+          2
+        ],
+        "observed_rows": [
+          1
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 245.0794199999999
+      }
+    ]
+  },
+  "right_organ": {
+    "datum_addition_by_year_m": {
+      "2012": 0.1060000000000001,
+      "2013": 0.1060000000000001
+    },
+    "lower_m_msl": -0.1,
+    "monthly_upper_m_msl": 1.1500000000000001,
+    "mean_upper_m_msl": 0.5770000000000002,
+    "scores": {
+      "monthly_max": {
+        "all": {
+          "n": 24,
+          "rmse": 320.9594273087653,
+          "mae": 250.11166550554736,
+          "bias": -225.57736643702717
+        },
+        "shared_heights": {
+          "n": 16,
+          "rmse": 329.5265479272007,
+          "mae": 252.91942932099468,
+          "bias": -221.33336505393066
+        },
+        "new_heights": {
+          "n": 8,
+          "rmse": 303.0996046805018,
+          "mae": 244.4961378746528,
+          "bias": -234.0653692032202
+        }
+      },
+      "mean_high": {
+        "all": {
+          "n": 24,
+          "rmse": 510.48292998932425,
+          "mae": 453.12575133214676,
+          "bias": -426.0599060471831
+        },
+        "shared_heights": {
+          "n": 16,
+          "rmse": 460.34883004055865,
+          "mae": 388.5955213732201,
+          "bias": -347.9967534457747
+        },
+        "new_heights": {
+          "n": 8,
+          "rmse": 598.2778407997689,
+          "mae": 582.18621125,
+          "bias": -582.18621125
+        }
+      },
+      "year_one_mean": {
+        "all": {
+          "n": 24,
+          "rmse": 263.25329728540595,
+          "mae": 219.93062708333332,
+          "bias": -197.11810791666667
+        },
+        "shared_heights": {
+          "n": 16,
+          "rmse": 277.48578598628626,
+          "mae": 231.55341270833333,
+          "bias": -201.14215958333335
+        },
+        "new_heights": {
+          "n": 8,
+          "rmse": 232.18564285084645,
+          "mae": 196.6850558333333,
+          "bias": -189.07000458333331
+        }
+      }
+    },
+    "group_scores": {
+      "Indiantown organ, Indiantown origin": {
+        "monthly_max": {
+          "n": 6,
+          "rmse": 198.3400672619488,
+          "mae": 158.97481014521793,
+          "bias": -158.97481014521793
+        },
+        "mean_high": {
+          "n": 6,
+          "rmse": 409.58750510827554,
+          "mae": 355.6445734203007,
+          "bias": -355.6445734203007
+        },
+        "year_one_mean": {
+          "n": 6,
+          "rmse": 111.31336366154409,
+          "mae": 89.79216166666667,
+          "bias": -65.9976516666667
+        }
+      },
+      "Indiantown organ, Phillips origin": {
+        "monthly_max": {
+          "n": 6,
+          "rmse": 349.7261667238941,
+          "mae": 301.356340909957,
+          "bias": -301.356340909957
+        },
+        "mean_high": {
+          "n": 6,
+          "rmse": 603.8374206973597,
+          "mae": 549.4662535271582,
+          "bias": -549.4662535271582
+        },
+        "year_one_mean": {
+          "n": 6,
+          "rmse": 246.06852084231915,
+          "mae": 220.18866277777778,
+          "bias": -200.01835833333334
+        }
+      },
+      "Phillips organ, Indiantown origin": {
+        "monthly_max": {
+          "n": 6,
+          "rmse": 214.37779042798192,
+          "mae": 172.90600546293288,
+          "bias": -74.76880918885205
+        },
+        "mean_high": {
+          "n": 6,
+          "rmse": 430.2568219466133,
+          "mae": 380.2304373763037,
+          "bias": -271.96705623644925
+        },
+        "year_one_mean": {
+          "n": 6,
+          "rmse": 220.07034959465793,
+          "mae": 194.04577888888886,
+          "bias": -146.76051666666666
+        }
+      },
+      "Phillips organ, Phillips origin": {
+        "monthly_max": {
+          "n": 6,
+          "rmse": 452.16678882004965,
+          "mae": 367.2095055040817,
+          "bias": -367.2095055040817
+        },
+        "mean_high": {
+          "n": 6,
+          "rmse": 569.9726304263037,
+          "mae": 527.1617410048244,
+          "bias": -527.1617410048244
+        },
+        "year_one_mean": {
+          "n": 6,
+          "rmse": 394.76303458741467,
+          "mae": 375.695905,
+          "bias": -375.695905
+        }
+      }
+    },
+    "amplitudes": [
+      {
+        "site": "Indiantown",
+        "origin": "Indiantown",
+        "model": "monthly_max",
+        "n_train": 6,
+        "scale_g_m2": 426.4034504216861
+      },
+      {
+        "site": "Indiantown",
+        "origin": "Indiantown",
+        "model": "mean_high",
+        "n_train": 6,
+        "scale_g_m2": 344.9424532539003
+      },
+      {
+        "site": "Indiantown",
+        "origin": "Indiantown",
+        "model": "year_one_mean",
+        "n_train": 6,
+        "scale_g_m2": 384.247555
+      },
+      {
+        "site": "Indiantown",
+        "origin": "Phillips",
+        "model": "monthly_max",
+        "n_train": 6,
+        "scale_g_m2": 504.4303947245027
+      },
+      {
+        "site": "Indiantown",
+        "origin": "Phillips",
+        "model": "mean_high",
+        "n_train": 6,
+        "scale_g_m2": 351.7209095603931
+      },
+      {
+        "site": "Indiantown",
+        "origin": "Phillips",
+        "model": "year_one_mean",
+        "n_train": 6,
+        "scale_g_m2": 445.90752333333336
+      },
+      {
+        "site": "Phillips",
+        "origin": "Indiantown",
+        "model": "monthly_max",
+        "n_train": 6,
+        "scale_g_m2": 752.6028055574639
+      },
+      {
+        "site": "Phillips",
+        "origin": "Indiantown",
+        "model": "mean_high",
+        "n_train": 6,
+        "scale_g_m2": 675.4505200432138
+      },
+      {
+        "site": "Phillips",
+        "origin": "Indiantown",
+        "model": "year_one_mean",
+        "n_train": 6,
+        "scale_g_m2": 402.34426833333333
+      },
+      {
+        "site": "Phillips",
+        "origin": "Phillips",
+        "model": "monthly_max",
+        "n_train": 6,
+        "scale_g_m2": 552.8694332365167
+      },
+      {
+        "site": "Phillips",
+        "origin": "Phillips",
+        "model": "mean_high",
+        "n_train": 6,
+        "scale_g_m2": 459.41843837917565
+      },
+      {
+        "site": "Phillips",
+        "origin": "Phillips",
+        "model": "year_one_mean",
+        "n_train": 6,
+        "scale_g_m2": 339.96548
+      }
+    ],
+    "peak_rows": [
+      {
+        "year": 2012,
+        "site": "Indiantown",
+        "origin": "Indiantown",
+        "model": "monthly_max",
+        "predicted_rows": [
+          3
+        ],
+        "observed_rows": [
+          1
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 123.20690000000002
+      },
+      {
+        "year": 2013,
+        "site": "Indiantown",
+        "origin": "Indiantown",
+        "model": "monthly_max",
+        "predicted_rows": [
+          4
+        ],
+        "observed_rows": [
+          2
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 143.21524999999997
+      },
+      {
+        "year": 2012,
+        "site": "Indiantown",
+        "origin": "Indiantown",
+        "model": "mean_high",
+        "predicted_rows": [
+          6
+        ],
+        "observed_rows": [
+          1
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 302.53180000000003
+      },
+      {
+        "year": 2013,
+        "site": "Indiantown",
+        "origin": "Indiantown",
+        "model": "mean_high",
+        "predicted_rows": [
+          6
+        ],
+        "observed_rows": [
+          2
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 224.30518999999998
+      },
+      {
+        "year": 2012,
+        "site": "Indiantown",
+        "origin": "Phillips",
+        "model": "monthly_max",
+        "predicted_rows": [
+          3
+        ],
+        "observed_rows": [
+          3
+        ],
+        "correct": true,
+        "missed_biomass_g_m2": 0.0
+      },
+      {
+        "year": 2013,
+        "site": "Indiantown",
+        "origin": "Phillips",
+        "model": "monthly_max",
+        "predicted_rows": [
+          4
+        ],
+        "observed_rows": [
+          0
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 41.904669999999896
+      },
+      {
+        "year": 2012,
+        "site": "Indiantown",
+        "origin": "Phillips",
+        "model": "mean_high",
+        "predicted_rows": [
+          6
+        ],
+        "observed_rows": [
+          3
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 502.96826
+      },
+      {
+        "year": 2013,
+        "site": "Indiantown",
+        "origin": "Phillips",
+        "model": "mean_high",
+        "predicted_rows": [
+          6
+        ],
+        "observed_rows": [
+          0
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 408.25411999999994
+      },
+      {
+        "year": 2012,
+        "site": "Phillips",
+        "origin": "Indiantown",
+        "model": "monthly_max",
+        "predicted_rows": [
+          1
+        ],
+        "observed_rows": [
+          3
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 736.92058
+      },
+      {
+        "year": 2013,
+        "site": "Phillips",
+        "origin": "Indiantown",
+        "model": "monthly_max",
+        "predicted_rows": [
+          0
+        ],
+        "observed_rows": [
+          1
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 47.53108000000009
+      },
+      {
+        "year": 2012,
+        "site": "Phillips",
+        "origin": "Indiantown",
+        "model": "mean_high",
+        "predicted_rows": [
+          2
+        ],
+        "observed_rows": [
+          3
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 569.8455299999999
+      },
+      {
+        "year": 2013,
+        "site": "Phillips",
+        "origin": "Indiantown",
+        "model": "mean_high",
+        "predicted_rows": [
+          2
+        ],
+        "observed_rows": [
+          1
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 397.17819000000003
+      },
+      {
+        "year": 2012,
+        "site": "Phillips",
+        "origin": "Phillips",
+        "model": "monthly_max",
+        "predicted_rows": [
+          1
+        ],
+        "observed_rows": [
+          1
+        ],
+        "correct": true,
+        "missed_biomass_g_m2": 0.0
+      },
+      {
+        "year": 2013,
+        "site": "Phillips",
+        "origin": "Phillips",
+        "model": "monthly_max",
+        "predicted_rows": [
+          0
+        ],
+        "observed_rows": [
+          1
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 122.53971000000001
+      },
+      {
+        "year": 2012,
+        "site": "Phillips",
+        "origin": "Phillips",
+        "model": "mean_high",
+        "predicted_rows": [
+          2
+        ],
+        "observed_rows": [
+          1
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 40.483029999999985
+      },
+      {
+        "year": 2013,
+        "site": "Phillips",
+        "origin": "Phillips",
+        "model": "mean_high",
+        "predicted_rows": [
+          2
+        ],
+        "observed_rows": [
+          1
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 245.0794199999999
+      }
+    ]
+  },
+  "half_mean_range": {
+    "datum_addition_by_year_m": {
+      "2012": 0.1060000000000001,
+      "2013": 0.1060000000000001
+    },
+    "lower_m_msl": -0.1,
+    "monthly_upper_m_msl": 1.1500000000000001,
+    "mean_upper_m_msl": 0.595,
+    "scores": {
+      "monthly_max": {
+        "all": {
+          "n": 24,
+          "rmse": 310.19402928655506,
+          "mae": 248.57735324509704,
+          "bias": -227.12857056922834
+        },
+        "shared_heights": {
+          "n": 16,
+          "rmse": 316.5935390050885,
+          "mae": 244.78293877514471,
+          "bias": -212.60976476134167
+        },
+        "new_heights": {
+          "n": 8,
+          "rmse": 296.9815979746077,
+          "mae": 256.16618218500173,
+          "bias": -256.16618218500173
+        }
+      },
+      "mean_high": {
+        "all": {
+          "n": 24,
+          "rmse": 503.52159896576114,
+          "mae": 442.3010076857678,
+          "bias": -417.7712573798415
+        },
+        "shared_heights": {
+          "n": 16,
+          "rmse": 448.7012519946187,
+          "mae": 372.3584059036516,
+          "bias": -335.56378044476213
+        },
+        "new_heights": {
+          "n": 8,
+          "rmse": 598.2778407997689,
+          "mae": 582.18621125,
+          "bias": -582.18621125
+        }
+      },
+      "year_one_mean": {
+        "all": {
+          "n": 24,
+          "rmse": 263.25329728540595,
+          "mae": 219.93062708333332,
+          "bias": -197.11810791666667
+        },
+        "shared_heights": {
+          "n": 16,
+          "rmse": 277.48578598628626,
+          "mae": 231.55341270833333,
+          "bias": -201.14215958333335
+        },
+        "new_heights": {
+          "n": 8,
+          "rmse": 232.18564285084645,
+          "mae": 196.6850558333333,
+          "bias": -189.07000458333331
+        }
+      }
+    },
+    "group_scores": {
+      "Indiantown organ, Indiantown origin": {
+        "monthly_max": {
+          "n": 6,
+          "rmse": 178.528814822106,
+          "mae": 145.09457839745852,
+          "bias": -145.09457839745852
+        },
+        "mean_high": {
+          "n": 6,
+          "rmse": 404.3848277953127,
+          "mae": 343.4731520254865,
+          "bias": -343.4731520254865
+        },
+        "year_one_mean": {
+          "n": 6,
+          "rmse": 111.31336366154409,
+          "mae": 89.79216166666667,
+          "bias": -65.9976516666667
+        }
+      },
+      "Indiantown organ, Phillips origin": {
+        "monthly_max": {
+          "n": 6,
+          "rmse": 323.58027525746013,
+          "mae": 283.35269076276717,
+          "bias": -283.35269076276717
+        },
+        "mean_high": {
+          "n": 6,
+          "rmse": 588.8670674970641,
+          "mae": 525.5529453270047,
+          "bias": -525.5529453270047
+        },
+        "year_one_mean": {
+          "n": 6,
+          "rmse": 246.06852084231915,
+          "mae": 220.18866277777778,
+          "bias": -200.01835833333334
+        }
+      },
+      "Phillips organ, Indiantown origin": {
+        "monthly_max": {
+          "n": 6,
+          "rmse": 210.23316376644843,
+          "mae": 182.54283130946445,
+          "bias": -96.74770060598966
+        },
+        "mean_high": {
+          "n": 6,
+          "rmse": 426.59422491473094,
+          "mae": 372.5580247654577,
+          "bias": -274.4390235417525
+        },
+        "year_one_mean": {
+          "n": 6,
+          "rmse": 220.07034959465793,
+          "mae": 194.04577888888886,
+          "bias": -146.76051666666666
+        }
+      },
+      "Phillips organ, Phillips origin": {
+        "monthly_max": {
+          "n": 6,
+          "rmse": 451.7816151808115,
+          "mae": 383.31931251069807,
+          "bias": -383.31931251069807
+        },
+        "mean_high": {
+          "n": 6,
+          "rmse": 567.3287033421723,
+          "mae": 527.6199086251221,
+          "bias": -527.6199086251221
+        },
+        "year_one_mean": {
+          "n": 6,
+          "rmse": 394.76303458741467,
+          "mae": 375.695905,
+          "bias": -375.695905
+        }
+      }
+    },
+    "amplitudes": [
+      {
+        "site": "Indiantown",
+        "origin": "Indiantown",
+        "model": "monthly_max",
+        "n_train": 6,
+        "scale_g_m2": 438.75003771742996
+      },
+      {
+        "site": "Indiantown",
+        "origin": "Indiantown",
+        "model": "mean_high",
+        "n_train": 6,
+        "scale_g_m2": 360.652027038482
+      },
+      {
+        "site": "Indiantown",
+        "origin": "Indiantown",
+        "model": "year_one_mean",
+        "n_train": 6,
+        "scale_g_m2": 384.247555
+      },
+      {
+        "site": "Indiantown",
+        "origin": "Phillips",
+        "model": "monthly_max",
+        "n_train": 6,
+        "scale_g_m2": 521.3130383728823
+      },
+      {
+        "site": "Indiantown",
+        "origin": "Phillips",
+        "model": "mean_high",
+        "n_train": 6,
+        "scale_g_m2": 406.5927516087125
+      },
+      {
+        "site": "Indiantown",
+        "origin": "Phillips",
+        "model": "year_one_mean",
+        "n_train": 6,
+        "scale_g_m2": 445.90752333333336
+      },
+      {
+        "site": "Phillips",
+        "origin": "Indiantown",
+        "model": "monthly_max",
+        "n_train": 6,
+        "scale_g_m2": 702.8694783459458
+      },
+      {
+        "site": "Phillips",
+        "origin": "Indiantown",
+        "model": "mean_high",
+        "n_train": 6,
+        "scale_g_m2": 656.929992479938
+      },
+      {
+        "site": "Phillips",
+        "origin": "Indiantown",
+        "model": "year_one_mean",
+        "n_train": 6,
+        "scale_g_m2": 402.34426833333333
+      },
+      {
+        "site": "Phillips",
+        "origin": "Phillips",
+        "model": "monthly_max",
+        "n_train": 6,
+        "scale_g_m2": 516.3909380039747
+      },
+      {
+        "site": "Phillips",
+        "origin": "Phillips",
+        "model": "mean_high",
+        "n_train": 6,
+        "scale_g_m2": 449.74693971692227
+      },
+      {
+        "site": "Phillips",
+        "origin": "Phillips",
+        "model": "year_one_mean",
+        "n_train": 6,
+        "scale_g_m2": 339.96548
+      }
+    ],
+    "peak_rows": [
+      {
+        "year": 2012,
+        "site": "Indiantown",
+        "origin": "Indiantown",
+        "model": "monthly_max",
+        "predicted_rows": [
+          3
+        ],
+        "observed_rows": [
+          1
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 123.20690000000002
+      },
+      {
+        "year": 2013,
+        "site": "Indiantown",
+        "origin": "Indiantown",
+        "model": "monthly_max",
+        "predicted_rows": [
+          2
+        ],
+        "observed_rows": [
+          2
+        ],
+        "correct": true,
+        "missed_biomass_g_m2": 0.0
+      },
+      {
+        "year": 2012,
+        "site": "Indiantown",
+        "origin": "Indiantown",
+        "model": "mean_high",
+        "predicted_rows": [
+          5
+        ],
+        "observed_rows": [
+          1
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 212.23646000000002
+      },
+      {
+        "year": 2013,
+        "site": "Indiantown",
+        "origin": "Indiantown",
+        "model": "mean_high",
+        "predicted_rows": [
+          6
+        ],
+        "observed_rows": [
+          2
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 224.30518999999998
+      },
+      {
+        "year": 2012,
+        "site": "Indiantown",
+        "origin": "Phillips",
+        "model": "monthly_max",
+        "predicted_rows": [
+          3
+        ],
+        "observed_rows": [
+          3
+        ],
+        "correct": true,
+        "missed_biomass_g_m2": 0.0
+      },
+      {
+        "year": 2013,
+        "site": "Indiantown",
+        "origin": "Phillips",
+        "model": "monthly_max",
+        "predicted_rows": [
+          2
+        ],
+        "observed_rows": [
+          0
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 113.01578999999992
+      },
+      {
+        "year": 2012,
+        "site": "Indiantown",
+        "origin": "Phillips",
+        "model": "mean_high",
+        "predicted_rows": [
+          5
+        ],
+        "observed_rows": [
+          3
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 333.29744
+      },
+      {
+        "year": 2013,
+        "site": "Indiantown",
+        "origin": "Phillips",
+        "model": "mean_high",
+        "predicted_rows": [
+          6
+        ],
+        "observed_rows": [
+          0
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 408.25411999999994
+      },
+      {
+        "year": 2012,
+        "site": "Phillips",
+        "origin": "Indiantown",
+        "model": "monthly_max",
+        "predicted_rows": [
+          1
+        ],
+        "observed_rows": [
+          3
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 736.92058
+      },
+      {
+        "year": 2013,
+        "site": "Phillips",
+        "origin": "Indiantown",
+        "model": "monthly_max",
+        "predicted_rows": [
+          1
+        ],
+        "observed_rows": [
+          1
+        ],
+        "correct": true,
+        "missed_biomass_g_m2": 0.0
+      },
+      {
+        "year": 2012,
+        "site": "Phillips",
+        "origin": "Indiantown",
+        "model": "mean_high",
+        "predicted_rows": [
+          2
+        ],
+        "observed_rows": [
+          3
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 569.8455299999999
+      },
+      {
+        "year": 2013,
+        "site": "Phillips",
+        "origin": "Indiantown",
+        "model": "mean_high",
+        "predicted_rows": [
+          2
+        ],
+        "observed_rows": [
+          1
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 397.17819000000003
+      },
+      {
+        "year": 2012,
+        "site": "Phillips",
+        "origin": "Phillips",
+        "model": "monthly_max",
+        "predicted_rows": [
+          1
+        ],
+        "observed_rows": [
+          1
+        ],
+        "correct": true,
+        "missed_biomass_g_m2": 0.0
+      },
+      {
+        "year": 2013,
+        "site": "Phillips",
+        "origin": "Phillips",
+        "model": "monthly_max",
+        "predicted_rows": [
+          1
+        ],
+        "observed_rows": [
+          1
+        ],
+        "correct": true,
+        "missed_biomass_g_m2": 0.0
+      },
+      {
+        "year": 2012,
+        "site": "Phillips",
+        "origin": "Phillips",
+        "model": "mean_high",
+        "predicted_rows": [
+          2
+        ],
+        "observed_rows": [
+          1
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 40.483029999999985
+      },
+      {
+        "year": 2013,
+        "site": "Phillips",
+        "origin": "Phillips",
+        "model": "mean_high",
+        "predicted_rows": [
+          2
+        ],
+        "observed_rows": [
+          1
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 245.0794199999999
+      }
+    ]
+  },
+  "annual_gauge_msl": {
+    "datum_addition_by_year_m": {
+      "2012": -0.015,
+      "2013": 0.008833333333333332
+    },
+    "lower_m_msl": -0.1,
+    "monthly_upper_m_msl": 1.1500000000000001,
+    "mean_upper_m_msl": 0.5770000000000002,
+    "scores": {
+      "monthly_max": {
+        "all": {
+          "n": 24,
+          "rmse": 290.6471965321286,
+          "mae": 214.61791383586473,
+          "bias": -178.70533519549448
+        },
+        "shared_heights": {
+          "n": 16,
+          "rmse": 329.472354938076,
+          "mae": 246.00170959766436,
+          "bias": -214.6801714282016
+        },
+        "new_heights": {
+          "n": 8,
+          "rmse": 190.58676034571283,
+          "mae": 151.85032231226546,
+          "bias": -106.75566273008029
+        }
+      },
+      "mean_high": {
+        "all": {
+          "n": 24,
+          "rmse": 488.0134264579626,
+          "mae": 424.2066358086228,
+          "bias": -397.51109667685705
+        },
+        "shared_heights": {
+          "n": 16,
+          "rmse": 431.78578683264624,
+          "mae": 351.22472266321626,
+          "bias": -311.1814139655676
+        },
+        "new_heights": {
+          "n": 8,
+          "rmse": 584.4599060571642,
+          "mae": 570.1704620994359,
+          "bias": -570.1704620994359
+        }
+      },
+      "year_one_mean": {
+        "all": {
+          "n": 24,
+          "rmse": 263.25329728540595,
+          "mae": 219.93062708333332,
+          "bias": -197.11810791666667
+        },
+        "shared_heights": {
+          "n": 16,
+          "rmse": 277.48578598628626,
+          "mae": 231.55341270833333,
+          "bias": -201.14215958333335
+        },
+        "new_heights": {
+          "n": 8,
+          "rmse": 232.18564285084645,
+          "mae": 196.6850558333333,
+          "bias": -189.07000458333331
+        }
+      }
+    },
+    "group_scores": {
+      "Indiantown organ, Indiantown origin": {
+        "monthly_max": {
+          "n": 6,
+          "rmse": 113.95865133099716,
+          "mae": 97.50131092030693,
+          "bias": -97.50131092030693
+        },
+        "mean_high": {
+          "n": 6,
+          "rmse": 377.4984098438973,
+          "mae": 311.6266129883067,
+          "bias": -311.6266129883067
+        },
+        "year_one_mean": {
+          "n": 6,
+          "rmse": 111.31336366154409,
+          "mae": 89.79216166666667,
+          "bias": -65.9976516666667
+        }
+      },
+      "Indiantown organ, Phillips origin": {
+        "monthly_max": {
+          "n": 6,
+          "rmse": 240.6010291604954,
+          "mae": 222.6014574452703,
+          "bias": -222.6014574452703
+        },
+        "mean_high": {
+          "n": 6,
+          "rmse": 548.8943764471703,
+          "mae": 476.29969407356293,
+          "bias": -476.29969407356293
+        },
+        "year_one_mean": {
+          "n": 6,
+          "rmse": 246.06852084231915,
+          "mae": 220.18866277777778,
+          "bias": -200.01835833333334
+        }
+      },
+      "Phillips organ, Indiantown origin": {
+        "monthly_max": {
+          "n": 6,
+          "rmse": 242.27281873435192,
+          "mae": 196.80168839303263,
+          "bias": -53.151373831551645
+        },
+        "mean_high": {
+          "n": 6,
+          "rmse": 427.15836003720204,
+          "mae": 384.3984134308554,
+          "bias": -277.61625690379225
+        },
+        "year_one_mean": {
+          "n": 6,
+          "rmse": 220.07034959465793,
+          "mae": 194.04577888888886,
+          "bias": -146.76051666666666
+        }
+      },
+      "Phillips organ, Phillips origin": {
+        "monthly_max": {
+          "n": 6,
+          "rmse": 456.4335912969001,
+          "mae": 341.56719858484905,
+          "bias": -341.56719858484905
+        },
+        "mean_high": {
+          "n": 6,
+          "rmse": 571.291578034627,
+          "mae": 524.5018227417663,
+          "bias": -524.5018227417663
+        },
+        "year_one_mean": {
+          "n": 6,
+          "rmse": 394.76303458741467,
+          "mae": 375.695905,
+          "bias": -375.695905
+        }
+      }
+    },
+    "amplitudes": [
+      {
+        "site": "Indiantown",
+        "origin": "Indiantown",
+        "model": "monthly_max",
+        "n_train": 6,
+        "scale_g_m2": 479.0979309158647
+      },
+      {
+        "site": "Indiantown",
+        "origin": "Indiantown",
+        "model": "mean_high",
+        "n_train": 6,
+        "scale_g_m2": 423.40065768374035
+      },
+      {
+        "site": "Indiantown",
+        "origin": "Indiantown",
+        "model": "year_one_mean",
+        "n_train": 6,
+        "scale_g_m2": 384.247555
+      },
+      {
+        "site": "Indiantown",
+        "origin": "Phillips",
+        "model": "monthly_max",
+        "n_train": 6,
+        "scale_g_m2": 574.9606391387533
+      },
+      {
+        "site": "Indiantown",
+        "origin": "Phillips",
+        "model": "mean_high",
+        "n_train": 6,
+        "scale_g_m2": 518.1111529233297
+      },
+      {
+        "site": "Indiantown",
+        "origin": "Phillips",
+        "model": "year_one_mean",
+        "n_train": 6,
+        "scale_g_m2": 445.90752333333336
+      },
+      {
+        "site": "Phillips",
+        "origin": "Indiantown",
+        "model": "monthly_max",
+        "n_train": 6,
+        "scale_g_m2": 827.6657799953359
+      },
+      {
+        "site": "Phillips",
+        "origin": "Indiantown",
+        "model": "mean_high",
+        "n_train": 6,
+        "scale_g_m2": 680.4664034169077
+      },
+      {
+        "site": "Phillips",
+        "origin": "Indiantown",
+        "model": "year_one_mean",
+        "n_train": 6,
+        "scale_g_m2": 402.34426833333333
+      },
+      {
+        "site": "Phillips",
+        "origin": "Phillips",
+        "model": "monthly_max",
+        "n_train": 6,
+        "scale_g_m2": 624.3025042645664
+      },
+      {
+        "site": "Phillips",
+        "origin": "Phillips",
+        "model": "mean_high",
+        "n_train": 6,
+        "scale_g_m2": 479.1276475686477
+      },
+      {
+        "site": "Phillips",
+        "origin": "Phillips",
+        "model": "year_one_mean",
+        "n_train": 6,
+        "scale_g_m2": 339.96548
+      }
+    ],
+    "peak_rows": [
+      {
+        "year": 2012,
+        "site": "Indiantown",
+        "origin": "Indiantown",
+        "model": "monthly_max",
+        "predicted_rows": [
+          2
+        ],
+        "observed_rows": [
+          1
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 7.173140000000046
+      },
+      {
+        "year": 2013,
+        "site": "Indiantown",
+        "origin": "Indiantown",
+        "model": "monthly_max",
+        "predicted_rows": [
+          2
+        ],
+        "observed_rows": [
+          2
+        ],
+        "correct": true,
+        "missed_biomass_g_m2": 0.0
+      },
+      {
+        "year": 2012,
+        "site": "Indiantown",
+        "origin": "Indiantown",
+        "model": "mean_high",
+        "predicted_rows": [
+          4
+        ],
+        "observed_rows": [
+          1
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 117.72167000000002
+      },
+      {
+        "year": 2013,
+        "site": "Indiantown",
+        "origin": "Indiantown",
+        "model": "mean_high",
+        "predicted_rows": [
+          4
+        ],
+        "observed_rows": [
+          2
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 143.21524999999997
+      },
+      {
+        "year": 2012,
+        "site": "Indiantown",
+        "origin": "Phillips",
+        "model": "monthly_max",
+        "predicted_rows": [
+          2
+        ],
+        "observed_rows": [
+          3
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 27.19912999999997
+      },
+      {
+        "year": 2013,
+        "site": "Indiantown",
+        "origin": "Phillips",
+        "model": "monthly_max",
+        "predicted_rows": [
+          2
+        ],
+        "observed_rows": [
+          0
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 113.01578999999992
+      },
+      {
+        "year": 2012,
+        "site": "Indiantown",
+        "origin": "Phillips",
+        "model": "mean_high",
+        "predicted_rows": [
+          4
+        ],
+        "observed_rows": [
+          3
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 63.46470999999997
+      },
+      {
+        "year": 2013,
+        "site": "Indiantown",
+        "origin": "Phillips",
+        "model": "mean_high",
+        "predicted_rows": [
+          4
+        ],
+        "observed_rows": [
+          0
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 41.904669999999896
+      },
+      {
+        "year": 2012,
+        "site": "Phillips",
+        "origin": "Indiantown",
+        "model": "monthly_max",
+        "predicted_rows": [
+          1
+        ],
+        "observed_rows": [
+          3
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 736.92058
+      },
+      {
+        "year": 2013,
+        "site": "Phillips",
+        "origin": "Indiantown",
+        "model": "monthly_max",
+        "predicted_rows": [
+          0
+        ],
+        "observed_rows": [
+          1
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 47.53108000000009
+      },
+      {
+        "year": 2012,
+        "site": "Phillips",
+        "origin": "Indiantown",
+        "model": "mean_high",
+        "predicted_rows": [
+          1
+        ],
+        "observed_rows": [
+          3
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 736.92058
+      },
+      {
+        "year": 2013,
+        "site": "Phillips",
+        "origin": "Indiantown",
+        "model": "mean_high",
+        "predicted_rows": [
+          2
+        ],
+        "observed_rows": [
+          1
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 397.17819000000003
+      },
+      {
+        "year": 2012,
+        "site": "Phillips",
+        "origin": "Phillips",
+        "model": "monthly_max",
+        "predicted_rows": [
+          1
+        ],
+        "observed_rows": [
+          1
+        ],
+        "correct": true,
+        "missed_biomass_g_m2": 0.0
+      },
+      {
+        "year": 2013,
+        "site": "Phillips",
+        "origin": "Phillips",
+        "model": "monthly_max",
+        "predicted_rows": [
+          0
+        ],
+        "observed_rows": [
+          1
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 122.53971000000001
+      },
+      {
+        "year": 2012,
+        "site": "Phillips",
+        "origin": "Phillips",
+        "model": "mean_high",
+        "predicted_rows": [
+          1
+        ],
+        "observed_rows": [
+          1
+        ],
+        "correct": true,
+        "missed_biomass_g_m2": 0.0
+      },
+      {
+        "year": 2013,
+        "site": "Phillips",
+        "origin": "Phillips",
+        "model": "mean_high",
+        "predicted_rows": [
+          2
+        ],
+        "observed_rows": [
+          1
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 245.0794199999999
+      }
+    ]
+  },
+  "omit_off_scale": {
+    "datum_addition_by_year_m": {
+      "2012": 0.1060000000000001,
+      "2013": 0.1060000000000001
+    },
+    "lower_m_msl": -0.1,
+    "monthly_upper_m_msl": 1.1500000000000001,
+    "mean_upper_m_msl": 0.5770000000000002,
+    "scores": {
+      "monthly_max": {
+        "all": {
+          "n": 24,
+          "rmse": 322.3990854411971,
+          "mae": 267.5189848131488,
+          "bias": -261.4301234669254
+        },
+        "shared_heights": {
+          "n": 16,
+          "rmse": 323.6085393234687,
+          "mae": 252.2096399276277,
+          "bias": -243.07634790829266
+        },
+        "new_heights": {
+          "n": 8,
+          "rmse": 319.96646298295525,
+          "mae": 298.1376745841909,
+          "bias": -298.1376745841909
+        }
+      },
+      "mean_high": {
+        "all": {
+          "n": 24,
+          "rmse": 507.56925650660065,
+          "mae": 448.54730156516706,
+          "bias": -439.587259206457
+        },
+        "shared_heights": {
+          "n": 16,
+          "rmse": 455.4905463672964,
+          "mae": 381.72784672275066,
+          "bias": -368.2877831846856
+        },
+        "new_heights": {
+          "n": 8,
+          "rmse": 598.2778407997689,
+          "mae": 582.18621125,
+          "bias": -582.18621125
+        }
+      },
+      "year_one_mean": {
+        "all": {
+          "n": 24,
+          "rmse": 289.53127120387455,
+          "mae": 241.97185911111112,
+          "bias": -230.9806555
+        },
+        "shared_heights": {
+          "n": 16,
+          "rmse": 296.9147656022936,
+          "mae": 247.68398695833335,
+          "bias": -235.0047071666667
+        },
+        "new_heights": {
+          "n": 8,
+          "rmse": 274.1684061839817,
+          "mae": 230.54760341666665,
+          "bias": -222.93255216666665
+        }
+      }
+    },
+    "group_scores": {
+      "Indiantown organ, Indiantown origin": {
+        "monthly_max": {
+          "n": 6,
+          "rmse": 178.528814822106,
+          "mae": 145.09457839745852,
+          "bias": -145.09457839745852
+        },
+        "mean_high": {
+          "n": 6,
+          "rmse": 404.9959283799872,
+          "mae": 344.98668590146684,
+          "bias": -344.98668590146684
+        },
+        "year_one_mean": {
+          "n": 6,
+          "rmse": 111.31336366154409,
+          "mae": 89.79216166666667,
+          "bias": -65.9976516666667
+        }
+      },
+      "Indiantown organ, Phillips origin": {
+        "monthly_max": {
+          "n": 6,
+          "rmse": 323.58027525746013,
+          "mae": 283.35269076276717,
+          "bias": -283.35269076276717
+        },
+        "mean_high": {
+          "n": 6,
+          "rmse": 591.0563618675715,
+          "mae": 529.1122116671263,
+          "bias": -529.1122116671263
+        },
+        "year_one_mean": {
+          "n": 6,
+          "rmse": 246.06852084231915,
+          "mae": 220.18866277777778,
+          "bias": -200.01835833333334
+        }
+      },
+      "Phillips organ, Indiantown origin": {
+        "monthly_max": {
+          "n": 6,
+          "rmse": 274.0097098652142,
+          "mae": 258.3093575816713,
+          "bias": -233.95391219677788
+        },
+        "mean_high": {
+          "n": 6,
+          "rmse": 440.21487245988135,
+          "mae": 390.54626484856124,
+          "bias": -354.7060954137211
+        },
+        "year_one_mean": {
+          "n": 6,
+          "rmse": 326.3972926724238,
+          "mae": 282.210707,
+          "bias": -282.210707
+        }
+      },
+      "Phillips organ, Phillips origin": {
+        "monthly_max": {
+          "n": 6,
+          "rmse": 451.7816151808115,
+          "mae": 383.31931251069807,
+          "bias": -383.31931251069807
+        },
+        "mean_high": {
+          "n": 6,
+          "rmse": 568.6367397199081,
+          "mae": 529.5440438435139,
+          "bias": -529.5440438435139
+        },
+        "year_one_mean": {
+          "n": 6,
+          "rmse": 394.76303458741467,
+          "mae": 375.695905,
+          "bias": -375.695905
+        }
+      }
+    },
+    "amplitudes": [
+      {
+        "site": "Indiantown",
+        "origin": "Indiantown",
+        "model": "monthly_max",
+        "n_train": 6,
+        "scale_g_m2": 438.75003771742996
+      },
+      {
+        "site": "Indiantown",
+        "origin": "Indiantown",
+        "model": "mean_high",
+        "n_train": 6,
+        "scale_g_m2": 359.832199081609
+      },
+      {
+        "site": "Indiantown",
+        "origin": "Indiantown",
+        "model": "year_one_mean",
+        "n_train": 6,
+        "scale_g_m2": 384.247555
+      },
+      {
+        "site": "Indiantown",
+        "origin": "Phillips",
+        "model": "monthly_max",
+        "n_train": 6,
+        "scale_g_m2": 521.3130383728823
+      },
+      {
+        "site": "Indiantown",
+        "origin": "Phillips",
+        "model": "mean_high",
+        "n_train": 6,
+        "scale_g_m2": 399.3341294667413
+      },
+      {
+        "site": "Indiantown",
+        "origin": "Phillips",
+        "model": "year_one_mean",
+        "n_train": 6,
+        "scale_g_m2": 445.90752333333336
+      },
+      {
+        "site": "Phillips",
+        "origin": "Indiantown",
+        "model": "monthly_max",
+        "n_train": 5,
+        "scale_g_m2": 489.6793643990585
+      },
+      {
+        "site": "Phillips",
+        "origin": "Indiantown",
+        "model": "mean_high",
+        "n_train": 5,
+        "scale_g_m2": 470.93952630333183
+      },
+      {
+        "site": "Phillips",
+        "origin": "Indiantown",
+        "model": "year_one_mean",
+        "n_train": 5,
+        "scale_g_m2": 266.894078
+      },
+      {
+        "site": "Phillips",
+        "origin": "Phillips",
+        "model": "monthly_max",
+        "n_train": 6,
+        "scale_g_m2": 516.3909380039747
+      },
+      {
+        "site": "Phillips",
+        "origin": "Phillips",
+        "model": "mean_high",
+        "n_train": 6,
+        "scale_g_m2": 450.8775890805061
+      },
+      {
+        "site": "Phillips",
+        "origin": "Phillips",
+        "model": "year_one_mean",
+        "n_train": 6,
+        "scale_g_m2": 339.96548
+      }
+    ],
+    "peak_rows": [
+      {
+        "year": 2012,
+        "site": "Indiantown",
+        "origin": "Indiantown",
+        "model": "monthly_max",
+        "predicted_rows": [
+          3
+        ],
+        "observed_rows": [
+          1
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 123.20690000000002
+      },
+      {
+        "year": 2013,
+        "site": "Indiantown",
+        "origin": "Indiantown",
+        "model": "monthly_max",
+        "predicted_rows": [
+          2
+        ],
+        "observed_rows": [
+          2
+        ],
+        "correct": true,
+        "missed_biomass_g_m2": 0.0
+      },
+      {
+        "year": 2012,
+        "site": "Indiantown",
+        "origin": "Indiantown",
+        "model": "mean_high",
+        "predicted_rows": [
+          5
+        ],
+        "observed_rows": [
+          1
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 212.23646000000002
+      },
+      {
+        "year": 2013,
+        "site": "Indiantown",
+        "origin": "Indiantown",
+        "model": "mean_high",
+        "predicted_rows": [
+          6
+        ],
+        "observed_rows": [
+          2
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 224.30518999999998
+      },
+      {
+        "year": 2012,
+        "site": "Indiantown",
+        "origin": "Phillips",
+        "model": "monthly_max",
+        "predicted_rows": [
+          3
+        ],
+        "observed_rows": [
+          3
+        ],
+        "correct": true,
+        "missed_biomass_g_m2": 0.0
+      },
+      {
+        "year": 2013,
+        "site": "Indiantown",
+        "origin": "Phillips",
+        "model": "monthly_max",
+        "predicted_rows": [
+          2
+        ],
+        "observed_rows": [
+          0
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 113.01578999999992
+      },
+      {
+        "year": 2012,
+        "site": "Indiantown",
+        "origin": "Phillips",
+        "model": "mean_high",
+        "predicted_rows": [
+          5
+        ],
+        "observed_rows": [
+          3
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 333.29744
+      },
+      {
+        "year": 2013,
+        "site": "Indiantown",
+        "origin": "Phillips",
+        "model": "mean_high",
+        "predicted_rows": [
+          6
+        ],
+        "observed_rows": [
+          0
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 408.25411999999994
+      },
+      {
+        "year": 2012,
+        "site": "Phillips",
+        "origin": "Indiantown",
+        "model": "monthly_max",
+        "predicted_rows": [
+          1
+        ],
+        "observed_rows": [
+          2
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 167.07504999999998
+      },
+      {
+        "year": 2013,
+        "site": "Phillips",
+        "origin": "Indiantown",
+        "model": "monthly_max",
+        "predicted_rows": [
+          1
+        ],
+        "observed_rows": [
+          1
+        ],
+        "correct": true,
+        "missed_biomass_g_m2": 0.0
+      },
+      {
+        "year": 2012,
+        "site": "Phillips",
+        "origin": "Indiantown",
+        "model": "mean_high",
+        "predicted_rows": [
+          2
+        ],
+        "observed_rows": [
+          2
+        ],
+        "correct": true,
+        "missed_biomass_g_m2": 0.0
+      },
+      {
+        "year": 2013,
+        "site": "Phillips",
+        "origin": "Indiantown",
+        "model": "mean_high",
+        "predicted_rows": [
+          2
+        ],
+        "observed_rows": [
+          1
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 397.17819000000003
+      },
+      {
+        "year": 2012,
+        "site": "Phillips",
+        "origin": "Phillips",
+        "model": "monthly_max",
+        "predicted_rows": [
+          1
+        ],
+        "observed_rows": [
+          1
+        ],
+        "correct": true,
+        "missed_biomass_g_m2": 0.0
+      },
+      {
+        "year": 2013,
+        "site": "Phillips",
+        "origin": "Phillips",
+        "model": "monthly_max",
+        "predicted_rows": [
+          1
+        ],
+        "observed_rows": [
+          1
+        ],
+        "correct": true,
+        "missed_biomass_g_m2": 0.0
+      },
+      {
+        "year": 2012,
+        "site": "Phillips",
+        "origin": "Phillips",
+        "model": "mean_high",
+        "predicted_rows": [
+          2
+        ],
+        "observed_rows": [
+          1
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 40.483029999999985
+      },
+      {
+        "year": 2013,
+        "site": "Phillips",
+        "origin": "Phillips",
+        "model": "mean_high",
+        "predicted_rows": [
+          2
+        ],
+        "observed_rows": [
+          1
+        ],
+        "correct": false,
+        "missed_biomass_g_m2": 245.0794199999999
+      }
+    ]
+  }
+}

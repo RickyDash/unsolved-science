@@ -1,0 +1,202 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10075",
+  "title": "Held-year forecasts of transplanted Virginia smooth cordgrass biomass",
+  "entrypoint": {
+    "script": "analyze.py",
+    "command": "python analyze.py input /tmp/virginia-marsh-offline"
+  },
+  "environment": {
+    "python": "3.12.14",
+    "requirements": "requirements.txt",
+    "hardware": "CPU. Offline analysis and prospective scoring use the standard library. Source replay also needs Poppler pdftotext and pdftoppm."
+  },
+  "datasets": [
+    {
+      "name": "burns-vcr.pdf",
+      "url": "https://www.vcrlter.virginia.edu/thesis/Burns_Talia_2015.pdf",
+      "sha256": "1bd3bf58f53662457ee24e6cf2e3ed1dd63272408d9a8b9b162e0fc0af665edf",
+      "version": "University of Virginia MSc thesis, May 2015. Figures 15–18 and Appendix A.",
+      "license": "UVA lists all rights reserved. Primary thesis linked. Numerical facts used with attribution."
+    },
+    {
+      "name": "model.json",
+      "url": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2022JF006665",
+      "sha256": "14a701c0d58f5d658fede3ff631254ffc38cf0d0a4e21169e9bb4eaed656d0a4",
+      "version": "Mariotti and Zapp (2022), equation 1 and Wachapreague, Table 2. Numeric transcription.",
+      "license": "Published model parameters and numerical table facts, attributed to Mariotti and Zapp."
+    },
+    {
+      "name": "noaa-datums.json",
+      "url": "https://api.tidesandcurrents.noaa.gov/mdapi/prod/webapi/stations/8631044/datums.json?units=metric",
+      "sha256": "92db9c0f11f3513964d8040b5130d03a908821e7b40c38537749c47994c6c81c",
+      "version": "NOAA 8631044. Epoch 1983–2001, accepted 2020-11-20. Metric release read 2026-12-02.",
+      "license": "NOAA CO-OPS public federal tidal datum observations."
+    },
+    {
+      "name": "noaa-monthly.json",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?begin_date=20000101&end_date=20201231&station=8631044&product=monthly_mean&datum=NAVD&time_zone=gmt&units=metric&format=json&application=field_ecology",
+      "sha256": "3b78e5cddaf7b1912ee156af0e98b21bcee70d6a623b397cd9fc3f65f946ee71",
+      "version": "NOAA 8631044. Monthly NAVD88 levels, 2000–2020. Retrieved 2026-12-02.",
+      "license": "NOAA CO-OPS public federal tide-gauge measurements."
+    }
+  ],
+  "random_seed": 0,
+  "deterministic_notes": "All 24 archive test rows, fixed tidal boundaries and four first-year amplitudes per model. The source replay checks published regression R-squared values and an off-scale row. Independent plot extraction uses a different renderer and tolerances appropriate to the printed figures.",
+  "files": [
+    {
+      "path": "analyze.py",
+      "sha256": "b01df96098afbbd83303f56781b209b198b9efcc898219503b2afaf3cb5a36ab"
+    },
+    {
+      "path": "design.md",
+      "sha256": "5ab1d7ba86cdcc6eac3368dd595957fbcb4818f5cf38327e6e0eceeaeeb9bc50"
+    },
+    {
+      "path": "extract.py",
+      "sha256": "8e0744dfdc0e42667c2976501267e3e14afb95cc696195d39876cbf1f78ceb55"
+    },
+    {
+      "path": "extraction-note.md",
+      "sha256": "98af0f9aa16aec6ce523d1b203797be311f6deb74f30434b38bcfbe08f435021"
+    },
+    {
+      "path": "fetch.py",
+      "sha256": "0546346d384bb7b17d22f36388187b3e859c8d4802ea962ccfcf8e4034217fc1"
+    },
+    {
+      "path": "input/model.json",
+      "sha256": "14a701c0d58f5d658fede3ff631254ffc38cf0d0a4e21169e9bb4eaed656d0a4"
+    },
+    {
+      "path": "input/noaa-datums.json",
+      "sha256": "92db9c0f11f3513964d8040b5130d03a908821e7b40c38537749c47994c6c81c"
+    },
+    {
+      "path": "input/noaa-monthly.json",
+      "sha256": "3b78e5cddaf7b1912ee156af0e98b21bcee70d6a623b397cd9fc3f65f946ee71"
+    },
+    {
+      "path": "input/row-means.csv",
+      "sha256": "6392ac1c50bc8935092502cb4b7c635507869c634e15845fa158175082afd012"
+    },
+    {
+      "path": "input/survey.csv",
+      "sha256": "9a9c8f99718ecf8041882520aa771dd151cbe6b0de7f1567f38cd375965dd80f"
+    },
+    {
+      "path": "prior-art.json",
+      "sha256": "35b85bd7bec06c7f0b9c00111487f90b4b0e4d5a236ff7eba1409e5d760350cb"
+    },
+    {
+      "path": "prospective.py",
+      "sha256": "3b691913e690a8416b8deed6e56e829354e4f056f0091714baebca871e8582e1"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "865882ca9cdc5c1cda07c420ad29ff365c5528004b476941bdfa859bd104f33a"
+    },
+    {
+      "path": "results/forecasts.csv",
+      "sha256": "02e63757e29cfad9fc440f481b213cd47f89602795e1d8f0830e1c3dc0ebee2d"
+    },
+    {
+      "path": "results/independent.json",
+      "sha256": "533feeff2a174ebef29ff0c47065a6c7891cbc868d5685541f1e28e8b7fb1cf2"
+    },
+    {
+      "path": "results/scores.json",
+      "sha256": "d055ed01c90c43332a7f78d238179ebfc3af1a17ad5e784f03cb64fead0b327e"
+    },
+    {
+      "path": "sources.json",
+      "sha256": "5fd547f83d90bebf79d4958e2ab9a2ec0d0495d8b54392553e81ca8973ae8678"
+    },
+    {
+      "path": "study.md",
+      "sha256": "5913a198feda95600bd9e96768893816670517ad7e95e7e9cb19d82c01e948c2"
+    },
+    {
+      "path": "test_prospective.py",
+      "sha256": "6e6174bfef3ba942e22039e79803a454baaef8416ebb44e0ce7aa45922568768"
+    },
+    {
+      "path": "verify.py",
+      "sha256": "59c7b792f8da64387b80e9deedc1466e5ae7c2d0afb56d1cf8a1bd7ba3ea71af"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "monthly_max held-out rmse",
+      "value": 310.19402928655506,
+      "tolerance": 1e-07,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "monthly_max held-out mae",
+      "value": 248.57735324509704,
+      "tolerance": 1e-07,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "monthly_max held-out bias",
+      "value": -227.12857056922834,
+      "tolerance": 1e-07,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "mean_high held-out rmse",
+      "value": 504.8984497647502,
+      "tolerance": 1e-07,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "mean_high held-out mae",
+      "value": 444.2878771185168,
+      "tolerance": 1e-07,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "mean_high held-out bias",
+      "value": -419.7743576444671,
+      "tolerance": 1e-07,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "year_one_mean held-out rmse",
+      "value": 263.25329728540595,
+      "tolerance": 1e-07,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "year_one_mean held-out mae",
+      "value": 219.93062708333332,
+      "tolerance": 1e-07,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "year_one_mean held-out bias",
+      "value": -197.11810791666667,
+      "tolerance": 1e-07,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "independently checked row-model forecasts across seven analysis cases",
+      "value": 504,
+      "tolerance": 1e-07,
+      "output_file": "results/independent.json"
+    },
+    {
+      "metric": "maximum raster-vector difference among visible marks g/m2",
+      "value": 1.412895460410141,
+      "tolerance": 1e-07,
+      "output_file": "results/independent.json"
+    },
+    {
+      "metric": "independent median monthly maximum m above the fitted MSL trend",
+      "value": 1.041626039186039,
+      "tolerance": 1e-07,
+      "output_file": "results/independent.json"
+    }
+  ]
+}

@@ -1,0 +1,387 @@
+{
+  "card": {
+    "id": "BIO-10075",
+    "title": "How will organisms respond to complex, novel environments?",
+    "domain": "Life Sciences",
+    "field": "Biology",
+    "subfield": "Ecology",
+    "scinet_subfield_id": "biology__ecology",
+    "status": "open",
+    "spec_audit": "community_audit_needed",
+    "source_type": "wikipedia_unsolved",
+    "statement": "How will organisms respond to complex, novel environments? Climate change is of significant relevance.",
+    "verification": {
+      "tier": "tier3_hybrid_lab",
+      "adapter": "protocol_peer_review",
+      "verifier_repo": "verifiers/pending/bio-10075",
+      "criteria": "Two-stage validation: reproducible in-silico / analytical screening followed by experimental lab confirmation or expert review.",
+      "compute_runs_on": "contributor_local"
+    },
+    "bounty": {
+      "amount_usd": 0,
+      "sponsor": "Open for sponsorship"
+    },
+    "sources": [
+      {
+        "label": "Wikipedia — List of unsolved problems in biology",
+        "url": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_biology#Ecology%2C_evolution%2C_and_paleontology"
+      }
+    ],
+    "agent_prompt_hint": "Audit & formalize open problem BIO-10075 (Ecology): \"How will organisms respond to complex, novel environments?\". Check for specification loopholes first, build a reproducible verifier (protocol_peer_review), run locally, and submit a PR.",
+    "impact_rank": "nobel"
+  },
+  "agent_brief": {
+    "url": "https://unsolvedscience.org/agent.txt",
+    "sha256": "aba5cd5cc5a8afb5af5d0ed78d56763bfdaafe6c74bf712ac2b710e04f8e320c"
+  },
+  "upstream_main_read": "a8349ec1fdc3ea5bc6c2aee73d6256feadf63ba9",
+  "registered_question": "Forecast 2013 held-out smooth cordgrass shoot biomass at two Virginia marsh organs using 2012 amplitudes, the Wachapreague median monthly maximum high water parabola versus mean high water and the first-year mean. Mariotti and Zapp 2022 prediction on Talia Burns 2015 Phillips Creek and Indiantown reciprocal transplants.",
+  "design_sha256_before_scoring": "5ab1d7ba86cdcc6eac3368dd595957fbcb4818f5cf38327e6e0eceeaeeb9bc50",
+  "extraction_note_sha256_before_scoring": "98af0f9aa16aec6ce523d1b203797be311f6deb74f30434b38bcfbe08f435021",
+  "upstream_queries": {
+    "is:pr \"BIO-10075\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22BIO-10075%22&per_page=100",
+      "count": 2,
+      "incomplete": false,
+      "items": [
+        {
+          "number": 3973,
+          "title": "[BIO-10075] Test fertility-count forecasts on held-out fertilized turfs",
+          "state": "open",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3973"
+        },
+        {
+          "number": 3084,
+          "title": "spec_audit: 10 verified code-backed audits (ARXP-30013, ARXP-30017, ARXP-30040, ARXP-30050, BIO-10075 +5 more)",
+          "state": "closed",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3084"
+        }
+      ]
+    },
+    "is:issue \"BIO-10075\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Aissue+%22BIO-10075%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"Indiantown\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22Indiantown%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"Phillips Creek\" \"marsh\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22Phillips+Creek%22+%22marsh%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"Wachapreague\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22Wachapreague%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"2022JF006665\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%222022JF006665%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"smooth cordgrass\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22smooth+cordgrass%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"marsh organ\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22marsh+organ%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"Spartina\" \"Burns\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22Spartina%22+%22Burns%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"monthly maximum\" \"biomass\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22monthly+maximum%22+%22biomass%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    }
+  },
+  "registry_utc": "2026-12-02T23:44:06.966656+00:00",
+  "registries": {
+    "shards/life-sciences": {
+      "url": "https://unsolvedscience.org/data/shards/life-sciences.json",
+      "rows": 442,
+      "sha256": "d8cfb35cde70073ac88fd6d386a3aa37db1d973848d2bc7511717b527e16888f",
+      "matches": 1
+    },
+    "verified": {
+      "url": "https://unsolvedscience.org/data/verified.json",
+      "rows": 130,
+      "sha256": "b6d69bae99ad59a8e84fdbced24a5a6fb59ff6ae57d46f8faf7777a50224a40e",
+      "matches": 0
+    },
+    "graveyard": {
+      "url": "https://unsolvedscience.org/data/graveyard.json",
+      "rows": 102,
+      "sha256": "9b333fb73e32dc85f14eab81ec65fe8d4b348efc62331858addf72d94c97ecb6",
+      "matches": 0
+    },
+    "milestones": {
+      "url": "https://unsolvedscience.org/data/milestones.json",
+      "rows": 37,
+      "sha256": "e89d06662aeae19a3b7b43b90e3b29a784720e05584530c6b3593d4f45a5649f",
+      "matches": 0
+    }
+  },
+  "active_claims": {
+    "generated_at": "2026-12-02T23:38:06Z",
+    "problem_ids": [
+      "BIO-10075"
+    ],
+    "items": [
+      {
+        "problem_id": "BIO-10075",
+        "kind": "open_pr",
+        "number": 3973,
+        "url": "https://github.com/Okidoki9903/unsolved-science/pull/3973",
+        "author": "RickyDash",
+        "title": "[BIO-10075] Test fertility-count forecasts on held-out fertilized turfs",
+        "head_ref": "research/bio-10075-threed-fertile-taxa"
+      }
+    ]
+  },
+  "checked_fork_branches": 162,
+  "prior_exact_head_prs": [],
+  "upstream_overlap": "PR 3084 is a multi-card scope audit. PR 3973 checks held-out Norwegian grassland fertility counts. The fork's other BIO-10075 studies use separate archives and responses. No matching branch, open PR, identified claim, verified result or Graveyard entry was located.",
+  "project_prior_art": [
+    {
+      "scope": "offline",
+      "sha256": "bbac30f3657beaeec967db3bc0a5e3419c10f7c402e6338711dc53d1c8303acd",
+      "local_index_entries": 0,
+      "status": "informational",
+      "strong_hit_count": 0,
+      "checked_sources": [
+        "catalog_source",
+        "canonical_known"
+      ],
+      "api_errors": []
+    },
+    {
+      "scope": "online",
+      "sha256": "e7002e1db4c342e5455543ec20d6cb45afb912707e2e1ee33f294e9898899d99",
+      "local_index_entries": 0,
+      "status": "informational",
+      "strong_hit_count": 0,
+      "checked_sources": [
+        "catalog_source",
+        "canonical_known",
+        "arxiv",
+        "openalex",
+        "semantic_scholar",
+        "grokipedia",
+        "wikipedia"
+      ],
+      "api_errors": [
+        {
+          "source": "arxiv",
+          "error": "HTTP Error 400: Bad Request"
+        },
+        {
+          "source": "openalex",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "source": "semantic_scholar",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "source": "grokipedia",
+          "error": "HTTP Error 404: Not Found"
+        }
+      ]
+    },
+    {
+      "scope": "specified-offline",
+      "sha256": "fd21ea155062ac58d42ec69d85b5e048655f1efc7902854c0971953b974805a7",
+      "local_index_entries": 0,
+      "status": "informational",
+      "strong_hit_count": 0,
+      "checked_sources": [
+        "catalog_source",
+        "canonical_known"
+      ],
+      "api_errors": []
+    },
+    {
+      "scope": "specified-online",
+      "sha256": "ef21f6cae13b493d327fd47452d9a155b211329b1338478b25f3ff32a6962997",
+      "local_index_entries": 0,
+      "status": "informational",
+      "strong_hit_count": 0,
+      "checked_sources": [
+        "catalog_source",
+        "canonical_known",
+        "arxiv",
+        "openalex",
+        "semantic_scholar",
+        "grokipedia",
+        "wikipedia"
+      ],
+      "api_errors": [
+        {
+          "source": "openalex",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "source": "semantic_scholar",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "source": "grokipedia",
+          "error": "HTTP Error 404: Not Found"
+        }
+      ]
+    }
+  ],
+  "primary_comparisons": [
+    {
+      "source": "https://doi.org/10.18130/v3bw9s",
+      "published": "Burns (2015) measured and published the reciprocal-transplant row means, surveyed pipe elevations, compared source populations and organs with transects, and fitted local quadratics to flooding duration. Her Table 2 peaks are calculated from those fitted curves."
+    },
+    {
+      "source": "https://doi.org/10.1029/2022JF006665",
+      "published": "Mariotti and Zapp (2022) compared the MMMHW-plus-offset and mean-high-tide upper limits in fitted biomass curves in six earlier organ datasets. Wachapreague was a water-level station with no corresponding vegetation dataset in their analysis. Its tide statistic and the source model are prior work."
+    },
+    {
+      "source": "https://doi.org/10.1890/0012-9658(2002)083[2869:ROCWTR]2.0.CO;2",
+      "published": "Morris and colleagues (2002) already proposed the elevation-growth relationship and studied long-term Spartina production at North Inlet. Burns used this model as the motivation for local regressions."
+    },
+    {
+      "source": "https://doi.org/10.1007/s12237-023-01313-8",
+      "published": "Morris and Sundberg revisited aboveground and belowground production, field-organ elevation relationships and sea-level dynamics, including North Inlet studies. Their empirical fitting and marsh morphodynamics have a different endpoint."
+    },
+    {
+      "source": "https://doi.org/10.3390/w17101504",
+      "published": "San Antonio et al. (2025) estimated elevation and nitrogen responses at two Mississippi marsh organs. Their Pascagoula outcomes and treatment comparisons are separate from the held-out Virginia shoots."
+    },
+    {
+      "source": "https://tidesandcurrents.noaa.gov/datums.html?id=8631044",
+      "published": "NOAA's official 1983–2001 epoch datums calibrate the alternative high-water boundary and the conversion of reported NAVD88 pipe heights to regional station MSL."
+    }
+  ],
+  "claim_delta": "Transfers the published Wachapreague tidal limits to two years of independently archived Virginia cordgrass transplants, fits biomass scale in 2012 only, and scores all 24 next-year row means against mean high water and the same training groups' constant means.",
+  "queries": [
+    "Wachapreague and Indiantown, Mariotti, Burns, Virginia marsh organ mean high tide and 2013 biomass forecast",
+    "Phillips Creek and Indiantown, monthly maximum high water, two-year reciprocal cordgrass transplant and biomass",
+    "Talia Burns field archive, downstream citation searches, region-wide vegetative thresholds and organ data"
+  ],
+  "direct_crossref": [
+    {
+      "title": "The Ecological Responses to Hydroperiod of Wetland Plant Species Determined by Manipulated Soil Surface Elevation (Marsh Organs)",
+      "doi": "10.31390/gradschool_theses.5895"
+    },
+    {
+      "title": "Engineering Geology and Relative Stability of the Southern Half of Newell Creek Canyon, Oregon City, Oregon",
+      "doi": "10.15760/etd.3882"
+    },
+    {
+      "title": "Beyond marsh drowning: The many faces of marsh loss (and gain)",
+      "doi": "10.1016/j.advwatres.2020.103710"
+    },
+    {
+      "title": "Figure 3: Elevational trend of microbial biomass (A) and enzyme activity and enzyme activity relative to microbial biomass carbon by elevation (B).",
+      "doi": "10.7717/peerj.18762/fig-3"
+    },
+    {
+      "title": "Figure 14. Minimum wages are high relative to median wages",
+      "doi": "10.1787/888933349390"
+    },
+    {
+      "title": "Figure 2.5. The minimum wage is high relative to the median",
+      "doi": "10.1787/888934013643"
+    },
+    {
+      "title": "Water-quality study of Tulpehocken Creek, Berks County, Pennsylvania, prior to impoundment of Blue Marsh Lake",
+      "doi": "10.3133/wri7755"
+    },
+    {
+      "title": "Figure 3.15. The minimum wage is high relative to the median wage",
+      "doi": "10.1787/888934151868"
+    },
+    {
+      "title": "Figure 15. The minimum wage is high relative to the median wage",
+      "doi": "10.1787/888933948891"
+    },
+    {
+      "title": "Figure 3.17. The minimum wage is high relative to the median wage",
+      "doi": "10.1787/888934090555"
+    },
+    {
+      "title": "Early Invasion of Common Cordgrass (Spartina Anglica) Increases Belowground Biomass and Decreases Macrofaunal Density and Diversity in a Tidal Flat Marsh",
+      "doi": "10.21203/rs.3.rs-600630/v1"
+    },
+    {
+      "title": "Figure 17 and 1.16. Minimum wages are high relative to median wages",
+      "doi": "10.1787/888933556311"
+    }
+  ],
+  "model_citations_returned": [
+    {
+      "paperId": "80316b99e5eaa9d4a178a2b2dc8330703069951a",
+      "externalIds": {
+        "DOI": "10.1007/s12237-025-01618-w",
+        "CorpusId": 281534809
+      },
+      "title": "A Simple Predictive Model for Salt Marsh Internal Deterioration Under Sea-Level Rise and Sediment Deficits: Application to Chesapeake Bay",
+      "year": 2025
+    },
+    {
+      "paperId": "3211c5cff4ebf7b56b4c7ec283647033f3e42b32",
+      "externalIds": {
+        "DOI": "10.1029/2024EF004990",
+        "CorpusId": 273027449
+      },
+      "title": "Mangrove‐Saltmarsh Ecotones: Are Species Shifts Determining Eco‐Morphodynamic Landform Configurations?",
+      "year": 2024
+    },
+    {
+      "paperId": "04e00d16c49609acff6754113aa2ce364e2f7bd3",
+      "externalIds": {
+        "DOI": "10.1029/2023WR035747",
+        "CorpusId": 270644558
+      },
+      "title": "A Flow‐Curvature‐Based Model for Channel Meandering in Tidal Marshes",
+      "year": 2024
+    },
+    {
+      "paperId": "77df4c2c105e1f5ef90758a0e87031d910e33a5e",
+      "externalIds": {
+        "DOI": "10.1016/j.geomorph.2024.109226",
+        "CorpusId": 269491362
+      },
+      "title": "Hindcasting and forecasting marsh ecomorphodynamics by integration of model with stratigraphic record",
+      "year": 2024
+    },
+    {
+      "paperId": "2f3ca8a06a01e41d1b7d19e1efa8448c67a4d096",
+      "externalIds": {
+        "CorpusId": 264403006
+      },
+      "title": "A ﬂow-curvature-based model for channel meandering in tidal marshes",
+      "year": null
+    }
+  ],
+  "dataset_searches": {
+    "Virginia Coast Reserve LTER": "The VCR program hosts the primary thesis PDF. The marsh-vegetation page also lists two inundation experiments. Its linked legacy dataset pages returned HTTP 404. We used cited primary plots and Appendix A.",
+    "UVA_DataCite": "Author, date, DOI, thesis title, institution and public access record checked. UVA records all rights reserved. We distribute original analysis and numerical measurements only.",
+    "NOAA": "CO-OPS station API, official datum/benchmark records and monthly product checked. The calculation using the monthly product corroborates the published high water within 0.009 m."
+  },
+  "coverage_limits": "Both project runs used the available catalog and canonical offline checks, with no separate local index entries. The online check returned no strong hit; OpenAlex and Semantic Scholar project endpoints rate-limited and Grokipedia returned 404. The initial arXiv query also returned 400. Direct primary-source searches, Crossref and the accessible model citing-works list supplement partial automated coverage. No claim of exhaustive priority."
+}

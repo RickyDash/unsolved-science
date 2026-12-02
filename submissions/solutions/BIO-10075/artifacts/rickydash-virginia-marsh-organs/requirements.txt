@@ -1,0 +1,7 @@
+# analyze.py and prospective.py use the Python standard library.
+# Source checks used pdftotext (Poppler 25.03.0) and pdftoppm (Poppler 26.05.0).
+PyMuPDF==1.26.6
+pdfplumber==0.11.9
+numpy==2.3.5
+scipy==1.17.0
+Pillow==13.0.0

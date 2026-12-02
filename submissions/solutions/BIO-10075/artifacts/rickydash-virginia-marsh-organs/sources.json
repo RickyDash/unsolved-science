@@ -1,0 +1,36 @@
+[
+  {
+    "name": "burns-vcr.pdf",
+    "url": "https://www.vcrlter.virginia.edu/thesis/Burns_Talia_2015.pdf",
+    "doi": "10.18130/v3bw9s",
+    "version": "University of Virginia MSc thesis, May 2015. Figures 15–18 and Appendix A.",
+    "license": "UVA lists all rights reserved. Primary thesis linked. Numerical facts used with attribution.",
+    "sha256": "1bd3bf58f53662457ee24e6cf2e3ed1dd63272408d9a8b9b162e0fc0af665edf",
+    "kind": "download"
+  },
+  {
+    "name": "model.json",
+    "url": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2022JF006665",
+    "doi": "10.1029/2022JF006665",
+    "version": "Mariotti and Zapp (2022), equation 1 and Wachapreague, Table 2. Numeric transcription.",
+    "license": "Published model parameters and numerical table facts, attributed to Mariotti and Zapp.",
+    "sha256": "14a701c0d58f5d658fede3ff631254ffc38cf0d0a4e21169e9bb4eaed656d0a4",
+    "kind": "included_transcription"
+  },
+  {
+    "name": "noaa-datums.json",
+    "url": "https://api.tidesandcurrents.noaa.gov/mdapi/prod/webapi/stations/8631044/datums.json?units=metric",
+    "version": "NOAA 8631044. Epoch 1983–2001, accepted 2020-11-20. Metric release read 2026-12-02.",
+    "license": "NOAA CO-OPS public federal tidal datum observations.",
+    "sha256": "92db9c0f11f3513964d8040b5130d03a908821e7b40c38537749c47994c6c81c",
+    "kind": "download"
+  },
+  {
+    "name": "noaa-monthly.json",
+    "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?begin_date=20000101&end_date=20201231&station=8631044&product=monthly_mean&datum=NAVD&time_zone=gmt&units=metric&format=json&application=field_ecology",
+    "version": "NOAA 8631044. Monthly NAVD88 levels, 2000–2020. Retrieved 2026-12-02.",
+    "license": "NOAA CO-OPS public federal tide-gauge measurements.",
+    "sha256": "3b78e5cddaf7b1912ee156af0e98b21bcee70d6a623b397cd9fc3f65f946ee71",
+    "kind": "download"
+  }
+]

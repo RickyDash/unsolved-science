@@ -1,0 +1,17 @@
+{
+  "authors": [
+    "Giulio Mariotti",
+    "Samuel M. Zapp"
+  ],
+  "doi": "10.1029/2022JF006665",
+  "formula_reference": "Equation 1, sections 2.1 and 2.3, Table 2 Wachapreague row, and Figure 3",
+  "long_record": "2000–2020, water levels detrended by authors",
+  "lower_m_MSL": -0.1,
+  "upper_allowance_m": 0.1,
+  "Wachapreague_total_MMMHW_m": 1.05,
+  "Wachapreague_total_mean_range_m": 1.19,
+  "table2_total_r90_m": 1.52,
+  "table2_total_SLA90_m": 0.2,
+  "table2_astronomical_MMMHW_m": 0.86,
+  "table2_spring_range_m": 1.43
+}
