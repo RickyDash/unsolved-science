@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "NEURO-10001",
+  "contribution_type": "reduction",
+  "github_handle": "RickyDash",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "summary": "The released Apple Watch pipeline omits 12.68% of PSG-scored wake versus 4.17% of sleep across 31 nights. The paired pooled difference is 8.51 percentage points (95% interval 2.29–15.47). Forty-two more wake epochs disappear under the original numeric file readers than under headerless reading.",
+  "date": "2026-12-02",
+  "agent": "Codex",
+  "artifact_file": "artifacts/rickydash-watch-psg-coverage/repro.json",
+  "reduction": {
+    "target": "Coverage of PSG-verified wakefulness when wearable classification requires both motion and heart-rate samples",
+    "argument": "Partition clinically scored epochs into retained and omitted records. Given the retained accuracy, full-night accuracy reduces to a weighted average involving the unobserved omitted-epoch accuracy, with identified interval width equal to the omitted fraction. Reconstruct these widths from the measured PSG stages and literal public readers, and bound Table 1 compatibility by assigning all unscored epochs to sleep."
+  },
+  "novelty": {
+    "class": "special_case",
+    "searched": [
+      "Walch study, PhysioNet v1.0.0 and 2019 source revisions",
+      "Encore Science executed data check and pinned source",
+      "Wearable missingness and device validation literature",
+      "Official prior-art tools, PRs, claims and project indexes"
+    ],
+    "claim_delta": "Extends the existing Walch/Encore replication with class-specific paired attrition, a reader-by-reader loss partition, and bounds on how much of the all-night PSG reference is unidentified."
+  },
+  "impact": {
+    "what": "The benchmark omitted 308/2,429 measured wake epochs and 1,015/24,344 sleep epochs. The full-night accuracy identification widths are 12.68 points for wake and 4.17 for sleep.",
+    "why_it_matters": "Sleep researchers can see which PSG observations count toward validation of a wearable and how much the unknown classification of omitted epochs could move a full-night result.",
+    "honest_size": "brick",
+    "honest_size_reason": "All 93 paired source files and two dated versions of the original code support a night-paired check of the measured reference.",
+    "if_scaled": "Additional PSG cohorts and explicit device fallback predictions could establish what missing sensor coverage does to real full-night wake detection.",
+    "limits": "Thirty-one selected healthy nights. Epoch presence requires one sample, so signal quality is unmeasured. Predictions for omitted epochs, original uncropped PSG reports, and the mechanism of wakefulness remain unavailable."
+  },
+  "references": [
+    "https://doi.org/10.1093/sleep/zsz180",
+    "https://doi.org/10.13026/hmhs-py35",
+    "https://github.com/ojwalch/sleep_classifiers/tree/375f50e8fc378dc5b32ca67489c7125625da3566",
+    "https://encorescience.org/papers/walch-2019/",
+    "https://doi.org/10.1093/sleep/zsaa045"
+  ]
+}

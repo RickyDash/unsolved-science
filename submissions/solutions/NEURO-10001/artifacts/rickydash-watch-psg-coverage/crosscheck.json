@@ -1,0 +1,11 @@
+{
+  "nights": 31,
+  "identical_August_and_December_methods": 22,
+  "source_files_checked": 93,
+  "retained_indices_sha256": "4f5af82c7331d75acf0dd7d044767c7369b2ca8c95684353ce9ef7933fddb54c",
+  "two_class_epoch_counts_matched": true,
+  "reason_counts_matched": true,
+  "bootstrap_draws_matched": 9999,
+  "table1_tst_from_published_pdf": 427.87,
+  "headerless_comparison_total_epochs": 25492
+}

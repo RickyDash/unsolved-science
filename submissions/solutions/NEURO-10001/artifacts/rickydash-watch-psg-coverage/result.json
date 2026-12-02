@@ -1,0 +1,132 @@
+{
+  "nights": 31,
+  "retained_indices_sha256": "4f5af82c7331d75acf0dd7d044767c7369b2ca8c95684353ce9ef7933fddb54c",
+  "headerless_epoch_counts_wake_sleep": [
+    2163,
+    23329
+  ],
+  "published_reference": {
+    "table1_mean_tst": 427.87,
+    "max_released_mean_tst_including_unscored": 399.70967742,
+    "min_mean_gap_allowing_rounding": 28.15532258,
+    "compatible_original_sleep_epoch_totals": [
+      26528
+    ],
+    "min_group_minutes_beyond_released_possible_sleep": 873.0
+  },
+  "unscored_epochs": 438,
+  "stage": {
+    "wake": {
+      "full": 2429,
+      "kept": 2121,
+      "lost": 308,
+      "pooled_fraction_lost": 0.12680115,
+      "equal_night_fraction_lost": 0.08273505,
+      "reason_counts": {
+        "kept": 2121,
+        "outside_shared_extent": 6,
+        "first_cropped_psg_row": 11,
+        "no_heart_rate_despite_motion": 12,
+        "no_motion_despite_heart_rate": 64,
+        "neither_sensor": 184,
+        "first_valid_label_read_as_header": 31
+      },
+      "raw_both_motion_only_hr_only_neither": [
+        2168,
+        12,
+        64,
+        185
+      ]
+    },
+    "sleep": {
+      "full": 24344,
+      "kept": 23329,
+      "lost": 1015,
+      "pooled_fraction_lost": 0.04169405,
+      "equal_night_fraction_lost": 0.04302566,
+      "reason_counts": {
+        "kept": 23329,
+        "outside_shared_extent": 11,
+        "first_cropped_psg_row": 0,
+        "no_heart_rate_despite_motion": 35,
+        "no_motion_despite_heart_rate": 343,
+        "neither_sensor": 626,
+        "first_valid_label_read_as_header": 0
+      },
+      "raw_both_motion_only_hr_only_neither": [
+        23340,
+        35,
+        343,
+        626
+      ]
+    }
+  },
+  "pooled_wake_minus_sleep_fraction_lost": 0.0851071,
+  "pooled_difference_interval": [
+    0.02285842,
+    0.15467406
+  ],
+  "equal_night_wake_minus_sleep_fraction_lost": 0.03970939,
+  "equal_night_difference_interval": [
+    0.02102052,
+    0.06015557
+  ],
+  "nights_with_greater_wake_loss_fraction": 28,
+  "nightly_fraction_difference_range": [
+    -0.0723797,
+    0.20512821
+  ],
+  "reference_metrics": {
+    "tst_minutes": {
+      "full_mean": 392.64516129,
+      "retained_mean": 376.27419355,
+      "mean_loss": 16.37096774,
+      "median_loss": 0.5,
+      "loss_range": [
+        0.0,
+        330.0
+      ],
+      "nights_losing_at_least_5_min": 6,
+      "bootstrap_mean_loss_interval": [
+        2.45080645,
+        40.03387097
+      ]
+    },
+    "waso_minutes": {
+      "full_mean": 26.19354839,
+      "retained_mean": 22.29032258,
+      "mean_loss": 3.90322581,
+      "median_loss": 0.0,
+      "loss_range": [
+        0.0,
+        83.5
+      ],
+      "nights_losing_at_least_5_min": 3,
+      "bootstrap_mean_loss_interval": [
+        0.29032258,
+        10.08064516
+      ]
+    },
+    "sol_minutes_counted": {
+      "full_mean": 12.98387097,
+      "retained_mean": 11.91935484,
+      "mean_loss": 1.06451613,
+      "median_loss": 0.5,
+      "loss_range": [
+        0.5,
+        12.0
+      ],
+      "nights_losing_at_least_5_min": 1,
+      "bootstrap_mean_loss_interval": [
+        0.62903226,
+        1.83870968
+      ]
+    }
+  },
+  "full_elapsed_minus_counted_sol_range": [
+    0.0,
+    22.0
+  ],
+  "seed": 10001,
+  "draws": 9999
+}

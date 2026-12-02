@@ -1,0 +1,125 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "NEURO-10001",
+  "title": "Availability of PSG-confirmed wakefulness in the Apple Watch sleep benchmark",
+  "entrypoint": {
+    "script": "coverage.py",
+    "command": "python coverage.py /tmp/watch-psg-data --fetch --out /tmp/watch-psg-result.json",
+    "expected_runtime_minutes": 4
+  },
+  "environment": {
+    "python": "3.12",
+    "requirements": "requirements.txt",
+    "hardware": "CPU. Initial archive 577 MB. Independent table extraction uses Poppler pdftotext."
+  },
+  "random_seed": 10001,
+  "deterministic_notes": "All 31 original PSG grids and the corresponding watch streams are hash-pinned. Stage-specific denominators are formed before and after the public reader and availability rules. Bootstrap resamples nights with paired stage counts. The independent program calls the pinned 2019 epoch dictionary and verifies every retained index by a cohort digest, as well as comparing August and December versions of the relevant functions.",
+  "datasets": [
+    {
+      "name": "sleep-accel.zip",
+      "url": "https://physionet-open.s3.amazonaws.com/sleep-accel/sleep-accel-1.0.0.zip",
+      "sha256": "f0c1345070823a21e2bcc23a0a2f0cd82b85add5fc7797713dd7ab64a224ff8a",
+      "version": "PhysioNet sleep-accel v1.0.0, 2019-10-08, 10.13026/hmhs-py35",
+      "license": "Open Data Commons Attribution License v1.0"
+    },
+    {
+      "name": "checksums.txt",
+      "url": "https://physionet.org/files/sleep-accel/1.0.0/SHA256SUMS.txt",
+      "sha256": "a227a4b611b044fe1d2a3498fdff560f4071ce5895d744d5b1f60a3ad784fa71",
+      "version": "PhysioNet sleep-accel v1.0.0, 2019-10-08, 10.13026/hmhs-py35",
+      "license": "Open Data Commons Attribution License v1.0"
+    },
+    {
+      "name": "study.xml",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6930135.1/PMC6930135.1.xml",
+      "sha256": "c7169909dabd8a79c2222dfa22a03b8f360b6800a14c4afe34a0b196f4fc44e7",
+      "version": "PMC6930135.1, SLEEP, 10.1093/sleep/zsz180",
+      "license": "CC BY-NC 4.0"
+    },
+    {
+      "name": "study.pdf",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6930135.1/PMC6930135.1.pdf",
+      "sha256": "81079606d488ee90bae25b4372571cc1ec03391f2d35b5ee0492855cd54fb555",
+      "version": "PMC6930135.1, SLEEP, 10.1093/sleep/zsz180",
+      "license": "CC BY-NC 4.0"
+    }
+  ],
+  "files": [
+    {
+      "path": "coverage.py",
+      "sha256": "3f9c43f407c0e822fb2ff95884f0f96988613b299b51492f85a91012e323482a"
+    },
+    {
+      "path": "independent.py",
+      "sha256": "b94c2789c3c5e491b948795bd3970fd22e477227996daa7774fc7d69ddfb6ed9"
+    },
+    {
+      "path": "sources.py",
+      "sha256": "90341282dd90ec5c32d46e0ee16b25ebb04439c744fb41d56af5af7ff770a5fd"
+    },
+    {
+      "path": "sources.json",
+      "sha256": "a83c05bec40207da0a72dee7b86777d4fb3e7d191ccfac9fe91d721c20eefe74"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "6979eeaed30ec7f45ff725f33240136e49c396fdf8a5ef12964fb2960c8a5d1e"
+    },
+    {
+      "path": "result.json",
+      "sha256": "e95dfab942d2a2d005672947cdbc142268bf712089c2af3eaefc864289a68a50"
+    },
+    {
+      "path": "crosscheck.json",
+      "sha256": "6485094b35ed3e45adc0f121c46ff6b1d1bba30d6b278236f83e18cc49c6ea1e"
+    },
+    {
+      "path": "REPORT.md",
+      "sha256": "1f91153e506f0d1e1f388aed32ee58830d347d542feecb472f328abfe8610be5"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "Scored PSG wake epochs in 31 public nights",
+      "value": 2429,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Scored wake epochs omitted before classifier input",
+      "value": 308,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Scored sleep epochs omitted before classifier input",
+      "value": 1015,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Wake minus sleep fraction omitted, pooled",
+      "value": 0.0851071,
+      "tolerance": 1e-06,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Wake minus sleep fraction omitted, equal night weights",
+      "value": 0.03970939,
+      "tolerance": 1e-06,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Minimum group minutes outside possible released sleep conditional on half-minute scoring",
+      "value": 873,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Maximum possible mean sleep minutes in the public files",
+      "value": 399.70967742,
+      "tolerance": 2e-06,
+      "output_file": "result.json"
+    }
+  ]
+}

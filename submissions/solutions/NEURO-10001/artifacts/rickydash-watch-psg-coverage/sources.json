@@ -1,0 +1,90 @@
+{
+  "sleep-accel.zip": {
+    "url": "https://physionet-open.s3.amazonaws.com/sleep-accel/sleep-accel-1.0.0.zip",
+    "sha256": "f0c1345070823a21e2bcc23a0a2f0cd82b85add5fc7797713dd7ab64a224ff8a"
+  },
+  "checksums.txt": {
+    "url": "https://physionet.org/files/sleep-accel/1.0.0/SHA256SUMS.txt",
+    "sha256": "a227a4b611b044fe1d2a3498fdff560f4071ce5895d744d5b1f60a3ad784fa71"
+  },
+  "study.xml": {
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6930135.1/PMC6930135.1.xml",
+    "sha256": "c7169909dabd8a79c2222dfa22a03b8f360b6800a14c4afe34a0b196f4fc44e7"
+  },
+  "2019-raw_data_processor.py": {
+    "url": "https://raw.githubusercontent.com/ojwalch/sleep_classifiers/375f50e8fc378dc5b32ca67489c7125625da3566/source/preprocessing/raw_data_processor.py",
+    "sha256": "a90d112b1944d0db3120f9990c2bfd27cfced6aacc857306751b0684e9c7ca45"
+  },
+  "2019-psg_service.py": {
+    "url": "https://raw.githubusercontent.com/ojwalch/sleep_classifiers/375f50e8fc378dc5b32ca67489c7125625da3566/source/preprocessing/psg/psg_service.py",
+    "sha256": "cb56010b0da6eee8e8459334ade26588668b25b44769948fcfdd531f351ee88b"
+  },
+  "2019-motion_service.py": {
+    "url": "https://raw.githubusercontent.com/ojwalch/sleep_classifiers/375f50e8fc378dc5b32ca67489c7125625da3566/source/preprocessing/motion/motion_service.py",
+    "sha256": "3bdf31fbf964910de94c77b2bbdf3c3023f660779af77448de6ab748e9ae3203"
+  },
+  "2019-heart_rate_service.py": {
+    "url": "https://raw.githubusercontent.com/ojwalch/sleep_classifiers/375f50e8fc378dc5b32ca67489c7125625da3566/source/preprocessing/heart_rate/heart_rate_service.py",
+    "sha256": "16c3355a968866572af7898939212b01cd4eb095fced422b0bff03f032944845"
+  },
+  "2019-psg_label_service.py": {
+    "url": "https://raw.githubusercontent.com/ojwalch/sleep_classifiers/375f50e8fc378dc5b32ca67489c7125625da3566/source/preprocessing/psg/psg_label_service.py",
+    "sha256": "f34a3d174efc5d47c9f9f2542beedb95542a5efd1825a07f5aa100ff1920a0e7"
+  },
+  "2019-sleep_metrics_calculator.py": {
+    "url": "https://raw.githubusercontent.com/ojwalch/sleep_classifiers/375f50e8fc378dc5b32ca67489c7125625da3566/source/analysis/performance/sleep_metrics_calculator.py",
+    "sha256": "0461a9d182d0cf7b11cd75f2ac8c25790cc11867ea8c90dedb108493dabaa0ff"
+  },
+  "2019-utils.py": {
+    "url": "https://raw.githubusercontent.com/ojwalch/sleep_classifiers/375f50e8fc378dc5b32ca67489c7125625da3566/source/utils.py",
+    "sha256": "785adad44b9a2e0b392cdbcc8856cab9eacfebc4b1b3de98fb9de274a28b28d1"
+  },
+  "2019-psg_raw_data_collection.py": {
+    "url": "https://raw.githubusercontent.com/ojwalch/sleep_classifiers/375f50e8fc378dc5b32ca67489c7125625da3566/source/preprocessing/psg/psg_raw_data_collection.py",
+    "sha256": "5f64294cd5026e9ad98ca8e9ce8237861364bf62fe6cb0ee8a3008868dba36c6"
+  },
+  "2019-epoch.py": {
+    "url": "https://raw.githubusercontent.com/ojwalch/sleep_classifiers/375f50e8fc378dc5b32ca67489c7125625da3566/source/preprocessing/epoch.py",
+    "sha256": "7e66577b54e5ecf7d01535ac3564db9d88264ee6ea767c87fae7fb86c472d90e"
+  },
+  "2019-subject_builder.py": {
+    "url": "https://raw.githubusercontent.com/ojwalch/sleep_classifiers/375f50e8fc378dc5b32ca67489c7125625da3566/source/analysis/setup/subject_builder.py",
+    "sha256": "234a66291bdd9d87828583bf86d66178a9d0428f628eb85f2a3ccfa4f2dc6b2f"
+  },
+  "study.pdf": {
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6930135.1/PMC6930135.1.pdf",
+    "sha256": "81079606d488ee90bae25b4372571cc1ec03391f2d35b5ee0492855cd54fb555"
+  },
+  "aug-raw_data_processor.py": {
+    "url": "https://raw.githubusercontent.com/ojwalch/sleep_classifiers/7f2b521b3778b8cc2dd1cf2f013fef360e006958/source/preprocessing/raw_data_processor.py",
+    "sha256": "8924f226e889ab24b10b94f85adf0aa89048646e0b071b598140050a2444f544"
+  },
+  "aug-utils.py": {
+    "url": "https://raw.githubusercontent.com/ojwalch/sleep_classifiers/7f2b521b3778b8cc2dd1cf2f013fef360e006958/source/utils.py",
+    "sha256": "cde8856da2291da34811e8d6be1f4b6f755e8ff7a9d8f762a933715f82440fb3"
+  },
+  "aug-sleep_metrics_calculator.py": {
+    "url": "https://raw.githubusercontent.com/ojwalch/sleep_classifiers/7f2b521b3778b8cc2dd1cf2f013fef360e006958/source/analysis/performance/sleep_metrics_calculator.py",
+    "sha256": "0461a9d182d0cf7b11cd75f2ac8c25790cc11867ea8c90dedb108493dabaa0ff"
+  },
+  "aug-heart_rate_service.py": {
+    "url": "https://raw.githubusercontent.com/ojwalch/sleep_classifiers/7f2b521b3778b8cc2dd1cf2f013fef360e006958/source/preprocessing/heart_rate/heart_rate_service.py",
+    "sha256": "16c3355a968866572af7898939212b01cd4eb095fced422b0bff03f032944845"
+  },
+  "aug-psg_label_service.py": {
+    "url": "https://raw.githubusercontent.com/ojwalch/sleep_classifiers/7f2b521b3778b8cc2dd1cf2f013fef360e006958/source/preprocessing/psg/psg_label_service.py",
+    "sha256": "f34a3d174efc5d47c9f9f2542beedb95542a5efd1825a07f5aa100ff1920a0e7"
+  },
+  "aug-motion_service.py": {
+    "url": "https://raw.githubusercontent.com/ojwalch/sleep_classifiers/7f2b521b3778b8cc2dd1cf2f013fef360e006958/source/preprocessing/motion/motion_service.py",
+    "sha256": "3bdf31fbf964910de94c77b2bbdf3c3023f660779af77448de6ab748e9ae3203"
+  },
+  "aug-psg_service.py": {
+    "url": "https://raw.githubusercontent.com/ojwalch/sleep_classifiers/7f2b521b3778b8cc2dd1cf2f013fef360e006958/source/preprocessing/psg/psg_service.py",
+    "sha256": "cb56010b0da6eee8e8459334ade26588668b25b44769948fcfdd531f351ee88b"
+  },
+  "encore-walch.py": {
+    "url": "https://raw.githubusercontent.com/encorescience/encore-registry/3a1a4d0719a412ee76ae279c1a968d1552ee74a1/entries/walch-2019/walch.py",
+    "sha256": "43e593cc028ff90b9bd6c6ad313dba2976e314a859bda09bf1d49ed3e89e4030"
+  }
+}
