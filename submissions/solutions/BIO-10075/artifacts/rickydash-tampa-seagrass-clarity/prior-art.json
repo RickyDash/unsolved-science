@@ -1,0 +1,1159 @@
+{
+  "card": {
+    "id": "BIO-10075",
+    "title": "How will organisms respond to complex, novel environments?",
+    "domain": "Life Sciences",
+    "field": "Biology",
+    "subfield": "Ecology",
+    "scinet_subfield_id": "biology__ecology",
+    "status": "open",
+    "spec_audit": "community_audit_needed",
+    "source_type": "wikipedia_unsolved",
+    "statement": "How will organisms respond to complex, novel environments? Climate change is of significant relevance.",
+    "verification": {
+      "tier": "tier3_hybrid_lab",
+      "adapter": "protocol_peer_review",
+      "verifier_repo": "verifiers/pending/bio-10075",
+      "criteria": "Two-stage validation: reproducible in-silico / analytical screening followed by experimental lab confirmation or expert review.",
+      "compute_runs_on": "contributor_local"
+    },
+    "bounty": {
+      "amount_usd": 0,
+      "sponsor": "Open for sponsorship"
+    },
+    "sources": [
+      {
+        "label": "Wikipedia — List of unsolved problems in biology",
+        "url": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_biology#Ecology%2C_evolution%2C_and_paleontology"
+      }
+    ],
+    "agent_prompt_hint": "Audit & formalize open problem BIO-10075 (Ecology): \"How will organisms respond to complex, novel environments?\". Check for specification loopholes first, build a reproducible verifier (protocol_peer_review), run locally, and submit a PR.",
+    "impact_rank": "nobel"
+  },
+  "upstream_main": "b55769df1d55a8ffcb8f9e46c10257fc37105054",
+  "agent_txt_sha256": "aba5cd5cc5a8afb5af5d0ed78d56763bfdaafe6c74bf712ac2b710e04f8e320c",
+  "scope_before_modern": {
+    "problem_id": "BIO-10075",
+    "contribution_type": "wet_lab_prediction",
+    "novelty": {
+      "class": "special_case"
+    },
+    "summary": "Does failure of Tampa Bay's published local annual light-attenuation target predict preferential next-survey loss of rooted seagrass at the outermost occupied regular transect mark versus an occupied mark exactly 50 m landward? Use the Tampa Bay Estuary Program tbeptools field transects (2016–2026 observations), published station coordinates, and independent EPCHC Secchi data through each baseline calendar year's end. Apply the program's annual station computation and four segment thresholds. Compare failure and attainment years within the same transect. Match the identical field marks on the next seasonal visit, quantify missing revisits and require independent reproduction. The historical papers already relate light to potential depth and map bay-scale trends. This is a test of differential loss of occupancy at two fixed horizontal field positions, not a test of physiological depth tolerance or tree/plant death. Avoid the inconsistently documented SeagrassEdge variable and tide-dependent depth values."
+  },
+  "scope_before_earlier": {
+    "problem_id": "BIO-10075",
+    "contribution_type": "wet_lab_prediction",
+    "novelty": {
+      "class": "special_case"
+    },
+    "summary": "Does failure of Tampa Bay's published local annual light-attenuation target predict preferential next-survey loss of rooted seagrass at the outermost occupied regular transect mark versus an occupied mark exactly 50 m landward? Use the Tampa Bay Estuary Program tbeptools field transects (2016–2026 observations), published station coordinates, and independent EPCHC Secchi data through each baseline calendar year's end. Apply the program's annual station computation and four segment thresholds. Compare failure and attainment years within the same transect. Match the identical field marks on the next seasonal visit, quantify missing revisits and require independent reproduction. The historical papers already relate light to potential depth and map bay-scale trends. This is a test of differential loss of occupancy at two fixed horizontal field positions, not a test of physiological depth tolerance or tree/plant death. Avoid the inconsistently documented SeagrassEdge variable and tide-dependent depth values. Separate historical replication of the identical comparison on 2001–2014 baseline years followed in 2002–2015. Those surveys were available to Johansson 2016. Check the published transect study for exact quadrat-pair and station-attainment analyses. Keep the two periods separate and disclose that the older period was added after seeing sparse overlap in the modern panel."
+  },
+  "design_sha256": "5f3b4ea0078dd436bb40e71cfb0e736a9ef40c3f28da209c0b681fa8d6381986",
+  "historical_extension_sha256": "a37f7b1854144a5f06cd183ff42f7f0a494484b529e0c2b353e44df7427f4637",
+  "program_checks": {
+    "offline": {
+      "online": false,
+      "local_index_entries": 0,
+      "checked_count": 1,
+      "needs_novelty_review": [],
+      "reports": [
+        {
+          "problem_id": "BIO-10075",
+          "declared_class": "special_case",
+          "status": "informational",
+          "action": "informational",
+          "auto_mergeable": true,
+          "points_hold": false,
+          "labels": [],
+          "suggested_class": null,
+          "checked_sources": [
+            "catalog_source",
+            "canonical_known"
+          ],
+          "strong_hit_count": 0,
+          "hits": [],
+          "api_errors": [],
+          "submission_path": "question.json"
+        }
+      ]
+    },
+    "online": {
+      "online": true,
+      "local_index_entries": 0,
+      "checked_count": 1,
+      "needs_novelty_review": [],
+      "reports": [
+        {
+          "problem_id": "BIO-10075",
+          "declared_class": "special_case",
+          "status": "informational",
+          "action": "informational",
+          "auto_mergeable": true,
+          "points_hold": false,
+          "labels": [],
+          "suggested_class": null,
+          "checked_sources": [
+            "catalog_source",
+            "canonical_known",
+            "arxiv",
+            "openalex",
+            "semantic_scholar",
+            "grokipedia",
+            "wikipedia"
+          ],
+          "strong_hit_count": 0,
+          "hits": [],
+          "api_errors": [
+            {
+              "source": "openalex",
+              "error": "HTTP Error 429: Too Many Requests"
+            },
+            {
+              "source": "grokipedia",
+              "error": "HTTP Error 404: Not Found"
+            }
+          ],
+          "submission_path": "question.json"
+        }
+      ]
+    },
+    "earlier/offline": {
+      "online": false,
+      "local_index_entries": 0,
+      "checked_count": 1,
+      "needs_novelty_review": [],
+      "reports": [
+        {
+          "problem_id": "BIO-10075",
+          "declared_class": "special_case",
+          "status": "informational",
+          "action": "informational",
+          "auto_mergeable": true,
+          "points_hold": false,
+          "labels": [],
+          "suggested_class": null,
+          "checked_sources": [
+            "catalog_source",
+            "canonical_known"
+          ],
+          "strong_hit_count": 0,
+          "hits": [],
+          "api_errors": [],
+          "submission_path": "question.json"
+        }
+      ]
+    },
+    "earlier/online": {
+      "online": true,
+      "local_index_entries": 0,
+      "checked_count": 1,
+      "needs_novelty_review": [],
+      "reports": [
+        {
+          "problem_id": "BIO-10075",
+          "declared_class": "special_case",
+          "status": "informational",
+          "action": "informational",
+          "auto_mergeable": true,
+          "points_hold": false,
+          "labels": [],
+          "suggested_class": null,
+          "checked_sources": [
+            "catalog_source",
+            "canonical_known",
+            "arxiv",
+            "openalex",
+            "semantic_scholar",
+            "grokipedia",
+            "wikipedia"
+          ],
+          "strong_hit_count": 0,
+          "hits": [],
+          "api_errors": [
+            {
+              "source": "openalex",
+              "error": "HTTP Error 429: Too Many Requests"
+            },
+            {
+              "source": "semantic_scholar",
+              "error": "HTTP Error 429: Too Many Requests"
+            },
+            {
+              "source": "grokipedia",
+              "error": "HTTP Error 404: Not Found"
+            }
+          ],
+          "submission_path": "question.json"
+        }
+      ]
+    },
+    "recheck/offline": {
+      "online": false,
+      "local_index_entries": 0,
+      "checked_count": 1,
+      "needs_novelty_review": [],
+      "reports": [
+        {
+          "problem_id": "BIO-10075",
+          "declared_class": "special_case",
+          "status": "informational",
+          "action": "informational",
+          "auto_mergeable": true,
+          "points_hold": false,
+          "labels": [],
+          "suggested_class": null,
+          "checked_sources": [
+            "catalog_source",
+            "canonical_known"
+          ],
+          "strong_hit_count": 0,
+          "hits": [],
+          "api_errors": [],
+          "submission_path": "question.json"
+        }
+      ]
+    },
+    "recheck/online": {
+      "online": true,
+      "local_index_entries": 0,
+      "checked_count": 1,
+      "needs_novelty_review": [],
+      "reports": [
+        {
+          "problem_id": "BIO-10075",
+          "declared_class": "special_case",
+          "status": "informational",
+          "action": "informational",
+          "auto_mergeable": true,
+          "points_hold": false,
+          "labels": [],
+          "suggested_class": null,
+          "checked_sources": [
+            "catalog_source",
+            "canonical_known",
+            "arxiv",
+            "openalex",
+            "semantic_scholar",
+            "grokipedia",
+            "wikipedia"
+          ],
+          "strong_hit_count": 0,
+          "hits": [],
+          "api_errors": [
+            {
+              "source": "openalex",
+              "error": "HTTP Error 429: Too Many Requests"
+            },
+            {
+              "source": "semantic_scholar",
+              "error": "HTTP Error 429: Too Many Requests"
+            },
+            {
+              "source": "grokipedia",
+              "error": "HTTP Error 404: Not Found"
+            }
+          ],
+          "submission_path": "question.json"
+        }
+      ]
+    },
+    "recheck/submission-offline": {
+      "online": false,
+      "local_index_entries": 0,
+      "checked_count": 1,
+      "needs_novelty_review": [],
+      "reports": [
+        {
+          "problem_id": "BIO-10075",
+          "declared_class": "special_case",
+          "status": "informational",
+          "action": "informational",
+          "auto_mergeable": true,
+          "points_hold": false,
+          "labels": [],
+          "suggested_class": null,
+          "checked_sources": [
+            "catalog_source",
+            "canonical_known"
+          ],
+          "strong_hit_count": 0,
+          "hits": [],
+          "api_errors": [],
+          "submission_path": "rickydash-tampa-seagrass-clarity.json"
+        }
+      ]
+    },
+    "recheck/submission-online": {
+      "online": true,
+      "local_index_entries": 0,
+      "checked_count": 1,
+      "needs_novelty_review": [],
+      "reports": [
+        {
+          "problem_id": "BIO-10075",
+          "declared_class": "special_case",
+          "status": "informational",
+          "action": "informational",
+          "auto_mergeable": true,
+          "points_hold": false,
+          "labels": [],
+          "suggested_class": null,
+          "checked_sources": [
+            "catalog_source",
+            "canonical_known",
+            "arxiv",
+            "openalex",
+            "semantic_scholar",
+            "grokipedia",
+            "wikipedia"
+          ],
+          "strong_hit_count": 0,
+          "hits": [],
+          "api_errors": [
+            {
+              "source": "openalex",
+              "error": "HTTP Error 429: Too Many Requests"
+            },
+            {
+              "source": "semantic_scholar",
+              "error": "HTTP Error 429: Too Many Requests"
+            },
+            {
+              "source": "grokipedia",
+              "error": "HTTP Error 404: Not Found"
+            }
+          ],
+          "submission_path": "rickydash-tampa-seagrass-clarity.json"
+        }
+      ]
+    }
+  },
+  "upstream_registries": {
+    "before_modern": {
+      "time_utc": "2026-12-02T20:57:24.324753+00:00",
+      "github": {
+        "is:pr \"BIO-10075\"": {
+          "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22BIO-10075%22&per_page=100",
+          "count": 2,
+          "incomplete": false,
+          "items": [
+            {
+              "number": 3973,
+              "title": "[BIO-10075] Test fertility-count forecasts on held-out fertilized turfs",
+              "state": "open",
+              "url": "https://github.com/Okidoki9903/unsolved-science/pull/3973"
+            },
+            {
+              "number": 3084,
+              "title": "spec_audit: 10 verified code-backed audits (ARXP-30013, ARXP-30017, ARXP-30040, ARXP-30050, BIO-10075 +5 more)",
+              "state": "closed",
+              "url": "https://github.com/Okidoki9903/unsolved-science/pull/3084"
+            }
+          ]
+        },
+        "is:issue \"BIO-10075\"": {
+          "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Aissue+%22BIO-10075%22&per_page=100",
+          "count": 0,
+          "incomplete": false,
+          "items": []
+        },
+        "is:pr \"Tampa Bay\"": {
+          "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22Tampa+Bay%22&per_page=100",
+          "count": 0,
+          "incomplete": false,
+          "items": []
+        },
+        "is:pr \"seagrass\"": {
+          "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22seagrass%22&per_page=100",
+          "count": 0,
+          "incomplete": false,
+          "items": []
+        },
+        "is:pr \"tbeptools\"": {
+          "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22tbeptools%22&per_page=100",
+          "count": 0,
+          "incomplete": false,
+          "items": []
+        },
+        "is:pr \"Thalassia\"": {
+          "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22Thalassia%22&per_page=100",
+          "count": 0,
+          "incomplete": false,
+          "items": []
+        }
+      },
+      "registries": {
+        "shards/life-sciences": {
+          "url": "https://unsolvedscience.org/data/shards/life-sciences.json",
+          "sha256": "d8cfb35cde70073ac88fd6d386a3aa37db1d973848d2bc7511717b527e16888f",
+          "rows": 442,
+          "matches": [
+            {
+              "id": "BIO-10075",
+              "title": "How will organisms respond to complex, novel environments?",
+              "domain": "Life Sciences",
+              "field": "Biology",
+              "subfield": "Ecology",
+              "scinet_subfield_id": "biology__ecology",
+              "status": "open",
+              "spec_audit": "community_audit_needed",
+              "source_type": "wikipedia_unsolved",
+              "statement": "How will organisms respond to complex, novel environments? Climate change is of significant relevance.",
+              "verification": {
+                "tier": "tier3_hybrid_lab",
+                "adapter": "protocol_peer_review",
+                "verifier_repo": "verifiers/pending/bio-10075",
+                "criteria": "Two-stage validation: reproducible in-silico / analytical screening followed by experimental lab confirmation or expert review.",
+                "compute_runs_on": "contributor_local"
+              },
+              "bounty": {
+                "amount_usd": 0,
+                "sponsor": "Open for sponsorship"
+              },
+              "sources": [
+                {
+                  "label": "Wikipedia — List of unsolved problems in biology",
+                  "url": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_biology#Ecology%2C_evolution%2C_and_paleontology"
+                }
+              ],
+              "agent_prompt_hint": "Audit & formalize open problem BIO-10075 (Ecology): \"How will organisms respond to complex, novel environments?\". Check for specification loopholes first, build a reproducible verifier (protocol_peer_review), run locally, and submit a PR.",
+              "impact_rank": "nobel"
+            }
+          ]
+        },
+        "verified": {
+          "url": "https://unsolvedscience.org/data/verified.json",
+          "sha256": "b6d69bae99ad59a8e84fdbced24a5a6fb59ff6ae57d46f8faf7777a50224a40e",
+          "rows": 130,
+          "matches": []
+        },
+        "graveyard": {
+          "url": "https://unsolvedscience.org/data/graveyard.json",
+          "sha256": "9b333fb73e32dc85f14eab81ec65fe8d4b348efc62331858addf72d94c97ecb6",
+          "rows": 102,
+          "matches": []
+        },
+        "milestones": {
+          "url": "https://unsolvedscience.org/data/milestones.json",
+          "sha256": "e89d06662aeae19a3b7b43b90e3b29a784720e05584530c6b3593d4f45a5649f",
+          "rows": 37,
+          "matches": []
+        }
+      }
+    },
+    "before_earlier": {
+      "time_utc": "2026-12-02T21:02:10.470477+00:00",
+      "github": {
+        "is:pr \"BIO-10075\"": {
+          "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22BIO-10075%22&per_page=100",
+          "count": 2,
+          "incomplete": false,
+          "items": [
+            {
+              "number": 3973,
+              "title": "[BIO-10075] Test fertility-count forecasts on held-out fertilized turfs",
+              "state": "open",
+              "url": "https://github.com/Okidoki9903/unsolved-science/pull/3973"
+            },
+            {
+              "number": 3084,
+              "title": "spec_audit: 10 verified code-backed audits (ARXP-30013, ARXP-30017, ARXP-30040, ARXP-30050, BIO-10075 +5 more)",
+              "state": "closed",
+              "url": "https://github.com/Okidoki9903/unsolved-science/pull/3084"
+            }
+          ]
+        },
+        "is:issue \"BIO-10075\"": {
+          "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Aissue+%22BIO-10075%22&per_page=100",
+          "count": 0,
+          "incomplete": false,
+          "items": []
+        },
+        "is:pr \"Tampa Bay\"": {
+          "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22Tampa+Bay%22&per_page=100",
+          "count": 0,
+          "incomplete": false,
+          "items": []
+        },
+        "is:pr \"tbeptools\"": {
+          "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22tbeptools%22&per_page=100",
+          "count": 0,
+          "incomplete": false,
+          "items": []
+        },
+        "is:pr \"seagrass\"": {
+          "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22seagrass%22&per_page=100",
+          "count": 0,
+          "incomplete": false,
+          "items": []
+        }
+      },
+      "registries": {
+        "shards/life-sciences": {
+          "url": "https://unsolvedscience.org/data/shards/life-sciences.json",
+          "sha256": "d8cfb35cde70073ac88fd6d386a3aa37db1d973848d2bc7511717b527e16888f",
+          "rows": 442,
+          "matches": [
+            {
+              "id": "BIO-10075",
+              "title": "How will organisms respond to complex, novel environments?",
+              "domain": "Life Sciences",
+              "field": "Biology",
+              "subfield": "Ecology",
+              "scinet_subfield_id": "biology__ecology",
+              "status": "open",
+              "spec_audit": "community_audit_needed",
+              "source_type": "wikipedia_unsolved",
+              "statement": "How will organisms respond to complex, novel environments? Climate change is of significant relevance.",
+              "verification": {
+                "tier": "tier3_hybrid_lab",
+                "adapter": "protocol_peer_review",
+                "verifier_repo": "verifiers/pending/bio-10075",
+                "criteria": "Two-stage validation: reproducible in-silico / analytical screening followed by experimental lab confirmation or expert review.",
+                "compute_runs_on": "contributor_local"
+              },
+              "bounty": {
+                "amount_usd": 0,
+                "sponsor": "Open for sponsorship"
+              },
+              "sources": [
+                {
+                  "label": "Wikipedia — List of unsolved problems in biology",
+                  "url": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_biology#Ecology%2C_evolution%2C_and_paleontology"
+                }
+              ],
+              "agent_prompt_hint": "Audit & formalize open problem BIO-10075 (Ecology): \"How will organisms respond to complex, novel environments?\". Check for specification loopholes first, build a reproducible verifier (protocol_peer_review), run locally, and submit a PR.",
+              "impact_rank": "nobel"
+            }
+          ]
+        },
+        "verified": {
+          "url": "https://unsolvedscience.org/data/verified.json",
+          "sha256": "b6d69bae99ad59a8e84fdbced24a5a6fb59ff6ae57d46f8faf7777a50224a40e",
+          "rows": 130,
+          "matches": []
+        },
+        "graveyard": {
+          "url": "https://unsolvedscience.org/data/graveyard.json",
+          "sha256": "9b333fb73e32dc85f14eab81ec65fe8d4b348efc62331858addf72d94c97ecb6",
+          "rows": 102,
+          "matches": []
+        },
+        "milestones": {
+          "url": "https://unsolvedscience.org/data/milestones.json",
+          "sha256": "e89d06662aeae19a3b7b43b90e3b29a784720e05584530c6b3593d4f45a5649f",
+          "rows": 37,
+          "matches": []
+        }
+      }
+    },
+    "recheck": {
+      "time_utc": "2026-12-02T21:06:33.118201+00:00",
+      "github": {
+        "is:pr \"BIO-10075\"": {
+          "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22BIO-10075%22&per_page=100",
+          "count": 2,
+          "incomplete": false,
+          "items": [
+            {
+              "number": 3973,
+              "title": "[BIO-10075] Test fertility-count forecasts on held-out fertilized turfs",
+              "state": "open",
+              "url": "https://github.com/Okidoki9903/unsolved-science/pull/3973"
+            },
+            {
+              "number": 3084,
+              "title": "spec_audit: 10 verified code-backed audits (ARXP-30013, ARXP-30017, ARXP-30040, ARXP-30050, BIO-10075 +5 more)",
+              "state": "closed",
+              "url": "https://github.com/Okidoki9903/unsolved-science/pull/3084"
+            }
+          ]
+        },
+        "is:issue \"BIO-10075\"": {
+          "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Aissue+%22BIO-10075%22&per_page=100",
+          "count": 0,
+          "incomplete": false,
+          "items": []
+        },
+        "is:pr \"Tampa Bay\"": {
+          "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22Tampa+Bay%22&per_page=100",
+          "count": 0,
+          "incomplete": false,
+          "items": []
+        },
+        "is:pr \"seagrass\"": {
+          "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22seagrass%22&per_page=100",
+          "count": 0,
+          "incomplete": false,
+          "items": []
+        },
+        "is:pr \"tbeptools\"": {
+          "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22tbeptools%22&per_page=100",
+          "count": 0,
+          "incomplete": false,
+          "items": []
+        }
+      },
+      "registries": {
+        "shards/life-sciences": {
+          "url": "https://unsolvedscience.org/data/shards/life-sciences.json",
+          "sha256": "d8cfb35cde70073ac88fd6d386a3aa37db1d973848d2bc7511717b527e16888f",
+          "rows": 442,
+          "matches": [
+            {
+              "id": "BIO-10075",
+              "title": "How will organisms respond to complex, novel environments?",
+              "domain": "Life Sciences",
+              "field": "Biology",
+              "subfield": "Ecology",
+              "scinet_subfield_id": "biology__ecology",
+              "status": "open",
+              "spec_audit": "community_audit_needed",
+              "source_type": "wikipedia_unsolved",
+              "statement": "How will organisms respond to complex, novel environments? Climate change is of significant relevance.",
+              "verification": {
+                "tier": "tier3_hybrid_lab",
+                "adapter": "protocol_peer_review",
+                "verifier_repo": "verifiers/pending/bio-10075",
+                "criteria": "Two-stage validation: reproducible in-silico / analytical screening followed by experimental lab confirmation or expert review.",
+                "compute_runs_on": "contributor_local"
+              },
+              "bounty": {
+                "amount_usd": 0,
+                "sponsor": "Open for sponsorship"
+              },
+              "sources": [
+                {
+                  "label": "Wikipedia — List of unsolved problems in biology",
+                  "url": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_biology#Ecology%2C_evolution%2C_and_paleontology"
+                }
+              ],
+              "agent_prompt_hint": "Audit & formalize open problem BIO-10075 (Ecology): \"How will organisms respond to complex, novel environments?\". Check for specification loopholes first, build a reproducible verifier (protocol_peer_review), run locally, and submit a PR.",
+              "impact_rank": "nobel"
+            }
+          ]
+        },
+        "verified": {
+          "url": "https://unsolvedscience.org/data/verified.json",
+          "sha256": "b6d69bae99ad59a8e84fdbced24a5a6fb59ff6ae57d46f8faf7777a50224a40e",
+          "rows": 130,
+          "matches": []
+        },
+        "graveyard": {
+          "url": "https://unsolvedscience.org/data/graveyard.json",
+          "sha256": "9b333fb73e32dc85f14eab81ec65fe8d4b348efc62331858addf72d94c97ecb6",
+          "rows": 102,
+          "matches": []
+        },
+        "milestones": {
+          "url": "https://unsolvedscience.org/data/milestones.json",
+          "sha256": "e89d06662aeae19a3b7b43b90e3b29a784720e05584530c6b3593d4f45a5649f",
+          "rows": 37,
+          "matches": []
+        }
+      }
+    }
+  },
+  "active_claims": {
+    "generated_at": "2026-12-02T20:57:53Z",
+    "problem_ids": [
+      "BIO-10075"
+    ],
+    "items": [
+      {
+        "problem_id": "BIO-10075",
+        "kind": "open_pr",
+        "number": 3973,
+        "url": "https://github.com/Okidoki9903/unsolved-science/pull/3973",
+        "author": "RickyDash",
+        "title": "[BIO-10075] Test fertility-count forecasts on held-out fertilized turfs",
+        "head_ref": "research/bio-10075-threed-fertile-taxa"
+      }
+    ]
+  },
+  "latest_claims": {
+    "generated_at": "2026-12-02T21:07:00Z",
+    "problem_ids": [
+      "BIO-10075"
+    ],
+    "items": [
+      {
+        "problem_id": "BIO-10075",
+        "kind": "open_pr",
+        "number": 3973,
+        "url": "https://github.com/Okidoki9903/unsolved-science/pull/3973",
+        "author": "RickyDash",
+        "title": "[BIO-10075] Test fertility-count forecasts on held-out fertilized turfs",
+        "head_ref": "research/bio-10075-threed-fertile-taxa"
+      }
+    ]
+  },
+  "read_back_upstream_prs": [
+    {
+      "number": 3973,
+      "url": "https://github.com/Okidoki9903/unsolved-science/pull/3973",
+      "title": "[BIO-10075] Test fertility-count forecasts on held-out fertilized turfs",
+      "body_sha256": "efeeea043785f35bd2bca2d74299c13cfb3e08777390d7b9bcf5722b493c1b6c",
+      "scope": "Norwegian grassland fertility counts."
+    },
+    {
+      "number": 3084,
+      "url": "https://github.com/Okidoki9903/unsolved-science/pull/3084",
+      "title": "spec_audit: 10 verified code-backed audits (ARXP-30013, ARXP-30017, ARXP-30040, ARXP-30050, BIO-10075 +5 more)",
+      "body_sha256": "b12d88d145ed5dc10db5646928e5e82d5c8d0af6b9a5bb90b5b640ea969e422b",
+      "scope": "Broad-card specification audit. This study states the disturbance, taxa, time window, unit and field falsification margin."
+    }
+  ],
+  "upstream_exact_branch_prs_before_push": [],
+  "upstream_repo_scan": {
+    "terms": [
+      "tbeptools",
+      "Tampa Bay",
+      "Thalassia testudinum",
+      "interagency seagrass"
+    ],
+    "matches": 0
+  },
+  "fork_research_branches": {
+    "n": 94,
+    "matches": []
+  },
+  "citation_screen": {
+    "https://doi.org/10.1353/sgo.2017.0026": {
+      "source": "Semantic Scholar paper citations endpoint, limit 100",
+      "raw_sha256": "f195e60bc0e2d9bb64a3dffa5f207aa8b52d94fd5c605dd0db34ac39a8bf1f5d",
+      "n": 61,
+      "titles": [
+        {
+          "title": "Tampa Bay observing network: a continuous data acquisition system in support of science and environmental management",
+          "doi": "10.1007/s10661-026-16007-4"
+        },
+        {
+          "title": "Earlier Onset and Expanded Seasonality of Sub-Regulatory Dissolved Oxygen Levels in Embayments of Buzzards Bay, Massachusetts",
+          "doi": "10.1007/s12237-026-01810-6"
+        },
+        {
+          "title": "Managing the Unmanageable: Understanding the Competing Effects of Salinity and Nutrient Loading on Estuarine Water Quality",
+          "doi": "10.1007/s12237-026-01792-5"
+        },
+        {
+          "title": "A machine learning model for real-time total nitrogen monitoring in Tampa Bay.",
+          "doi": "10.1016/j.marpolbul.2026.120184"
+        },
+        {
+          "title": "Subtropical estuarine ecosystems display both long-term stability and change",
+          "doi": "10.1007/s11160-025-10029-w"
+        },
+        {
+          "title": "Cloud-based satellite remote sensing for enhancing seagrass monitoring and ecosystem management",
+          "doi": "10.1016/j.isprsjprs.2025.06.034"
+        },
+        {
+          "title": "Ecosystem Metabolic Rates Estimated from Diel Oxygen Measurements in Two Subtropical Estuaries",
+          "doi": "10.1007/s12237-025-01597-y"
+        },
+        {
+          "title": "Response of Submerged Aquatic Vegetation Seascapes to a Large-scale Seagrass Die-off: A Case Study in Florida Bay",
+          "doi": "10.1016/j.ecss.2025.109221"
+        },
+        {
+          "title": "Mapping Seagrass Distribution and Abundance: Comparing Areal Cover and Biomass Estimates Between Space-Based and Airborne Imagery",
+          "doi": "10.3390/rs16234351"
+        },
+        {
+          "title": "Developing a Genetic Algorithm for Selecting Infrastructure Modifications that Optimize Hydrodynamic Flushing in Old Tampa Bay",
+          "doi": "10.1007/s12237-024-01387-y"
+        },
+        {
+          "title": "Hot and Fresh: Evidence of Climate-Related Suboptimal Water Conditions for Seagrass in a Large Gulf Coast Estuary",
+          "doi": "10.1007/s12237-024-01385-0"
+        },
+        {
+          "title": "Seagrass recovery trajectories and recovery potential in relation to nutrient reduction",
+          "doi": "10.1111/1365-2664.14704"
+        },
+        {
+          "title": "Extensive and Continuing Loss of Seagrasses in Florida’s Big Bend (USA)",
+          "doi": "10.1007/s00267-023-01920-y"
+        },
+        {
+          "title": "Effect of ocean outfall discharge volume and dissolved inorganic nitrogen load on urban eutrophication outcomes in the Southern California Bight",
+          "doi": "10.1038/s41598-023-48588-2"
+        },
+        {
+          "title": "A tracer model nowcast/forecast study of the Tampa Bay, Piney Point effluent plume: Rapid response to an environmental hazard.",
+          "doi": "10.1016/j.marpolbul.2023.115840"
+        },
+        {
+          "title": "Rise of Ruppia in Chesapeake Bay: Climate change–driven turnover of foundation species creates new threats and management opportunities",
+          "doi": "10.1073/pnas.2220678120"
+        },
+        {
+          "title": "The response of Tampa Bay to a legacy mining nutrient release in the year following the event",
+          "doi": "10.3389/fevo.2023.1144778"
+        },
+        {
+          "title": "Providing a framework for seagrass mapping in United States coastal ecosystems using high spatial resolution satellite imagery",
+          "doi": "10.1016/j.jenvman.2023.117669"
+        },
+        {
+          "title": "Perceptions of environmental problems and solutions in Florida across sectors: A survey of key stakeholders and the public",
+          "doi": "10.1007/s13280-023-01829-0"
+        },
+        {
+          "title": "Addressing climate change and development pressures in an urban estuary through habitat restoration planning",
+          "doi": "10.3389/fevo.2023.1070266"
+        },
+        {
+          "title": "Species level mapping of a seagrass bed using an unmanned aerial vehicle and deep learning technique",
+          "doi": "10.7717/peerj.14017"
+        },
+        {
+          "title": "Seagrass distribution, areal cover, and changes (1990–2021) in coastal waters off West-Central Florida, USA",
+          "doi": "10.1016/j.ecss.2022.108134"
+        },
+        {
+          "title": "Variation in Fish Abundance, Diversity and Assemblage Structure in Seagrass Meadows across the Atlanto-Mediterranean Province",
+          "doi": "10.3390/d14100808"
+        },
+        {
+          "title": "Seed‐ versus transplant‐based eelgrass (Zostera marina L.) restoration success in a temperate marine lake",
+          "doi": "10.1111/rec.13786"
+        },
+        {
+          "title": "Simulated response of St. Joseph Bay, Florida, seagrass meadows and their belowground carbon to anthropogenic and climate impacts",
+          "doi": "10.1016/j.marenvres.2022.105694"
+        },
+        {
+          "title": "Natural and Anthropogenic Factors Controlling Circulation at the Terminus of a Seagrass-covered Estuary, Fort DeSoto Bay, West-Central Florida",
+          "doi": "10.2112/JCOASTRES-D-21-00165.1"
+        },
+        {
+          "title": "Initial estuarine response to inorganic nutrient inputs from a legacy mining facility adjacent to Tampa Bay, Florida.",
+          "doi": "10.1016/j.marpolbul.2022.113598"
+        },
+        {
+          "title": "Temporal Stability of Seagrass Extent, Leaf Area, and Carbon Storage in St. Joseph Bay, Florida: a Semi-automated Remote Sensing Analysis",
+          "doi": "10.1007/s12237-022-01050-4"
+        },
+        {
+          "title": "A tale of two spring blooms in a northeast estuary of the USA: how storms impact nutrients, multiple trophic levels and hypoxia",
+          "doi": "10.1007/s10750-021-04768-7"
+        },
+        {
+          "title": "Initial estuarine response to the nutrient-rich Piney Point release into Tampa Bay, Florida",
+          "doi": "10.31223/x56w6h"
+        },
+        {
+          "title": "Mitigasi Alami Pengasaman Laut",
+          "doi": "10.55448/ems.v2i2.23"
+        },
+        {
+          "title": "tbeptools: An R package for synthesizing estuarine data for environmental research",
+          "doi": "10.21105/joss.03485"
+        },
+        {
+          "title": "Impact of Extreme Disturbances on Suspended Sediment in Western Florida Bay: Implications for Seagrass Resilience",
+          "doi": "10.3389/fmars.2021.633240"
+        },
+        {
+          "title": "Long‐term declines and recovery of meadow area across the world’s seagrass bioregions",
+          "doi": "10.1111/gcb.15684"
+        },
+        {
+          "title": "A multimetric nekton index for monitoring, managing and communicating ecosystem health status in an urbanized Gulf of Mexico estuary",
+          "doi": "10.1016/J.ECOLIND.2020.107310"
+        },
+        {
+          "title": "Seizing diminishing habitat conservation and restoration opportunities in the Tampa Bay, FL watershed: An urban estuary in recovery",
+          "doi": "10.1101/2020.11.16.384404"
+        },
+        {
+          "title": "Longevity and sustainability of tropical and subtropical restored seagrass beds among Atlantic, Pacific, and Indian Oceans.",
+          "doi": "10.1016/j.marpolbul.2020.111544"
+        },
+        {
+          "title": "Scaling up: Predicting the Impacts of Climate Change on Seagrass Ecosystems",
+          "doi": "10.1007/s12237-020-00837-7"
+        },
+        {
+          "title": "Engaging students in seagrass-focused activities",
+          "doi": "10.1080/00368121.2020.1828793"
+        },
+        {
+          "title": "Seagrass Cymodocea nodosa across biogeographical regions and times: Differences in abundance, meadow structure and sexual reproduction.",
+          "doi": "10.1016/j.marenvres.2020.105159"
+        },
+        {
+          "title": "Seed Reserve Hot Spots for the Sub-Tropical Seagrass Halodule wrightii (Shoal Grass) in the Northern Gulf of Mexico",
+          "doi": "10.1007/s12237-020-00808-y"
+        },
+        {
+          "title": "The effects of Hurricane Irma on seagrass meadows in previously eutrophic estuaries in Southwest Florida (USA).",
+          "doi": "10.1016/j.marpolbul.2020.111247"
+        },
+        {
+          "title": "The Use of Imagery and GIS Techniques to Evaluate and Compare Seagrass Dynamics across Multiple Spatial and Temporal Scales",
+          "doi": "10.1007/s12237-020-00773-6"
+        },
+        {
+          "title": "Social Factors Key to Landscape-Scale Coastal Restoration: Lessons Learned from Three U.S. Case Studies",
+          "doi": "10.3390/su12030869"
+        },
+        {
+          "title": "Bioextractive Removal of Nitrogen by Oysters in Great Bay Piscataqua River Estuary, New Hampshire, USA",
+          "doi": "10.1007/s12237-019-00661-8"
+        },
+        {
+          "title": "Long-term Annual Aerial Surveys of Submersed Aquatic Vegetation (SAV) Support Science, Management, and Restoration",
+          "doi": "10.1007/s12237-019-00651-w"
+        },
+        {
+          "title": "Genetic diversity of Halodule wrightii is resistant to large scale dieback: a case study from the Indian River Lagoon",
+          "doi": "10.1007/s10592-019-01214-z"
+        },
+        {
+          "title": "Assessment of the cumulative effects of restoration activities on water quality in Tampa Bay, Florida",
+          "doi": "10.1007/s12237-019-00619-w"
+        },
+        {
+          "title": "Seasonal and spatial variation in the reproductive biology of the dwarf seahorse Hippocampus zosterae.",
+          "doi": "10.1111/jfb.13975"
+        },
+        {
+          "title": "The growing role of aquaculture in ecosystem restoration",
+          "doi": "10.1111/rec.13002"
+        },
+        {
+          "title": "Blue Carbon: an Additional Driver for Restoring and Preserving Ecological Services of Coastal Wetlands in Tampa Bay (Florida, USA)",
+          "doi": "10.1007/s13157-019-01137-y"
+        },
+        {
+          "title": "Intervention Options to Accelerate Ecosystem Recovery From Coastal Eutrophication",
+          "doi": "10.3389/fmars.2018.00470"
+        },
+        {
+          "title": "Widespread recovery of seagrass coverage in Southwest Florida (USA): Temporal and spatial trends and management actions responsible for success.",
+          "doi": "10.1016/j.marpolbul.2018.08.049"
+        },
+        {
+          "title": "Population structure and gene flow of the tropical seagrass, Syringodium filiforme, in the Florida Keys and subtropical Atlantic region",
+          "doi": "10.1371/journal.pone.0203644"
+        },
+        {
+          "title": "Advancing Coastal Habitat Resiliency Through Landscape-Scale Assessment",
+          "doi": "10.1080/08920753.2018.1405328"
+        },
+        {
+          "title": "Mollusk shell assemblages as a historical tool for identifying unaltered seagrass beds",
+          "doi": "10.3354/meps14839"
+        },
+        {
+          "title": "Ecological roles and importance of sea cows (Order: Sirenia): a review and prospectus",
+          "doi": "10.3354/meps14031"
+        },
+        {
+          "title": "Critical gaps in seagrass protection reveal the need to address multiple pressures and cumulative impacts",
+          "doi": "10.1016/j.ocecoaman.2019.104946"
+        },
+        {
+          "title": "Historical Change of Seagrasses in the Mississippi and Chandeleur Sounds",
+          "doi": null
+        },
+        {
+          "title": "Simulated Response of St. Joseph Bay, Florida, Seagrass Simulated Response of St. Joseph Bay, Florida, Seagrass Meadows and Their Belowground Carbon to Anthropogenic and Meadows and Their Belowground Carbon to Anthropogenic and Climate Impacts Climate Impacts",
+          "doi": null
+        },
+        {
+          "title": "Digital Commons @ University of Digital Commons @ University of South Florida South Florida",
+          "doi": null
+        }
+      ]
+    },
+    "https://doi.org/10.1007/s12237-017-0287-1": {
+      "source": "Semantic Scholar paper citations endpoint, limit 100",
+      "raw_sha256": "10af6f5ff896c3c04c41ea348dbbf4b146721e156cd0e71e41947fbc0cabddd2",
+      "n": 17,
+      "titles": [
+        {
+          "title": "Unlocking spatial ecological assessment for tropical seagrass habitats using a new rapid assessment method (SEARAM)",
+          "doi": "10.1016/j.indic.2026.101538"
+        },
+        {
+          "title": "A submerged aquatic vegetation biomass estimation framework grounded in underwater light attenuation",
+          "doi": "10.1016/j.rse.2026.115463"
+        },
+        {
+          "title": "Massive increase of intertidal seagrass coverage in a large estuarine system revealed by four decades of Landsat imagery",
+          "doi": "10.1016/j.rsase.2025.101623"
+        },
+        {
+          "title": "Dark Waters: evaluating seagrass community response to optical water quality and freshwater discharges in a highly managed subtropical estuary",
+          "doi": "10.1016/j.rsma.2023.103302"
+        },
+        {
+          "title": "Water clarity monitoring in complex coastal environments: Leveraging seagrass light requirement toward more functional satellite ocean color algorithms",
+          "doi": "10.1016/j.rse.2022.113418"
+        },
+        {
+          "title": "Simulated response of St. Joseph Bay, Florida, seagrass meadows and their belowground carbon to anthropogenic and climate impacts",
+          "doi": "10.1016/j.marenvres.2022.105694"
+        },
+        {
+          "title": "Initial estuarine response to inorganic nutrient inputs from a legacy mining facility adjacent to Tampa Bay, Florida.",
+          "doi": "10.1016/j.marpolbul.2022.113598"
+        },
+        {
+          "title": "Temporal Stability of Seagrass Extent, Leaf Area, and Carbon Storage in St. Joseph Bay, Florida: a Semi-automated Remote Sensing Analysis",
+          "doi": "10.1007/s12237-022-01050-4"
+        },
+        {
+          "title": "Seagrass in a Changing Estuary, the Indian River Lagoon, Florida, United States",
+          "doi": "10.3389/fmars.2021.789818"
+        },
+        {
+          "title": "Initial estuarine response to the nutrient-rich Piney Point release into Tampa Bay, Florida",
+          "doi": "10.31223/x56w6h"
+        },
+        {
+          "title": "In situ Responses of the Eelgrass Zostera marina L. to Water Depth and Light Availability in the Context of Increasing Coastal Water Turbidity: Implications for Conservation and Restoration",
+          "doi": "10.3389/fpls.2020.582557"
+        },
+        {
+          "title": "Opportunities for seagrass research derived from remote sensing: A review of current methods",
+          "doi": "10.1016/j.ecolind.2020.106560"
+        },
+        {
+          "title": "Plant morphology and seed germination responses of seagrass (Zostera japonica) to water depth and light availability in Ailian Bay, northern China.",
+          "doi": "10.1016/j.marenvres.2020.105082"
+        },
+        {
+          "title": "Submerged Vegetation Responses to Climate Variation and Altered Hydrology in a Subtropical Estuary: Interpreting 33 Years of Change",
+          "doi": "10.1007/s12237-020-00721-4"
+        },
+        {
+          "title": "Assessment of the cumulative effects of restoration activities on water quality in Tampa Bay, Florida",
+          "doi": "10.1007/s12237-019-00619-w"
+        },
+        {
+          "title": "Simulated Response of St. Joseph Bay, Florida, Seagrass Simulated Response of St. Joseph Bay, Florida, Seagrass Meadows and Their Belowground Carbon to Anthropogenic and Meadows and Their Belowground Carbon to Anthropogenic and Climate Impacts Climate Impacts",
+          "doi": null
+        },
+        {
+          "title": "Digital Commons @ University of Digital Commons @ University of South Florida South Florida",
+          "doi": null
+        }
+      ]
+    }
+  },
+  "opencitations_sherwood": {
+    "n": 55,
+    "raw_sha256": "f5792793d9723eb9148d8c347a105bcf4d3c44727012319f59e2fe93fc517fc1",
+    "url": "https://api.opencitations.net/index/v2/citations/doi:10.1353/sgo.2017.0026"
+  },
+  "crossref_search_earlier": [
+    {
+      "DOI": "10.1201/9781420074475-7",
+      "title": [
+        "Establishing Light Requirements for the Seagrass Thalassia testudinum: An Example from Tampa Bay, Florida"
+      ]
+    },
+    {
+      "DOI": "10.1201/9781420074475.ch21",
+      "title": [
+        "Seagrass Restoration in Tampa Bay"
+      ]
+    },
+    {
+      "DOI": "10.14264/187001",
+      "title": [
+        "Light attenuation, phytoplankton and epiphyte diversity as a function of water quality in post flood and recolonising seagrass habitats in Hervey Bay, Queensland."
+      ]
+    },
+    {
+      "DOI": "10.1201/9781420074475-8",
+      "title": [
+        "Somatic, Respiratory, and Photosynthetic Responses of the Seagrass Halodule wrightii to Light Reduction in Tampa Bay, Florida Including a Whole Plant Carbon Budget"
+      ]
+    },
+    {
+      "DOI": "10.1201/9781420074475.ch2",
+      "title": [
+        "Establishing Light Requirements for the Seagrass Thalassia testudinum"
+      ]
+    },
+    {
+      "DOI": "10.1353/sgo.2017.0026",
+      "title": [
+        "Tampa Bay (Florida, USA): Documenting Seagrass Recovery since the 1980’s and Reviewing the Benefits"
+      ]
+    },
+    {
+      "DOI": "10.1201/9781420074475-29",
+      "title": [
+        "Seagrass Restoration in Tampa Bay: A Resource-Based Approach to Estuarine Management"
+      ]
+    },
+    {
+      "DOI": "10.1007/978-94-007-6173-5_269-1",
+      "title": [
+        "Seagrass Recovery in Tampa Bay, Florida (USA)"
+      ]
+    }
+  ],
+  "primary_sources": [
+    {
+      "source": "https://hillsborough.wateratlas.usf.edu/upload/documents/TBEP_08_16_2016_Seagrass_Transect_Summary_Report.pdf",
+      "relation": "Johansson's 1997–2015 technical report already examined mean/deep/shallow field depths, stage-related bias and relationships between water quality and frequency of occurrence, including contemporary and one- and two-year lags in Appendix Table 17. The unit was a bay or bay segment, with species frequencies. No paired landward/outer fixed-mark comparison stratified by station target and followed one more survey was located."
+    },
+    {
+      "source": "https://doi.org/10.1353/sgo.2017.0026",
+      "relation": "Documents Tampa Bay seagrass recovery and existing estimates of benefits and trends. The paper and the monitoring program's reproduced transect summaries have priority for those trends."
+    },
+    {
+      "source": "https://doi.org/10.1007/s12237-017-0287-1",
+      "relation": "Estimates regional changes in depth of colonization and apparent light requirements from remotely mapped bed positions, bathymetry and Secchi records, including the 1988–2014 Tampa Bay series."
+    },
+    {
+      "source": "https://github.com/tbep-tech/seagrass-analysis/blob/d4874024b2a55a5799aee5bf8d8e30d13d01ad02/seagrass-depth.Rmd",
+      "relation": "Program analysis of mapped lost/gained seagrass and depth, with water quality before the 2018 and 2020 aerial maps. Uses polygons, bathymetry and remotely interpreted areal cover."
+    },
+    {
+      "source": "https://github.com/tbep-tech/seagrasstransect/blob/0e40932586d22f43ee661d073062446c21145c30/otbseagrass.Rmd",
+      "relation": "TBEP Old Tampa Bay code brings together water chemistry, phytoplankton, seagrass frequency, maps and trends. It permits users to select water stations and transects. No paired annual loss-at-meter-mark cutoff score was located."
+    },
+    {
+      "source": "https://tampabay.wateratlas.usf.edu/seagrass-monitoring",
+      "relation": "Program defines the annual field surveys, recorded species and published frequencies."
+    },
+    {
+      "source": "https://raw.githubusercontent.com/tbep-tech/tbeptools/07cd136e0eb562993e1b6cbc5884b6ca3d2f3501/R/anlz_avedatsite.R",
+      "relation": "Exact source of per-station monthly and annual Secchi aggregation and the four attenuation conversions."
+    },
+    {
+      "source": "https://raw.githubusercontent.com/tbep-tech/tbeptools/07cd136e0eb562993e1b6cbc5884b6ca3d2f3501/R/anlz_attainsite.R",
+      "relation": "Exact published strict less-than target rule, transferred without fitting to these plant outcomes."
+    },
+    {
+      "source": "https://doi.org/10.1016/0304-3770(91)90081-F",
+      "relation": "Duarte's global depth and attenuation relationship estimates potential seagrass depth. Its fitted coefficients are not used to project a field plot's annual position."
+    },
+    {
+      "source": "https://doi.org/10.1111/gcb.15440",
+      "relation": "Danish study related historical and modern eelgrass depth limits to transparency and other pressures. The authors published key-figure data, the publisher's spreadsheet returned HTTP 403 from this environment."
+    },
+    {
+      "source": "https://doi.org/10.3389/fmars.2025.1581612",
+      "relation": "Vejle Fjord transplant study reports station-specific shoot production, compensation irradiance, and a two-year revisit at example depths."
+    },
+    {
+      "source": "https://doi.org/10.1007/s12237-019-00619-w",
+      "relation": "Tampa Bay restoration projects and water-quality responses. Different endpoint and spatial unit."
+    }
+  ],
+  "exact_web_queries": [
+    "Tampa Bay seagrass transect subsequent year probability loss upper lower fixed quadrats distance outer mark EPCHC station light attenuation target paired field occupancy 50 m",
+    "Tampa Bay seagrass bay segment light attenuation targets monitored transects station level threshold next year species loss at outer transect water clarity"
+  ],
+  "limitations": "Existing regional associations and lag analyses were explicitly excluded from the novelty claim. The scoped searches did not identify the two-mark, within-transect, two-water-state result in either period. Indexes have incomplete coverage. The project reports above preserve unsuccessful online queries."
+}

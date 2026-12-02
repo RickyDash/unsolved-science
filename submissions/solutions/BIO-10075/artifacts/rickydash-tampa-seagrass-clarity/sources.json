@@ -1,0 +1,118 @@
+{
+  "programs": [
+    "Tampa Bay Estuary Program and partners, Tampa Bay Interagency Seagrass Monitoring Program",
+    "Environmental Protection Commission of Hillsborough County, independent water monitoring",
+    "University of South Florida Water Institute, Water Atlas"
+  ],
+  "field_methods": "https://tampabay.wateratlas.usf.edu/seagrass-monitoring",
+  "agency_monitoring_record": "https://doi.org/10.15468/dhjkmu",
+  "field_record_rights": "https://ipt-obis.gbif.us/resource?r=tbismp&v=1.0",
+  "code_license": "https://github.com/tbep-tech/tbeptools/blob/07cd136e0eb562993e1b6cbc5884b6ca3d2f3501/DESCRIPTION",
+  "rights_note": "The separate OBIS/GBIF occurrence release carries CC BY 4.0. It documents the monitoring program. Numerical grass inputs here came from the pinned RData and CSV exports; the field program and participating agencies retain credit.",
+  "pinned_inputs": [
+    {
+      "name": "TBISP annual seagrass transect observations, full tbeptools table",
+      "url": "https://raw.githubusercontent.com/tbep-tech/tbeptools/07cd136e0eb562993e1b6cbc5884b6ca3d2f3501/data/transect.RData",
+      "sha256": "b62aa2b711b55fef37fe168bf9389c028919b17ed2032a61050bd077d95ce659",
+      "version": "07cd136e0eb562993e1b6cbc5884b6ca3d2f3501",
+      "license": "MIT for the tbeptools package. Field and water observations credited to TBISP and EPCHC."
+    },
+    {
+      "name": "TBEP transect start and interior coordinates",
+      "url": "https://raw.githubusercontent.com/tbep-tech/tbeptools/07cd136e0eb562993e1b6cbc5884b6ca3d2f3501/data/trnpts.RData",
+      "sha256": "d15988c731253936e4bbe0c30d2b8445fe1c664e40dd8e3da78f44638ccaf75e",
+      "version": "07cd136e0eb562993e1b6cbc5884b6ca3d2f3501",
+      "license": "MIT for the tbeptools package. Field and water observations credited to TBISP and EPCHC."
+    },
+    {
+      "name": "EPCHC water-quality samples",
+      "url": "https://raw.githubusercontent.com/tbep-tech/tbeptools/07cd136e0eb562993e1b6cbc5884b6ca3d2f3501/data/epcdata.RData",
+      "sha256": "2761a6fc67c71bb3496cac04e12c1a67950bb89882101bdf41dec2fdbfe1115a",
+      "version": "07cd136e0eb562993e1b6cbc5884b6ca3d2f3501",
+      "license": "MIT for the tbeptools package. Field and water observations credited to TBISP and EPCHC."
+    },
+    {
+      "name": "EPCHC water stations by segment",
+      "url": "https://raw.githubusercontent.com/tbep-tech/tbeptools/07cd136e0eb562993e1b6cbc5884b6ca3d2f3501/data/stations.RData",
+      "sha256": "f356edfc4dbed59827502a130a993e0816a49b795b1dd454f0e56ca5bf579c3d",
+      "version": "07cd136e0eb562993e1b6cbc5884b6ca3d2f3501",
+      "license": "MIT for the tbeptools package. Field and water observations credited to TBISP and EPCHC."
+    },
+    {
+      "name": "TBEP segment attenuation thresholds",
+      "url": "https://raw.githubusercontent.com/tbep-tech/tbeptools/07cd136e0eb562993e1b6cbc5884b6ca3d2f3501/data/targets.RData",
+      "sha256": "3363113c8c223964e596e0de062584e49f066df6596b07cb614d5380d98e14b7",
+      "version": "07cd136e0eb562993e1b6cbc5884b6ca3d2f3501",
+      "license": "MIT for the tbeptools package. Field and water observations credited to TBISP and EPCHC."
+    },
+    {
+      "name": "Published annual site attenuation calculation",
+      "url": "https://raw.githubusercontent.com/tbep-tech/tbeptools/07cd136e0eb562993e1b6cbc5884b6ca3d2f3501/R/anlz_avedatsite.R",
+      "sha256": "4c0c02faf9430412b08a52dff499eafa57d29fd758da909f757b85afacc17d52",
+      "version": "07cd136e0eb562993e1b6cbc5884b6ca3d2f3501",
+      "license": "MIT for the tbeptools package. Field and water observations credited to TBISP and EPCHC."
+    },
+    {
+      "name": "Published station target decision rule",
+      "url": "https://raw.githubusercontent.com/tbep-tech/tbeptools/07cd136e0eb562993e1b6cbc5884b6ca3d2f3501/R/anlz_attainsite.R",
+      "sha256": "04906af13cf2674f1350c2c5b4e976729ee78a2ea9b51cc21f85d3881fb35b05",
+      "version": "07cd136e0eb562993e1b6cbc5884b6ca3d2f3501",
+      "license": "MIT for the tbeptools package. Field and water observations credited to TBISP and EPCHC."
+    },
+    {
+      "name": "Independently distributed TBEP seagrass transect table, CSV export",
+      "url": "https://raw.githubusercontent.com/tbep-tech/seagrasstransect/0e40932586d22f43ee661d073062446c21145c30/docs/trantab.csv",
+      "sha256": "21337647c4db70d910100bfd02cb9deefcfb2bf292a39d514ed326a0480d284a",
+      "version": "0e40932586d22f43ee661d073062446c21145c30",
+      "license": "Public TBEP transect export. Related TBISP occurrence release is CC BY 4.0."
+    }
+  ],
+  "source_sizes_bytes": {
+    "transect.RData": 218052,
+    "trnpts.RData": 2640,
+    "epcdata.RData": 442100,
+    "stations.RData": 912,
+    "targets.RData": 515,
+    "anlz_avedatsite.R": 3286,
+    "anlz_attainsite.R": 2338,
+    "trantab.csv": 14640163
+  },
+  "tbeptools_package": "3.1.1.9004, commit 2026-12-01T22:39:37Z",
+  "scope": "The actual RData and CSV each contained 171267 measurements across variables from 1997-10-11 through 2026-10-14. Some vignette examples display an older 164724-row snapshot. The pinned water file contains 29041 observations through 2025-12-17.",
+  "coordinates": "Of 68 geometry rows, 63 carry the START label. S2T112 has a labeled START at −55 m. Five other coordinates are interior survey marks. Pairing uses the single agency-labeled START for each transect.",
+  "extracts": [
+    {
+      "name": "field-marks.csv",
+      "sha256": "55890b54c027f2e607d0092ea2e780c2dfcab90339b200bca5df0238a9acb0a6",
+      "rows": 24428
+    },
+    {
+      "name": "stations.csv",
+      "sha256": "4c969af2ce1006fb0c1f3ae35479facc94ee51fbdc7540d83550aad2e8b56790",
+      "rows": 45
+    },
+    {
+      "name": "targets.csv",
+      "sha256": "9ca0581a8ae4e25797d7df3bab24079223859fa26828e08bcec6e0baf07c7a9a",
+      "rows": 4
+    },
+    {
+      "name": "transects.csv",
+      "sha256": "1bb8326557508f8d153a434481c9f2fa0e342388223de30fb4f5b07355933a40",
+      "rows": 63
+    },
+    {
+      "name": "water-months.csv",
+      "sha256": "6f765bbb75c205178cceaf0d582be7104cf92c7c0bf8256ddf14a6e429316f1f",
+      "rows": 13500
+    }
+  ],
+  "definitions": {
+    "field-marks.csv": "Per-visit, per-regular-meter-mark presence, absence or unknown for five rooted seagrass genera. The input includes observations from June–November in 2001–2026.",
+    "water-months.csv": "Station by month, 2001–2025. Counts of all measurements, valid sd_m values and bottom-flagged readings, plus the arithmetic mean of valid Secchi depths before annual aggregation.",
+    "stations.csv": "Fixed EPCHC water station and bay segment with geographic coordinates in decimal degrees.",
+    "transects.csv": "Unique agency-labeled starts of survey lines with geographic coordinates. Meter marks are horizontal positions along the surveyed line.",
+    "targets.csv": "Published attenuation thresholds in inverse metres and empirical factors used to convert Secchi metres into attenuation for each main bay segment."
+  },
+  "data_changes": "Observation-level names, species, crews and additional chemistry variables were omitted from the released derived tables. The original field and water files are retrievable from the URLs and hashes above."
+}

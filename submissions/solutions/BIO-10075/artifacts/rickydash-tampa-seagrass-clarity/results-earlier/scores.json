@@ -1,0 +1,395 @@
+{
+  "primary": {
+    "eligible": 255,
+    "outer_known": 210,
+    "inner_known": 224,
+    "both_known": 208,
+    "eligible_transects": 39,
+    "informative_transects": 9,
+    "informative_stations": 7,
+    "informative_years": 14,
+    "informative_complete_pairs": 57,
+    "equal_transect_contrast_pp": -8.029100529100528,
+    "outer_only_contrast_pp": -0.15873015873015847,
+    "missing_outcome_bounds": {
+      "transects": 10,
+      "bounds_pp": [
+        -41.76190476190476,
+        32.67857142857143
+      ]
+    },
+    "loss_by_class": {
+      "failed": {
+        "pairs": 22,
+        "outer_loss_pct": 7.6190476190476195,
+        "inner_loss_pct": 11.11111111111111,
+        "outer_only_losses": 4,
+        "inner_only_losses": 1,
+        "both_lost": 0,
+        "both_retained": 17
+      },
+      "attained": {
+        "pairs": 35,
+        "outer_loss_pct": 7.777777777777778,
+        "inner_loss_pct": 3.2407407407407405,
+        "outer_only_losses": 3,
+        "inner_only_losses": 1,
+        "both_lost": 1,
+        "both_retained": 30
+      }
+    }
+  },
+  "station_within_3km": {
+    "eligible": 196,
+    "outer_known": 162,
+    "inner_known": 172,
+    "both_known": 160,
+    "eligible_transects": 31,
+    "informative_transects": 9,
+    "informative_stations": 7,
+    "informative_years": 14,
+    "informative_complete_pairs": 57,
+    "equal_transect_contrast_pp": -8.029100529100528,
+    "outer_only_contrast_pp": -0.15873015873015847,
+    "missing_outcome_bounds": {
+      "transects": 9,
+      "bounds_pp": [
+        -35.29100529100529,
+        17.79100529100529
+      ]
+    },
+    "loss_by_class": {
+      "failed": {
+        "pairs": 22,
+        "outer_loss_pct": 7.6190476190476195,
+        "inner_loss_pct": 11.11111111111111,
+        "outer_only_losses": 4,
+        "inner_only_losses": 1,
+        "both_lost": 0,
+        "both_retained": 17
+      },
+      "attained": {
+        "pairs": 35,
+        "outer_loss_pct": 7.777777777777778,
+        "inner_loss_pct": 3.2407407407407405,
+        "outer_only_losses": 3,
+        "inner_only_losses": 1,
+        "both_lost": 1,
+        "both_retained": 30
+      }
+    }
+  },
+  "all_12_water_months": {
+    "eligible": 112,
+    "outer_known": 94,
+    "inner_known": 101,
+    "both_known": 93,
+    "eligible_transects": 27,
+    "informative_transects": 4,
+    "informative_stations": 4,
+    "informative_years": 7,
+    "informative_complete_pairs": 12,
+    "equal_transect_contrast_pp": -12.5,
+    "outer_only_contrast_pp": 12.5,
+    "missing_outcome_bounds": {
+      "transects": 4,
+      "bounds_pp": [
+        -29.166666666666664,
+        12.5
+      ]
+    },
+    "loss_by_class": {
+      "failed": {
+        "pairs": 6,
+        "outer_loss_pct": 25.0,
+        "inner_loss_pct": 25.0,
+        "outer_only_losses": 1,
+        "inner_only_losses": 1,
+        "both_lost": 0,
+        "both_retained": 4
+      },
+      "attained": {
+        "pairs": 6,
+        "outer_loss_pct": 12.5,
+        "inner_loss_pct": 0,
+        "outer_only_losses": 1,
+        "inner_only_losses": 0,
+        "both_lost": 0,
+        "both_retained": 5
+      }
+    }
+  },
+  "landward_100m": {
+    "eligible": 253,
+    "outer_known": 206,
+    "inner_known": 228,
+    "both_known": 203,
+    "eligible_transects": 38,
+    "informative_transects": 10,
+    "informative_stations": 9,
+    "informative_years": 14,
+    "informative_complete_pairs": 79,
+    "equal_transect_contrast_pp": 7.341269841269842,
+    "outer_only_contrast_pp": 14.246031746031745,
+    "missing_outcome_bounds": {
+      "transects": 11,
+      "bounds_pp": [
+        -27.13957759412305,
+        35.22038567493112
+      ]
+    },
+    "loss_by_class": {
+      "failed": {
+        "pairs": 26,
+        "outer_loss_pct": 21.785714285714285,
+        "inner_loss_pct": 10.0,
+        "outer_only_losses": 5,
+        "inner_only_losses": 1,
+        "both_lost": 1,
+        "both_retained": 19
+      },
+      "attained": {
+        "pairs": 53,
+        "outer_loss_pct": 7.5396825396825395,
+        "inner_loss_pct": 3.095238095238095,
+        "outer_only_losses": 5,
+        "inner_only_losses": 2,
+        "both_lost": 0,
+        "both_retained": 46
+      }
+    }
+  },
+  "bare_mark_beyond_outer": {
+    "eligible": 171,
+    "outer_known": 144,
+    "inner_known": 151,
+    "both_known": 143,
+    "eligible_transects": 35,
+    "informative_transects": 5,
+    "informative_stations": 4,
+    "informative_years": 10,
+    "informative_complete_pairs": 32,
+    "equal_transect_contrast_pp": -19.285714285714285,
+    "outer_only_contrast_pp": 0.714285714285714,
+    "missing_outcome_bounds": {
+      "transects": 6,
+      "bounds_pp": [
+        -49.166666666666664,
+        32.12962962962963
+      ]
+    },
+    "loss_by_class": {
+      "failed": {
+        "pairs": 14,
+        "outer_loss_pct": 5.714285714285714,
+        "inner_loss_pct": 20.0,
+        "outer_only_losses": 2,
+        "inner_only_losses": 1,
+        "both_lost": 0,
+        "both_retained": 11
+      },
+      "attained": {
+        "pairs": 18,
+        "outer_loss_pct": 5.0,
+        "inner_loss_pct": 0,
+        "outer_only_losses": 1,
+        "inner_only_losses": 0,
+        "both_lost": 0,
+        "both_retained": 17
+      }
+    }
+  },
+  "omit_water_station": {
+    "6": {
+      "transects": 9,
+      "contrast_pp": -8.029100529100528
+    },
+    "7": {
+      "transects": 9,
+      "contrast_pp": -8.029100529100528
+    },
+    "11": {
+      "transects": 9,
+      "contrast_pp": -8.029100529100528
+    },
+    "16": {
+      "transects": 9,
+      "contrast_pp": -8.029100529100528
+    },
+    "19": {
+      "transects": 9,
+      "contrast_pp": -8.029100529100528
+    },
+    "24": {
+      "transects": 9,
+      "contrast_pp": -8.029100529100528
+    },
+    "25": {
+      "transects": 9,
+      "contrast_pp": -8.029100529100528
+    },
+    "28": {
+      "transects": 9,
+      "contrast_pp": -8.029100529100528
+    },
+    "32": {
+      "transects": 9,
+      "contrast_pp": -8.029100529100528
+    },
+    "33": {
+      "transects": 9,
+      "contrast_pp": -8.029100529100528
+    },
+    "36": {
+      "transects": 9,
+      "contrast_pp": -8.029100529100528
+    },
+    "41": {
+      "transects": 8,
+      "contrast_pp": -4.866071428571429
+    },
+    "46": {
+      "transects": 9,
+      "contrast_pp": -8.029100529100528
+    },
+    "47": {
+      "transects": 8,
+      "contrast_pp": -9.032738095238095
+    },
+    "50": {
+      "transects": 8,
+      "contrast_pp": -14.032738095238095
+    },
+    "51": {
+      "transects": 9,
+      "contrast_pp": -8.029100529100528
+    },
+    "52": {
+      "transects": 9,
+      "contrast_pp": -8.029100529100528
+    },
+    "64": {
+      "transects": 9,
+      "contrast_pp": -8.029100529100528
+    },
+    "65": {
+      "transects": 9,
+      "contrast_pp": -8.029100529100528
+    },
+    "66": {
+      "transects": 9,
+      "contrast_pp": -8.029100529100528
+    },
+    "67": {
+      "transects": 9,
+      "contrast_pp": -8.029100529100528
+    },
+    "68": {
+      "transects": 7,
+      "contrast_pp": 5.034013605442177
+    },
+    "71": {
+      "transects": 8,
+      "contrast_pp": -9.032738095238095
+    },
+    "73": {
+      "transects": 9,
+      "contrast_pp": -8.029100529100528
+    },
+    "81": {
+      "transects": 9,
+      "contrast_pp": -8.029100529100528
+    },
+    "84": {
+      "transects": 9,
+      "contrast_pp": -8.029100529100528
+    },
+    "90": {
+      "transects": 7,
+      "contrast_pp": -14.404761904761903
+    },
+    "93": {
+      "transects": 8,
+      "contrast_pp": -9.032738095238095
+    }
+  },
+  "omit_baseline_year": {
+    "2001": {
+      "transects": 7,
+      "contrast_pp": 8.928571428571429
+    },
+    "2002": {
+      "transects": 8,
+      "contrast_pp": -15.520833333333332
+    },
+    "2003": {
+      "transects": 7,
+      "contrast_pp": -13.571428571428571
+    },
+    "2004": {
+      "transects": 9,
+      "contrast_pp": -8.597883597883598
+    },
+    "2005": {
+      "transects": 9,
+      "contrast_pp": -8.597883597883598
+    },
+    "2006": {
+      "transects": 9,
+      "contrast_pp": -6.904761904761905
+    },
+    "2007": {
+      "transects": 9,
+      "contrast_pp": -5.8201058201058204
+    },
+    "2008": {
+      "transects": 9,
+      "contrast_pp": -8.597883597883598
+    },
+    "2009": {
+      "transects": 7,
+      "contrast_pp": -13.673469387755102
+    },
+    "2010": {
+      "transects": 7,
+      "contrast_pp": -12.108843537414966
+    },
+    "2011": {
+      "transects": 9,
+      "contrast_pp": -6.917989417989418
+    },
+    "2012": {
+      "transects": 9,
+      "contrast_pp": -8.76984126984127
+    },
+    "2013": {
+      "transects": 9,
+      "contrast_pp": -8.029100529100528
+    },
+    "2014": {
+      "transects": 9,
+      "contrast_pp": -8.386243386243386
+    }
+  },
+  "primary_by_baseline_year": {
+    "2001": 18,
+    "2002": 19,
+    "2003": 18,
+    "2004": 18,
+    "2005": 19,
+    "2006": 11,
+    "2007": 19,
+    "2008": 21,
+    "2009": 21,
+    "2010": 18,
+    "2011": 21,
+    "2012": 22,
+    "2013": 12,
+    "2014": 18
+  },
+  "panel_flow": {
+    "canonical_visits_including_followup": 807,
+    "mapped_main_bay_transects": 46,
+    "initial_50m_pairs_with_water_before_filters": 355
+  }
+}

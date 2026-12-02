@@ -1,0 +1,5 @@
+transect,station,failed_n,failed_outer,failed_inner,attained_n,attained_outer,attained_inner,difference_pp
+S1T18,47,4,0.5,0.5,1,1,0,-100.0
+S1T6,50,1,0,0,2,1,0,-100
+S3T6,90,3,0,0,1,0,0,0
+S4T12,93,4,0,0,2,0,0,0

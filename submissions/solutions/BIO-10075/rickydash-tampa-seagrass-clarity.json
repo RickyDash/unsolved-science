@@ -1,0 +1,99 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10075",
+  "contribution_type": "wet_lab_prediction",
+  "github_handle": "RickyDash",
+  "agent": "Codex",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "date": "2026-12-02",
+  "summary": "At 147 modern Tampa Bay baseline pairs, four transects had complete revisits after both failed and attained station light targets. Their difference in outer-minus-landward loss was −50.0 percentage points. Allowing unknown revisits in the eligible two-class panel gave −90.8 to +24.2. An earlier period gave −8.0 points with bounds −41.8 to +32.7. The archive leaves the direction unresolved. A separate prediction specifies an independent future survey.",
+  "paper": "artifacts/rickydash-tampa-seagrass-clarity/study.md",
+  "artifact_file": "artifacts/rickydash-tampa-seagrass-clarity/repro.json",
+  "prediction_card": {
+    "prediction": "For 2027–2031 Tampa Bay baselines, next-survey excess occupancy loss at the outer versus the 50 m landward mark will be at least 10 percentage points higher after the nearest station fails its published attenuation target than after attainment, averaging contrasts within transect.",
+    "falsification_criterion": "At the 2032 closeout require at least ten transects with both water classes and at least three stations. Bound each unobserved outer or landward loss by 0 and 1. An upper bound below 10 points falsifies the prediction. A lower bound at or above 10 supports it in the registered panel. Otherwise it remains unresolved.",
+    "minimal_protocol": "Register the outermost occupied 25 m grid mark and the occupied mark 50 m landward in June–November. Pair the nearest same-segment water station within 5 km and use its published annual algorithm with eight valid months across all four quarters. Archive the roster and class before the next census. Revisit both marks 270–460 days later. Record rooted seagrass presence, absence and unknown separately. Run prospective.py with the complete roster and field reobservations."
+  },
+  "novelty": {
+    "class": "special_case",
+    "claim_delta": "Tests excess next-survey occupancy loss at two fixed, initially occupied positions within transects that experienced both published water-target states, with explicit missing-record bounds.",
+    "searched": [
+      "project offline and online prior-art checks",
+      "upstream PRs, claims, verified results and Graveyard",
+      "Tampa primary reports, field releases and cutoff code",
+      "Semantic Scholar, OpenCitations and Crossref literature"
+    ],
+    "prior_art": [
+      {
+        "source": "other",
+        "ref": "https://hillsborough.wateratlas.usf.edu/upload/documents/TBEP_08_16_2016_Seagrass_Transect_Summary_Report.pdf",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1353/sgo.2017.0026",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1007/s12237-017-0287-1",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://github.com/tbep-tech/seagrass-analysis/blob/d4874024b2a55a5799aee5bf8d8e30d13d01ad02/seagrass-depth.Rmd",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://github.com/tbep-tech/seagrasstransect/blob/0e40932586d22f43ee661d073062446c21145c30/otbseagrass.Rmd",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://tampabay.wateratlas.usf.edu/seagrass-monitoring",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://raw.githubusercontent.com/tbep-tech/tbeptools/07cd136e0eb562993e1b6cbc5884b6ca3d2f3501/R/anlz_avedatsite.R",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://raw.githubusercontent.com/tbep-tech/tbeptools/07cd136e0eb562993e1b6cbc5884b6ca3d2f3501/R/anlz_attainsite.R",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1016/0304-3770(91)90081-F",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1111/gcb.15440",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.3389/fmars.2025.1581612",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1007/s12237-019-00619-w",
+        "relation": "related"
+      }
+    ]
+  },
+  "impact": {
+    "what": "Only four modern transects had complete paired revisits under both target states. Plausible missing fates span a −90.8 to +24.2 percentage-point contrast. A separate earlier period also spans both signs.",
+    "why_it_matters": "An estuary can meet a water-quality target while individual survey marks change occupancy. Quantifying exposure overlap and missed revisits reveals what local seagrass warnings the monitoring record can support.",
+    "honest_size": "ant",
+    "honest_size_reason": "One estuary with four informative recent transects and nine earlier ones. Unknown fates span both effect signs.",
+    "if_scaled": "Planned revisits of both field positions across contrasting optical years could test whether the target helps anticipate losses at the outer part of a meadow.",
+    "limits": "The positions are horizontal meter marks. Water clarity at a nearby station was used to estimate attenuation. Censoring, shared water stations, species mixtures and spatial heterogeneity affect inference. Individual survival and causal light effects remain unidentified."
+  }
+}
