@@ -1,0 +1,667 @@
+{
+  "source_sha256": "76bdae4c0a9d7e05674e292c38bc0afdd5b794090251c5634143e7c3419aa5d9",
+  "panels": {
+    "figure_2": {
+      "subject": 2,
+      "night": 1,
+      "variants": {
+        "primary": {
+          "counts": {
+            "on_axis": 82,
+            "inset": 18,
+            "eligible_for_reading": 64,
+            "ambiguous": 59,
+            "kept": 5
+          },
+          "results": {
+            "contemporaneous_mean_mg_dL": {
+              "lower": 11.612,
+              "midpoint": 14.803,
+              "upper": 17.996
+            },
+            "reassigned_mean_mg_dL": {
+              "lower": 11.525,
+              "midpoint": 14.454,
+              "upper": 17.647
+            },
+            "fraction": {
+              "lower": 0.6404,
+              "midpoint": 0.9764,
+              "upper": 1.0
+            },
+            "dual_fraction_certificate": {
+              "lower": 0.8809,
+              "tie_slope": 1,
+              "integer_margin": 22092,
+              "next_margin": -3720
+            },
+            "reassigned_maximum_mg_dL": {
+              "lower": 28.6499,
+              "midpoint": 31.29,
+              "upper": 33.93
+            }
+          },
+          "readings_mg_dL": [
+            {
+              "elapsed_minutes": 60,
+              "red": [
+                [
+                  99.29,
+                  101.49
+                ],
+                [
+                  94.04,
+                  97.12
+                ]
+              ],
+              "blue": [
+                [
+                  109.36,
+                  111.12
+                ],
+                [
+                  103.89,
+                  106.74
+                ]
+              ]
+            },
+            {
+              "elapsed_minutes": 250,
+              "red": [
+                [
+                  86.82,
+                  89.46
+                ],
+                [
+                  82.23,
+                  84.21
+                ]
+              ],
+              "blue": [
+                [
+                  80.48,
+                  81.8
+                ],
+                [
+                  68.0,
+                  79.17
+                ]
+              ]
+            },
+            {
+              "elapsed_minutes": 270,
+              "red": [
+                [
+                  93.61,
+                  96.46
+                ],
+                [
+                  87.7,
+                  90.11
+                ]
+              ],
+              "blue": [
+                [
+                  85.07,
+                  88.58
+                ],
+                [
+                  55.53,
+                  58.17
+                ]
+              ]
+            },
+            {
+              "elapsed_minutes": 275,
+              "red": [
+                [
+                  95.57,
+                  97.99
+                ],
+                [
+                  90.1,
+                  91.86
+                ]
+              ],
+              "blue": [
+                [
+                  91.42,
+                  95.58
+                ],
+                [
+                  54.22,
+                  57.73
+                ]
+              ]
+            },
+            {
+              "elapsed_minutes": 280,
+              "red": [
+                [
+                  93.61,
+                  96.46
+                ],
+                [
+                  91.2,
+                  92.52
+                ]
+              ],
+              "blue": [
+                [
+                  96.45,
+                  98.65
+                ],
+                [
+                  57.5,
+                  64.73
+                ]
+              ]
+            }
+          ]
+        },
+        "five_pixel_padding": {
+          "counts": {
+            "on_axis": 82,
+            "inset": 18,
+            "eligible_for_reading": 64,
+            "ambiguous": 59,
+            "kept": 5
+          },
+          "results": {
+            "contemporaneous_mean_mg_dL": {
+              "lower": 10.56,
+              "midpoint": 14.802,
+              "upper": 19.3091
+            },
+            "reassigned_mean_mg_dL": {
+              "lower": 10.472,
+              "midpoint": 14.452,
+              "upper": 18.959
+            },
+            "fraction": {
+              "lower": 0.5423,
+              "midpoint": 0.9764,
+              "upper": 1.0
+            },
+            "dual_fraction_certificate": {
+              "lower": 0.8218,
+              "tie_slope": 1,
+              "integer_margin": 7096,
+              "next_margin": -17532
+            },
+            "reassigned_maximum_mg_dL": {
+              "lower": 27.35,
+              "midpoint": 31.295,
+              "upper": 35.24
+            }
+          }
+        },
+        "seven_columns": {
+          "counts": {
+            "on_axis": 82,
+            "inset": 18,
+            "eligible_for_reading": 64,
+            "ambiguous": 63,
+            "kept": 1
+          },
+          "results": {
+            "contemporaneous_mean_mg_dL": {
+              "lower": 6.88,
+              "midpoint": 9.7375,
+              "upper": 12.595
+            },
+            "reassigned_mean_mg_dL": {
+              "lower": 6.88,
+              "midpoint": 9.7375,
+              "upper": 12.595
+            },
+            "fraction": {
+              "lower": 0.5462,
+              "midpoint": 1.0,
+              "upper": 1.0
+            },
+            "dual_fraction_certificate": {
+              "lower": 1.0,
+              "tie_slope": -1,
+              "integer_margin": 0,
+              "next_margin": -5038
+            },
+            "reassigned_maximum_mg_dL": {
+              "lower": 7.43,
+              "midpoint": 9.74,
+              "upper": 13.14
+            }
+          }
+        },
+        "lower_color_thresholds": {
+          "counts": {
+            "on_axis": 82,
+            "inset": 18,
+            "eligible_for_reading": 64,
+            "ambiguous": 60,
+            "kept": 4
+          },
+          "results": {
+            "contemporaneous_mean_mg_dL": {
+              "lower": 10.3312,
+              "midpoint": 13.7037,
+              "upper": 17.0775
+            },
+            "reassigned_mean_mg_dL": {
+              "lower": 10.3312,
+              "midpoint": 13.7037,
+              "upper": 17.0775
+            },
+            "fraction": {
+              "lower": 0.6049,
+              "midpoint": 1.0,
+              "upper": 1.0
+            },
+            "dual_fraction_certificate": {
+              "lower": 0.8985,
+              "tie_slope": 1,
+              "integer_margin": 15540,
+              "next_margin": -3096
+            },
+            "reassigned_maximum_mg_dL": {
+              "lower": 24.06,
+              "midpoint": 27.025,
+              "upper": 32.18
+            }
+          }
+        },
+        "higher_color_thresholds": {
+          "counts": {
+            "on_axis": 82,
+            "inset": 18,
+            "eligible_for_reading": 64,
+            "ambiguous": 57,
+            "kept": 7
+          },
+          "results": {
+            "contemporaneous_mean_mg_dL": {
+              "lower": 12.3092,
+              "midpoint": 15.3807,
+              "upper": 18.4529
+            },
+            "reassigned_mean_mg_dL": {
+              "lower": 11.3564,
+              "midpoint": 14.24,
+              "upper": 17.3122
+            },
+            "fraction": {
+              "lower": 0.6154,
+              "midpoint": 0.9258,
+              "upper": 1.0
+            },
+            "dual_fraction_certificate": {
+              "lower": 0.8408,
+              "tie_slope": 0,
+              "integer_margin": 38752,
+              "next_margin": -104
+            },
+            "reassigned_maximum_mg_dL": {
+              "lower": 27.78,
+              "midpoint": 30.09,
+              "upper": 32.4001
+            }
+          }
+        }
+      }
+    },
+    "figure_3": {
+      "subject": 3,
+      "night": 2,
+      "variants": {
+        "primary": {
+          "counts": {
+            "on_axis": 96,
+            "inset": 20,
+            "eligible_for_reading": 76,
+            "ambiguous": 69,
+            "kept": 7
+          },
+          "results": {
+            "contemporaneous_mean_mg_dL": {
+              "lower": 14.87,
+              "midpoint": 17.6557,
+              "upper": 20.4415
+            },
+            "reassigned_mean_mg_dL": {
+              "lower": 14.4807,
+              "midpoint": 17.2193,
+              "upper": 20.005
+            },
+            "fraction": {
+              "lower": 0.7084,
+              "midpoint": 0.9753,
+              "upper": 1.0
+            },
+            "dual_fraction_certificate": {
+              "lower": 0.9448,
+              "tie_slope": 1,
+              "integer_margin": 11248,
+              "next_margin": -31526
+            },
+            "reassigned_maximum_mg_dL": {
+              "lower": 19.21,
+              "midpoint": 21.62,
+              "upper": 24.03
+            }
+          },
+          "readings_mg_dL": [
+            {
+              "elapsed_minutes": 200,
+              "red": [
+                [
+                  105.72,
+                  109.0
+                ],
+                [
+                  96.55,
+                  98.08
+                ]
+              ],
+              "blue": [
+                [
+                  81.04,
+                  83.24
+                ],
+                [
+                  77.99,
+                  79.52
+                ]
+              ]
+            },
+            {
+              "elapsed_minutes": 205,
+              "red": [
+                [
+                  105.5,
+                  108.35
+                ],
+                [
+                  97.86,
+                  99.83
+                ]
+              ],
+              "blue": [
+                [
+                  81.7,
+                  84.55
+                ],
+                [
+                  78.42,
+                  80.18
+                ]
+              ]
+            },
+            {
+              "elapsed_minutes": 345,
+              "red": [
+                [
+                  102.22,
+                  103.76
+                ],
+                [
+                  78.86,
+                  83.02
+                ]
+              ],
+              "blue": [
+                [
+                  86.06,
+                  88.69
+                ],
+                [
+                  83.23,
+                  84.76
+                ]
+              ]
+            },
+            {
+              "elapsed_minutes": 405,
+              "red": [
+                [
+                  99.6,
+                  106.38
+                ],
+                [
+                  93.93,
+                  98.08
+                ]
+              ],
+              "blue": [
+                [
+                  88.9,
+                  91.32
+                ],
+                [
+                  79.08,
+                  84.55
+                ]
+              ]
+            },
+            {
+              "elapsed_minutes": 440,
+              "red": [
+                [
+                  109.21,
+                  112.06
+                ],
+                [
+                  105.06,
+                  107.04
+                ]
+              ],
+              "blue": [
+                [
+                  91.09,
+                  94.59
+                ],
+                [
+                  86.5,
+                  87.82
+                ]
+              ]
+            },
+            {
+              "elapsed_minutes": 460,
+              "red": [
+                [
+                  111.83,
+                  115.77
+                ],
+                [
+                  107.68,
+                  112.06
+                ]
+              ],
+              "blue": [
+                [
+                  94.14,
+                  96.34
+                ],
+                [
+                  91.52,
+                  92.84
+                ]
+              ]
+            },
+            {
+              "elapsed_minutes": 465,
+              "red": [
+                [
+                  116.2,
+                  118.83
+                ],
+                [
+                  110.96,
+                  114.46
+                ]
+              ],
+              "blue": [
+                [
+                  94.8,
+                  96.99
+                ],
+                [
+                  92.18,
+                  93.72
+                ]
+              ]
+            }
+          ]
+        },
+        "five_pixel_padding": {
+          "counts": {
+            "on_axis": 96,
+            "inset": 20,
+            "eligible_for_reading": 76,
+            "ambiguous": 69,
+            "kept": 7
+          },
+          "results": {
+            "contemporaneous_mean_mg_dL": {
+              "lower": 13.6371,
+              "midpoint": 17.655,
+              "upper": 21.7515
+            },
+            "reassigned_mean_mg_dL": {
+              "lower": 13.2628,
+              "midpoint": 17.2179,
+              "upper": 21.3143
+            },
+            "fraction": {
+              "lower": 0.6097,
+              "midpoint": 0.9752,
+              "upper": 1.0
+            },
+            "dual_fraction_certificate": {
+              "lower": 0.9271,
+              "tie_slope": 1,
+              "integer_margin": 8812,
+              "next_margin": -30816
+            },
+            "reassigned_maximum_mg_dL": {
+              "lower": 17.89,
+              "midpoint": 21.615,
+              "upper": 25.3401
+            }
+          }
+        },
+        "seven_columns": {
+          "counts": {
+            "on_axis": 96,
+            "inset": 20,
+            "eligible_for_reading": 76,
+            "ambiguous": 70,
+            "kept": 6
+          },
+          "results": {
+            "contemporaneous_mean_mg_dL": {
+              "lower": 15.42,
+              "midpoint": 18.2142,
+              "upper": 21.045
+            },
+            "reassigned_mean_mg_dL": {
+              "lower": 14.9649,
+              "midpoint": 17.7225,
+              "upper": 20.5534
+            },
+            "fraction": {
+              "lower": 0.711,
+              "midpoint": 0.973,
+              "upper": 1.0
+            },
+            "dual_fraction_certificate": {
+              "lower": 0.9337,
+              "tie_slope": 1,
+              "integer_margin": 16988,
+              "next_margin": -21288
+            },
+            "reassigned_maximum_mg_dL": {
+              "lower": 20.0799,
+              "midpoint": 21.945,
+              "upper": 24.4601
+            }
+          }
+        },
+        "lower_color_thresholds": {
+          "counts": {
+            "on_axis": 96,
+            "inset": 20,
+            "eligible_for_reading": 76,
+            "ambiguous": 69,
+            "kept": 7
+          },
+          "results": {
+            "contemporaneous_mean_mg_dL": {
+              "lower": 14.7457,
+              "midpoint": 17.6404,
+              "upper": 20.5358
+            },
+            "reassigned_mean_mg_dL": {
+              "lower": 14.3714,
+              "midpoint": 17.2039,
+              "upper": 20.0993
+            },
+            "fraction": {
+              "lower": 0.6998,
+              "midpoint": 0.9753,
+              "upper": 1.0
+            },
+            "dual_fraction_certificate": {
+              "lower": 0.9424,
+              "tie_slope": 1,
+              "integer_margin": 6912,
+              "next_margin": -35600
+            },
+            "reassigned_maximum_mg_dL": {
+              "lower": 19.21,
+              "midpoint": 21.62,
+              "upper": 24.03
+            }
+          }
+        },
+        "higher_color_thresholds": {
+          "counts": {
+            "on_axis": 96,
+            "inset": 20,
+            "eligible_for_reading": 76,
+            "ambiguous": 69,
+            "kept": 7
+          },
+          "results": {
+            "contemporaneous_mean_mg_dL": {
+              "lower": 14.87,
+              "midpoint": 17.6479,
+              "upper": 20.4258
+            },
+            "reassigned_mean_mg_dL": {
+              "lower": 14.4807,
+              "midpoint": 17.2114,
+              "upper": 19.9893
+            },
+            "fraction": {
+              "lower": 0.7089,
+              "midpoint": 0.9753,
+              "upper": 1.0
+            },
+            "dual_fraction_certificate": {
+              "lower": 0.9448,
+              "tie_slope": 1,
+              "integer_margin": 11248,
+              "next_margin": -31526
+            },
+            "reassigned_maximum_mg_dL": {
+              "lower": 19.21,
+              "midpoint": 21.62,
+              "upper": 24.03
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "HLTH-20620",
+  "contribution_type": "dead_end",
+  "github_handle": "RickyDash",
+  "models_or_engines": [
+    "Codex"
+  ],
+  "approach": "Test whether the four Dexcom traces in Mensh et al. Figures 2 and 3 can support an independent whole-night monitor reassignment analysis. Extract time-indexed interval readings directly from the primary PDF.",
+  "reason": "Only 5 of 82 and 7 of 96 five-minute epochs met the four-visible-traces rule in two author-selected examples. Exact integer certificates retain at least 88.09% and 94.48% of contemporaneous discrepancy on those subsets. Their readings alone admit a completion with zero whole-night reassignment cost, so they cannot establish the full-night or cohort result.",
+  "category": "statistical_bias",
+  "date": "2026-12-02",
+  "agent": "Codex",
+  "reference_url": "https://doi.org/10.1177/193229681300700408",
+  "references": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3879750/",
+    "https://europepmc.org/articles/PMC3879750?pdf=render",
+    "https://github.com/Okidoki9903/unsolved-science/pull/3853"
+  ]
+}
