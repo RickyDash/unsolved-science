@@ -31,6 +31,13 @@ def main():
             bound_squared = (harmonic[k - 1] / (8 * (n - k)))**2 * Fraction(k, n)
             assert 0 < lower_error <= upper_error, (n, k)
             assert upper_error**2 <= bound_squared, (n, k)
+            # The path bound applies whenever the geometric ratio is below one.
+            gap = n - k
+            ratio = harmonic[gap - 1] / harmonic[k]
+            assert probability >= 1 / (gap * harmonic[n - 1]), (n, k)
+            if ratio < 1:
+                path_bound = 1 / (gap * harmonic[k] * (1 - ratio)**2)
+                assert probability <= path_bound, (n, k)
             pairs += 1
     print(f"Checked {pairs} off-diagonal pairs with rational enclosures.")
 
