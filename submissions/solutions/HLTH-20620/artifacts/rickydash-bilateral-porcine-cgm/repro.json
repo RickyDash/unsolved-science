@@ -1,0 +1,78 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "HLTH-20620",
+  "title": "Bilateral subcutaneous Libre agreement under retiming in a porcine challenge experiment",
+  "entrypoint": {
+    "script": "analyze.py",
+    "command": "python analyze.py --output replay.json && cmp replay.json results.json && python verify.py --results replay.json"
+  },
+  "environment": {
+    "python": "3.12.14",
+    "requirements": "requirements.txt",
+    "hardware": "CPU"
+  },
+  "random_seed": 0,
+  "deterministic_notes": "Every calculation is deterministic and uses no random draws. The seed field is required by the manifest schema.",
+  "datasets": [
+    {
+      "name": "\u00c5m et al. 2018, raw glucose-sensor data from the porcine sensor-location experiment",
+      "url": "https://zenodo.org/records/4995630/files/raw_data.zip?download=1",
+      "sha256": "a348a9c108896f62c06809ac2c4a4ccc9160bf0acdce532e038ca05966f684bf",
+      "version": "Dryad version 22575, raw file 78096",
+      "license": "CC0 1.0 Universal"
+    }
+  ],
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "99a1204c7c5b75d49ca061a0b07cff9e1f9f80c6c2780597456101f2c0670b82"
+    },
+    {
+      "path": "analyze.py",
+      "sha256": "47c989ab6164cf5a65e2943c52160d7dc7e990f45adbc9198c984d99fa21d674"
+    },
+    {
+      "path": "protocol.md",
+      "sha256": "7e9563bffc89a84c975bd5a42fcf38538aae4d89d981cbacbc8904332557429c"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "5ab8a239c1418483ead11ccd73008173fdd3af6ae97f912357ede24da823b30a"
+    },
+    {
+      "path": "results.json",
+      "sha256": "ef0b17916a8995443f923515f0a785ffdc0c2810588d68bc57302071c8b38cfa"
+    },
+    {
+      "path": "verify.py",
+      "sha256": "778b3ac9583186289b8b62145ad7ce68f58a93bf306b8f2e42e87b56350d0b00"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "Animals",
+      "value": 12,
+      "output_file": "results.json"
+    },
+    {
+      "metric": "Matched minute pairs",
+      "value": 3169,
+      "output_file": "results.json"
+    },
+    {
+      "metric": "Time-paired mean absolute difference in mg/dL",
+      "value": 53.45009178900159,
+      "output_file": "results.json"
+    },
+    {
+      "metric": "Sharp within-block floor in mg/dL",
+      "value": 53.10803584137574,
+      "output_file": "results.json"
+    },
+    {
+      "metric": "Fraction of the matched discrepancy retained",
+      "value": 0.993600460987492,
+      "output_file": "results.json"
+    }
+  ]
+}

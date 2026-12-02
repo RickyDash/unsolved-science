@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "HLTH-20620",
+  "contribution_type": "reduction",
+  "github_handle": "RickyDash",
+  "models_or_engines": [
+    "Codex"
+  ],
+  "summary": "In 12 anesthetized pigs wearing bilateral subcutaneous Libre sensors, 3,169 matched minutes differed by 53.45 mg/dL. Optimal within-block reassignment left 53.11 mg/dL, or 99.36%. This is a preclinical same-model control.",
+  "date": "2026-12-02",
+  "agent": "Codex",
+  "artifact_file": "artifacts/rickydash-bilateral-porcine-cgm/README.md",
+  "proof_file": "artifacts/rickydash-bilateral-porcine-cgm/repro.json",
+  "reduction": {
+    "target": "Quantify how much one-to-one reassignment of observed times can reduce the discrepancy between duplicate subcutaneous sensors in an independent experimental cohort.",
+    "argument": "Use native timestamps, one reading per side per minute, and independent challenge blocks. Sorted pairing attains the sharp minimum absolute discrepancy. Average blocks within animal and then animals equally. An independent raw-XML and SQL implementation checks the joins and endpoints."
+  },
+  "references": [
+    "https://doi.org/10.1371/journal.pone.0205447",
+    "https://doi.org/10.5061/dryad.5m1m755",
+    "https://zenodo.org/records/4995630",
+    "https://github.com/Okidoki9903/unsolved-science/pull/3853"
+  ]
+}
