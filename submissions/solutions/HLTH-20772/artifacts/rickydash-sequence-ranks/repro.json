@@ -1,0 +1,80 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "HLTH-20772",
+  "title": "Exact reference strength for the affected-hand sequence learning benchmark",
+  "entrypoint": {
+    "script": "audit.py",
+    "command": "python audit.py /tmp/carneiro-accepted.pdf --fetch --out /tmp/sequence-ranks.json",
+    "expected_runtime_minutes": 0.1
+  },
+  "environment": {
+    "python": "3.12.14",
+    "requirements": "requirements.txt",
+    "hardware": "CPU"
+  },
+  "random_seed": 0,
+  "deterministic_notes": "All group assignments and all orderings compatible with the two printed ties are enumerated exhaustively. No Monte Carlo simulation.",
+  "datasets": [
+    {
+      "name": "Carneiro et al. 2020 nine published motor learning index labels, Figure 4A",
+      "url": "https://discovery.ucl.ac.uk/id/eprint/10103859/1/EJPN_2019_292_R2%20%281%29%20for%20REF.pdf",
+      "version": "UCL accepted manuscript, eprint 10103859, Figure 4 on PDF page 35",
+      "sha256": "3f96ddf2be4eb7f98a5c24defadd8564580294b1736d497570730904068f03ec",
+      "license": "Public UCL manuscript; rights retained by authors or publisher. No figures redistributed."
+    }
+  ],
+  "files": [
+    {
+      "path": "audit.py",
+      "sha256": "0870b48268db6cce72e772f244b068ccbc9d6ad06d15c421ac146c18d14e5370"
+    },
+    {
+      "path": "crosscheck.py",
+      "sha256": "5a6402149144309d66b649c90cdebe0d09c2f4fa069ed26844a2ea36ccca56e6"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "31cafb21cbae49bcc666e12f31c1c7db0ea13866868f041f1d251a776e5016a5"
+    },
+    {
+      "path": "REPORT.md",
+      "sha256": "516a5778cab71e6030c1e4b1ab60b9d83790673ed83944053fee6b6b4a57c520"
+    },
+    {
+      "path": "result.json",
+      "sha256": "a5347847abc7de3dbe41f06409370de33fac751cb33f742329e54591c2d8cf9d"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "Children with printed CP motor-learning scores",
+      "value": 9,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Exact bilateral versus contralateral p value",
+      "value": 0.1,
+      "tolerance": 1e-10,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Exact bilateral versus pooled unilateral p value",
+      "value": 0.047619047619047616,
+      "tolerance": 1e-10,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Bilateral versus pooled unilateral superiority",
+      "value": 0.9722222222222222,
+      "tolerance": 1e-10,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Median bilateral versus pooled unilateral MLI difference, percentage points",
+      "value": 129,
+      "tolerance": 0,
+      "output_file": "result.json"
+    }
+  ]
+}

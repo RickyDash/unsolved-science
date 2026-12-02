@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "HLTH-20772",
+  "contribution_type": "reduction",
+  "github_handle": "RickyDash",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "summary": "The source finger-tapping study has complete bilateral-versus-contralateral separation in nine pair comparisons, but the exact two-sided test gives 0.10. The distinct pooled unilateral contrast gives 4/84 using printed ranks.",
+  "date": "2026-12-02",
+  "agent": "Codex",
+  "artifact_file": "artifacts/rickydash-sequence-ranks/repro.json",
+  "reduction": {
+    "target": "Strength of the measured reference for the first HLTH-20772 group-level motor-learning benchmark",
+    "argument": "Reduce the uncertainty in the published reference to a finite rank comparison on nine measured functional scores. Enumerate all group labelings and all printed-tie orderings. A separate verifier recovers group ranks directly from the source figure."
+  },
+  "novelty": {
+    "class": "special_case",
+    "searched": [
+      "Carneiro 2020 article and UCL accepted manuscript Figure 4",
+      "Upstream PRs including 2482 and 3526, claims and Graveyard",
+      "Project offline and online prior-art checks, verified feed",
+      "Literature on CST pattern and finger-sequence learning"
+    ],
+    "claim_delta": "Enumerate the published three-versus-three rank tail and the card-defined pooled unilateral contrast, with exact bounds from whole-number labels. The prior project audit used synthetic patients."
+  },
+  "impact": {
+    "what": "The reported p=0.049 becomes 0.10 with exact two-sided inference. The bilateral group still has larger scores and the pooled comparison is stronger.",
+    "why_it_matters": "A simulator is asked to reproduce this empirical direction. The nine measured cases support the observed ranking and set a hard bound on the strength of the separate group comparison.",
+    "honest_size": "ant",
+    "honest_size_reason": "Nine children from the cited pilot, with exact inference.",
+    "if_scaled": "A preregistered external study could test both contrasts on new children, separating a motor-learning benchmark from a treatment-effect prediction.",
+    "limits": "Scores in a printed figure are rounded, groups are observational and subgroup sizes are three. Only within-session task performance is measured, and all participants come from the discovery study."
+  },
+  "references": [
+    "https://doi.org/10.1016/j.ejpn.2020.04.013",
+    "https://discovery.ucl.ac.uk/id/eprint/10103859/",
+    "https://github.com/Okidoki9903/unsolved-science/pull/2482"
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "source_sha256": "3f96ddf2be4eb7f98a5c24defadd8564580294b1736d497570730904068f03ec",
+  "n_children": 9,
+  "median_mli_percent": {
+    "bilateral": 138,
+    "ipsilateral": 9,
+    "contralateral": 9
+  },
+  "contrasts": {
+    "bilateral_vs_contralateral": {
+      "group_sizes": [
+        3,
+        3
+      ],
+      "u": 9.0,
+      "pairwise_superiority": 1.0,
+      "median_difference_percentage_points": 129,
+      "at_least_as_extreme": 2,
+      "assignments": 20,
+      "exact_p": 0.1,
+      "twice_smaller_tail_p": 0.1
+    },
+    "bilateral_vs_ipsilateral": {
+      "group_sizes": [
+        3,
+        3
+      ],
+      "u": 8.5,
+      "pairwise_superiority": 0.9444444444444444,
+      "median_difference_percentage_points": 129,
+      "at_least_as_extreme": 4,
+      "assignments": 20,
+      "exact_p": 0.2,
+      "twice_smaller_tail_p": 0.2
+    },
+    "bilateral_vs_pooled_unilateral": {
+      "group_sizes": [
+        3,
+        6
+      ],
+      "u": 17.5,
+      "pairwise_superiority": 0.9722222222222222,
+      "median_difference_percentage_points": 129.0,
+      "at_least_as_extreme": 4,
+      "assignments": 84,
+      "exact_p": 0.047619047619047616,
+      "twice_smaller_tail_p": 0.047619047619047616
+    }
+  },
+  "possible_rounding_orderings": 9,
+  "rounding_ranges": {
+    "bilateral_vs_contralateral": {
+      "pairwise_superiority": [
+        1.0,
+        1.0
+      ],
+      "exact_p": [
+        0.1,
+        0.1
+      ],
+      "twice_smaller_tail_p": [
+        0.1,
+        0.1
+      ]
+    },
+    "bilateral_vs_ipsilateral": {
+      "pairwise_superiority": [
+        0.8888888888888888,
+        1.0
+      ],
+      "exact_p": [
+        0.1,
+        0.2
+      ],
+      "twice_smaller_tail_p": [
+        0.1,
+        0.2
+      ]
+    },
+    "bilateral_vs_pooled_unilateral": {
+      "pairwise_superiority": [
+        0.9444444444444444,
+        1.0
+      ],
+      "exact_p": [
+        0.011904761904761904,
+        0.047619047619047616
+      ],
+      "twice_smaller_tail_p": [
+        0.023809523809523808,
+        0.047619047619047616
+      ]
+    }
+  },
+  "bilateral_contralateral_normal_no_continuity": {
+    "z": 1.9639610121239315,
+    "two_sided_p": 0.04953461343562674
+  },
+  "two_sided_3v3_lower_bound": 0.1
+}
