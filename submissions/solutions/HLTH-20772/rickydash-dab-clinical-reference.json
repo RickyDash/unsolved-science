@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "HLTH-20772",
+  "contribution_type": "reduction",
+  "github_handle": "RickyDash",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "summary": "The 10 published wrist DAB folds reproduce mixed-group R² 0.709. Of 54 children with measured AHA, at least 32 had more than five units of display-scale error and at least 17 had more than ten. A separate PDF reading establishes at least 31 and 17. All 26 typically developing controls were assigned 100 by convention.",
+  "date": "2026-12-02",
+  "agent": "Codex",
+  "artifact_file": "artifacts/rickydash-dab-clinical-reference/repro.json",
+  "reduction": {
+    "target": "Reduce individual functional-score agreement to a geometric lower bound on errors in the published held-out DAB versus AHA figure, allowing complete marker overlap.",
+    "argument": "A same-color pair of solid-ink pixels separated by more than a marker diameter certifies two distinct children. Different clinical colors are disjoint. Bound each unknown center using the marker radius and calibrated axes. Sum only certified errors. Allow all unseen cases zero error and retain the full clinical denominator of 54."
+  },
+  "novelty": {
+    "class": "special_case",
+    "searched": [
+      "Filogna original, July correction and AInCP-ML fold files",
+      "Actigraph PR 3956, Swedish calibration and closed audit 2482",
+      "Official prior-art tools, claims, verified and Graveyard"
+    ],
+    "claim_delta": "The original 0.709 mixed-group score includes 26 assigned control values. Pixel-separation bounds quantify individual absolute errors against the 54 actual clinical assessments."
+  },
+  "impact": {
+    "what": "At least 32 of 54 clinically assessed children had prediction errors above five AHA units in the publisher PNG. Independent PDF bounds establish at least 31, while both establish at least 17 above ten.",
+    "why_it_matters": "The published high mean-fold R² mixes measured clinical scores with assigned control values. Absolute patient-level error matters when a wrist score is interpreted in clinical AHA units.",
+    "honest_size": "brick",
+    "honest_size_reason": "Two published renderings support a finite-cohort error bound affecting most of the clinical group, alongside exact replication of all ten fold summaries.",
+    "if_scaled": "Publishing raw de-identified pairs from separate cohorts would allow exact within-group error, cross-site calibration and longitudinal validation.",
+    "limits": "Only published scatterplot ink and fold-level outputs are public. Marker geometry, overlapping points and prediction clipping constrain the estimates. No repeat-visit outcomes or therapy response are inferred."
+  },
+  "references": [
+    "https://doi.org/10.1007/s10994-025-06950-7",
+    "https://doi.org/10.1007/s10994-026-07123-w",
+    "https://doi.org/10.5281/zenodo.15019553",
+    "https://github.com/giordanoscerra/AInCP-ML/tree/da83937babd4adb7672f0d3eaeb32befced42e9c",
+    "https://github.com/Okidoki9903/unsolved-science/pull/3956"
+  ],
+  "paper": "artifacts/rickydash-dab-clinical-reference/REPORT.md"
+}

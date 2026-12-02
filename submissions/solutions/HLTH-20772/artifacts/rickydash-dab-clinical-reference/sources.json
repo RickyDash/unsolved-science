@@ -1,0 +1,90 @@
+{
+  "fig3.png": {
+    "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1007%2Fs10994-025-06950-7/MediaObjects/10994_2025_6950_Fig3_HTML.png",
+    "sha256": "2d815018a574de4a3b6e309121e87debceccbe560f5e2b03878af36d8a0e5822"
+  },
+  "publisher.pdf": {
+    "url": "https://link.springer.com/content/pdf/10.1007/s10994-025-06950-7.pdf",
+    "sha256": "e794417d98bf72e1f1ac71822b155c2766147597ce5af804b59c152415d4ebbf"
+  },
+  "folds/Iteration_0/combined_test_stats.json": {
+    "url": "https://raw.githubusercontent.com/giordanoscerra/AInCP-ML/da83937babd4adb7672f0d3eaeb32befced42e9c/Pipeline/Iterations/Iteration_0/combined_test_stats.json",
+    "sha256": "5d663e89580b9b8010016d407f9850cbd410f0c8acc86019884a79c60ca62cc6"
+  },
+  "folds/Iteration_0/iteration_data.json": {
+    "url": "https://raw.githubusercontent.com/giordanoscerra/AInCP-ML/da83937babd4adb7672f0d3eaeb32befced42e9c/Pipeline/Iterations/Iteration_0/iteration_data.json",
+    "sha256": "0f56578c09b387a970e905bd13d9eebb1d38dc12f6bda7f68084f708dee62476"
+  },
+  "folds/Iteration_1/combined_test_stats.json": {
+    "url": "https://raw.githubusercontent.com/giordanoscerra/AInCP-ML/da83937babd4adb7672f0d3eaeb32befced42e9c/Pipeline/Iterations/Iteration_1/combined_test_stats.json",
+    "sha256": "67efec1d9ba778bb5531b0d91c636d420add18fba54a8be0ad7c42be937ac970"
+  },
+  "folds/Iteration_1/iteration_data.json": {
+    "url": "https://raw.githubusercontent.com/giordanoscerra/AInCP-ML/da83937babd4adb7672f0d3eaeb32befced42e9c/Pipeline/Iterations/Iteration_1/iteration_data.json",
+    "sha256": "8ce57694e453b5a269c77436b5656bbb4d133f24cbae51c119a01d3809f91fd7"
+  },
+  "folds/Iteration_2/combined_test_stats.json": {
+    "url": "https://raw.githubusercontent.com/giordanoscerra/AInCP-ML/da83937babd4adb7672f0d3eaeb32befced42e9c/Pipeline/Iterations/Iteration_2/combined_test_stats.json",
+    "sha256": "470220abe3ab790c4e44185568a0c43533f2d071a6994774dbeff763291972f2"
+  },
+  "folds/Iteration_2/iteration_data.json": {
+    "url": "https://raw.githubusercontent.com/giordanoscerra/AInCP-ML/da83937babd4adb7672f0d3eaeb32befced42e9c/Pipeline/Iterations/Iteration_2/iteration_data.json",
+    "sha256": "ab94e1bad4c0e5b6922db0218bed694fa3a215b2368c939769dd0abcef945631"
+  },
+  "folds/Iteration_3/combined_test_stats.json": {
+    "url": "https://raw.githubusercontent.com/giordanoscerra/AInCP-ML/da83937babd4adb7672f0d3eaeb32befced42e9c/Pipeline/Iterations/Iteration_3/combined_test_stats.json",
+    "sha256": "9690a9a28bdd13550c947d2d792a503726157e5d95ee70ef6ed223b23d3a5a86"
+  },
+  "folds/Iteration_3/iteration_data.json": {
+    "url": "https://raw.githubusercontent.com/giordanoscerra/AInCP-ML/da83937babd4adb7672f0d3eaeb32befced42e9c/Pipeline/Iterations/Iteration_3/iteration_data.json",
+    "sha256": "d7b2b605747f21098315329ce19d3fd70e780741b9ef4d6ac2ab356dbe718bb7"
+  },
+  "folds/Iteration_4/combined_test_stats.json": {
+    "url": "https://raw.githubusercontent.com/giordanoscerra/AInCP-ML/da83937babd4adb7672f0d3eaeb32befced42e9c/Pipeline/Iterations/Iteration_4/combined_test_stats.json",
+    "sha256": "f3c2380d975ad7eab054e47d6897413ca3b4c109f4edaa71d66afabf13e5df0c"
+  },
+  "folds/Iteration_4/iteration_data.json": {
+    "url": "https://raw.githubusercontent.com/giordanoscerra/AInCP-ML/da83937babd4adb7672f0d3eaeb32befced42e9c/Pipeline/Iterations/Iteration_4/iteration_data.json",
+    "sha256": "21a5f888e8ab6413bf76af646eac954cd0908872398be3537c59ce3a275e0204"
+  },
+  "folds/Iteration_5/combined_test_stats.json": {
+    "url": "https://raw.githubusercontent.com/giordanoscerra/AInCP-ML/da83937babd4adb7672f0d3eaeb32befced42e9c/Pipeline/Iterations/Iteration_5/combined_test_stats.json",
+    "sha256": "51623548663ce821b1f3f1d8898f9860caa330514dc5801faa38f5204e854253"
+  },
+  "folds/Iteration_5/iteration_data.json": {
+    "url": "https://raw.githubusercontent.com/giordanoscerra/AInCP-ML/da83937babd4adb7672f0d3eaeb32befced42e9c/Pipeline/Iterations/Iteration_5/iteration_data.json",
+    "sha256": "dba0547079c1e8b7457569255bea9bddeb56354fa37ff8717a38d11dc051e956"
+  },
+  "folds/Iteration_6/combined_test_stats.json": {
+    "url": "https://raw.githubusercontent.com/giordanoscerra/AInCP-ML/da83937babd4adb7672f0d3eaeb32befced42e9c/Pipeline/Iterations/Iteration_6/combined_test_stats.json",
+    "sha256": "7b5427fee03f3549c3def9141219f3bec125ff7c2e82ef35b12cd8e0ee2cdad0"
+  },
+  "folds/Iteration_6/iteration_data.json": {
+    "url": "https://raw.githubusercontent.com/giordanoscerra/AInCP-ML/da83937babd4adb7672f0d3eaeb32befced42e9c/Pipeline/Iterations/Iteration_6/iteration_data.json",
+    "sha256": "5eaa130e97452710a5c706e29ca1502446423456fdf4d3a8f77672ab5c364a67"
+  },
+  "folds/Iteration_7/combined_test_stats.json": {
+    "url": "https://raw.githubusercontent.com/giordanoscerra/AInCP-ML/da83937babd4adb7672f0d3eaeb32befced42e9c/Pipeline/Iterations/Iteration_7/combined_test_stats.json",
+    "sha256": "d15d3f4c030d997da85a4832d7ebebcfcb6f4cc199623b1415d7933914f74b7e"
+  },
+  "folds/Iteration_7/iteration_data.json": {
+    "url": "https://raw.githubusercontent.com/giordanoscerra/AInCP-ML/da83937babd4adb7672f0d3eaeb32befced42e9c/Pipeline/Iterations/Iteration_7/iteration_data.json",
+    "sha256": "8630f437082f162a3ad8591ff7b79044795287c39c9938b6f26b77d6cbade1d0"
+  },
+  "folds/Iteration_8/combined_test_stats.json": {
+    "url": "https://raw.githubusercontent.com/giordanoscerra/AInCP-ML/da83937babd4adb7672f0d3eaeb32befced42e9c/Pipeline/Iterations/Iteration_8/combined_test_stats.json",
+    "sha256": "10c8796a8f65832db6888c1c91e0692c84f0a00ad8c3d373f8f3b333d3e2bc66"
+  },
+  "folds/Iteration_8/iteration_data.json": {
+    "url": "https://raw.githubusercontent.com/giordanoscerra/AInCP-ML/da83937babd4adb7672f0d3eaeb32befced42e9c/Pipeline/Iterations/Iteration_8/iteration_data.json",
+    "sha256": "86ff36bacb790824a1ee3930207b7ff77c6fd5856538d0c4d019b164920f4fa7"
+  },
+  "folds/Iteration_9/combined_test_stats.json": {
+    "url": "https://raw.githubusercontent.com/giordanoscerra/AInCP-ML/da83937babd4adb7672f0d3eaeb32befced42e9c/Pipeline/Iterations/Iteration_9/combined_test_stats.json",
+    "sha256": "a908c83e26a93a99a5a987b8169f4ba4f0f7f20c4d2b080b85414cfad485b044"
+  },
+  "folds/Iteration_9/iteration_data.json": {
+    "url": "https://raw.githubusercontent.com/giordanoscerra/AInCP-ML/da83937babd4adb7672f0d3eaeb32befced42e9c/Pipeline/Iterations/Iteration_9/iteration_data.json",
+    "sha256": "12bab91e40d0efbd7b4cdcd41ac458b10f46bf3ee3cf53d0db1d35a394ca7c7d"
+  }
+}

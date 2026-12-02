@@ -1,0 +1,78 @@
+{
+  "mixed_group_fold_summaries": {
+    "folds": 10,
+    "unique_held_out": 80,
+    "mean_r2": 0.708738291,
+    "range_r2": [
+      0.367186574,
+      0.913058049
+    ]
+  },
+  "typical_controls_assigned_100": 26,
+  "axis_max_grid_residual_units": 0.07816,
+  "legend_solid_marker_radii_px": [
+    8.944,
+    8.544,
+    8.544
+  ],
+  "primary": {
+    "clinical_n": 54,
+    "radius_pixels": 13,
+    "axis_margin_units": 0.5,
+    "per_pixel_abs_error_allowance": 2.835,
+    "distinct_clinical_markers_at_least": 47,
+    "outside_count_bounds": {
+      "5": [
+        32,
+        44
+      ],
+      "10": [
+        17,
+        33
+      ]
+    },
+    "inside_count_bounds": {
+      "5": [
+        10,
+        22
+      ],
+      "10": [
+        21,
+        37
+      ]
+    },
+    "mae_lower_units": 8.719,
+    "rmse_lower_units": 12.858,
+    "pooled_clinical_r2_upper": 0.737
+  },
+  "larger_tolerance": {
+    "clinical_n": 54,
+    "radius_pixels": 16,
+    "axis_margin_units": 1.0,
+    "per_pixel_abs_error_allowance": 3.874,
+    "distinct_clinical_markers_at_least": 45,
+    "outside_count_bounds": {
+      "5": [
+        28,
+        47
+      ],
+      "10": [
+        14,
+        37
+      ]
+    },
+    "inside_count_bounds": {
+      "5": [
+        7,
+        26
+      ],
+      "10": [
+        17,
+        40
+      ]
+    },
+    "mae_lower_units": 7.607,
+    "rmse_lower_units": 12.006,
+    "pooled_clinical_r2_upper": 0.807
+  }
+}

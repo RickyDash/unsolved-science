@@ -1,0 +1,39 @@
+{
+  "mean_mixed_fold_r2": 0.708738291,
+  "held_out_once": 80,
+  "legend_marker_radii_px": [
+    8.732,
+    8.382,
+    8.746
+  ],
+  "pdf": {
+    "radius_pixels": 13,
+    "outside_count_bounds": {
+      "5": [
+        31,
+        44
+      ],
+      "10": [
+        17,
+        35
+      ]
+    },
+    "mae_lower_units": 8.663,
+    "rmse_lower_units": 12.788
+  },
+  "larger_radius_pdf": {
+    "radius_pixels": 16,
+    "outside_count_bounds": {
+      "5": [
+        29,
+        46
+      ],
+      "10": [
+        14,
+        37
+      ]
+    },
+    "mae_lower_units": 7.878,
+    "rmse_lower_units": 12.26
+  }
+}
