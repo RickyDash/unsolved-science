@@ -32,6 +32,10 @@ As an archive check, network counts differ from the site table's all-taxa abunda
 
 Land use was observational. The contrast combines management, floral abundance and composition, and other differences between eligible sites. Sampling covered daytime flower visitors under suitable weather. Some abundant insects were subsampled or counted by the original observers. Matching the number of encounters estimates the diversity among recorded visitors or plant partners. Unobserved species, equal sample completeness, pollen delivery, subsequent seed set and the impact of converting a park into an allotment require separate evidence. Empty and very-low-catch parks contribute to the fixed-effort comparison and are outside the informative equal-catch comparison. The four cities were chosen for geographic coverage and practical access. Rural controls, life-cycle impacts and social outcomes in the parent audit are separate questions.
 
+## Separate check using measured seeds
+
+A Vienna field archive records both visitation and developed seeds per head in two clovers. Across 21 held-out sites, a one-day rate of visits per head gave errors of 13.77 and 21.07 seeds per head for red and white clover, compared with training-mean errors of 13.18 and 20.03. The two endpoints came from different flower heads and developmental windows. [Vienna analysis, data and reproduction](vienna/README.md)
+
 ## Reproduction
 
 From this directory with Python 3.12, download the publisher's unmodified workbooks. The script verifies both SHA-256 hashes before parsing.

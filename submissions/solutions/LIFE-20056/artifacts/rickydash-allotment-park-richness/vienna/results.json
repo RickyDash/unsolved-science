@@ -1,0 +1,84 @@
+{
+  "red_clover": {
+    "scores": {
+      "open_heads": {
+        "delete_one_site_skill_range": [
+          -0.121723,
+          0.012257
+        ],
+        "mae": 11.584155,
+        "rmse": 13.620773,
+        "skill_vs_heldout_mean": -0.067527
+      },
+      "plot_daily_visits": {
+        "delete_one_site_skill_range": [
+          -0.137894,
+          -0.027312
+        ],
+        "mae": 11.349207,
+        "rmse": 13.825197,
+        "skill_vs_heldout_mean": -0.099811
+      },
+      "training_mean": {
+        "delete_one_site_skill_range": [
+          0.0,
+          0.0
+        ],
+        "mae": 10.885714,
+        "rmse": 13.182944,
+        "skill_vs_heldout_mean": 0.0
+      },
+      "visits_per_head_hour": {
+        "delete_one_site_skill_range": [
+          -0.122438,
+          -0.013925
+        ],
+        "mae": 11.291713,
+        "rmse": 13.77412,
+        "skill_vs_heldout_mean": -0.091699
+      }
+    },
+    "sites": 21
+  },
+  "white_clover": {
+    "scores": {
+      "open_heads": {
+        "delete_one_site_skill_range": [
+          -0.040259,
+          0.005932
+        ],
+        "mae": 15.46584,
+        "rmse": 20.22313,
+        "skill_vs_heldout_mean": -0.019125
+      },
+      "plot_daily_visits": {
+        "delete_one_site_skill_range": [
+          -0.159684,
+          0.08702
+        ],
+        "mae": 16.042845,
+        "rmse": 21.09591,
+        "skill_vs_heldout_mean": -0.108989
+      },
+      "training_mean": {
+        "delete_one_site_skill_range": [
+          0.0,
+          0.0
+        ],
+        "mae": 16.085714,
+        "rmse": 20.032474,
+        "skill_vs_heldout_mean": 0.0
+      },
+      "visits_per_head_hour": {
+        "delete_one_site_skill_range": [
+          -0.133942,
+          -0.06959
+        ],
+        "mae": 17.141083,
+        "rmse": 21.072286,
+        "skill_vs_heldout_mean": -0.106507
+      }
+    },
+    "sites": 21
+  }
+}

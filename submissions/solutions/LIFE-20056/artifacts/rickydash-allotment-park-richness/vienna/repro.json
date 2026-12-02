@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "LIFE-20056",
+  "title": "Site-held-out check of one-day visitation against clover seed production",
+  "entrypoint": {
+    "script": "clover.py",
+    "command": "python clover.py vienna.zip",
+    "expected_runtime_minutes": 0.1
+  },
+  "environment": {
+    "python": "3.12.14",
+    "requirements": "requirements.txt",
+    "hardware": "CPU"
+  },
+  "random_seed": 0,
+  "deterministic_notes": "Deterministic OLS folds; the code checks the individual workbook against its Dryad digest. See README.md for the public ZIP endpoint.",
+  "datasets": [
+    {
+      "name": "Kanduth et al., visitrate_environment.xlsx",
+      "url": "https://datadryad.org/downloads/file_stream/563304",
+      "sha256": "1b396055c8e2494c0915280e3b40ffdc056bbbccae01d178e5093e2d622b090d",
+      "version": "10.5061/dryad.z34tmpgcf version 102050",
+      "license": "CC0-1.0"
+    }
+  ],
+  "files": [
+    {
+      "path": "clover.py",
+      "sha256": "59e840defc4c029b798a44e97cab5704a4ce6fdf4f0af9b826a0d7506f38b331"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "5ab8a239c1418483ead11ccd73008173fdd3af6ae97f912357ede24da823b30a"
+    },
+    {
+      "path": "results.json",
+      "sha256": "6f404b9ff05953b961e3977fbb51f49dcac7fe97c2eb2ec5c5b023925450f175"
+    },
+    {
+      "path": "README.md",
+      "sha256": "ed722392ef498042e9079de2ebc3922a0a4580843faf39f6717d8550b3d6188a"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "white_clover site-held-out RMSE training_mean",
+      "value": 20.032474,
+      "tolerance": 1e-06,
+      "output_file": "results.json"
+    },
+    {
+      "metric": "white_clover site-held-out RMSE visits_per_head_hour",
+      "value": 21.072286,
+      "tolerance": 1e-06,
+      "output_file": "results.json"
+    },
+    {
+      "metric": "red_clover site-held-out RMSE training_mean",
+      "value": 13.182944,
+      "tolerance": 1e-06,
+      "output_file": "results.json"
+    },
+    {
+      "metric": "red_clover site-held-out RMSE visits_per_head_hour",
+      "value": 13.77412,
+      "tolerance": 1e-06,
+      "output_file": "results.json"
+    }
+  ]
+}

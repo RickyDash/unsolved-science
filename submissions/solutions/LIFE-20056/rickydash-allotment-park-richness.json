@@ -12,11 +12,13 @@
   "artifact_file": "artifacts/rickydash-allotment-park-richness/repro.json",
   "reduction": {
     "target": "Urban-control pollinator-richness component of the LIFE-20056-B1 proposal in PR #875",
-    "argument": "Join the site table from Baldock et al. Supplementary Data 1 to individual interactions in Data 5. Pair allotments with parks by each of 40 design regions in four cities. Compare full-effort visitor richness with the exact hypergeometric expectation at the smaller catch in each eligible pair. Apply the same operation to visited plant taxa, reporting each city and giving cities equal weight. Exclude four zero- and two one-encounter pairs only from the equal-catch analysis. On the same 34 pairs the unrarefied visitor advantage is 6.84 taxa and the matched-count difference is -0.07. Report fixed-five and fixed-ten sensitivities, a region bootstrap, source-table discrepancies and the primary study as related work. This is an ecological indicator for an urban control. Pollination effectiveness, rural controls, life-cycle impacts and social outcomes require additional evidence."
+    "argument": "Join the site table from Baldock et al. Supplementary Data 1 to individual interactions in Data 5. Pair allotments with parks by each of 40 design regions in four cities. Compare full-effort visitor richness with the exact hypergeometric expectation at the smaller catch in each eligible pair. Apply the same operation to visited plant taxa, reporting each city and giving cities equal weight. Exclude four zero- and two one-encounter pairs only from the equal-catch analysis. On the same 34 pairs the unrarefied visitor advantage is 6.84 taxa and the matched-count difference is -0.07. Report fixed-five and fixed-ten sensitivities, a region bootstrap, source-table discrepancies and the primary study as related work. This is an ecological indicator for an urban control. Pollination effectiveness, rural controls, life-cycle impacts and social outcomes require additional evidence. A separate check in 21 Viennese greenspaces tests whether a one-day visit rate predicts developed seeds per head at an omitted site. Both clover species had higher RMSE than the corresponding training mean. See artifacts/rickydash-allotment-park-richness/vienna/README.md for the independent data and checks."
   },
   "references": [
     "https://doi.org/10.1038/s41559-018-0769-y",
     "https://github.com/Okidoki9903/unsolved-science/pull/875",
-    "https://doi.org/10.3389/fsufs.2021.668561"
+    "https://doi.org/10.3389/fsufs.2021.668561",
+    "https://doi.org/10.1111/njb.03005",
+    "https://doi.org/10.5061/dryad.z34tmpgcf"
   ]
 }
