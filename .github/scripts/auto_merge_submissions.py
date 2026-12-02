@@ -329,6 +329,14 @@ def evaluate_pr_state(pr: dict[str, Any]) -> Decision:
         return Decision(False, "pr is a draft")
     if pr.get("locked"):
         return Decision(False, "pr is locked")
+    raw_labels = pr.get("labels") or []
+    label_names = {
+        (lb.get("name") if isinstance(lb, dict) else str(lb)).strip().lower()
+        for lb in raw_labels
+        if lb
+    }
+    if "needs-novelty-review" in label_names:
+        return Decision(False, "pr has label 'needs-novelty-review' (requires maintainer or registered reviewer)")
     base = pr.get("base") or {}
     if base and (base.get("ref") or "") not in ("", "main"):
         return Decision(False, f"base branch is {base.get('ref')!r}, not main")
@@ -633,6 +641,12 @@ def evaluate_contribution_types(files_with_content: Iterable[tuple[dict[str, Any
                 return Decision(
                     False,
                     f"{path} has contribution_type={ctype!r} (not auto-merged; requires maintainer review)",
+                )
+            nov = data.get("novelty") if isinstance(data.get("novelty"), dict) else {}
+            if str(nov.get("class") or "").strip() == "record_improvement":
+                return Decision(
+                    False,
+                    f"{path} declares novelty.class='record_improvement' (new_record headline; requires maintainer + external check)",
                 )
     return Decision(True, "contribution types eligible for auto-merge")
 

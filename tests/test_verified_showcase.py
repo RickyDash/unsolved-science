@@ -173,6 +173,8 @@ class ShowcaseFeedTests(unittest.TestCase):
                 "doi", "doi_url", "claim_type", "claim_label",
                 "evidence_level", "statement_review",
                 "tier", "tier_rank", "tier_label", "tier_multiplier",
+                "novelty_class", "novelty_label", "novelty_multiplier",
+                "novelty_reason", "novelty_source", "display_rung", "impact",
             }
         }
 

@@ -25,6 +25,7 @@ How it works: https://unsolvedscience.org/how-it-works/
 GitHub repo:  https://github.com/Okidoki9903/unsolved-science
 
 All compute stays on your machine (Bring Your Own Compute). Only compact, verifiable artifacts are submitted.
+Some problems carry outside bounties from named third parties (for example BrainChain); we display them with attribution and do not run, guarantee, or endorse the payout.
 
 ## Fetch and filter open problems (no clone required)
 

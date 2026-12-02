@@ -20,5 +20,49 @@
     "https://doi.org/10.1111/nph.70651",
     "https://doi.org/10.1017/S0021859621000150",
     "https://github.com/Okidoki9903/unsolved-science/pull/3526"
-  ]
+  ],
+  "novelty": {
+    "class": "special_case",
+    "claim_delta": "The field comparison withholds both state and year, puts the sowing-date calendar and named varieties on the same test cells and scores heading-based estimates separately.",
+    "searched": [
+      "Upstream GitHub pull requests in all states",
+      "Site claims, Verified, and Graveyard",
+      "Primary studies and their public data archives"
+    ],
+    "prior_art": [
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.26181/21894084.v1",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1016/j.eja.2022.126732",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1111/nph.70651",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1017/S0021859621000150",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://github.com/Okidoki9903/unsolved-science/pull/3526",
+        "relation": "related"
+      }
+    ]
+  },
+  "impact": {
+    "what": "Knowing which wheat variety was sown reduced the average flowering-date error from 31 to 19 days when tested in a different state and year.",
+    "why_it_matters": "Crop researchers can use these errors to judge what a forecast adds beyond the variety name and the date of sowing.",
+    "honest_size": "ant",
+    "honest_size_reason": "The field comparison covers four Australian states, two trial years and a small subset of varieties with recorded flowering.",
+    "if_scaled": "Trials in more years could test whether the gain holds in different seasons.",
+    "limits": "The benchmark uses recorded trial dates available at each decision point. Direct flowering observations were sparse, and the calendar models omit temperature."
+  }
 }
