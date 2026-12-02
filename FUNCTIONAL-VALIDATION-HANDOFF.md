@@ -1,6 +1,6 @@
 # Functional measurement research handoff
 
-2 December 2026. Each row represents a separate result ready for scientific review. Cloud authenticated as RickyDash and pushed the fork branches. GitHub declined the Actigraph upstream draft PR request with HTTP 403. The other result branches are ready on the fork. Their upstream submissions await the owner's return of control. The authorized Mac can use the branch heads below. The submissions contain aggregate results and publicly downloadable source references.
+2 December 2026. Each row links a separate checked result. RickyDash opened [upstream PR #3956](https://github.com/Okidoki9903/unsolved-science/pull/3956) for the Actigraph branch through GitHub’s website after the earlier Cloud connector request returned HTTP 403. The other branches are available for review on the fork. The public artifacts contain aggregate comparisons and reproducible source references.
 
 | Ready fork branch | Checked result | Checks that passed |
 | --- | --- | --- |
@@ -15,16 +15,13 @@ The HABIT comparison concerns test completion times immediately before and after
 
 ## Authorized Mac submission
 
-The website’s empirical workflow uses draft PRs for human review. The following commands run in an existing Unsolved Science checkout authenticated as RickyDash. Check for an existing PR for the branch immediately before submission.
+GitHub shows the Actigraph PR open, with the requested commit `68d9565daafc5d1f6a98459cdcbc52e873279447` against `Okidoki9903:main`. Use that existing PR for this result. [PR #3956](https://github.com/Okidoki9903/unsolved-science/pull/3956)
 
-```sh
-gh pr list --repo Okidoki9903/unsolved-science --state all --head RickyDash:research/hlth-20772-actigraph-aha
-git fetch https://github.com/RickyDash/unsolved-science.git refs/heads/research/hlth-20772-actigraph-aha
-git show FETCH_HEAD:submissions/solutions/HLTH-20772/artifacts/rickydash-actigraph-aha/REPORT.md > /tmp/actigraph-aha-pr.md
-gh pr create --repo Okidoki9903/unsolved-science --base main --head RickyDash:research/hlth-20772-actigraph-aha --draft --title '[HLTH-20772] Validate wrist asymmetry against held-out AHA scores' --body-file /tmp/actigraph-aha-pr.md
-```
+Upstream’s prior-art and reproducibility jobs passed. Its separate scientific-domain triage returned “Unrecognized bio/health payload format (expected depmap, flusight, or cell_response_prediction).” The submitted artifact is a measured functional assessment and has a reproducibility manifest. The triage job has no matching adapter for this type of result. The clinical interpretation awaits scientific review. [Triage run](https://github.com/Okidoki9903/unsolved-science/actions/runs/46875003911/job/143438759227)
 
-For the HABIT branch after the owner returns control, use the same all-state check and the pinned report as the PR body.
+The remaining commands describe the Mac submission path for the other fork branches. Check the live upstream PR list before using a command.
+
+For the HABIT branch, use the all-state check and the pinned report as the PR body.
 
 ```sh
 gh pr list --repo Okidoki9903/unsolved-science --state all --head RickyDash:research/hlth-20772-habit-dexterity
@@ -33,7 +30,7 @@ git show FETCH_HEAD:submissions/solutions/HLTH-20772/artifacts/rickydash-habit-d
 gh pr create --repo Okidoki9903/unsolved-science --base main --head RickyDash:research/hlth-20772-habit-dexterity --draft --title '[HLTH-20772] Check individual agreement of timed dexterity outcomes after HABIT' --body-file /tmp/habit-dexterity-pr.md
 ```
 
-For the longitudinal wrist study use the following branch after the owner returns control.
+For the longitudinal wrist study use the following branch.
 
 ```sh
 gh pr list --repo Okidoki9903/unsolved-science --state all --head RickyDash:research/hlth-20772-wrist-change
@@ -42,7 +39,7 @@ git show FETCH_HEAD:submissions/solutions/HLTH-20772/artifacts/rickydash-wrist-c
 gh pr create --repo Okidoki9903/unsolved-science --base main --head RickyDash:research/hlth-20772-wrist-change --draft --title '[HLTH-20772] Test longitudinal wrist movement against clinical AHA change' --body-file /tmp/wrist-change-pr.md
 ```
 
-For the measured motor-learning reference use this branch after the owner returns control.
+For the measured motor-learning reference use this branch.
 
 ```sh
 gh pr list --repo Okidoki9903/unsolved-science --state all --head RickyDash:research/hlth-20772-sequence-ranks
