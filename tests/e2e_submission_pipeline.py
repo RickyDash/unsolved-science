@@ -133,7 +133,7 @@ def main() -> int:
         check(b.returncode == 0, "build_community.py --strict succeeds")
         lb = json.loads((DATA / "leaderboard.json").read_text())
         people = {c["handle"]: c for c in lb["contributors"]}
-        check(people.get("e2e-alice", {}).get("points") == 150 + 150 + 20, "e2e-alice credited 320 pts (2 milestones + 1 dead end)")
+        check(people.get("e2e-alice", {}).get("points") == 0 + 150 + 20, "e2e-alice credited 170 pts (Strassen matches_best_known reproduction 0 + toric milestone 150 + dead end 20)")
         check(people.get("e2e-bob", {}).get("points") == 500 + 50, "e2e-bob credited 550 pts (machine-checked Lean solution + spec audit; unverified .md earns 0)")
         check(people.get("e2e-bob", {}).get("solved_count") == 1 and people.get("e2e-bob", {}).get("claimed_unverified_count") == 1,
               "e2e-bob has 1 verified solve and 1 unverified claim")

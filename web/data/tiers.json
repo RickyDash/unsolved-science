@@ -43,5 +43,47 @@
       "multiplier": 4.0,
       "summary": "T4 plus a verified DOI (Zenodo or journal) resolving via doi.org/Crossref and matching title or author."
     }
-  ]
+  ],
+  "novelty_multipliers": {
+    "record_improvement": {
+      "multiplier": 1.5,
+      "label": "Beats the record",
+      "summary": "Strictly beats a recorded best-known value on a problem with a frontier entry (machine-checked new_record only, never self-declared)."
+    },
+    "new_result": {
+      "multiplier": 1.0,
+      "label": "New result",
+      "summary": "A statement nobody has proved or computed before, backed by a documented prior-art search."
+    },
+    "contested_claim_check": {
+      "multiplier": 0.8,
+      "label": "Checks a disputed claim",
+      "summary": "Independent or formal check of a recent contested or never-formally-verified major claim with no existing formalization project."
+    },
+    "special_case": {
+      "multiplier": 0.1,
+      "label": "Small case",
+      "summary": "Named problem restricted to small parameters, a subclass, or a toy model. Drops to 0 if already in the literature or below the known frontier on a toy_risk problem."
+    },
+    "reproduction": {
+      "multiplier": 0.0,
+      "label": "Reproduction",
+      "summary": "Re-running a published construction, code, or benchmark and getting the published number (forced by matches_best_known). Not a target; 0 points."
+    },
+    "known_reformalization": {
+      "multiplier": 0.0,
+      "label": "Known result, re-checked",
+      "summary": "A result already proved in the literature (including in the card's own source paper) re-written in Lean. Not a target; 0 points."
+    },
+    "assumed_core_step": {
+      "multiplier": 0.0,
+      "label": "Assumes the hard step",
+      "summary": "Formal file takes the hard domain or analytic step as a hypothesis (model tautology). Displayed as a reduction, not a solution; 0 points."
+    },
+    "unlabeled": {
+      "multiplier": 1.0,
+      "label": "Unlabeled (pre-cutover)",
+      "summary": "Pre-cutover submission not yet assigned a novelty class via maintainer overlay."
+    }
+  }
 }
