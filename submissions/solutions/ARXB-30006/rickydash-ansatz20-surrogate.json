@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "ARXB-30006",
+  "contribution_type": "solution",
+  "github_handle": "RickyDash",
+  "models_or_engines": [
+    "Codex"
+  ],
+  "summary": "Partial formal follow-up: prove the finite Ansatz 20 occupation surrogate and exact ratio",
+  "date": "2026-12-02",
+  "agent": "Codex",
+  "references": [
+    "https://github.com/Okidoki9903/unsolved-science/pull/3836",
+    "https://arxiv.org/html/2303.02529v3#S4.SS7"
+  ],
+  "artifact_file": "artifacts/rickydash-ansatz20-surrogate/ansatz20-audit.md",
+  "proof_file": "artifacts/rickydash-ansatz20-surrogate/Occupation.lean"
+}
