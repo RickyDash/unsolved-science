@@ -1,0 +1,97 @@
+{
+  "retrieved_utc": "2026-12-02",
+  "files": [
+    {
+      "archived_as": "inputs/ECY-107-e70546-s001.pdf",
+      "name": "ECY-107-e70546-s001.pdf",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13640499.1/ECY-107-e70546-s001.pdf",
+      "sha256": "4ee712195b1ec23173d10eaa220e63e37dcefca37d8762affe7d0dd687784d70",
+      "version": "PMC13640499.1, Appendix S1, page 5",
+      "license": "CC-BY-4.0",
+      "authors": "Timon Keller, Cory Cleveland, Robert Heumann, Arielle Link, Lucille McGuire and Monica Turner",
+      "article": "https://doi.org/10.1002/ecy.70546",
+      "record": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13640499/",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "role": "The distributed PDF is unchanged. Figure S1 contains the later 14 paired observations."
+    },
+    {
+      "archived_as": "inputs/extensive-1999.xlsx",
+      "name": "YNP 1999 Extensive Data Dryad.xlsx",
+      "url": "https://zenodo.org/api/records/4983984/files/YNP%201999%20Extensive%20Data%20Dryad.xlsx/content",
+      "sha256": "eb8bda298ffbe7bcc871f839cf779af178fe23e1f4ebc573e8c43cc2c109a343",
+      "version": "Dryad version 1 (3730), Zenodo record 4983984",
+      "license": "CC0-1.0",
+      "authors": "Monica Turner, Timothy Whitby, Daniel Tinker and William Romme",
+      "article": "https://doi.org/10.1890/15-1585.1",
+      "dataset": "https://doi.org/10.5061/dryad.1pr7k",
+      "record": "https://datadryad.org/api/v2/files/22423",
+      "md5": "40be144ecbda5f07ee3564e316d73974",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "role": "Unaltered historic field worksheet or sampling codebook."
+    },
+    {
+      "archived_as": "inputs/extensive-2012.xlsx",
+      "name": "YNP 2012 Extensive Data Dryad.xlsx",
+      "url": "https://zenodo.org/api/records/4983984/files/YNP%202012%20Extensive%20Data%20Dryad.xlsx/content",
+      "sha256": "9b9975c11fa3ca0be8b576e5f8286d5816e32a80945e748ac52fb3d861e780cd",
+      "version": "Dryad version 1 (3730), Zenodo record 4983984",
+      "license": "CC0-1.0",
+      "authors": "Monica Turner, Timothy Whitby, Daniel Tinker and William Romme",
+      "article": "https://doi.org/10.1890/15-1585.1",
+      "dataset": "https://doi.org/10.5061/dryad.1pr7k",
+      "record": "https://datadryad.org/api/v2/files/22421",
+      "md5": "f6f8f2109078f6254c114f42284dfd61",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "role": "Unaltered historic field worksheet or sampling codebook."
+    },
+    {
+      "archived_as": "inputs/earlier-codebook.pdf",
+      "name": "README_for_YNP 2012 Extensive Data Dryad.pdf",
+      "url": "https://zenodo.org/api/records/4983984/files/README_for_YNP%202012%20Extensive%20Data%20Dryad.pdf/content",
+      "sha256": "5adec9c134e48189b08586b01ff0505bf663ed32c661ee2e6212074aece4201c",
+      "version": "Dryad version 1 (3730), Zenodo record 4983984",
+      "license": "CC0-1.0",
+      "authors": "Monica Turner, Timothy Whitby, Daniel Tinker and William Romme",
+      "article": "https://doi.org/10.1890/15-1585.1",
+      "dataset": "https://doi.org/10.5061/dryad.1pr7k",
+      "record": "https://datadryad.org/api/v2/files/22422",
+      "md5": "6c3badff172abae0d6a896ce6eab9a7e",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "role": "Unaltered historic field worksheet or sampling codebook."
+    }
+  ],
+  "late_raw_deposit": "https://doi.org/10.6073/pasta/5728a1743dcb34e3c9d2e2c053eda63c",
+  "raw_access": "EDI package edi.2409.1 required sign-in. Age-25 and age-35 measurements come from Appendix S1.",
+  "study_overlap_source": "https://nrfirescience.org/sites/default/files/LandscapeVariabilityAfter1988YellowstoneFires.pdf",
+  "historical_coefficients": {
+    "source": "Turner et al. (2016), Table 2, first model",
+    "log10_break": 4.8584,
+    "density_break_as_printed": 72177,
+    "lower_slope": -2314,
+    "upper_slope": -213340,
+    "log10_break_CI95": [
+      4.7715,
+      4.9453
+    ],
+    "response": "net live stems per hectare over 13 years"
+  },
+  "later_reference_values": {
+    "source": "Keller et al. (2026) Table 1 and results text",
+    "age25_mean": 58605,
+    "age35_mean": 39029,
+    "age35_range": [
+      1333,
+      207933
+    ]
+  },
+  "unbundled_article_checks": {
+    "early_primary_author_pdf": {
+      "url": "https://turnerlab.ibio.wisc.edu/wp-content/uploads/sites/43/2021/12/Turner_etal2016Ecology_YNP.pdf",
+      "sha256": "c550ccc8e86816bfd9c926332e8bb19654eed907064aa86f35d5b4e55085e1c9"
+    },
+    "late_primary_xml": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13640499/fullTextXML",
+      "sha256": "a504eaa5e91c59830e3799f10e8da755939453acf5c0f655e86f8c08272dfa0d"
+    }
+  }
+}

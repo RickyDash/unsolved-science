@@ -1,0 +1,381 @@
+{
+  "precompute_time": "2026-12-02T17:35:49.288190+00:00",
+  "recheck_time": "2026-12-02T17:51:52.880245+00:00",
+  "precompute_upstream_main": "35e2bd18ee96d18121ed6dbf0ebf54ab15b26f20",
+  "verified_base": "040bf415dca60f258c82dc7f68e5bd798e65b51a",
+  "agent_txt_sha256_before": "8743f7aaeab1eaff15c7f293b7a2b6007fad8411d149bbdb95c388946186bf98",
+  "agent_txt_sha256_recheck": "aba5cd5cc5a8afb5af5d0ed78d56763bfdaafe6c74bf712ac2b710e04f8e320c",
+  "card": {
+    "id": "BIO-10078",
+    "status": "open",
+    "statement": "What determines population density? There is disagreement over which regulatory mechanisms of population are density-dependent, or density-independent.",
+    "verification": {
+      "tier": "tier3_hybrid_lab",
+      "adapter": "protocol_peer_review",
+      "verifier_repo": "verifiers/pending/bio-10078",
+      "criteria": "Two-stage validation: reproducible in-silico / analytical screening followed by experimental lab confirmation or expert review.",
+      "compute_runs_on": "contributor_local"
+    }
+  },
+  "scored_question": {
+    "problem_id": "BIO-10078",
+    "contribution_type": "wet_lab_prediction",
+    "novelty": {
+      "class": "special_case"
+    },
+    "summary": "Does the 72,177-live-lodgepole-stems-per-hectare breakpoint reported by Turner et al. (10.1890/15-1585.1) at Yellowstone stand ages 11 to 24 discriminate later annualized stem-density losses at ages 25 to 35 in Keller et al.'s repeated permanent plots (EDI DOI 10.6073/pasta/5728a1743dcb34e3c9d2e2c053eda63c, Ecology e70546)? Keep the historical breakpoint fixed, compare per-site signed losses above vs below, evaluate held-period forecasts against no change if the original intercept and both censuses are reconstructible. Check sensitivity to starting density, shared measurement error, earlier plot overlap, sample footprint and influential plots. The new effect compares groups defined by the older break; it is not the published mean stand-density change or a new estimate of the break."
+  },
+  "project_offline": {
+    "online": false,
+    "local_index_entries": 0,
+    "checked_count": 1,
+    "needs_novelty_review": [],
+    "reports": [
+      {
+        "problem_id": "BIO-10078",
+        "declared_class": "special_case",
+        "status": "informational",
+        "action": "informational",
+        "auto_mergeable": true,
+        "points_hold": false,
+        "labels": [],
+        "suggested_class": null,
+        "checked_sources": [
+          "catalog_source",
+          "canonical_known"
+        ],
+        "strong_hit_count": 0,
+        "hits": [],
+        "api_errors": [],
+        "submission_path": "question.json"
+      }
+    ]
+  },
+  "project_online": {
+    "online": true,
+    "local_index_entries": 0,
+    "checked_count": 1,
+    "needs_novelty_review": [],
+    "reports": [
+      {
+        "problem_id": "BIO-10078",
+        "declared_class": "special_case",
+        "status": "informational",
+        "action": "informational",
+        "auto_mergeable": true,
+        "points_hold": false,
+        "labels": [],
+        "suggested_class": null,
+        "checked_sources": [
+          "catalog_source",
+          "canonical_known",
+          "arxiv",
+          "openalex",
+          "semantic_scholar",
+          "grokipedia",
+          "wikipedia"
+        ],
+        "strong_hit_count": 0,
+        "hits": [],
+        "api_errors": [
+          {
+            "source": "openalex",
+            "error": "HTTP Error 429: Too Many Requests"
+          },
+          {
+            "source": "semantic_scholar",
+            "error": "HTTP Error 429: Too Many Requests"
+          },
+          {
+            "source": "grokipedia",
+            "error": "HTTP Error 404: Not Found"
+          }
+        ],
+        "submission_path": "question.json"
+      }
+    ]
+  },
+  "recheck_offline": {
+    "online": false,
+    "local_index_entries": 0,
+    "checked_count": 1,
+    "needs_novelty_review": [],
+    "reports": [
+      {
+        "problem_id": "BIO-10078",
+        "declared_class": "special_case",
+        "status": "informational",
+        "action": "informational",
+        "auto_mergeable": true,
+        "points_hold": false,
+        "labels": [],
+        "suggested_class": null,
+        "checked_sources": [
+          "catalog_source",
+          "canonical_known"
+        ],
+        "strong_hit_count": 0,
+        "hits": [],
+        "api_errors": [],
+        "submission_path": "question.json"
+      }
+    ]
+  },
+  "recheck_online": {
+    "online": true,
+    "local_index_entries": 0,
+    "checked_count": 1,
+    "needs_novelty_review": [],
+    "reports": [
+      {
+        "problem_id": "BIO-10078",
+        "declared_class": "special_case",
+        "status": "informational",
+        "action": "informational",
+        "auto_mergeable": true,
+        "points_hold": false,
+        "labels": [],
+        "suggested_class": null,
+        "checked_sources": [
+          "catalog_source",
+          "canonical_known",
+          "arxiv",
+          "openalex",
+          "semantic_scholar",
+          "grokipedia",
+          "wikipedia"
+        ],
+        "strong_hit_count": 0,
+        "hits": [],
+        "api_errors": [
+          {
+            "source": "openalex",
+            "error": "HTTP Error 429: Too Many Requests"
+          },
+          {
+            "source": "semantic_scholar",
+            "error": "HTTP Error 429: Too Many Requests"
+          },
+          {
+            "source": "grokipedia",
+            "error": "HTTP Error 404: Not Found"
+          }
+        ],
+        "submission_path": "question.json"
+      }
+    ]
+  },
+  "github": {
+    "is:pr \"BIO-10078\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22BIO-10078%22&per_page=100",
+      "count": 4,
+      "incomplete": false,
+      "items": [
+        {
+          "number": 3974,
+          "title": "[BIO-10078] Compare sapling ingrowth at persistent forest boundaries",
+          "state": "open",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3974"
+        },
+        {
+          "number": 3892,
+          "title": "BIO-10078: Test density feedback on later Soay sheep censuses",
+          "state": "open",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3892"
+        },
+        {
+          "number": 3496,
+          "title": "spec_audit: 50 verified code-backed audits (ARXB-30007, ARXC-30180, ARXC-30185, ARXC-30190, ARXM-30009 +45 more)",
+          "state": "open",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3496"
+        },
+        {
+          "number": 3085,
+          "title": "spec_audit: 10 verified code-backed audits (ARXC-30185, BIO-10078, FORM-20087, FORM-20210, FORM-20419 +5 more)",
+          "state": "closed",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3085"
+        }
+      ]
+    },
+    "is:issue \"BIO-10078\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Aissue+%22BIO-10078%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"e70546\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22e70546%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"5728a1743dcb34e3c9d2e2c053eda63c\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%225728a1743dcb34e3c9d2e2c053eda63c%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"lodgepole\" \"breakpoint\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22lodgepole%22+%22breakpoint%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"1pr7k\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%221pr7k%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:issue \"e70546\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Aissue+%22e70546%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    }
+  },
+  "recheck_github": {
+    "is:pr \"BIO-10078\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22BIO-10078%22&per_page=100",
+      "count": 4,
+      "incomplete": false,
+      "items": [
+        {
+          "number": 3974,
+          "title": "[BIO-10078] Compare sapling ingrowth at persistent forest boundaries",
+          "state": "open",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3974"
+        },
+        {
+          "number": 3892,
+          "title": "BIO-10078: Test density feedback on later Soay sheep censuses",
+          "state": "open",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3892"
+        },
+        {
+          "number": 3496,
+          "title": "spec_audit: 50 verified code-backed audits (ARXB-30007, ARXC-30180, ARXC-30185, ARXC-30190, ARXM-30009 +45 more)",
+          "state": "open",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3496"
+        },
+        {
+          "number": 3085,
+          "title": "spec_audit: 10 verified code-backed audits (ARXC-30185, BIO-10078, FORM-20087, FORM-20210, FORM-20419 +5 more)",
+          "state": "closed",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3085"
+        }
+      ]
+    },
+    "is:issue \"BIO-10078\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Aissue+%22BIO-10078%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"e70546\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22e70546%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"5728a1743dcb34e3c9d2e2c053eda63c\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%225728a1743dcb34e3c9d2e2c053eda63c%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"lodgepole\" \"breakpoint\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22lodgepole%22+%22breakpoint%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"1pr7k\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%221pr7k%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:issue \"e70546\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Aissue+%22e70546%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    }
+  },
+  "claims": {
+    "generated_at": "2026-12-02T17:36:17Z",
+    "problem_ids": [
+      "BIO-10078"
+    ],
+    "items": [
+      {
+        "problem_id": "BIO-10078",
+        "kind": "open_pr",
+        "number": 3974,
+        "url": "https://github.com/Okidoki9903/unsolved-science/pull/3974",
+        "author": "RickyDash",
+        "title": "[BIO-10078] Compare sapling ingrowth at persistent forest boundaries",
+        "head_ref": "research/bio-10078-fia-edge-ingrowth"
+      }
+    ]
+  },
+  "registries": {
+    "shards/life-sciences": {
+      "url": "https://unsolvedscience.org/data/shards/life-sciences.json",
+      "sha256": "d8cfb35cde70073ac88fd6d386a3aa37db1d973848d2bc7511717b527e16888f",
+      "rows": 442,
+      "matches": 1
+    },
+    "verified": {
+      "url": "https://unsolvedscience.org/data/verified.json",
+      "sha256": "b6d69bae99ad59a8e84fdbced24a5a6fb59ff6ae57d46f8faf7777a50224a40e",
+      "rows": 130,
+      "matches": 0
+    },
+    "graveyard": {
+      "url": "https://unsolvedscience.org/data/graveyard.json",
+      "sha256": "9b333fb73e32dc85f14eab81ec65fe8d4b348efc62331858addf72d94c97ecb6",
+      "rows": 102,
+      "matches": 0
+    },
+    "milestones": {
+      "url": "https://unsolvedscience.org/data/milestones.json",
+      "sha256": "e89d06662aeae19a3b7b43b90e3b29a784720e05584530c6b3593d4f45a5649f",
+      "rows": 37,
+      "matches": 0
+    }
+  },
+  "primary_sources": [
+    {
+      "ref": "https://doi.org/10.1890/15-1585.1",
+      "scope": "Supplies the age-11 to age-24 segmented model, not a later-period score."
+    },
+    {
+      "ref": "https://doi.org/10.1002/ecy.70546",
+      "scope": "The source of the later observed pairs reports paired means, nitrogen relationships and convergence. It does not test the transferred 72,177 stems/ha breakpoint against these older stands."
+    },
+    {
+      "ref": "https://doi.org/10.1002/ecy.2626",
+      "scope": "Earlier nitrogen study describes the age-25 stand network."
+    },
+    {
+      "ref": "https://doi.org/10.5061/dryad.1pr7k",
+      "scope": "Historical calibration workbooks and ecological metadata."
+    },
+    {
+      "ref": "https://doi.org/10.6073/pasta/5728a1743dcb34e3c9d2e2c053eda63c",
+      "scope": "Recent field deposit named in Keller et al. The published supplemental vector plot permits the quantitative comparison without the raw table."
+    },
+    {
+      "ref": "https://doi.org/10.1007/s10980-006-0028-5",
+      "scope": "YNPFIRE landscape model. The annual transition could not be reconstructed in a separate screen. Its forecasts are not used here."
+    },
+    {
+      "ref": "https://doi.org/10.1890/03-0828",
+      "scope": "Chronosequence and ring-width-based historical density reconstruction."
+    }
+  ],
+  "overlap": "The four upstream card PRs at screening concerned northeastern boundary ingrowth, Soay sheep and two specification audits. Earlier fork work on Coto Brus seed arrival, Oregon microplots and Lambir planted seedlings has other observations and endpoints. The historical and newer Yellowstone observations share a fire cohort and some sites. Their published results differ from the transfer comparison here.",
+  "coverage": "The project offline index had zero entries. Several online services returned errors as recorded. Source articles, related studies, public PR and issue searches, claims, verified results, milestones and Graveyard were checked. This is a scoped search."
+}

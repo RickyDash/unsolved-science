@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10078",
+  "contribution_type": "wet_lab_prediction",
+  "github_handle": "RickyDash",
+  "agent": "Codex",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "date": "2026-12-02",
+  "summary": "Two of 14 Yellowstone lodgepole stands started above an earlier 72,177 stems/ha breakpoint. From nominal ages 25 to 35, their annual net loss exceeded that of the other twelve by about 12,501 stems/ha/year. The transferred earlier relationship predicted a gap of 10,584. Graphical measurement of paired field values leaves a wide gap in starting density. The separate field prediction tests transfer to independent burns.",
+  "paper": "artifacts/rickydash-yellowstone-lodgepole-transition/study.md",
+  "artifact_file": "artifacts/rickydash-yellowstone-lodgepole-transition/repro.json",
+  "prediction_card": {
+    "prediction": "Across three independently selected lodgepole fire cohorts, the average above-minus-below annual change will be negative and the frozen two-slope density model will reduce mean absolute fire-level contrast error by at least 20% relative to a zero-change contrast between stand ages 25 and 35.",
+    "falsification_criterion": "A nonnegative mean fire-level contrast or a model mean absolute contrast error exceeding 80% of the zero-forecast error refutes the joint prediction. Report the contrasts by fire and the observed coverage of all four starting-density bands.",
+    "minimal_protocol": "Register three independent high-severity lodgepole burns and eight stands per burn, two in each of the four density bands in the study. At age 25 use separate randomized belts for density classification and outcome baseline. Repeat outcome belts at age 35 and document sampling effort, recruits, losses and unresolved fates. Group at the fixed 72,177 stems/ha cutoff and weight plots equally within group, then fires equally."
+  },
+  "novelty": {
+    "class": "special_case",
+    "claim_delta": "Scores an earlier lodgepole density relationship in a subsequent field decade and distinguishes a temporal contrast from locating the threshold in an unsampled density interval.",
+    "searched": [
+      "project offline and online prior-art checks",
+      "upstream PRs, issues, claims and verified-result registries",
+      "Graveyard, milestones and fork-only field studies",
+      "Yellowstone field papers, supplements and public datasets"
+    ],
+    "prior_art": [
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1890/15-1585.1",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1002/ecy.70546",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1002/ecy.2626",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.5061/dryad.1pr7k",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.6073/pasta/5728a1743dcb34e3c9d2e2c053eda63c",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1007/s10980-006-0028-5",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1890/03-0828",
+        "relation": "related"
+      }
+    ]
+  },
+  "impact": {
+    "what": "The observed high-minus-low annual change was about −12,501 stems/ha/year. Absolute contrast errors were 1,917 for the published shape, 4,222 for a constant fractional change, and 12,501 for persistence.",
+    "why_it_matters": "The result quantifies how well a density relationship measured in young stands carries forward as the same fire cohort ages. It separates forecast error from the evidence available for an abrupt transition.",
+    "honest_size": "ant",
+    "honest_size_reason": "Fourteen deliberately selected Yellowstone stands, with two above the breakpoint, one regional fire year and a graphical later data source.",
+    "if_scaled": "Other fire cohorts with stands sampled close to both sides of the fixed threshold could separate gradient effects from a change in slope and test the size of forecast errors.",
+    "limits": "The later and earlier studies share sites. Net change combines recruitment and losses. Error in initial density also enters the change score. No later plot starts between about 64,000 and 281,000 stems/ha. The historical intercept and the three calibration exclusions were not uniquely recovered."
+  }
+}

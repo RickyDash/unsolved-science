@@ -1,0 +1,198 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10078",
+  "title": "A Yellowstone lodgepole density breakpoint tested on a later decade",
+  "entrypoint": {
+    "script": "analyze.py",
+    "command": "python analyze.py inputs /tmp/yellowstone-later"
+  },
+  "environment": {
+    "python": "3.12.14",
+    "requirements": "requirements.txt",
+    "hardware": "CPU; the independent verifier requires Poppler pdftocairo 25.03.0."
+  },
+  "random_seed": 0,
+  "deterministic_notes": "Both PDF axes are calibrated from four ticks. The original 14 filled marks are preserved individually. No randomization. All omissions are enumerated. The independent verifier uses Poppler rather than MuPDF, raw Excel XML rather than openpyxl, and a direct per-omission score calculation.",
+  "datasets": [
+    {
+      "name": "ECY-107-e70546-s001.pdf",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13640499.1/ECY-107-e70546-s001.pdf",
+      "sha256": "4ee712195b1ec23173d10eaa220e63e37dcefca37d8762affe7d0dd687784d70",
+      "version": "PMC13640499.1, Appendix S1, page 5",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "name": "YNP 1999 Extensive Data Dryad.xlsx",
+      "url": "https://zenodo.org/api/records/4983984/files/YNP%201999%20Extensive%20Data%20Dryad.xlsx/content",
+      "sha256": "eb8bda298ffbe7bcc871f839cf779af178fe23e1f4ebc573e8c43cc2c109a343",
+      "version": "Dryad version 1 (3730), Zenodo record 4983984",
+      "license": "CC0-1.0"
+    },
+    {
+      "name": "YNP 2012 Extensive Data Dryad.xlsx",
+      "url": "https://zenodo.org/api/records/4983984/files/YNP%202012%20Extensive%20Data%20Dryad.xlsx/content",
+      "sha256": "9b9975c11fa3ca0be8b576e5f8286d5816e32a80945e748ac52fb3d861e780cd",
+      "version": "Dryad version 1 (3730), Zenodo record 4983984",
+      "license": "CC0-1.0"
+    },
+    {
+      "name": "README_for_YNP 2012 Extensive Data Dryad.pdf",
+      "url": "https://zenodo.org/api/records/4983984/files/README_for_YNP%202012%20Extensive%20Data%20Dryad.pdf/content",
+      "sha256": "5adec9c134e48189b08586b01ff0505bf663ed32c661ee2e6212074aece4201c",
+      "version": "Dryad version 1 (3730), Zenodo record 4983984",
+      "license": "CC0-1.0"
+    }
+  ],
+  "files": [
+    {
+      "path": "analyze.py",
+      "sha256": "6ebc6f951bd314aadebe1c36d04c6468e40d871698d7a4a51aa60bce41bc1ad3"
+    },
+    {
+      "path": "density-change.png",
+      "sha256": "632f80eedceeac86ef8caa64e5470143c3fa895b07881bc0adc1cfb337d6f9ad"
+    },
+    {
+      "path": "design.md",
+      "sha256": "9e88bbac20de2126085f0addfe3a1fbb0c6902cd012e8549053f9fd6e009d2be"
+    },
+    {
+      "path": "fetch.py",
+      "sha256": "d5e1371731d81bea2527602b8a5f7e46080478a926947ff5fd3e36bd9c9a1838"
+    },
+    {
+      "path": "figure.py",
+      "sha256": "7343d582b62f07f542205c14f81f3c77f70621e0386a0831331a42a46411ae46"
+    },
+    {
+      "path": "inputs/ECY-107-e70546-s001.pdf",
+      "sha256": "4ee712195b1ec23173d10eaa220e63e37dcefca37d8762affe7d0dd687784d70"
+    },
+    {
+      "path": "inputs/earlier-codebook.pdf",
+      "sha256": "5adec9c134e48189b08586b01ff0505bf663ed32c661ee2e6212074aece4201c"
+    },
+    {
+      "path": "inputs/extensive-1999.xlsx",
+      "sha256": "eb8bda298ffbe7bcc871f839cf779af178fe23e1f4ebc573e8c43cc2c109a343"
+    },
+    {
+      "path": "inputs/extensive-2012.xlsx",
+      "sha256": "9b9975c11fa3ca0be8b576e5f8286d5816e32a80945e748ac52fb3d861e780cd"
+    },
+    {
+      "path": "prior-art.json",
+      "sha256": "a79df79a8edb2f15ce2f45a6c46af1da73f8a88039126d08d699e9f8ea8bcb72"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "60077e5d95b4b44c1ff345d2c5f10f5c03c9b3610027a408ef495dc7aba615e3"
+    },
+    {
+      "path": "results/omit_one.csv",
+      "sha256": "ce5addfc6441eced53d184c0a52acedb47f148373221e61d81933efabf298933"
+    },
+    {
+      "path": "results/pairs.csv",
+      "sha256": "c94781447925911626ced4049682f7905f99e0d236f24e35a98e2c49aad27aa0"
+    },
+    {
+      "path": "results/results.json",
+      "sha256": "d8657b87415edf9886a628c3fe4fe8dd02afbc1a3476e958bdac62996526e29c"
+    },
+    {
+      "path": "results/thresholds.csv",
+      "sha256": "50c9d3fdd8d45e1dc453e7dc09daade4a4451a842411fe831f4b57e639f48b5c"
+    },
+    {
+      "path": "results/training.csv",
+      "sha256": "a6616c09c9680ec36caade51b110b35023b8b58171eacd2409f5c5f9983a40de"
+    },
+    {
+      "path": "sources.json",
+      "sha256": "89730c3a1bca75c8d54ea42a19de0f81413f583dbdaa0590dd20ec58a1107065"
+    },
+    {
+      "path": "study.md",
+      "sha256": "231a9f7ceba4b6d3ea3f1fb2fa3782a9c1b4ab208644d95e4c0b2fa2397605d4"
+    },
+    {
+      "path": "verify.py",
+      "sha256": "d3d8edb6a22e0f5f659749dbd5c8de0bdbbcfa7eb8eba74bc4adcab896a5a17f"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "later field plots",
+      "value": 14,
+      "tolerance": 1e-06,
+      "output_file": "results/results.json"
+    },
+    {
+      "metric": "above the fixed break",
+      "value": 2,
+      "tolerance": 1e-06,
+      "output_file": "results/results.json"
+    },
+    {
+      "metric": "at or below the break",
+      "value": 12,
+      "tolerance": 1e-06,
+      "output_file": "results/results.json"
+    },
+    {
+      "metric": "observed annual high-minus-low difference in stems/ha/year",
+      "value": -12501.39748866729,
+      "tolerance": 1e-06,
+      "output_file": "results/results.json"
+    },
+    {
+      "metric": "published-shape annual contrast",
+      "value": -10584.166659968058,
+      "tolerance": 1e-06,
+      "output_file": "results/results.json"
+    },
+    {
+      "metric": "smooth proportional model annual contrast",
+      "value": -8279.521079851385,
+      "tolerance": 1e-06,
+      "output_file": "results/results.json"
+    },
+    {
+      "metric": "upper group mean annual change",
+      "value": -12674.870768229763,
+      "tolerance": 1e-06,
+      "output_file": "results/results.json"
+    },
+    {
+      "metric": "lower group mean annual change",
+      "value": -173.47327956247318,
+      "tolerance": 1e-06,
+      "output_file": "results/results.json"
+    },
+    {
+      "metric": "contrast in mean percentage change",
+      "value": -35.53802656335095,
+      "tolerance": 1e-06,
+      "output_file": "results/results.json"
+    },
+    {
+      "metric": "historical omissions examined",
+      "value": 59640,
+      "tolerance": 1e-06,
+      "output_file": "results/results.json"
+    },
+    {
+      "metric": "minimum possible conditional mean absolute error",
+      "value": 4087.440042909984,
+      "tolerance": 1e-06,
+      "output_file": "results/results.json"
+    },
+    {
+      "metric": "maximum possible conditional mean absolute error",
+      "value": 5485.821874616142,
+      "tolerance": 1e-06,
+      "output_file": "results/results.json"
+    }
+  ]
+}
