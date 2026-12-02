@@ -68,4 +68,21 @@ theorem triple_collision_bound (ps : List Rat) (hp : ∀ p ∈ ps, 0 ≤ p) :
   have h₃ := Rat.mul_le_mul_of_nonneg_right hs (Rat.mul_nonneg hq hq)
   grind
 
+/-- Sum of floor(10^6/i) through n. Division rounds down in Nat. -/
+def harmonicGrid : Nat → Nat
+  | 0 => 0
+  | n+1 => harmonicGrid n + 1000000/(n+1)
+
+/-- Exact, outward-rounded finite inputs for the maximal-atom exponential gap. -/
+theorem harmonic_grid_certificate :
+    1000000 ≤ harmonicGrid 1 ∧ 1833000 ≤ harmonicGrid 3 ∧
+    2592000 ≤ harmonicGrid 7 ∧ 3318000 ≤ harmonicGrid 15 ∧
+    4027000 ≤ harmonicGrid 31 ∧ 4728000 ≤ harmonicGrid 63 ∧
+    5425000 ≤ harmonicGrid 127 := by decide
+
+/-- After taking a 64th power, the product test is entirely integral. -/
+theorem strict_atom_product :
+    (1000:Nat)^127 * 100^64 <
+    1000^64 * 1833^32 * 2592^16 * 3318^8 * 4027^4 * 4728^2 * 5425 * 43^64 := by decide
+
 end RepeatedClade

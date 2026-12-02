@@ -1,0 +1,16 @@
+{
+  "harmonic_grid_denominator": 1000000,
+  "margins_in_grid_units": [
+    0,
+    333,
+    856,
+    226,
+    237,
+    245,
+    283
+  ],
+  "squared_unordered_atom_rate_upper": "43/100",
+  "squared_ordered_atom_rate_upper": "43/400",
+  "exact_factorial_moments": 26,
+  "leaf_deletions": 17576
+}

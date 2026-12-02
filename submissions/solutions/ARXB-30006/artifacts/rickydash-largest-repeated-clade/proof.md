@@ -83,6 +83,8 @@ This gives $b_m\ge t_m$ for $m\ge N$ by the companion lower induction. Its remov
 
 The shipped integer calculation checks these hypotheses for $N=7500$ at the two rational rates in the table. All arithmetic rounds outward on the grid $10^{-18}$. At the upper rate the margin in the cap is greater than 4.41 and the margin in the partial sum is greater than 3.74. At the lower rate the induction margin exceeds 3.37. Exact rational margins are in `checks.json`.
 
+The accompanying note derives a Poisson law for the number of matching pairs at a specified size and realizes every positive limiting intensity. [Poisson law and finite certificate](poisson.md)
+
 ## Reproduction and limits
 
 With standard-library Python, run in this artifact directory

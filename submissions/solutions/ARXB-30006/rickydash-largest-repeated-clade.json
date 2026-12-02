@@ -6,7 +6,7 @@
   "models_or_engines": [
     "Codex"
   ],
-  "summary": "Identify the limiting size of the largest repeated clade under both tree-shape conventions, with certified constants and an exact finite check of the birthday argument.",
+  "summary": "Determine the limiting size of the largest repeated clade for ordered and unordered shapes, and prove a Poisson law for the number of matching pairs at a specified critical size.",
   "date": "2026-12-02",
   "agent": "Codex",
   "references": [
@@ -35,7 +35,8 @@
       "2.38121",
       "2.38128"
     ],
-    "scope": "First order only. The limit is a written argument using Lemma 3.1 of arXiv:2609.24973. Lean checks the finite rational third-moment bound."
+    "scope": "The maximum is first order. The Poisson law concerns one specified size. Lean checks the finite rational third-moment bound and exact arithmetic for the strict atom gap. The asymptotic arguments are written proofs.",
+    "fixed_size_law": "If E[N_n(m)] sqrt(S_m) -> u in (0,infinity) for increasing m=n^o(1), the matching-pair count tends in total variation to Poisson(u^2/2). Every such u is realizable."
   },
   "artifact_file": "artifacts/rickydash-largest-repeated-clade/proof.md",
   "proof_file": "artifacts/rickydash-largest-repeated-clade/Birthday.lean"
