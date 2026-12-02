@@ -1,0 +1,34 @@
+[
+  {
+    "name": "Seed_Rain_2012-2013.csv",
+    "url": "https://zenodo.org/api/records/4731122/files/Seed_Rain_2012-2013.csv/content",
+    "version": "Dryad v1, Zenodo record 4731122",
+    "doi": "https://doi.org/10.7291/D18Q3G",
+    "license": "CC0-1.0",
+    "sha256": "a8f47fca52cc6858a61a09a92fc04bed12847eade840a2d2e40f777b59bf46b5"
+  },
+  {
+    "name": "Readme_-_Seed_rain_2012-2013.txt",
+    "url": "https://zenodo.org/api/records/4731122/files/Readme_-_Seed_rain_2012-2013.txt/content",
+    "version": "Dryad v1, Zenodo record 4731122",
+    "doi": "https://doi.org/10.7291/D18Q3G",
+    "license": "CC0-1.0",
+    "sha256": "6f189ef6455fe65dbd54280269abc20f68a292e5a4318fba1a0d496c88375637"
+  },
+  {
+    "name": "Readme_-_Recruits_2015.txt",
+    "url": "https://zenodo.org/api/records/4731098/files/Readme_-_Recruits_2015.txt/content",
+    "version": "Dryad v1, Zenodo record 4731098",
+    "doi": "https://doi.org/10.7291/D1FD49",
+    "license": "CC0-1.0",
+    "sha256": "73a828bd66ee35a37bfc8bd278545ab725819a2c40e37de2d188639e23b6ae7f"
+  },
+  {
+    "name": "Tree_recruits_2015.csv",
+    "url": "https://zenodo.org/api/records/4731098/files/Tree_recruits_2015.csv/content",
+    "version": "Dryad v1, Zenodo record 4731098",
+    "doi": "https://doi.org/10.7291/D1FD49",
+    "license": "CC0-1.0",
+    "sha256": "9a4202de3895461ffece5910a694723aab5971a1c2144cafc4a3527cbfc99dba"
+  }
+]

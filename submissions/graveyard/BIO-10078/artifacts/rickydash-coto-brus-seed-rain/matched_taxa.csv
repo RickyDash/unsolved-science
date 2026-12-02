@@ -1,0 +1,12 @@
+code,seed_genus,seed_species,seed_form,recruit_code
+ACNARB,Acnistus,arborescens,TREE,ACN_ARB
+ALCLAT,Alchornea,latifolia,TREE,ALC_LAT
+ALLPSI,Allophylus,psilospermus,TREE,ALL_PSI
+CEDTON,Cedrela,tonduzii,TREE,CED_TON
+CESSCH,Cestrum,schelchtenalii,SHRUB,CES_SCH
+GORFRU,Gordonia,fruticosa,TREE,GOR_FRU
+PERAME,Persea,americana,TREE,PER_AME
+PSEGLA,Pseudolmedia,glabrata,TREE,PSE_GLA
+PSIGUA,Psidium,guajava,TREE,PSI_GUA
+SENPAP,Senna,papillosa,TREE,SEN_PAP
+VIBCOS,Viburnum,costaricanum,TREE,VIB_COS

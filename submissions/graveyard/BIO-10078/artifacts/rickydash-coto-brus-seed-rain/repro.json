@@ -1,0 +1,110 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10078",
+  "title": "A within-plot comparison of archived seed catches and later standing seedlings in Coto Brus",
+  "entrypoint": {
+    "script": "analyze.py",
+    "command": "python analyze.py --out-dir /tmp/coto-local"
+  },
+  "environment": {
+    "python": "3.12.14",
+    "requirements": "requirements.txt",
+    "hardware": "CPU"
+  },
+  "random_seed": 0,
+  "deterministic_notes": "Full eligible set of fixed stations with observed sampling records. Fixed matching and weights, no random simulation.",
+  "datasets": [
+    {
+      "name": "Seed_Rain_2012-2013.csv",
+      "url": "https://zenodo.org/api/records/4731122/files/Seed_Rain_2012-2013.csv/content",
+      "version": "Dryad v1, Zenodo record 4731122",
+      "license": "CC0-1.0",
+      "sha256": "a8f47fca52cc6858a61a09a92fc04bed12847eade840a2d2e40f777b59bf46b5"
+    },
+    {
+      "name": "Readme_-_Seed_rain_2012-2013.txt",
+      "url": "https://zenodo.org/api/records/4731122/files/Readme_-_Seed_rain_2012-2013.txt/content",
+      "version": "Dryad v1, Zenodo record 4731122",
+      "license": "CC0-1.0",
+      "sha256": "6f189ef6455fe65dbd54280269abc20f68a292e5a4318fba1a0d496c88375637"
+    },
+    {
+      "name": "Readme_-_Recruits_2015.txt",
+      "url": "https://zenodo.org/api/records/4731098/files/Readme_-_Recruits_2015.txt/content",
+      "version": "Dryad v1, Zenodo record 4731098",
+      "license": "CC0-1.0",
+      "sha256": "73a828bd66ee35a37bfc8bd278545ab725819a2c40e37de2d188639e23b6ae7f"
+    },
+    {
+      "name": "Tree_recruits_2015.csv",
+      "url": "https://zenodo.org/api/records/4731098/files/Tree_recruits_2015.csv/content",
+      "version": "Dryad v1, Zenodo record 4731098",
+      "license": "CC0-1.0",
+      "sha256": "9a4202de3895461ffece5910a694723aab5971a1c2144cafc4a3527cbfc99dba"
+    }
+  ],
+  "files": [
+    {
+      "path": "analyze.py",
+      "sha256": "5130d6e0095612ea7a69aac7af0f67e55141e7d66e0be746e4975f37b7c6cd58"
+    },
+    {
+      "path": "assessment.json",
+      "sha256": "4ef0e5f23fde3f971d169fd97d7b5368e0dbd5e5187d02af1370a7ba736ed754"
+    },
+    {
+      "path": "check.py",
+      "sha256": "9073f2dcd315182c3f54249ac71425d169860a4c7a917c8c450b140d5359e6ac"
+    },
+    {
+      "path": "contrasts.csv",
+      "sha256": "7858a9ec856454a3d9698662720b623ef661f7d00bfe404d89792cb9fb2a9421"
+    },
+    {
+      "path": "design.txt",
+      "sha256": "71d986c397a4b3c41ce907bb139cb2ba452871c29030e160f4a1fd4bbc951ef5"
+    },
+    {
+      "path": "matched_taxa.csv",
+      "sha256": "a51160112945a66d00d9b8962c4ad6187c1093abe721a0cf89c0eb998886926c"
+    },
+    {
+      "path": "metrics.json",
+      "sha256": "4e4da46d50cb1cedac60fa71c6e43d3d692f0015e04b7a12e654a04a1559bd86"
+    },
+    {
+      "path": "prior-art.json",
+      "sha256": "aa2ff3c8986aab71e0e117dc6c6d7e939175223be1ec614dceac6129bef1a83c"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "7bd6b8946940b79948c548c8048e545684b91c8edc9444d8dfc0c8f76a97c0a7"
+    },
+    {
+      "path": "source_tables.zip",
+      "sha256": "d8c9ed227e99c4ceb5cee1c3e9048e0f61d57b36dddc2ecf9e5cb5537fd70638"
+    },
+    {
+      "path": "sources.json",
+      "sha256": "ed9995812a29f8416dcbaabf8f70e698534e47cd559e497b05dbdd569a87a520"
+    },
+    {
+      "path": "study.md",
+      "sha256": "9f3567ef829b78689e6d62a6beba17abc683b2ea2be93c06a286e9b9fe4c2a3a"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "Primary site-weighted seedling density difference per 100 square metres",
+      "value": -0.07812499999999999,
+      "tolerance": 1e-09,
+      "output_file": "metrics.json"
+    },
+    {
+      "metric": "Primary strata with zero seedlings throughout",
+      "value": 23,
+      "tolerance": 0,
+      "output_file": "metrics.json"
+    }
+  ]
+}

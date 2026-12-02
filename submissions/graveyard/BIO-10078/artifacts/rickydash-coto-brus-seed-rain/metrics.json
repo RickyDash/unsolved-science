@@ -1,0 +1,574 @@
+{
+  "complete_station_groups": [
+    [
+      "BB",
+      "C",
+      "N"
+    ],
+    [
+      "BB",
+      "I",
+      "L"
+    ],
+    [
+      "BB",
+      "I",
+      "M"
+    ],
+    [
+      "BB",
+      "P",
+      "N"
+    ],
+    [
+      "EC",
+      "I",
+      "L"
+    ],
+    [
+      "EC",
+      "I",
+      "M"
+    ],
+    [
+      "EC",
+      "P",
+      "N"
+    ],
+    [
+      "GN",
+      "I",
+      "L"
+    ],
+    [
+      "GN",
+      "P",
+      "N"
+    ],
+    [
+      "HB",
+      "C",
+      "N"
+    ],
+    [
+      "HB",
+      "I",
+      "L"
+    ],
+    [
+      "HB",
+      "I",
+      "M"
+    ],
+    [
+      "HB",
+      "P",
+      "N"
+    ],
+    [
+      "JG",
+      "C",
+      "N"
+    ],
+    [
+      "JG",
+      "I",
+      "L"
+    ],
+    [
+      "JG",
+      "I",
+      "M"
+    ],
+    [
+      "JG",
+      "P",
+      "N"
+    ],
+    [
+      "LL",
+      "I",
+      "L"
+    ],
+    [
+      "LL",
+      "I",
+      "M"
+    ],
+    [
+      "LL",
+      "P",
+      "N"
+    ],
+    [
+      "MM",
+      "I",
+      "L"
+    ],
+    [
+      "MM",
+      "I",
+      "M"
+    ],
+    [
+      "MM",
+      "P",
+      "N"
+    ],
+    [
+      "OM",
+      "I",
+      "L"
+    ],
+    [
+      "OM",
+      "I",
+      "M"
+    ],
+    [
+      "OM",
+      "P",
+      "N"
+    ],
+    [
+      "RS",
+      "C",
+      "N"
+    ],
+    [
+      "RS",
+      "I",
+      "L"
+    ],
+    [
+      "RS",
+      "I",
+      "M"
+    ],
+    [
+      "RS",
+      "P",
+      "N"
+    ],
+    [
+      "SG",
+      "C",
+      "N"
+    ],
+    [
+      "SG",
+      "I",
+      "L"
+    ],
+    [
+      "SG",
+      "I",
+      "M"
+    ],
+    [
+      "SG",
+      "P",
+      "N"
+    ]
+  ],
+  "panels": {
+    "island_tree": {
+      "all_zero_strata": 13,
+      "equal_site": {
+        "density_difference": 3.125,
+        "negative_density": 0.0,
+        "occurrence_difference": 0.0625,
+        "positive_density": 3.125
+      },
+      "equal_stratum": {
+        "density_difference": 3.5714285714285716,
+        "negative_density": 0.0,
+        "occurrence_difference": 0.07142857142857142,
+        "positive_density": 3.5714285714285716
+      },
+      "leave_one_site_out_density_range": [
+        0.0,
+        3.5714285714285716
+      ],
+      "plots": 8,
+      "positive_sites": 1,
+      "site_effects": {
+        "BB": {
+          "density_difference": 0.0,
+          "negative_density": 0.0,
+          "occurrence_difference": 0.0,
+          "positive_density": 0.0
+        },
+        "HB": {
+          "density_difference": 0.0,
+          "negative_density": 0.0,
+          "occurrence_difference": 0.0,
+          "positive_density": 0.0
+        },
+        "JG": {
+          "density_difference": 25.0,
+          "negative_density": 0.0,
+          "occurrence_difference": 0.5,
+          "positive_density": 25.0
+        },
+        "LL": {
+          "density_difference": 0.0,
+          "negative_density": 0.0,
+          "occurrence_difference": 0.0,
+          "positive_density": 0.0
+        },
+        "MM": {
+          "density_difference": 0.0,
+          "negative_density": 0.0,
+          "occurrence_difference": 0.0,
+          "positive_density": 0.0
+        },
+        "OM": {
+          "density_difference": 0.0,
+          "negative_density": 0.0,
+          "occurrence_difference": 0.0,
+          "positive_density": 0.0
+        },
+        "RS": {
+          "density_difference": 0.0,
+          "negative_density": 0.0,
+          "occurrence_difference": 0.0,
+          "positive_density": 0.0
+        },
+        "SG": {
+          "density_difference": 0.0,
+          "negative_density": 0.0,
+          "occurrence_difference": 0.0,
+          "positive_density": 0.0
+        }
+      },
+      "sites": 8,
+      "strata": 14,
+      "taxa": [
+        "ALCLAT",
+        "PSEGLA",
+        "PSIGUA",
+        "VIBCOS"
+      ],
+      "zero_sites": 7
+    },
+    "natural_regeneration_tree": {
+      "all_zero_strata": 7,
+      "equal_site": {
+        "density_difference": 0.6666666666666667,
+        "negative_density": 0.0,
+        "occurrence_difference": 0.13333333333333333,
+        "positive_density": 0.6666666666666667
+      },
+      "equal_stratum": {
+        "density_difference": 0.4166666666666667,
+        "negative_density": 0.0,
+        "occurrence_difference": 0.08333333333333333,
+        "positive_density": 0.4166666666666667
+      },
+      "leave_one_site_out_density_range": [
+        0.0,
+        0.8333333333333334
+      ],
+      "plots": 5,
+      "positive_sites": 1,
+      "site_effects": {
+        "BB": {
+          "density_difference": 3.3333333333333335,
+          "negative_density": 0.0,
+          "occurrence_difference": 0.6666666666666666,
+          "positive_density": 3.3333333333333335
+        },
+        "HB": {
+          "density_difference": 0.0,
+          "negative_density": 0.0,
+          "occurrence_difference": 0.0,
+          "positive_density": 0.0
+        },
+        "JG": {
+          "density_difference": 0.0,
+          "negative_density": 0.0,
+          "occurrence_difference": 0.0,
+          "positive_density": 0.0
+        },
+        "RS": {
+          "density_difference": 0.0,
+          "negative_density": 0.0,
+          "occurrence_difference": 0.0,
+          "positive_density": 0.0
+        },
+        "SG": {
+          "density_difference": 0.0,
+          "negative_density": 0.0,
+          "occurrence_difference": 0.0,
+          "positive_density": 0.0
+        }
+      },
+      "sites": 5,
+      "strata": 8,
+      "taxa": [
+        "ALCLAT",
+        "GORFRU",
+        "PSIGUA",
+        "SENPAP"
+      ],
+      "zero_sites": 4
+    },
+    "plantation_tree": {
+      "all_zero_strata": 16,
+      "equal_site": {
+        "density_difference": -0.6770833333333334,
+        "negative_density": 0.78125,
+        "occurrence_difference": -0.07291666666666667,
+        "positive_density": 0.10416666666666667
+      },
+      "equal_stratum": {
+        "density_difference": -0.2631578947368421,
+        "negative_density": 0.39473684210526316,
+        "occurrence_difference": -0.02631578947368421,
+        "positive_density": 0.13157894736842105
+      },
+      "leave_one_site_out_density_range": [
+        -0.8928571428571429,
+        -0.05952380952380952
+      ],
+      "plots": 8,
+      "positive_sites": 1,
+      "site_effects": {
+        "BB": {
+          "density_difference": -5.0,
+          "negative_density": 5.0,
+          "occurrence_difference": -0.5,
+          "positive_density": 0.0
+        },
+        "GN": {
+          "density_difference": 0.0,
+          "negative_density": 0.0,
+          "occurrence_difference": 0.0,
+          "positive_density": 0.0
+        },
+        "HB": {
+          "density_difference": 0.0,
+          "negative_density": 0.0,
+          "occurrence_difference": 0.0,
+          "positive_density": 0.0
+        },
+        "JG": {
+          "density_difference": 0.0,
+          "negative_density": 0.0,
+          "occurrence_difference": 0.0,
+          "positive_density": 0.0
+        },
+        "LL": {
+          "density_difference": 0.8333333333333334,
+          "negative_density": 0.0,
+          "occurrence_difference": 0.16666666666666666,
+          "positive_density": 0.8333333333333334
+        },
+        "OM": {
+          "density_difference": 0.0,
+          "negative_density": 0.0,
+          "occurrence_difference": 0.0,
+          "positive_density": 0.0
+        },
+        "RS": {
+          "density_difference": -1.25,
+          "negative_density": 1.25,
+          "occurrence_difference": -0.25,
+          "positive_density": 0.0
+        },
+        "SG": {
+          "density_difference": 0.0,
+          "negative_density": 0.0,
+          "occurrence_difference": 0.0,
+          "positive_density": 0.0
+        }
+      },
+      "sites": 8,
+      "strata": 19,
+      "taxa": [
+        "ALCLAT",
+        "CEDTON",
+        "GORFRU",
+        "PERAME",
+        "PSEGLA",
+        "PSIGUA",
+        "SENPAP",
+        "VIBCOS"
+      ],
+      "zero_sites": 5
+    },
+    "primary": {
+      "all_zero_strata": 23,
+      "equal_site": {
+        "density_difference": -0.07812499999999999,
+        "negative_density": 0.390625,
+        "occurrence_difference": 0.015624999999999997,
+        "positive_density": 0.3125
+      },
+      "equal_stratum": {
+        "density_difference": -0.06172839506172839,
+        "negative_density": 0.2777777777777778,
+        "occurrence_difference": 0.006172839506172838,
+        "positive_density": 0.2160493827160494
+      },
+      "leave_one_site_out_density_range": [
+        -0.20833333333333331,
+        0.029761904761904767
+      ],
+      "plots": 13,
+      "positive_sites": 1,
+      "site_effects": {
+        "BB": {
+          "density_difference": -0.8333333333333333,
+          "negative_density": 2.5,
+          "occurrence_difference": 0.08333333333333331,
+          "positive_density": 1.6666666666666667
+        },
+        "GN": {
+          "density_difference": 0.0,
+          "negative_density": 0.0,
+          "occurrence_difference": 0.0,
+          "positive_density": 0.0
+        },
+        "HB": {
+          "density_difference": 0.0,
+          "negative_density": 0.0,
+          "occurrence_difference": 0.0,
+          "positive_density": 0.0
+        },
+        "JG": {
+          "density_difference": 0.0,
+          "negative_density": 0.0,
+          "occurrence_difference": 0.0,
+          "positive_density": 0.0
+        },
+        "LL": {
+          "density_difference": 0.8333333333333334,
+          "negative_density": 0.0,
+          "occurrence_difference": 0.16666666666666666,
+          "positive_density": 0.8333333333333334
+        },
+        "OM": {
+          "density_difference": 0.0,
+          "negative_density": 0.0,
+          "occurrence_difference": 0.0,
+          "positive_density": 0.0
+        },
+        "RS": {
+          "density_difference": -0.625,
+          "negative_density": 0.625,
+          "occurrence_difference": -0.125,
+          "positive_density": 0.0
+        },
+        "SG": {
+          "density_difference": 0.0,
+          "negative_density": 0.0,
+          "occurrence_difference": 0.0,
+          "positive_density": 0.0
+        }
+      },
+      "sites": 8,
+      "strata": 27,
+      "taxa": [
+        "ALCLAT",
+        "CEDTON",
+        "GORFRU",
+        "PERAME",
+        "PSEGLA",
+        "PSIGUA",
+        "SENPAP",
+        "VIBCOS"
+      ],
+      "zero_sites": 5
+    },
+    "standard_woody": {
+      "all_zero_strata": 23,
+      "equal_site": {
+        "density_difference": -0.07812499999999999,
+        "negative_density": 0.390625,
+        "occurrence_difference": 0.015624999999999997,
+        "positive_density": 0.3125
+      },
+      "equal_stratum": {
+        "density_difference": -0.06172839506172839,
+        "negative_density": 0.2777777777777778,
+        "occurrence_difference": 0.006172839506172838,
+        "positive_density": 0.2160493827160494
+      },
+      "leave_one_site_out_density_range": [
+        -0.20833333333333331,
+        0.029761904761904767
+      ],
+      "plots": 13,
+      "positive_sites": 1,
+      "site_effects": {
+        "BB": {
+          "density_difference": -0.8333333333333333,
+          "negative_density": 2.5,
+          "occurrence_difference": 0.08333333333333331,
+          "positive_density": 1.6666666666666667
+        },
+        "GN": {
+          "density_difference": 0.0,
+          "negative_density": 0.0,
+          "occurrence_difference": 0.0,
+          "positive_density": 0.0
+        },
+        "HB": {
+          "density_difference": 0.0,
+          "negative_density": 0.0,
+          "occurrence_difference": 0.0,
+          "positive_density": 0.0
+        },
+        "JG": {
+          "density_difference": 0.0,
+          "negative_density": 0.0,
+          "occurrence_difference": 0.0,
+          "positive_density": 0.0
+        },
+        "LL": {
+          "density_difference": 0.8333333333333334,
+          "negative_density": 0.0,
+          "occurrence_difference": 0.16666666666666666,
+          "positive_density": 0.8333333333333334
+        },
+        "OM": {
+          "density_difference": 0.0,
+          "negative_density": 0.0,
+          "occurrence_difference": 0.0,
+          "positive_density": 0.0
+        },
+        "RS": {
+          "density_difference": -0.625,
+          "negative_density": 0.625,
+          "occurrence_difference": -0.125,
+          "positive_density": 0.0
+        },
+        "SG": {
+          "density_difference": 0.0,
+          "negative_density": 0.0,
+          "occurrence_difference": 0.0,
+          "positive_density": 0.0
+        }
+      },
+      "sites": 8,
+      "strata": 27,
+      "taxa": [
+        "ALCLAT",
+        "CEDTON",
+        "GORFRU",
+        "PERAME",
+        "PSEGLA",
+        "PSIGUA",
+        "SENPAP",
+        "VIBCOS"
+      ],
+      "zero_sites": 5
+    }
+  },
+  "source_rows": {
+    "recruits": 4274,
+    "seeds": 6563
+  }
+}

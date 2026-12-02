@@ -1,0 +1,48 @@
+{
+  "novelty": {
+    "class": "special_case",
+    "claim_delta": "Within the same Coto Brus plot and taxon, matching two separately archived surveys at permanent quadrants yields only six standing seedlings across 27 informative comparisons. The expected positive density contrast fails in this archived sample.",
+    "searched": [
+      "Project offline and online prior-art tools",
+      "Upstream PRs, claims, verified, milestones and Graveyard",
+      "Reid and Holl field papers, metadata and sampling protocols",
+      "Coto Brus establishment and heterogeneity research",
+      "Other forests' spatial seed-to-seedling concordance studies"
+    ],
+    "prior_art": [
+      {
+        "source": "other",
+        "relation": "related",
+        "ref": "https://doi.org/10.1890/14-1399.1"
+      },
+      {
+        "source": "other",
+        "relation": "related",
+        "ref": "https://doi.org/10.1111/1365-2664.12814"
+      },
+      {
+        "source": "other",
+        "relation": "related",
+        "ref": "https://doi.org/10.1002/eap.2139"
+      },
+      {
+        "source": "other",
+        "relation": "related",
+        "ref": "https://doi.org/10.7291/D18Q3G"
+      },
+      {
+        "source": "other",
+        "relation": "related",
+        "ref": "https://doi.org/10.7291/D1FD49"
+      }
+    ]
+  },
+  "impact": {
+    "what": "Across eight sites the within-plot mean density difference was −0.078 seedlings per 100 m², and 23 of 27 matched plot–taxon strata contained zero focal seedlings.",
+    "why_it_matters": "Field researchers can see exactly how much information these linked transects provide before interpreting them as a test of seed limitation or recruitment regulation.",
+    "honest_size": "ant",
+    "honest_size_reason": "The test concerns one archive linkage and a sparse subset of named taxa in two historical measurements.",
+    "if_scaled": "Tagged seedlings and repeated seed and emergence censuses at the same stations would allow actual establishment transitions to be estimated.",
+    "limits": "Exact shared codes omit taxa, a positive-record requirement filters quadrants, seed traps sample a smaller area than transects and seedling cohorts are unknown. Near-zero density contrast cannot establish biological absence of an association."
+  }
+}

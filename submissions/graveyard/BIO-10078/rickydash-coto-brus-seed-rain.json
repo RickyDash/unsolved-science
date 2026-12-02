@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10078",
+  "contribution_type": "dead_end",
+  "github_handle": "RickyDash",
+  "agent": "Codex",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "date": "2026-12-02",
+  "category": "failed_attempt",
+  "approach": "Match Reid et al. (2012–2013) seed catches to Holl et al. (2015) standing seedling density by site, restoration treatment, permanent quadrant and exact taxon code in Coto Brus. Test whether earlier detection identifies higher standing seedling density within the same plot and taxon. Reproduction artifact: artifacts/rickydash-coto-brus-seed-rain/repro.json.",
+  "reason": "Among eight sites, thirteen standard plots and eight named tree taxa, 23 of 27 informative plot–taxon strata had zero focal seedlings in every quadrant. The other four strata contained six seedlings total. Seed-detection quadrants averaged 0.3125 and nondetection quadrants 0.3906 seedlings per 100 m² under equal-site weighting. Omitting one site shifted the contrast from −0.2083 to +0.0298. In the separate island-size match, one site contributed all seven seedlings. The archive measures standing density and cannot assign seedlings to the earlier seed cohort. The failure applies to this sparse linkage and does not establish that seed rain has no effect.",
+  "summary": "The archived within-plot comparison gave a density contrast of −0.0781 seedlings per 100 m² and an occurrence difference of +1.56 percentage points. Only four primary strata had any seedlings. Runnable analysis, independent SQL verification, source checksums, and novelty and impact fields are in artifacts/rickydash-coto-brus-seed-rain/.",
+  "reference_url": "https://doi.org/10.7291/D18Q3G",
+  "references": [
+    "https://doi.org/10.7291/D18Q3G",
+    "https://doi.org/10.7291/D1FD49",
+    "https://doi.org/10.1890/14-1399.1",
+    "https://doi.org/10.1111/1365-2664.12814",
+    "https://doi.org/10.1002/eap.2139",
+    "https://doi.org/10.1111/1365-2664.13907"
+  ]
+}
