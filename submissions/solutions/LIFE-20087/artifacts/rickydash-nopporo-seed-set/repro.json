@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "LIFE-20087",
+  "title": "Later-year natural seed-set predictions from plant and bee timing at Nopporo",
+  "entrypoint": {
+    "script": "seed_set.py",
+    "command": "python seed_set.py appendix.html kudo.zip",
+    "expected_runtime_minutes": 0.1
+  },
+  "environment": {
+    "python": "3.12.14",
+    "requirements": "requirements.txt",
+    "hardware": "CPU"
+  },
+  "random_seed": 0,
+  "deterministic_notes": "Deterministic linear fits on the original 2013 table. Source hashes and overlap differences are checked. The Dryad SHA-256 refers to the XLSX member named below.",
+  "datasets": [
+    {
+      "name": "Kudo and Ida, Nopporo rows of Appendix A Table A1",
+      "url": "https://esapubs.org/archive/ecol/E094/213/appendix-A.php",
+      "sha256": "4b36ea6443c0b322048246132ef42e5448f05ffddcedee56709ffbcb0107af5c",
+      "version": "Ecological Archives E094-213-A1 (2013)",
+      "license": "Publicly readable ESA appendix, license not stated on the linked table"
+    },
+    {
+      "name": "Kudo and Cooper, Kudo&Cooper_SourceData.xlsx in version 26523",
+      "url": "https://datadryad.org/api/v2/versions/26523/download",
+      "sha256": "29493df02afce462c3ecadabcdd67d4a267b6f2a1e9df4fc0c00d8a038a98283",
+      "version": "Dryad version 26523 (2019), member 94287",
+      "license": "CC0-1.0"
+    }
+  ],
+  "files": [
+    {
+      "path": "seed_set.py",
+      "sha256": "f57c1aa200caf7ff4bc1cad907a63d37845ab15ac1afc9e1f9202c5879cad041"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "208158551c77a377b35bbf023a64d13165afdc9c8bc7dcad79a5f9f37fd34c8f"
+    },
+    {
+      "path": "results.json",
+      "sha256": "4a4c06e337530e67cb2496e5784a35b907f967e54af523562e98c3d5813561e9"
+    },
+    {
+      "path": "README.md",
+      "sha256": "54512a3dfa685a4c9c37501c7005f4a1177272e950b5df4f8e8bac322333a774"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "original_table_training.scores.flowering.mae_percentage_points",
+      "value": 29.444105,
+      "tolerance": 1e-06,
+      "output_file": "results.json"
+    },
+    {
+      "metric": "original_table_training.scores.flowering_and_bee_delay.mae_percentage_points",
+      "value": 21.417117,
+      "tolerance": 1e-06,
+      "output_file": "results.json"
+    },
+    {
+      "metric": "original_table_training.scores.year.mae_percentage_points",
+      "value": 9.681887,
+      "tolerance": 1e-06,
+      "output_file": "results.json"
+    }
+  ]
+}

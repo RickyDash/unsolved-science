@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "LIFE-20087",
+  "contribution_type": "reduction",
+  "github_handle": "RickyDash",
+  "models_or_engines": [
+    "Python 3.12, NumPy 2.3.5"
+  ],
+  "summary": "At Nopporo, adding recorded queen-bee timing to flowering lowered later-year natural seed-set MAE from 29.44 to 21.42 percentage points in five years. A calendar-year trend scored 9.68 points on those same years.",
+  "date": "2026-12-02",
+  "agent": "Codex",
+  "artifact_file": "artifacts/rickydash-nopporo-seed-set/repro.json",
+  "reduction": {
+    "target": "Missing reproductive-outcome check for the LIFE-20087 climate-monitoring comparison on the RMBL and ITEX fork branches",
+    "argument": "Train eight simple predictors on the original 1999–2012 archive of Nopporo seed-set observations, with 13 nonmissing annual rates. Freeze the training data and score the five subsequent observations through 2017 from the extended archive. Adding bee delay to flowering lowered error in four years and raised it in one. A linear year trend scored better than the joint timing model. The test spans one population, conditional on observed event dates. It cannot establish stable long-term trends, spatial transfer or a pollination effect. Dates for two overlapping years differ between archive editions, with similar results after retraining on the revised dates."
+  },
+  "references": [
+    "https://doi.org/10.1890/12-2003.1",
+    "https://esapubs.org/archive/ecol/E094/213/appendix-A.php",
+    "https://doi.org/10.1098/rspb.2019.0573",
+    "https://doi.org/10.5061/dryad.q4fm37m",
+    "https://github.com/Okidoki9903/unsolved-science/pull/44",
+    "https://github.com/RickyDash/unsolved-science/tree/submit/life-20087-rickydash-rmbl-flowering-snowmelt",
+    "https://github.com/RickyDash/unsolved-science/tree/submit/life-20087-rickydash-itex-flowering-snowfree"
+  ]
+}

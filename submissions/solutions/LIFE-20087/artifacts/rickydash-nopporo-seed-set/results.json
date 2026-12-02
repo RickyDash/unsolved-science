@@ -1,0 +1,319 @@
+{
+  "source_comparison": {
+    "overlapping_years": 14,
+    "discrepancies_2013_table_then_2019_sheet": {
+      "2010": {
+        "bee": [
+          116,
+          117
+        ],
+        "delay": [
+          -1,
+          0
+        ]
+      },
+      "2012": {
+        "flowering": [
+          117,
+          115
+        ],
+        "delay": [
+          0,
+          2
+        ]
+      }
+    },
+    "rate_missing_in_both": [
+      2004
+    ]
+  },
+  "training_years": [
+    1999,
+    2000,
+    2001,
+    2002,
+    2003,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012
+  ],
+  "natural_seed_set_train_and_test_means": [
+    0.391538,
+    0.644
+  ],
+  "original_table_training": {
+    "scores": {
+      "training_mean": {
+        "mae_percentage_points": 25.246154,
+        "mean_prediction_minus_observation_pp": -25.246154,
+        "years_clipped_to_unit_interval": 0
+      },
+      "year": {
+        "mae_percentage_points": 9.681887,
+        "mean_prediction_minus_observation_pp": -9.41162,
+        "years_clipped_to_unit_interval": 0
+      },
+      "snowmelt": {
+        "mae_percentage_points": 28.542075,
+        "mean_prediction_minus_observation_pp": -28.542075,
+        "years_clipped_to_unit_interval": 0
+      },
+      "flowering": {
+        "mae_percentage_points": 29.444105,
+        "mean_prediction_minus_observation_pp": -29.424958,
+        "years_clipped_to_unit_interval": 0
+      },
+      "bee_delay": {
+        "mae_percentage_points": 20.395683,
+        "mean_prediction_minus_observation_pp": -20.395683,
+        "years_clipped_to_unit_interval": 0
+      },
+      "flowering_and_bee_delay": {
+        "mae_percentage_points": 21.417117,
+        "mean_prediction_minus_observation_pp": -21.417117,
+        "years_clipped_to_unit_interval": 0
+      },
+      "year_and_flowering": {
+        "mae_percentage_points": 19.552001,
+        "mean_prediction_minus_observation_pp": -16.056435,
+        "years_clipped_to_unit_interval": 0
+      },
+      "year_flowering_and_bee_delay": {
+        "mae_percentage_points": 12.840722,
+        "mean_prediction_minus_observation_pp": -12.712271,
+        "years_clipped_to_unit_interval": 0
+      }
+    },
+    "test_years": [
+      {
+        "year": 2013,
+        "flowering_day": 124,
+        "bee_delay_days": 1,
+        "natural_seed_set": 0.6,
+        "predictions": {
+          "training_mean": 0.391538462,
+          "year": 0.516138072,
+          "snowmelt": 0.522405929,
+          "flowering": 0.600478679,
+          "bee_delay": 0.470431655,
+          "flowering_and_bee_delay": 0.48805248,
+          "year_and_flowering": 0.687389139,
+          "year_flowering_and_bee_delay": 0.60321127
+        }
+      },
+      {
+        "year": 2014,
+        "flowering_day": 115,
+        "bee_delay_days": -1,
+        "natural_seed_set": 0.66,
+        "predictions": {
+          "training_mean": 0.391538462,
+          "year": 0.533010936,
+          "snowmelt": 0.475148233,
+          "flowering": 0.429527592,
+          "bee_delay": 0.546402878,
+          "flowering_and_bee_delay": 0.534982285,
+          "year_and_flowering": 0.543272319,
+          "year_flowering_and_bee_delay": 0.595758021
+        }
+      },
+      {
+        "year": 2015,
+        "flowering_day": 103,
+        "bee_delay_days": 0,
+        "natural_seed_set": 0.72,
+        "predictions": {
+          "training_mean": 0.391538462,
+          "year": 0.5498838,
+          "snowmelt": 0.238859749,
+          "flowering": 0.201592809,
+          "bee_delay": 0.508417266,
+          "flowering_and_bee_delay": 0.472770151,
+          "year_and_flowering": 0.346480403,
+          "year_flowering_and_bee_delay": 0.501458947
+        }
+      },
+      {
+        "year": 2016,
+        "flowering_day": 103,
+        "bee_delay_days": 5,
+        "natural_seed_set": 0.56,
+        "predictions": {
+          "training_mean": 0.391538462,
+          "year": 0.566756664,
+          "snowmelt": 0.223107184,
+          "flowering": 0.201592809,
+          "bee_delay": 0.318489209,
+          "flowering_and_bee_delay": 0.302608503,
+          "year_and_flowering": 0.360388867,
+          "year_flowering_and_bee_delay": 0.403908496
+        }
+      },
+      {
+        "year": 2017,
+        "flowering_day": 109,
+        "bee_delay_days": 4,
+        "natural_seed_set": 0.68,
+        "predictions": {
+          "training_mean": 0.391538462,
+          "year": 0.583629528,
+          "snowmelt": 0.333375143,
+          "flowering": 0.315560201,
+          "bee_delay": 0.35647482,
+          "flowering_and_bee_delay": 0.350730735,
+          "year_and_flowering": 0.479647522,
+          "year_flowering_and_bee_delay": 0.480049693
+        }
+      }
+    ],
+    "mae_gain_from_adding_bee_delay_pp": 8.026988,
+    "individual_years_with_lower_absolute_error": 4,
+    "delete_one_test_year_mae_gain_pp": {
+      "2013": 12.820457,
+      "2014": 7.397368,
+      "2015": 3.254302,
+      "2016": 7.508343,
+      "2017": 9.154472
+    }
+  },
+  "later_vintage_training_sensitivity": {
+    "scores": {
+      "training_mean": {
+        "mae_percentage_points": 25.246154,
+        "mean_prediction_minus_observation_pp": -25.246154,
+        "years_clipped_to_unit_interval": 0
+      },
+      "year": {
+        "mae_percentage_points": 9.681887,
+        "mean_prediction_minus_observation_pp": -9.41162,
+        "years_clipped_to_unit_interval": 0
+      },
+      "snowmelt": {
+        "mae_percentage_points": 28.542075,
+        "mean_prediction_minus_observation_pp": -28.542075,
+        "years_clipped_to_unit_interval": 0
+      },
+      "flowering": {
+        "mae_percentage_points": 29.061894,
+        "mean_prediction_minus_observation_pp": -29.061894,
+        "years_clipped_to_unit_interval": 0
+      },
+      "bee_delay": {
+        "mae_percentage_points": 19.389153,
+        "mean_prediction_minus_observation_pp": -19.389153,
+        "years_clipped_to_unit_interval": 0
+      },
+      "flowering_and_bee_delay": {
+        "mae_percentage_points": 21.226031,
+        "mean_prediction_minus_observation_pp": -21.226031,
+        "years_clipped_to_unit_interval": 0
+      },
+      "year_and_flowering": {
+        "mae_percentage_points": 18.773192,
+        "mean_prediction_minus_observation_pp": -14.861699,
+        "years_clipped_to_unit_interval": 0
+      },
+      "year_flowering_and_bee_delay": {
+        "mae_percentage_points": 11.07086,
+        "mean_prediction_minus_observation_pp": -10.051499,
+        "years_clipped_to_unit_interval": 0
+      }
+    },
+    "test_years": [
+      {
+        "year": 2013,
+        "flowering_day": 124,
+        "bee_delay_days": 1,
+        "natural_seed_set": 0.6,
+        "predictions": {
+          "training_mean": 0.391538462,
+          "year": 0.516138072,
+          "snowmelt": 0.522405929,
+          "flowering": 0.59953936,
+          "bee_delay": 0.481186441,
+          "flowering_and_bee_delay": 0.507817275,
+          "year_and_flowering": 0.697787328,
+          "year_flowering_and_bee_delay": 0.625484038
+        }
+      },
+      {
+        "year": 2014,
+        "flowering_day": 115,
+        "bee_delay_days": -1,
+        "natural_seed_set": 0.66,
+        "predictions": {
+          "training_mean": 0.391538462,
+          "year": 0.533010936,
+          "snowmelt": 0.475148233,
+          "flowering": 0.431704152,
+          "bee_delay": 0.558881356,
+          "flowering_and_bee_delay": 0.537057063,
+          "year_and_flowering": 0.554365876,
+          "year_flowering_and_bee_delay": 0.623167918
+        }
+      },
+      {
+        "year": 2015,
+        "flowering_day": 103,
+        "bee_delay_days": 0,
+        "natural_seed_set": 0.72,
+        "predictions": {
+          "training_mean": 0.391538462,
+          "year": 0.5498838,
+          "snowmelt": 0.238859749,
+          "flowering": 0.207923875,
+          "bee_delay": 0.520033898,
+          "flowering_and_bee_delay": 0.459205176,
+          "year_and_flowering": 0.358170308,
+          "year_flowering_and_bee_delay": 0.530881718
+        }
+      },
+      {
+        "year": 2016,
+        "flowering_day": 103,
+        "bee_delay_days": 5,
+        "natural_seed_set": 0.56,
+        "predictions": {
+          "training_mean": 0.391538462,
+          "year": 0.566756664,
+          "snowmelt": 0.223107184,
+          "flowering": 0.207923875,
+          "bee_delay": 0.32579661,
+          "flowering_and_bee_delay": 0.299880262,
+          "year_and_flowering": 0.373071207,
+          "year_flowering_and_bee_delay": 0.429610979
+        }
+      },
+      {
+        "year": 2017,
+        "flowering_day": 109,
+        "bee_delay_days": 4,
+        "natural_seed_set": 0.68,
+        "predictions": {
+          "training_mean": 0.391538462,
+          "year": 0.583629528,
+          "snowmelt": 0.333375143,
+          "flowering": 0.319814014,
+          "bee_delay": 0.364644068,
+          "flowering_and_bee_delay": 0.354738697,
+          "year_and_flowering": 0.493520339,
+          "year_flowering_and_bee_delay": 0.5082804
+        }
+      }
+    ],
+    "mae_gain_from_adding_bee_delay_pp": 7.835864,
+    "individual_years_with_lower_absolute_error": 4,
+    "delete_one_test_year_mae_gain_pp": {
+      "2013": 12.087882,
+      "2014": 7.161007,
+      "2015": 3.512797,
+      "2016": 7.49592,
+      "2017": 8.921713
+    }
+  }
+}
