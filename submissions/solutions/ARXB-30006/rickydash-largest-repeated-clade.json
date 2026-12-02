@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "ARXB-30006",
+  "contribution_type": "solution",
+  "github_handle": "RickyDash",
+  "models_or_engines": [
+    "Codex"
+  ],
+  "summary": "Identify the limiting size of the largest repeated clade under both tree-shape conventions, with certified constants and an exact finite check of the birthday argument.",
+  "date": "2026-12-02",
+  "agent": "Codex",
+  "references": [
+    "https://arxiv.org/html/2303.02529v3#S4.SS6",
+    "https://arxiv.org/html/2609.24973v1#S3",
+    "https://github.com/Okidoki9903/unsolved-science/pull/2311",
+    "https://github.com/RickyDash/unsolved-science/commit/332fa8d7900680dacb1cb3373d87d884ae407d88"
+  ],
+  "payload": {
+    "question": "Open Problem 7(ii), maximum size of a repeated fringe shape in a single DTCS(n)",
+    "statistic": "leaf count of largest repeated clade, for ordered and unordered shapes",
+    "law": "R_n/log(n) -> 2/log(1/rho) in probability and L1, rho the corresponding independent-tree collision exponent",
+    "ordered_rate_bounds": [
+      "0.27467",
+      "0.27470"
+    ],
+    "unordered_rate_bounds": [
+      "0.43175",
+      "0.43176"
+    ],
+    "ordered_size_constant_outward": [
+      "1.54776",
+      "1.54790"
+    ],
+    "unordered_size_constant_outward": [
+      "2.38121",
+      "2.38128"
+    ],
+    "scope": "First order only. The limit is a written argument using Lemma 3.1 of arXiv:2609.24973. Lean checks the finite rational third-moment bound."
+  },
+  "artifact_file": "artifacts/rickydash-largest-repeated-clade/proof.md",
+  "proof_file": "artifacts/rickydash-largest-repeated-clade/Birthday.lean"
+}
