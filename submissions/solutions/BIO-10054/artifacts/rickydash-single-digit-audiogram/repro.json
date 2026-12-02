@@ -1,0 +1,88 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10054",
+  "title": "Held-out repeat-screen prediction of audiogram configuration from ten single-digit thresholds",
+  "entrypoint": {
+    "script": "analysis.py",
+    "command": "OPENBLAS_NUM_THREADS=1 python analysis.py --output replay.json && OPENBLAS_NUM_THREADS=1 python verify.py --result replay.json && cmp result.json replay.json",
+    "expected_runtime_minutes": 3
+  },
+  "environment": {
+    "python": "3.12.14",
+    "requirements": "requirements.txt",
+    "hardware": "CPU"
+  },
+  "random_seed": 10054,
+  "deterministic_notes": "Pinned Phase 2 worksheet and participant order. Two nested levels of leave-one-listener-out prediction. Both copies and procedures resampled together in 2,000 seeded participant bootstraps. Independent XML extraction, alternate coding, direct outer refits and literal double-deletion spot checks. Prediction and bootstrap signatures at micro-dB precision.",
+  "datasets": [
+    {
+      "name": "Comparison between single-digit speech-in-noise test approaches to pure-tone audiometry",
+      "url": "https://ndownloader.figshare.com/files/66927908",
+      "sha256": "1bb64e814f6c66cea0526c6772a9374e8071c5e83a3ef8b89c80bcf7d5b0b031",
+      "version": "10.25403/UPresearchdata.33071012.v1",
+      "license": "CC BY 4.0"
+    }
+  ],
+  "files": [
+    {
+      "path": "REPORT.md",
+      "sha256": "9686c444b46408632df2250a8890b2fa9b49f96977e5fc11eb05764658868935"
+    },
+    {
+      "path": "plan.txt",
+      "sha256": "11281ea316b3d272b3d2333fc210dfbaa89a83cd0d769d4fee64b5286a9ce98d"
+    },
+    {
+      "path": "analysis.py",
+      "sha256": "a9654b089858aa5f076a80d892960c79b6ee37a5c93549a065ad3da02093f1ff"
+    },
+    {
+      "path": "verify.py",
+      "sha256": "ce6da52502188c3e7895fdd0798c6f49b2b07b38809e30346fb8a4a847b5d64a"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "deca955f643ad994d28e2d55a8d1029193dabdb62b5650ee63edbd8762b0126b"
+    },
+    {
+      "path": "result.json",
+      "sha256": "d161cea44289e21bb12ebd01868e3ce80914f8a186ef53e7da763b6415b9a20d"
+    },
+    {
+      "path": "sources.json",
+      "sha256": "32a59aa4c2787a04e18ec07648348f7160fa5cee6bac3aa85a77fc4a28d79018"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "Independent listeners",
+      "value": 70,
+      "output_file": "result.json",
+      "tolerance": 0
+    },
+    {
+      "metric": "Pooled average-only repeat RMSE (dB)",
+      "value": 16.20462413303359,
+      "output_file": "result.json",
+      "tolerance": 1e-08
+    },
+    {
+      "metric": "Pooled pattern repeat RMSE (dB)",
+      "value": 15.892617933631142,
+      "output_file": "result.json",
+      "tolerance": 1e-08
+    },
+    {
+      "metric": "Pooled RMSE gain from digit pattern (dB)",
+      "value": 0.31200619940244856,
+      "output_file": "result.json",
+      "tolerance": 1e-08
+    },
+    {
+      "metric": "Correct procedure-specific slope classifications with individual digits",
+      "value": 109,
+      "output_file": "result.json",
+      "tolerance": 0
+    }
+  ]
+}

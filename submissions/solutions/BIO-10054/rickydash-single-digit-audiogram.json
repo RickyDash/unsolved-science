@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10054",
+  "contribution_type": "reduction",
+  "github_handle": "RickyDash",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "summary": "In 70 adults, using individual digit-in-noise thresholds improved held-out repeat prediction of audiogram shape by 0.31 dB over using the mean of those digits (RMSE 16.20 to 15.89 dB, refitted participant-bootstrap 95% interval −1.10 to 1.15 dB). Each approach correctly classified 109/140 procedure results at the published 15 dB sloping criterion.",
+  "date": "2026-12-02",
+  "agent": "Codex",
+  "artifact_file": "artifacts/rickydash-single-digit-audiogram/repro.json",
+  "reduction": {
+    "target": "Reduce the question of additional frequency-configuration information in monaural speech recognition to held-out repeat prediction of the measured high-minus-low pure-tone threshold difference.",
+    "argument": "Form the five-frequency audiometric target and compare an average-only screen with a nested regularized model of all digit contrasts. Exclude the listener from training and tuning, test on their repeat run, and refit both levels in participant bootstraps. This isolates the incremental predictive value of retaining each digit score in the same screening run."
+  },
+  "novelty": {
+    "class": "special_case",
+    "searched": [
+      "Le Roux thesis 2263/111346, methods and configuration",
+      "Pretoria XLSX 10.25403/UPresearchdata.33071012.v1",
+      "Filtered-noise and high-frequency speech-screen studies",
+      "Current upstream PRs, claims, verified and Graveyard",
+      "Official offline and online prior-art checks",
+      "DataCite, Crossref, Europe PMC and Pretoria repository",
+      "Earlier RickyDash portable and free-field hearing branches"
+    ],
+    "claim_delta": "The source modeled high- and low-frequency thresholds separately. This comparison tests the incremental value of all ten digit thresholds over their mean for the measured high-minus-low difference in unseen listeners on a repeat screen."
+  },
+  "impact": {
+    "what": "The ten digit thresholds improved prediction of audiogram shape by an estimated 0.31 dB over their mean, with a 95% interval from −1.10 to 1.15 dB. The total number of correct sloping-versus-flat decisions was the same.",
+    "why_it_matters": "The study found correlations with high-frequency hearing. This follow-up estimates what retaining individual speech scores adds when predicting the difference across frequency bands for a listener whose audiogram was held out.",
+    "honest_size": "ant",
+    "honest_size_reason": "One internal validation in 70 adults, with a same-session repeat and two related speech procedures.",
+    "if_scaled": "Independent clinics could evaluate whether finer digit measurements improve prediction of audiogram shape across visits, languages and broader patterns of hearing loss.",
+    "limits": "One center, 70 selected ears, two related procedures, one speech-testing session, no reverse-sloping ears. The tested linear models and the observed error interval leave other predictors and external clinical performance open."
+  },
+  "references": [
+    "https://doi.org/10.25403/UPresearchdata.33071012.v1",
+    "https://hdl.handle.net/2263/111346",
+    "https://doi.org/10.1097/AUD.0000000000000956",
+    "https://doi.org/10.1097/AUD.0000000000000073"
+  ],
+  "paper": "artifacts/rickydash-single-digit-audiogram/REPORT.md"
+}

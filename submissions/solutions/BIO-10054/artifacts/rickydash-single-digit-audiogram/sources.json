@@ -1,0 +1,23 @@
+{
+  "dataset_doi": "10.25403/UPresearchdata.33071012.v1",
+  "dataset_title": "Comparison between single-digit speech-in-noise test approaches to pure-tone audiometry",
+  "credit": "Audrey le Roux, University of Pretoria",
+  "version": "1, published 2026-07-23",
+  "license": "CC BY 4.0",
+  "file_name": "le Roux_Single-digit_20260723_Excel.xlsx",
+  "url": "https://ndownloader.figshare.com/files/66927908",
+  "metadata_url": "https://api.figshare.com/v2/articles/33071012/versions/1",
+  "bytes": 37689,
+  "sha256": "1bb64e814f6c66cea0526c6772a9374e8071c5e83a3ef8b89c80bcf7d5b0b031",
+  "deposited_md5": "2b8db2c87ad758e04732d48eee05e815",
+  "primary_study": "https://hdl.handle.net/2263/111346",
+  "study_item": "https://repository.up.ac.za/items/1c6201c3-7e75-4b95-8e95-3efda9b8138f",
+  "study_text_provenance": {
+    "url": "https://repository.up.ac.za/server/api/core/bitstreams/3a56c9f0-a9b7-440b-972b-8f91f05bf9a7/content",
+    "sha256": "9fd4f842a46fdc9f42ebc57dcde4a77f929a29fae0dc5a00bc97d2f20f89d8ee"
+  },
+  "related_high_frequency_tests": [
+    "https://doi.org/10.1097/AUD.0000000000000956",
+    "https://doi.org/10.1097/AUD.0000000000000073"
+  ]
+}
