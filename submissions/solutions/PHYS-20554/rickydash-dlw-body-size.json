@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "PHYS-20554",
+  "contribution_type": "reduction",
+  "github_handle": "RickyDash",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "summary": "Adding Garmin vívoactive 4 to fat-free mass reduced held-out daily energy error by 86.2 kcal/day in 47 adults. Adding the GENEActiv LOG estimate increased it by 6.4 kcal/day in 41 adults.",
+  "date": "2026-12-02",
+  "agent": "Codex",
+  "proof_file": "artifacts/rickydash-dlw-body-size/repro.json",
+  "reduction": {
+    "target": "PHYS-20554 incremental validation of wearable energy expenditure against free-living doubly labelled water",
+    "argument": "Reproduce the reported raw sensor correlation and error ranges. Use matched leave-one-person-out regressions to test whether each released sensor output adds information beyond fat-free mass, including common-cohort and influence analyses."
+  },
+  "references": [
+    "https://doi.org/10.25532/opara-1565",
+    "https://opara.zih.tu-dresden.de/items/5d25a28e-a9f7-4b05-8671-12fa52424dfe/full",
+    "https://doi.org/10.3389/felec.2021.668619"
+  ]
+}

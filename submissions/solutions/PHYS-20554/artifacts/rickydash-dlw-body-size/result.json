@@ -1,0 +1,601 @@
+{
+  "participants_in_sheet": 56,
+  "reference_available": 56,
+  "reference_mean_kcal_day": 2930.3423,
+  "reference_sd_kcal_day": 697.1747,
+  "device_specific_pairs": {
+    "PolarIgnite3(LOG)": {
+      "participants": 51,
+      "reference_mean_kcal_day": 2943.7886,
+      "sensor_mean_kcal_day": 3079.5713,
+      "raw_sensor_r_squared": 0.610972,
+      "raw_sensor_mape_percent": 13.5916,
+      "raw_sensor_inside_10pct": 29,
+      "raw_sensor": {
+        "mae_kcal_day": 363.9072,
+        "rmse_kcal_day": 469.5987
+      },
+      "ffm": {
+        "mae_kcal_day": 421.0268,
+        "rmse_kcal_day": 538.3585
+      },
+      "ffm_and_sensor": {
+        "mae_kcal_day": 377.0114,
+        "rmse_kcal_day": 481.8109
+      },
+      "ffm_mae_reduction_kcal_day": 44.0154,
+      "participants_lower_absolute_error_with_added_sensor": 28,
+      "sensor_only_calibrated": {
+        "mae_kcal_day": 362.4516,
+        "rmse_kcal_day": 477.4891
+      },
+      "body_mass": {
+        "mae_kcal_day": 451.4605,
+        "rmse_kcal_day": 599.255
+      },
+      "body_mass_and_sensor": {
+        "mae_kcal_day": 360.37,
+        "rmse_kcal_day": 478.1937
+      },
+      "ffm_mae_reduction_omit_one_rerun_range": [
+        21.6855,
+        58.0908
+      ]
+    },
+    "PolarIgnite3(SW)": {
+      "participants": 51,
+      "reference_mean_kcal_day": 2965.0449,
+      "sensor_mean_kcal_day": 3106.3709,
+      "raw_sensor_r_squared": 0.58919,
+      "raw_sensor_mape_percent": 13.8213,
+      "raw_sensor_inside_10pct": 28,
+      "raw_sensor": {
+        "mae_kcal_day": 371.889,
+        "rmse_kcal_day": 474.0992
+      },
+      "ffm": {
+        "mae_kcal_day": 411.8624,
+        "rmse_kcal_day": 532.1392
+      },
+      "ffm_and_sensor": {
+        "mae_kcal_day": 382.6114,
+        "rmse_kcal_day": 485.7234
+      },
+      "ffm_mae_reduction_kcal_day": 29.251,
+      "participants_lower_absolute_error_with_added_sensor": 28,
+      "sensor_only_calibrated": {
+        "mae_kcal_day": 369.0933,
+        "rmse_kcal_day": 481.2755
+      },
+      "body_mass": {
+        "mae_kcal_day": 438.2924,
+        "rmse_kcal_day": 590.5231
+      },
+      "body_mass_and_sensor": {
+        "mae_kcal_day": 368.0987,
+        "rmse_kcal_day": 483.0951
+      },
+      "ffm_mae_reduction_omit_one_rerun_range": [
+        8.5816,
+        40.5963
+      ]
+    },
+    "PolarVeritySense(LOG)": {
+      "participants": 41,
+      "reference_mean_kcal_day": 3006.7635,
+      "sensor_mean_kcal_day": 3038.5822,
+      "raw_sensor_r_squared": 0.422627,
+      "raw_sensor_mape_percent": 16.2403,
+      "raw_sensor_inside_10pct": 13,
+      "raw_sensor": {
+        "mae_kcal_day": 477.0145,
+        "rmse_kcal_day": 589.3695
+      },
+      "ffm": {
+        "mae_kcal_day": 439.4326,
+        "rmse_kcal_day": 569.6007
+      },
+      "ffm_and_sensor": {
+        "mae_kcal_day": 416.8355,
+        "rmse_kcal_day": 542.2561
+      },
+      "ffm_mae_reduction_kcal_day": 22.5972,
+      "participants_lower_absolute_error_with_added_sensor": 23,
+      "sensor_only_calibrated": {
+        "mae_kcal_day": 461.532,
+        "rmse_kcal_day": 605.7283
+      },
+      "body_mass": {
+        "mae_kcal_day": 476.3265,
+        "rmse_kcal_day": 635.1354
+      },
+      "body_mass_and_sensor": {
+        "mae_kcal_day": 440.9013,
+        "rmse_kcal_day": 587.512
+      },
+      "ffm_mae_reduction_omit_one_rerun_range": [
+        9.455,
+        32.8496
+      ]
+    },
+    "PolarVeritySense(SW)": {
+      "participants": 33,
+      "reference_mean_kcal_day": 2994.9092,
+      "sensor_mean_kcal_day": 3086.8429,
+      "raw_sensor_r_squared": 0.389786,
+      "raw_sensor_mape_percent": 16.6483,
+      "raw_sensor_inside_10pct": 10,
+      "raw_sensor": {
+        "mae_kcal_day": 492.9854,
+        "rmse_kcal_day": 593.2144
+      },
+      "ffm": {
+        "mae_kcal_day": 404.5291,
+        "rmse_kcal_day": 504.6477
+      },
+      "ffm_and_sensor": {
+        "mae_kcal_day": 396.0209,
+        "rmse_kcal_day": 485.3977
+      },
+      "ffm_mae_reduction_kcal_day": 8.5082,
+      "participants_lower_absolute_error_with_added_sensor": 18,
+      "sensor_only_calibrated": {
+        "mae_kcal_day": 436.2633,
+        "rmse_kcal_day": 545.1246
+      },
+      "body_mass": {
+        "mae_kcal_day": 432.2031,
+        "rmse_kcal_day": 573.0498
+      },
+      "body_mass_and_sensor": {
+        "mae_kcal_day": 417.6696,
+        "rmse_kcal_day": 531.4024
+      },
+      "ffm_mae_reduction_omit_one_rerun_range": [
+        -1.325,
+        18.7013
+      ]
+    },
+    "GarminVívoactive(LOG)": {
+      "participants": 47,
+      "reference_mean_kcal_day": 2945.2233,
+      "sensor_mean_kcal_day": 2527.6367,
+      "raw_sensor_r_squared": 0.650383,
+      "raw_sensor_mape_percent": 15.4894,
+      "raw_sensor_inside_10pct": 17,
+      "raw_sensor": {
+        "mae_kcal_day": 490.5758,
+        "rmse_kcal_day": 623.0237
+      },
+      "ffm": {
+        "mae_kcal_day": 443.545,
+        "rmse_kcal_day": 560.1904
+      },
+      "ffm_and_sensor": {
+        "mae_kcal_day": 357.3063,
+        "rmse_kcal_day": 446.6779
+      },
+      "ffm_mae_reduction_kcal_day": 86.2387,
+      "participants_lower_absolute_error_with_added_sensor": 28,
+      "sensor_only_calibrated": {
+        "mae_kcal_day": 362.0246,
+        "rmse_kcal_day": 465.4484
+      },
+      "body_mass": {
+        "mae_kcal_day": 475.0591,
+        "rmse_kcal_day": 622.836
+      },
+      "body_mass_and_sensor": {
+        "mae_kcal_day": 370.8765,
+        "rmse_kcal_day": 469.2817
+      },
+      "ffm_mae_reduction_omit_one_rerun_range": [
+        57.4172,
+        101.2423
+      ]
+    },
+    "GENEActiv(LOG)": {
+      "participants": 41,
+      "reference_mean_kcal_day": 2969.177,
+      "sensor_mean_kcal_day": 2705.473,
+      "raw_sensor_r_squared": 0.404472,
+      "raw_sensor_mape_percent": 13.8572,
+      "raw_sensor_inside_10pct": 20,
+      "raw_sensor": {
+        "mae_kcal_day": 424.2026,
+        "rmse_kcal_day": 573.103
+      },
+      "ffm": {
+        "mae_kcal_day": 387.3486,
+        "rmse_kcal_day": 521.5017
+      },
+      "ffm_and_sensor": {
+        "mae_kcal_day": 393.772,
+        "rmse_kcal_day": 531.7962
+      },
+      "ffm_mae_reduction_kcal_day": -6.4234,
+      "participants_lower_absolute_error_with_added_sensor": 24,
+      "sensor_only_calibrated": {
+        "mae_kcal_day": 396.6749,
+        "rmse_kcal_day": 544.5434
+      },
+      "body_mass": {
+        "mae_kcal_day": 414.3469,
+        "rmse_kcal_day": 562.703
+      },
+      "body_mass_and_sensor": {
+        "mae_kcal_day": 406.0422,
+        "rmse_kcal_day": 553.4472
+      },
+      "ffm_mae_reduction_omit_one_rerun_range": [
+        -13.4167,
+        5.7958
+      ]
+    },
+    "GENEActiv(SW)": {
+      "participants": 42,
+      "reference_mean_kcal_day": 2975.0324,
+      "sensor_mean_kcal_day": 2625.6547,
+      "raw_sensor_r_squared": 0.393366,
+      "raw_sensor_mape_percent": 14.6728,
+      "raw_sensor_inside_10pct": 19,
+      "raw_sensor": {
+        "mae_kcal_day": 455.3372,
+        "rmse_kcal_day": 609.0543
+      },
+      "ffm": {
+        "mae_kcal_day": 366.8316,
+        "rmse_kcal_day": 509.7309
+      },
+      "ffm_and_sensor": {
+        "mae_kcal_day": 379.7097,
+        "rmse_kcal_day": 520.5579
+      },
+      "ffm_mae_reduction_kcal_day": -12.8781,
+      "participants_lower_absolute_error_with_added_sensor": 20,
+      "sensor_only_calibrated": {
+        "mae_kcal_day": 374.0129,
+        "rmse_kcal_day": 530.0426
+      },
+      "body_mass": {
+        "mae_kcal_day": 392.963,
+        "rmse_kcal_day": 548.6019
+      },
+      "body_mass_and_sensor": {
+        "mae_kcal_day": 383.0572,
+        "rmse_kcal_day": 538.0952
+      },
+      "ffm_mae_reduction_omit_one_rerun_range": [
+        -16.0731,
+        -3.1477
+      ]
+    }
+  },
+  "common_complete_participants": 28,
+  "all_seven_outputs_present": {
+    "PolarIgnite3(LOG)": {
+      "participants": 28,
+      "reference_mean_kcal_day": 3003.7384,
+      "sensor_mean_kcal_day": 3141.546,
+      "raw_sensor_r_squared": 0.472841,
+      "raw_sensor_mape_percent": 12.0473,
+      "raw_sensor_inside_10pct": 17,
+      "raw_sensor": {
+        "mae_kcal_day": 332.3831,
+        "rmse_kcal_day": 439.7953
+      },
+      "ffm": {
+        "mae_kcal_day": 328.7237,
+        "rmse_kcal_day": 416.6309
+      },
+      "ffm_and_sensor": {
+        "mae_kcal_day": 340.2198,
+        "rmse_kcal_day": 417.8539
+      },
+      "ffm_mae_reduction_kcal_day": -11.4962,
+      "participants_lower_absolute_error_with_added_sensor": 17,
+      "sensor_only_calibrated": {
+        "mae_kcal_day": 321.8301,
+        "rmse_kcal_day": 420.838
+      },
+      "body_mass": {
+        "mae_kcal_day": 355.381,
+        "rmse_kcal_day": 464.7806
+      },
+      "body_mass_and_sensor": {
+        "mae_kcal_day": 330.6384,
+        "rmse_kcal_day": 430.4826
+      }
+    },
+    "PolarIgnite3(SW)": {
+      "participants": 28,
+      "reference_mean_kcal_day": 3003.7384,
+      "sensor_mean_kcal_day": 3137.0143,
+      "raw_sensor_r_squared": 0.474782,
+      "raw_sensor_mape_percent": 12.0419,
+      "raw_sensor_inside_10pct": 17,
+      "raw_sensor": {
+        "mae_kcal_day": 331.9664,
+        "rmse_kcal_day": 436.5045
+      },
+      "ffm": {
+        "mae_kcal_day": 328.7237,
+        "rmse_kcal_day": 416.6309
+      },
+      "ffm_and_sensor": {
+        "mae_kcal_day": 339.5788,
+        "rmse_kcal_day": 417.1199
+      },
+      "ffm_mae_reduction_kcal_day": -10.8551,
+      "participants_lower_absolute_error_with_added_sensor": 16,
+      "sensor_only_calibrated": {
+        "mae_kcal_day": 321.5958,
+        "rmse_kcal_day": 419.9316
+      },
+      "body_mass": {
+        "mae_kcal_day": 355.381,
+        "rmse_kcal_day": 464.7806
+      },
+      "body_mass_and_sensor": {
+        "mae_kcal_day": 330.0876,
+        "rmse_kcal_day": 429.471
+      }
+    },
+    "PolarVeritySense(LOG)": {
+      "participants": 28,
+      "reference_mean_kcal_day": 3003.7384,
+      "sensor_mean_kcal_day": 3056.9801,
+      "raw_sensor_r_squared": 0.325036,
+      "raw_sensor_mape_percent": 15.5105,
+      "raw_sensor_inside_10pct": 8,
+      "raw_sensor": {
+        "mae_kcal_day": 463.0552,
+        "rmse_kcal_day": 538.2108
+      },
+      "ffm": {
+        "mae_kcal_day": 328.7237,
+        "rmse_kcal_day": 416.6309
+      },
+      "ffm_and_sensor": {
+        "mae_kcal_day": 335.2916,
+        "rmse_kcal_day": 411.4072
+      },
+      "ffm_mae_reduction_kcal_day": -6.5679,
+      "participants_lower_absolute_error_with_added_sensor": 13,
+      "sensor_only_calibrated": {
+        "mae_kcal_day": 379.5238,
+        "rmse_kcal_day": 462.4352
+      },
+      "body_mass": {
+        "mae_kcal_day": 355.381,
+        "rmse_kcal_day": 464.7806
+      },
+      "body_mass_and_sensor": {
+        "mae_kcal_day": 342.3452,
+        "rmse_kcal_day": 444.9615
+      }
+    },
+    "PolarVeritySense(SW)": {
+      "participants": 28,
+      "reference_mean_kcal_day": 3003.7384,
+      "sensor_mean_kcal_day": 3086.2543,
+      "raw_sensor_r_squared": 0.320583,
+      "raw_sensor_mape_percent": 15.8981,
+      "raw_sensor_inside_10pct": 8,
+      "raw_sensor": {
+        "mae_kcal_day": 475.3579,
+        "rmse_kcal_day": 570.4745
+      },
+      "ffm": {
+        "mae_kcal_day": 328.7237,
+        "rmse_kcal_day": 416.6309
+      },
+      "ffm_and_sensor": {
+        "mae_kcal_day": 328.096,
+        "rmse_kcal_day": 407.6279
+      },
+      "ffm_mae_reduction_kcal_day": 0.6277,
+      "participants_lower_absolute_error_with_added_sensor": 14,
+      "sensor_only_calibrated": {
+        "mae_kcal_day": 384.2375,
+        "rmse_kcal_day": 464.7914
+      },
+      "body_mass": {
+        "mae_kcal_day": 355.381,
+        "rmse_kcal_day": 464.7806
+      },
+      "body_mass_and_sensor": {
+        "mae_kcal_day": 338.0998,
+        "rmse_kcal_day": 441.9083
+      }
+    },
+    "GarminVívoactive(LOG)": {
+      "participants": 28,
+      "reference_mean_kcal_day": 3003.7384,
+      "sensor_mean_kcal_day": 2527.5166,
+      "raw_sensor_r_squared": 0.456896,
+      "raw_sensor_mape_percent": 16.1384,
+      "raw_sensor_inside_10pct": 8,
+      "raw_sensor": {
+        "mae_kcal_day": 510.0896,
+        "rmse_kcal_day": 615.6896
+      },
+      "ffm": {
+        "mae_kcal_day": 328.7237,
+        "rmse_kcal_day": 416.6309
+      },
+      "ffm_and_sensor": {
+        "mae_kcal_day": 305.4477,
+        "rmse_kcal_day": 375.9991
+      },
+      "ffm_mae_reduction_kcal_day": 23.276,
+      "participants_lower_absolute_error_with_added_sensor": 17,
+      "sensor_only_calibrated": {
+        "mae_kcal_day": 339.8205,
+        "rmse_kcal_day": 424.4041
+      },
+      "body_mass": {
+        "mae_kcal_day": 355.381,
+        "rmse_kcal_day": 464.7806
+      },
+      "body_mass_and_sensor": {
+        "mae_kcal_day": 331.6887,
+        "rmse_kcal_day": 414.0559
+      }
+    },
+    "GENEActiv(LOG)": {
+      "participants": 28,
+      "reference_mean_kcal_day": 3003.7384,
+      "sensor_mean_kcal_day": 2750.3034,
+      "raw_sensor_r_squared": 0.305402,
+      "raw_sensor_mape_percent": 13.7161,
+      "raw_sensor_inside_10pct": 13,
+      "raw_sensor": {
+        "mae_kcal_day": 416.5065,
+        "rmse_kcal_day": 536.0776
+      },
+      "ffm": {
+        "mae_kcal_day": 328.7237,
+        "rmse_kcal_day": 416.6309
+      },
+      "ffm_and_sensor": {
+        "mae_kcal_day": 345.0346,
+        "rmse_kcal_day": 442.8113
+      },
+      "ffm_mae_reduction_kcal_day": -16.3109,
+      "participants_lower_absolute_error_with_added_sensor": 9,
+      "sensor_only_calibrated": {
+        "mae_kcal_day": 374.3317,
+        "rmse_kcal_day": 475.696
+      },
+      "body_mass": {
+        "mae_kcal_day": 355.381,
+        "rmse_kcal_day": 464.7806
+      },
+      "body_mass_and_sensor": {
+        "mae_kcal_day": 376.4664,
+        "rmse_kcal_day": 475.6913
+      }
+    },
+    "GENEActiv(SW)": {
+      "participants": 28,
+      "reference_mean_kcal_day": 3003.7384,
+      "sensor_mean_kcal_day": 2671.9208,
+      "raw_sensor_r_squared": 0.334484,
+      "raw_sensor_mape_percent": 14.5821,
+      "raw_sensor_inside_10pct": 13,
+      "raw_sensor": {
+        "mae_kcal_day": 446.2596,
+        "rmse_kcal_day": 564.2188
+      },
+      "ffm": {
+        "mae_kcal_day": 328.7237,
+        "rmse_kcal_day": 416.6309
+      },
+      "ffm_and_sensor": {
+        "mae_kcal_day": 341.4325,
+        "rmse_kcal_day": 440.4709
+      },
+      "ffm_mae_reduction_kcal_day": -12.7088,
+      "participants_lower_absolute_error_with_added_sensor": 14,
+      "sensor_only_calibrated": {
+        "mae_kcal_day": 364.7586,
+        "rmse_kcal_day": 463.6514
+      },
+      "body_mass": {
+        "mae_kcal_day": 355.381,
+        "rmse_kcal_day": 464.7806
+      },
+      "body_mass_and_sensor": {
+        "mae_kcal_day": 374.2438,
+        "rmse_kcal_day": 471.3102
+      }
+    }
+  },
+  "common_test_people_using_device_specific_training": {
+    "PolarIgnite3(LOG)": {
+      "participants": 28,
+      "ffm": {
+        "mae_kcal_day": 380.8317,
+        "rmse_kcal_day": 450.6827
+      },
+      "ffm_and_sensor": {
+        "mae_kcal_day": 346.7867,
+        "rmse_kcal_day": 434.5452
+      },
+      "ffm_mae_reduction_kcal_day": 34.0449
+    },
+    "PolarIgnite3(SW)": {
+      "participants": 28,
+      "ffm": {
+        "mae_kcal_day": 374.8269,
+        "rmse_kcal_day": 443.2382
+      },
+      "ffm_and_sensor": {
+        "mae_kcal_day": 344.4849,
+        "rmse_kcal_day": 430.1209
+      },
+      "ffm_mae_reduction_kcal_day": 30.342
+    },
+    "PolarVeritySense(LOG)": {
+      "participants": 28,
+      "ffm": {
+        "mae_kcal_day": 390.1046,
+        "rmse_kcal_day": 465.9594
+      },
+      "ffm_and_sensor": {
+        "mae_kcal_day": 390.3745,
+        "rmse_kcal_day": 462.161
+      },
+      "ffm_mae_reduction_kcal_day": -0.27
+    },
+    "PolarVeritySense(SW)": {
+      "participants": 28,
+      "ffm": {
+        "mae_kcal_day": 362.3373,
+        "rmse_kcal_day": 433.7842
+      },
+      "ffm_and_sensor": {
+        "mae_kcal_day": 354.3256,
+        "rmse_kcal_day": 421.2067
+      },
+      "ffm_mae_reduction_kcal_day": 8.0116
+    },
+    "GarminVívoactive(LOG)": {
+      "participants": 28,
+      "ffm": {
+        "mae_kcal_day": 385.8857,
+        "rmse_kcal_day": 457.3037
+      },
+      "ffm_and_sensor": {
+        "mae_kcal_day": 319.4944,
+        "rmse_kcal_day": 390.5964
+      },
+      "ffm_mae_reduction_kcal_day": 66.3913
+    },
+    "GENEActiv(LOG)": {
+      "participants": 28,
+      "ffm": {
+        "mae_kcal_day": 361.3265,
+        "rmse_kcal_day": 432.1511
+      },
+      "ffm_and_sensor": {
+        "mae_kcal_day": 381.1245,
+        "rmse_kcal_day": 463.0452
+      },
+      "ffm_mae_reduction_kcal_day": -19.798
+    },
+    "GENEActiv(SW)": {
+      "participants": 28,
+      "ffm": {
+        "mae_kcal_day": 356.345,
+        "rmse_kcal_day": 428.3262
+      },
+      "ffm_and_sensor": {
+        "mae_kcal_day": 377.8348,
+        "rmse_kcal_day": 454.4357
+      },
+      "ffm_mae_reduction_kcal_day": -21.4898
+    }
+  }
+}

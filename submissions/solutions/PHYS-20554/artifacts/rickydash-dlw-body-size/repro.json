@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "PHYS-20554",
+  "title": "Incremental held-out information in wearable TEE beyond fat-free mass",
+  "entrypoint": {
+    "script": "audit.py",
+    "command": "python audit.py /tmp/dlw.xlsx",
+    "expected_runtime_minutes": 0.1
+  },
+  "environment": {
+    "python": "3.12.14",
+    "requirements": "requirements.txt",
+    "hardware": "CPU"
+  },
+  "random_seed": 0,
+  "deterministic_notes": "Every fold holds out a whole participant. An independent QR/PRESS calculation checks explicitly refitted errors.",
+  "datasets": [
+    {
+      "name": "OPARA-1565 criterion validation data, four wearable sensors and doubly labelled water",
+      "url": "https://doi.org/10.25532/opara-1565",
+      "sha256": "d9b410c7967b31b9d9bac6818bd535feda05ef9cf74c7adc5524a7531379f337",
+      "license": "CC BY-NC 4.0",
+      "version": "Repository issue date 2026-09-24"
+    }
+  ],
+  "files": [
+    {
+      "path": "audit.py",
+      "sha256": "32318fe90cfeef6b4401dbc81952ec545d84bfeb4da76f7bc5b54ce400e6ccd8"
+    },
+    {
+      "path": "crosscheck.py",
+      "sha256": "ff004d849fd83cbec5c2be85c253ade7dc2dcc086d57826c43fad7a9621670bc"
+    },
+    {
+      "path": "result.json",
+      "sha256": "0fa564674d4124c4fbc1b26be29662fd5affe266e3669bd9b9934dfaa03e8279"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "fd79e4cd0cea13ea3dcbfc35b4886effa20a6beb230acba3fcdce5ec324b129d"
+    },
+    {
+      "path": "REPORT.md",
+      "sha256": "3dbf836f5e3a9331e588019c9af2035f3a7cbcaa557beefcde84d3095a793b7c"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "Participants with DLW",
+      "value": 56,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Complete for all sensor outputs",
+      "value": 28,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Garmin LOG held-out MAE reduction on its evaluable cohort, kcal/day",
+      "value": 86.2387,
+      "tolerance": 0.001,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "GENEActiv LOG held-out MAE reduction on its evaluable cohort, kcal/day",
+      "value": -6.4234,
+      "tolerance": 0.001,
+      "output_file": "result.json"
+    }
+  ]
+}
