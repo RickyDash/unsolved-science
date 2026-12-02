@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "HLTH-20772",
+  "title": "Individual grip-strength change thresholds against measured preschool uCP retests",
+  "entrypoint": {
+    "script": "analysis.py",
+    "command": "python analysis.py --cache /tmp/ucp-grip-retest --output replay.json && python verify.py --cache /tmp/ucp-grip-retest --result replay.json --output checked.json && cmp result.json replay.json && cmp independent.json checked.json",
+    "expected_runtime_minutes": 1
+  },
+  "environment": {
+    "python": "3.12.14",
+    "requirements": "requirements.txt",
+    "hardware": "CPU Linux with Poppler pdfimages and pdftotext (tested with 25.03.0)"
+  },
+  "random_seed": 0,
+  "deterministic_notes": "Deterministic count bounds from a pinned PDF, per-panel scales, published thresholds and fixed pixel tolerances. No random draws. The independent Poppler implementation checks counts, alternate axis calibration, complete-panel moments and exact binomial intervals.",
+  "datasets": [
+    {
+      "name": "Published supplementary Bland–Altman plots for the Vigorimeter and MyoGrip",
+      "url": "https://api.figshare.com/v2/file/download/55113379",
+      "sha256": "2e15237443db93d693ba9f2e49e50f0ee1d8c7aba61baf63755886887ffb6148",
+      "version": "10.6084/m9.figshare.29236441.v1, file 55113379",
+      "license": "CC BY 4.0"
+    },
+    {
+      "name": "Research Square manuscript with the group-specific sample sizes, ICC and SDC in Tables 2A and 2B",
+      "url": "https://assets-eu.researchsquare.com/files/rs-5293643/v1_covered_454aa794-ec43-437b-a6a8-d38d00de91d4.pdf",
+      "sha256": "98a078d4f46a69cd5ee789905745b1afae8e34804568ef02ee4716151d8ea8b9",
+      "version": "10.21203/rs.3.rs-5293643/v1, October 2024",
+      "license": "CC BY 4.0"
+    }
+  ],
+  "files": [
+    {
+      "path": "REPORT.md",
+      "sha256": "67d1d57f8c33c18e2613b5d903b5c05c75f1683c551e4cbf186639c98a7393f3"
+    },
+    {
+      "path": "plan.txt",
+      "sha256": "fe2328a7dd8cab4803bf86f8b0290d493d72ed193b50f4737017fb9c3201f03f"
+    },
+    {
+      "path": "analysis.py",
+      "sha256": "2a11fad53d04534446ded8ecb8de1d84362c5224f7c0ad75d6f0de621d58e7c8"
+    },
+    {
+      "path": "verify.py",
+      "sha256": "e91af45bff3031ff60c97eef4abfabed67d2fbd22acec9a1aa75f71403b8bdbb"
+    },
+    {
+      "path": "sources.json",
+      "sha256": "b707e5c2d5e3f8d71a03c4f067aa4bb83ed6f25e6171dc0128e7ce58596d4129"
+    },
+    {
+      "path": "calibration.json",
+      "sha256": "23b127002d168d677fdbbf242d10bdfa46454d60735e7c26a8acc4c146f2a2af"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "20175df8dbd9e024389ba8e4970956be54679c89f7c9cb0ec822937b1e516c66"
+    },
+    {
+      "path": "result.json",
+      "sha256": "bfb3a4b0bf7fc0a2b97e7f793c107db17c93cce8a20438049fab4769a5b0a9b5"
+    },
+    {
+      "path": "independent.json",
+      "sha256": "a3e86f354e9ea2c211ad3600ba439a8bb279bd13c72ee051a0b381dbdc1cebe1"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "Minimum ratio of empirical repeat-limit half-width to own SDC",
+      "value": 1.2450348299902094,
+      "output_file": "result.json",
+      "tolerance": 1e-07
+    },
+    {
+      "metric": "Maximum ratio of empirical repeat-limit half-width to own SDC",
+      "value": 1.4879490522630934,
+      "output_file": "result.json",
+      "tolerance": 1e-07
+    },
+    {
+      "metric": "Impaired-hand Vigorimeter retests exceeding the transferred control SDC (lower count bound)",
+      "value": 2,
+      "output_file": "result.json",
+      "tolerance": 0
+    },
+    {
+      "metric": "Impaired-hand Vigorimeter retests exceeding the transferred control SDC (upper count bound)",
+      "value": 3,
+      "output_file": "result.json",
+      "tolerance": 0
+    },
+    {
+      "metric": "Impaired-hand MyoGrip retests exceeding the transferred control SDC (lower count bound)",
+      "value": 1,
+      "output_file": "result.json",
+      "tolerance": 0
+    },
+    {
+      "metric": "Impaired-hand MyoGrip retests exceeding the transferred control SDC (upper count bound)",
+      "value": 2,
+      "output_file": "result.json",
+      "tolerance": 0
+    },
+    {
+      "metric": "Less-impaired-hand Vigorimeter retests exceeding the transferred control SDC (lower count bound)",
+      "value": 5,
+      "output_file": "result.json",
+      "tolerance": 0
+    },
+    {
+      "metric": "Less-impaired-hand Vigorimeter retests exceeding the transferred control SDC (upper count bound)",
+      "value": 7,
+      "output_file": "result.json",
+      "tolerance": 0
+    },
+    {
+      "metric": "Less-impaired-hand MyoGrip retests exceeding the transferred control SDC (lower count bound)",
+      "value": 0,
+      "output_file": "result.json",
+      "tolerance": 0
+    },
+    {
+      "metric": "Less-impaired-hand MyoGrip retests exceeding the transferred control SDC (upper count bound)",
+      "value": 0,
+      "output_file": "result.json",
+      "tolerance": 0
+    }
+  ]
+}

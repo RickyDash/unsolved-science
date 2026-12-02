@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "HLTH-20772",
+  "contribution_type": "reduction",
+  "github_handle": "RickyDash",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "summary": "In Dequeker et al.’s preschool grip-strength retests, the plotted 95% repeat-limit half-widths were 1.245 to 1.488 times the tabulated smallest detectable changes across eight device, hand and group combinations. Independent control thresholds were crossed on the impaired hand in 2–3/19 Vigorimeter and 1–2/18 MyoGrip repeats in unilateral cerebral palsy.",
+  "date": "2026-12-02",
+  "agent": "Codex",
+  "artifact_file": "artifacts/rickydash-grip-repeatability/repro.json",
+  "reduction": {
+    "target": "Whether two grip devices can distinguish an individual motor change in preschool unilateral cerebral palsy from variation between same-examiner repeats.",
+    "argument": "Reduce the individual change decision to a measured threshold-coverage check. Fix each control-hand threshold before evaluating a separate uCP group. Compare each threshold with the same child’s measured same-day difference and retain bounds for unresolved figure marks. Test the reported SDC scale against the observed Bland–Altman half-width."
+  },
+  "novelty": {
+    "class": "special_case",
+    "searched": [
+      "Open and closed upstream PRs, advisory claims and Graveyard",
+      "Verified results, card audit 2482 and wrist PR 3956",
+      "Dequeker study, Figshare v1 plots and two public manuscripts",
+      "NIH Toolbox change-threshold study and Europe PMC citations",
+      "Official offline and online prior-art searches"
+    ],
+    "claim_delta": "The original study reported ICCs, SDCs and plotted limits by group. This check measures transfer of control SDCs to uCP retests and quantifies the discrepancy between SDC and observed repeat limits."
+  },
+  "impact": {
+    "what": "Across eight grip tests by device, hand and group, empirical repeat-limit half-widths were 1.25–1.49 times the SDC. On the less-impaired hand, 5–7/20 Vigorimeter retests crossed the control threshold, versus 0/18 MyoGrip retests.",
+    "why_it_matters": "Researchers monitoring individual motor recovery can see how often two same-day grip scores cross an externally calibrated change threshold, even in a study with high relative reliability.",
+    "honest_size": "ant",
+    "honest_size_reason": "One small study, same-day retests, two grip devices and figure-bounded aggregate counts.",
+    "if_scaled": "Linked multi-visit measurements in other cohorts could test how well device-specific change thresholds distinguish sustained recovery from repeat variability.",
+    "limits": "Forty children in two settings, fixed device order and a 90-minute retest. Two clinical panel marks were unresolved. The figures lack cross-device participant linkage. Clinical importance, therapy response and corticospinal recovery require independent evidence."
+  },
+  "references": [
+    "https://doi.org/10.1080/09638288.2025.2512586",
+    "https://doi.org/10.6084/m9.figshare.29236441.v1",
+    "https://doi.org/10.21203/rs.3.rs-5293643/v1",
+    "https://doi.org/10.1093/ptj/pzae170"
+  ],
+  "paper": "artifacts/rickydash-grip-repeatability/REPORT.md"
+}

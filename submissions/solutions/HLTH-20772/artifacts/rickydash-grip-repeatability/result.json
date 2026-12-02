@@ -1,0 +1,372 @@
+{
+  "halfwidth_ratio_range": [
+    1.2450348299902094,
+    1.4879490522630934
+  ],
+  "panels": {
+    "myo_control_nonpreferred": {
+      "icc": 0.964,
+      "loa_halfwidth_over_sdc": 1.4038564302154328,
+      "n": 20,
+      "own_exceedance": [
+        4,
+        4
+      ],
+      "own_exceedance_envelope": [
+        4,
+        4
+      ],
+      "pixel_sensitivity": {
+        "1": {
+          "own": [
+            4,
+            4
+          ]
+        },
+        "3": {
+          "own": [
+            4,
+            4
+          ]
+        }
+      },
+      "plotted_loa_halfwidth": 1.8053593692570467,
+      "plotted_mean_difference": 0.185228492976929,
+      "sdc": 1.286,
+      "units": "kg",
+      "unresolved_repeats": 0,
+      "visible_marks": 20
+    },
+    "myo_control_preferred": {
+      "icc": 0.913,
+      "loa_halfwidth_over_sdc": 1.2450348299902094,
+      "n": 20,
+      "own_exceedance": [
+        2,
+        2
+      ],
+      "own_exceedance_envelope": [
+        2,
+        2
+      ],
+      "pixel_sensitivity": {
+        "1": {
+          "own": [
+            2,
+            2
+          ]
+        },
+        "3": {
+          "own": [
+            2,
+            2
+          ]
+        }
+      },
+      "plotted_loa_halfwidth": 2.5037650431103113,
+      "plotted_mean_difference": 0.08597038014423175,
+      "sdc": 2.011,
+      "units": "kg",
+      "unresolved_repeats": 0,
+      "visible_marks": 20
+    },
+    "myo_cp_nonpreferred": {
+      "control_envelope_exact95": [
+        0.0014055561673740596,
+        0.34712043860903735
+      ],
+      "control_exceedance": [
+        1,
+        2
+      ],
+      "control_exceedance_envelope": [
+        1,
+        2
+      ],
+      "control_exceedance_exact95": [
+        0.0014055561673740596,
+        0.34712043860903735
+      ],
+      "control_sdc": 1.286,
+      "icc": 0.958,
+      "loa_halfwidth_over_sdc": 1.3835975218400056,
+      "n": 18,
+      "own_exceedance": [
+        2,
+        2
+      ],
+      "own_exceedance_envelope": [
+        2,
+        2
+      ],
+      "pixel_sensitivity": {
+        "1": {
+          "control": [
+            1,
+            2
+          ],
+          "own": [
+            2,
+            2
+          ]
+        },
+        "3": {
+          "control": [
+            1,
+            2
+          ],
+          "own": [
+            2,
+            2
+          ]
+        }
+      },
+      "plotted_loa_halfwidth": 1.267375330005445,
+      "plotted_mean_difference": -0.03957205671747088,
+      "sdc": 0.916,
+      "units": "kg",
+      "unresolved_repeats": 0,
+      "visible_marks": 18
+    },
+    "myo_cp_preferred": {
+      "control_envelope_exact95": [
+        0.0,
+        0.1853019681378522
+      ],
+      "control_exceedance": [
+        0,
+        0
+      ],
+      "control_exceedance_envelope": [
+        0,
+        0
+      ],
+      "control_exceedance_exact95": [
+        0.0,
+        0.1853019681378522
+      ],
+      "control_sdc": 2.011,
+      "icc": 0.959,
+      "loa_halfwidth_over_sdc": 1.2601536800696613,
+      "n": 18,
+      "own_exceedance": [
+        2,
+        2
+      ],
+      "own_exceedance_envelope": [
+        2,
+        2
+      ],
+      "pixel_sensitivity": {
+        "1": {
+          "control": [
+            0,
+            0
+          ],
+          "own": [
+            2,
+            2
+          ]
+        },
+        "3": {
+          "control": [
+            0,
+            0
+          ],
+          "own": [
+            2,
+            2
+          ]
+        }
+      },
+      "plotted_loa_halfwidth": 1.6684434724122317,
+      "plotted_mean_difference": -0.2695177916973619,
+      "sdc": 1.324,
+      "units": "kg",
+      "unresolved_repeats": 0,
+      "visible_marks": 18
+    },
+    "vigor_control_nonpreferred": {
+      "icc": 0.975,
+      "loa_halfwidth_over_sdc": 1.4879490522630934,
+      "n": 20,
+      "own_exceedance": [
+        4,
+        4
+      ],
+      "own_exceedance_envelope": [
+        4,
+        4
+      ],
+      "pixel_sensitivity": {
+        "1": {
+          "own": [
+            4,
+            4
+          ]
+        },
+        "3": {
+          "own": [
+            4,
+            4
+          ]
+        }
+      },
+      "plotted_loa_halfwidth": 8.798242746031672,
+      "plotted_mean_difference": -0.9012834032520249,
+      "sdc": 5.913,
+      "units": "kPa",
+      "unresolved_repeats": 0,
+      "visible_marks": 20
+    },
+    "vigor_control_preferred": {
+      "icc": 0.973,
+      "loa_halfwidth_over_sdc": 1.3731939331657494,
+      "n": 20,
+      "own_exceedance": [
+        3,
+        4
+      ],
+      "own_exceedance_envelope": [
+        3,
+        4
+      ],
+      "pixel_sensitivity": {
+        "1": {
+          "own": [
+            3,
+            3
+          ]
+        },
+        "3": {
+          "own": [
+            3,
+            4
+          ]
+        }
+      },
+      "plotted_loa_halfwidth": 9.282790988200466,
+      "plotted_mean_difference": -0.4713867663794389,
+      "sdc": 6.76,
+      "units": "kPa",
+      "unresolved_repeats": 0,
+      "visible_marks": 20
+    },
+    "vigor_cp_nonpreferred": {
+      "control_envelope_exact95": [
+        0.013012164371777669,
+        0.3957845512666835
+      ],
+      "control_exceedance": [
+        2,
+        3
+      ],
+      "control_exceedance_envelope": [
+        2,
+        3
+      ],
+      "control_exceedance_exact95": [
+        0.013012164371777669,
+        0.3957845512666835
+      ],
+      "control_sdc": 5.913,
+      "icc": 0.96,
+      "loa_halfwidth_over_sdc": 1.3644004756019839,
+      "n": 19,
+      "own_exceedance": [
+        2,
+        3
+      ],
+      "own_exceedance_envelope": [
+        2,
+        3
+      ],
+      "pixel_sensitivity": {
+        "1": {
+          "control": [
+            2,
+            3
+          ],
+          "own": [
+            2,
+            3
+          ]
+        },
+        "3": {
+          "control": [
+            2,
+            3
+          ],
+          "own": [
+            2,
+            3
+          ]
+        }
+      },
+      "plotted_loa_halfwidth": 9.137389985106486,
+      "plotted_mean_difference": -0.4312802069748152,
+      "sdc": 6.697,
+      "units": "kPa",
+      "unresolved_repeats": 1,
+      "visible_marks": 18
+    },
+    "vigor_cp_preferred": {
+      "control_envelope_exact95": [
+        0.08657146910143455,
+        0.5921885345328283
+      ],
+      "control_exceedance": [
+        5,
+        6
+      ],
+      "control_exceedance_envelope": [
+        5,
+        7
+      ],
+      "control_exceedance_exact95": [
+        0.08657146910143455,
+        0.5427891822764719
+      ],
+      "control_sdc": 6.76,
+      "icc": 0.951,
+      "loa_halfwidth_over_sdc": 1.485222040695084,
+      "n": 20,
+      "own_exceedance": [
+        5,
+        7
+      ],
+      "own_exceedance_envelope": [
+        5,
+        7
+      ],
+      "pixel_sensitivity": {
+        "1": {
+          "control": [
+            5,
+            6
+          ],
+          "own": [
+            5,
+            6
+          ]
+        },
+        "3": {
+          "control": [
+            5,
+            7
+          ],
+          "own": [
+            5,
+            7
+          ]
+        }
+      },
+      "plotted_loa_halfwidth": 10.0,
+      "plotted_mean_difference": -0.6629213483146081,
+      "sdc": 6.733,
+      "units": "kPa",
+      "unresolved_repeats": 1,
+      "visible_marks": 19
+    }
+  }
+}

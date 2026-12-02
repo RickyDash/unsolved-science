@@ -1,0 +1,13 @@
+{
+  "note": "Each pair gives the embedded image row near a labeled horizontal gridline and its printed value. Pixel rows increase down the page. Unlabeled zero or auxiliary axis lines are omitted.",
+  "panels": [
+    {"key":"vigor_cp_preferred", "ticks":[[100,9],[189,4],[278,-1],[367,-6],[456,-11]]},
+    {"key":"vigor_cp_nonpreferred", "ticks":[[83,15],[145,10],[207,5],[269,0],[331,-5],[393,-10],[456,-15]]},
+    {"key":"vigor_control_preferred", "ticks":[[83,15],[157,10],[232,5],[306,0],[381,-5],[456,-10]]},
+    {"key":"vigor_control_nonpreferred", "ticks":[[83,10],[176,5],[269,0],[362,-5],[456,-10]]},
+    {"key":"myo_cp_preferred", "ticks":[[83,2],[176,1],[270,0],[363,-1],[457,-2]]},
+    {"key":"myo_cp_nonpreferred", "ticks":[[83,2],[176,1],[270,0],[363,-1],[457,-2]]},
+    {"key":"myo_control_preferred", "ticks":[[132,2],[265,0],[397,-2],[530,-4]]},
+    {"key":"myo_control_nonpreferred", "ticks":[[157,1],[231,0],[306,-1],[380,-2],[455,-3]]}
+  ]
+}

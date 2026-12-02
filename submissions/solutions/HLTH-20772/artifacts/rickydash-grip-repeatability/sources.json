@@ -1,0 +1,26 @@
+{
+  "study": "Griet Dequeker, Emma Detobel, Ellen Dillen, Marie Heymans, Lize Kleeren, Els Ortibus and Lisa Mailleux. The assessment of grip strength in preschool-aged children with and without unilateral cerebral palsy.",
+  "journal_doi": "https://doi.org/10.1080/09638288.2025.2512586",
+  "institutional_manuscript": "https://lirias.kuleuven.be/retrieve/c9cca8c2-131d-45f9-9586-237b237e825e",
+  "table_crosscheck": "The institutional manuscript and the pinned preprint agree on all eight sample sizes, ICCs and smallest detectable changes in Tables 2A and 2B.",
+  "files": [
+    {
+      "filename": "retests.pdf",
+      "name": "Published supplementary Bland–Altman plots for the Vigorimeter and MyoGrip",
+      "version": "10.6084/m9.figshare.29236441.v1, file 55113379",
+      "doi": "https://doi.org/10.6084/m9.figshare.29236441.v1",
+      "url": "https://api.figshare.com/v2/file/download/55113379",
+      "sha256": "2e15237443db93d693ba9f2e49e50f0ee1d8c7aba61baf63755886887ffb6148",
+      "license": "CC BY 4.0"
+    },
+    {
+      "filename": "thresholds.pdf",
+      "name": "Research Square manuscript with the group-specific sample sizes, ICC and SDC in Tables 2A and 2B",
+      "version": "10.21203/rs.3.rs-5293643/v1, October 2024",
+      "doi": "https://doi.org/10.21203/rs.3.rs-5293643/v1",
+      "url": "https://assets-eu.researchsquare.com/files/rs-5293643/v1_covered_454aa794-ec43-437b-a6a8-d38d00de91d4.pdf",
+      "sha256": "98a078d4f46a69cd5ee789905745b1afae8e34804568ef02ee4716151d8ea8b9",
+      "license": "CC BY 4.0"
+    }
+  ]
+}
