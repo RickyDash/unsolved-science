@@ -20,5 +20,24 @@
     "https://doi.org/10.5061/dryad.5m1m755",
     "https://zenodo.org/records/4995630",
     "https://github.com/Okidoki9903/unsolved-science/pull/3853"
-  ]
+  ],
+  "novelty": {
+    "class": "special_case",
+    "claim_delta": "The original analysis used human CGMacros data. This tests the same reassignment question on 12 pigs with bilateral same-model sensors using the independently archived challenge recordings.",
+    "searched": [
+      "upstream_pull_requests",
+      "site_claims",
+      "site_verified",
+      "site_graveyard",
+      "primary_source_papers"
+    ]
+  },
+  "impact": {
+    "what": "In 12 anesthetized pigs, optimally reassigning readings within glucose challenges retained 99.36% of the mean difference between two under-skin sensors.",
+    "why_it_matters": "Independent same-model sensors in a second experimental setting provide a check on the contribution of timing to apparent sensor disagreement.",
+    "honest_size": "ant",
+    "honest_size_reason": "This is one independent preclinical cohort and one acquisition protocol.",
+    "if_scaled": "A separate human raw-data cohort could test whether the result extends to other wearers and recording conditions.",
+    "limits": "The experiment used anesthetized pigs, experimental relay outputs and intravenous glucose challenges. Its result alone gives neither human agreement nor the accuracy of either sensor against blood glucose."
+  }
 }

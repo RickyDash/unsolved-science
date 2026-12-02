@@ -408,6 +408,21 @@ a:hover { text-decoration: underline; }
 .impact-nobel { background: rgba(41, 151, 255, 0.14); color: #64b5ff; border: 1px solid rgba(41, 151, 255, 0.32); }
 .impact-frontier { background: rgba(255, 255, 255, 0.05); color: var(--text-secondary); border: 1px solid var(--border); }
 
+.fast-track-pill { border-color: rgba(255, 214, 10, 0.45); color: #ffd60a; font-weight: 600; }
+.fast-track-pill:hover { border-color: rgba(255, 214, 10, 0.8); color: #fff; }
+.fast-track-pill.active { background: rgba(255, 214, 10, 0.18); color: #fff; border-color: rgba(255, 214, 10, 0.75); }
+.fast-track-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.14rem 0.5rem;
+  border-radius: 999px;
+  font-size: 0.64rem;
+  font-weight: 600;
+  background: rgba(255, 214, 10, 0.14);
+  color: #ffd60a;
+  border: 1px solid rgba(255, 214, 10, 0.4);
+}
 .rwi-pill { border-color: rgba(48, 209, 88, 0.35); color: #8ee5a8; }
 .rwi-pill:hover { border-color: rgba(48, 209, 88, 0.6); color: #fff; }
 .rwi-pill.active { background: rgba(48, 209, 88, 0.16); color: #fff; border-color: rgba(48, 209, 88, 0.55); }
@@ -1107,7 +1122,7 @@ body.drawer-open { overflow: hidden; }
 .lb-rules { display: flex; flex-wrap: wrap; gap: .45rem; margin-bottom: 1.25rem; }
 .lb-pill { background: transparent; border: 1px solid var(--border); border-radius: 999px; font-size: .74rem; color: var(--text-secondary); padding: .38rem .85rem; }
 .lb-pill strong { color: #fff; font-weight: 600; }
-.lb-wrap { border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; background: var(--surface); }
+.lb-wrap { margin-top: 1rem; border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; background: var(--surface); }
 .lb-table { width: 100%; border-collapse: collapse; }
 .lb-table th { font-size: .66rem; letter-spacing: .14em; text-transform: uppercase; color: var(--text-tertiary); font-weight: 500; background: rgba(255,255,255,.02); }
 .lb-table th, .lb-table td { padding: 1rem 1.15rem; border-bottom: 1px solid rgba(255,255,255,.06); text-align: start; font-size: .86rem; }

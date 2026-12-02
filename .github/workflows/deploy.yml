@@ -50,6 +50,9 @@ jobs:
           UNSOLVED_ED25519_PRIVATE_KEY: ${{ secrets.UNSOLVED_ED25519_PRIVATE_KEY }}
         run: python scripts/build_community.py --strict
 
+      - name: Generate /review/ expert-review packets, Atom feeds, and outreach drafts (deploy-only)
+        run: python scripts/build_review_packets.py --web-dir web --drafts-dir review_drafts
+
       - name: Generate live activity counter (web/data/live.json; skips if rate limit < 100)
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

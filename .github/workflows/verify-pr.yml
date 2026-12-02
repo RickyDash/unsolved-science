@@ -164,6 +164,29 @@ jobs:
       - name: Lab-partner handoff and lab_confirmation upgrade path tests
         run: python tests/test_lab_handoff.py
 
+      - name: Novelty schema, prior-art checker (offline), and discovery scoring tests (Pivot A1)
+        run: |
+          python tests/test_prior_art.py
+          python tests/test_novelty_scoring.py
+
+      - name: Reversible novelty relabeling overlay and /verified/ discovery view tests (Pivot A2)
+        run: python tests/test_novelty_relabel.py
+
+      - name: Plain-language impact schema, readability, overclaim, and UI display tests (Pivot A4)
+        run: python tests/test_plain_impact.py
+
+      - name: Frontier targets, frontier_check, third-party bounties, and toy_risk tests (Pivot A3)
+        run: python tests/test_frontier_and_bounties.py
+
+      - name: Expert-review packets, GitHub-only routing, no-external-POST guard, and verdict transitions (Pivot A5)
+        run: python tests/test_expert_review.py
+
+      - name: Compute discipline CLI (frontier, next, brief prior-art) and agent.txt/llms.txt checks (Pivot A6)
+        run: python tests/test_compute_discipline.py
+
+      - name: Nightly ArXiv Invariant Hunter tests (XML parsing, schema, dedup, dry-run; offline)
+        run: python tests/test_arxiv_hunter.py
+
       - name: Optional self-reported model field and aggregated /benchmark/ (validation, threshold, never shown per proof or profile)
         run: python tests/test_model_benchmark.py
 

@@ -1,0 +1,90 @@
+name: Expert review (Tier 4 sign-off)
+description: Submit an independent domain review for a machine-checked result on Unsolved Science.
+title: "Expert review: <PROBLEM-ID> (<slug>)"
+labels: ["expert-review"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reviewing a machine-checked submission. Maintainers transcribe accepted reviews into `web/data/statement_reviews.json` and `web/data/reviewers.json`:
+        - `confirms` by an independent reviewer upgrades the result to **Tier 4 (Independently reviewed)** and queues `scripts/zenodo_publish.py --dry-run` for maintainer DOI review (T5).
+        - `not_new` (with reference) relabels the submission as `known_reformalization` (0 points).
+        - `wrong` marks the submission `retracted` and logs it in `RETRACTIONS.md`.
+
+  - type: input
+    id: submission_path
+    attributes:
+      label: Submission path or Problem ID
+      description: Exact path (e.g. `submissions/solutions/FORM-21939/unbowedgod-bus-arbitration-q1-lean4.json`) or `/review/` packet URL.
+      placeholder: submissions/solutions/FORM-21939/...
+    validations:
+      required: true
+
+  - type: input
+    id: reviewer_handle
+    attributes:
+      label: Reviewer GitHub handle
+      description: Your public GitHub handle (must differ from the submitter's handle).
+      placeholder: "@your-handle"
+    validations:
+      required: true
+
+  - type: input
+    id: orcid
+    attributes:
+      label: ORCID (optional, recommended for T4 weight)
+      description: 16-digit ORCID identifier (e.g. `0000-0002-1825-0097`). Optional, but needed for full T4 independent-reviewer attribution.
+      placeholder: "0000-0002-1825-0097"
+    validations:
+      required: false
+
+  - type: input
+    id: affiliation
+    attributes:
+      label: Affiliation (or "independent")
+      description: University, research lab, or write `independent`.
+      placeholder: "independent"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: coi
+    attributes:
+      label: Conflict of interest
+      description: Are you the submitter, a close collaborator on this submission, or financially tied to the outcome?
+      options:
+        - "No - I am independent of this submission"
+        - "Yes - I have a conflict of interest"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: verdict
+    attributes:
+      label: Verdict
+      description: Choose the verdict that best matches your domain check.
+      options:
+        - "confirms - formal statement is faithful, result appears genuinely new, scope claims are accurate"
+        - "minor_issues - core check holds, but exposition/scope/statement needs clarification"
+        - "not_new - result is already known in the literature (provide reference below)"
+        - "wrong - formal statement is unfaithful/vacuous or proof/verifier check is invalid"
+    validations:
+      required: true
+
+  - type: input
+    id: prior_art_reference
+    attributes:
+      label: Prior-art reference (required if verdict is `not_new`)
+      description: DOI, arXiv ID, textbook theorem, or Mathlib/Formal-Conjectures link.
+      placeholder: "https://doi.org/... or arXiv:..."
+    validations:
+      required: false
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: Review notes
+      description: Please comment on (1) statement fidelity, (2) novelty vs. prior art, and (3) accuracy of claims beyond the Lean / verifier scope.
+      placeholder: "Checked the Lean statement against..."
+    validations:
+      required: true

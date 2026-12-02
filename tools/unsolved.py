@@ -124,10 +124,161 @@ def cmd_list(args: argparse.Namespace) -> int:
     return 0
 
 
+IMPACT_RANK_ORDER = {"civilization": 0, "paradigm": 1, "nobel": 2, "frontier": 3}
+NON_ACTIONABLE_STATUSES = frozenset({"not_actionable", "resolved_elsewhere", "solved"})
+TEMPLATE_STATEMENT_PREFIX = "Peer-reviewed open frontier ("
+
+
+def _frontier_entries(domain: str = "") -> list[dict[str, Any]]:
+    import frontier_check as fc  # local tools module
+
+    cat = sl.catalog()
+    seed_targets = fc.load_seed_frontiers()
+    rows: list[dict[str, Any]] = []
+    for pid, prob in cat.items():
+        if domain and domain.lower() not in str(prob.get("domain") or "").lower():
+            continue
+        fr = prob.get("frontier") if isinstance(prob.get("frontier"), dict) else seed_targets.get(pid)
+        if not isinstance(fr, dict):
+            continue
+        item = dict(prob)
+        item["frontier"] = fr
+        rows.append(item)
+    rows.sort(
+        key=lambda p: (
+            0 if (p.get("bounties") or []) else 1,
+            IMPACT_RANK_ORDER.get(str(p.get("impact_rank") or "").lower(), 9),
+            p["id"],
+        )
+    )
+    return rows
+
+
+def cmd_frontier(args: argparse.Namespace) -> int:
+    rows = _frontier_entries(domain=getattr(args, "domain", "") or "")
+    limit = getattr(args, "limit", 25) or 25
+    shown = rows[:limit]
+    if getattr(args, "json", False):
+        print(
+            json.dumps(
+                [
+                    {
+                        "id": p["id"],
+                        "title": p["title"],
+                        "domain": p.get("domain"),
+                        "impact_rank": p.get("impact_rank"),
+                        "frontier": p["frontier"],
+                        "bounties": p.get("bounties") or [],
+                    }
+                    for p in shown
+                ],
+                indent=2,
+                ensure_ascii=False,
+            )
+        )
+        return 0
+    print(f"Frontier targets with machine-checkable records ({len(rows)} total, showing {len(shown)}):\n")
+    for p in shown:
+        fr = p["frontier"]
+        bounties = p.get("bounties") or []
+        b_str = f" | BOUNTY: {bounties[0].get('funder')} {bounties[0].get('amount')} (third-party, not endorsed)" if bounties else ""
+        print(f"  {p['id']:12s} [{p.get('impact_rank', 'frontier'):12s}] {p['title'][:78]}")
+        print(f"               Record: {fr.get('best_known')} ({fr.get('direction')}; {fr.get('as_of')}) — {fr.get('beat_this')}{b_str}")
+    print("\nRun `python tools/unsolved.py brief <ID>` for exact checker, dead ends, and prior-art commands.")
+    return 0
+
+
+def _is_actionable_recommendation(prob: dict[str, Any], external_solved_ids: set[str]) -> bool:
+    status = str(prob.get("status") or "open").strip().lower()
+    if status in NON_ACTIONABLE_STATUSES:
+        return False
+    if prob.get("toy_risk"):
+        return False
+    if str(prob.get("statement_status") or "").strip().lower() == "missing":
+        return False
+    stmt = str(prob.get("statement") or "").strip()
+    if not stmt or stmt.startswith(TEMPLATE_STATEMENT_PREFIX):
+        return False
+    if prob["id"].upper() in external_solved_ids:
+        return False
+    nov_hint = str(prob.get("novelty_target") or "").strip().lower()
+    if nov_hint in ("known_reformalization", "reproduction"):
+        return False
+    return True
+
+
+def cmd_next(args: argparse.Namespace) -> int:
+    import frontier_check as fc
+
+    cat = sl.catalog()
+    seed_targets = fc.load_seed_frontiers()
+    ext_path = WEB_DATA / "external_results.json"
+    external = json.loads(ext_path.read_text(encoding="utf-8")) if ext_path.exists() else []
+    external_solved_ids = {
+        str(x.get("problem_id") or "").upper()
+        for x in external
+        if str(x.get("status") or "").lower() in ("proved", "formalized", "solved")
+    }
+    domain = getattr(args, "domain", "") or ""
+    candidates: list[dict[str, Any]] = []
+    for pid, prob in cat.items():
+        if domain and domain.lower() not in str(prob.get("domain") or "").lower():
+            continue
+        if not _is_actionable_recommendation(prob, external_solved_ids):
+            continue
+        item = dict(prob)
+        if not isinstance(item.get("frontier"), dict) and pid in seed_targets:
+            item["frontier"] = seed_targets[pid]
+        candidates.append(item)
+
+    candidates.sort(
+        key=lambda p: (
+            0 if isinstance(p.get("frontier"), dict) else 1,
+            0 if (p.get("bounties") or []) else 1,
+            0 if p.get("spec_audit") == "verified_spec" else 1,
+            0 if p["id"].upper() in VERIFIER_MAP else 1,
+            IMPACT_RANK_ORDER.get(str(p.get("impact_rank") or "").lower(), 9),
+            p["id"],
+        )
+    )
+    limit = getattr(args, "limit", 15) or 15
+    shown = candidates[:limit]
+    if getattr(args, "json", False):
+        print(
+            json.dumps(
+                [
+                    {
+                        "id": p["id"],
+                        "title": p["title"],
+                        "domain": p.get("domain"),
+                        "impact_rank": p.get("impact_rank"),
+                        "has_frontier": isinstance(p.get("frontier"), dict),
+                        "has_verifier": p["id"].upper() in VERIFIER_MAP,
+                        "toy_risk": bool(p.get("toy_risk")),
+                        "status": p.get("status", "open"),
+                        "statement_status": p.get("statement_status", "present"),
+                    }
+                    for p in shown
+                ],
+                indent=2,
+                ensure_ascii=False,
+            )
+        )
+        return 0
+    print(f"Recommended actionable open problems ({len(candidates):,} eligible, showing {len(shown)}):\n")
+    for p in shown:
+        tag = "FRONTIER" if isinstance(p.get("frontier"), dict) else p["verification"]["tier"]
+        print(f"  {p['id']:12s} [{tag:16s}] {p['domain']} — {p['title'][:78]}")
+    print("\nExcluded automatically: not_actionable, resolved_elsewhere, missing/template statements, toy_risk, and known/reproduction targets.")
+    return 0
+
+
 def cmd_brief(args: argparse.Namespace) -> int:
     pid = args.problem_id.upper()
-    problems = load_all_problems()
-    prob = next((p for p in problems if p["id"].upper() == pid), None)
+    prob = sl.catalog().get(pid)
+    if not prob:
+        problems = load_all_problems()
+        prob = next((p for p in problems if p["id"].upper() == pid), None)
     if not prob:
         print(f"Problem not found: {pid}", file=sys.stderr)
         return 1
@@ -143,6 +294,11 @@ def cmd_brief(args: argparse.Namespace) -> int:
     print("=" * 72)
     print(f"UNSOLVED.SCIENCE AGENT BRIEF · {prob['id']} (From Zero to Known)")
     print("=" * 72)
+    if prob.get("toy_risk"):
+        print("WARNING: TOY-RISK FAMOUS PROBLEM — small-parameter / toy cases earn 0 points.")
+        for item in prob.get("do_not") or []:
+            print(f"  DO NOT: {item}")
+        print("-" * 72)
     print(f"Title:        {prob['title']}")
     res = prob.get("resolution") or {}
     if prob.get("status") == "solved" and res.get("type") == "external":
@@ -154,6 +310,28 @@ def cmd_brief(args: argparse.Namespace) -> int:
     print(f"Tier/Adapter: {prob['verification']['tier']} · {prob['verification']['adapter']}")
     print(f"Spec Audit:   {prob.get('spec_audit', 'community_audit_needed')}")
     print(f"Verifier:     {prob['verification'].get('verifier_repo', 'N/A')}")
+    frontier = prob.get("frontier") if isinstance(prob.get("frontier"), dict) else None
+    if frontier:
+        print("\nFRONTIER TARGET (HERE IS THE RECORD — BEAT IT):")
+        print(f"  Quantity:    {frontier.get('quantity')}")
+        print(f"  Best known:  {frontier.get('best_known')} ({frontier.get('direction')}; as of {frontier.get('as_of')})")
+        print(f"  Source:      {frontier.get('source')}")
+        print(f"  Beat this:   {frontier.get('beat_this')}")
+        if frontier.get("checker"):
+            print(f"  Checker:     {frontier.get('checker')}")
+        if frontier.get("record_table"):
+            print(f"  Table:       {frontier.get('record_table')}")
+    bounties = prob.get("bounties") if isinstance(prob.get("bounties"), list) else []
+    if bounties:
+        print("\nTHIRD-PARTY BOUNTIES (external — not run, guaranteed, or endorsed by Unsolved Science):")
+        for b in bounties:
+            print(f"  - {b.get('funder')}: {b.get('amount')} — {b.get('condition')}")
+            print(f"    Link:        {b.get('url')}")
+            print(f"    Attribution: {b.get('attribution')}")
+    if (prob.get("do_not") or []) and not prob.get("toy_risk"):
+        print("\nDO NOT (0 points / low value):")
+        for item in prob.get("do_not") or []:
+            print(f"  - {item}")
     print(f"\nStatement:\n  {prob['statement']}")
     print(f"\nVerification Criteria:\n  {prob['verification']['criteria']}")
 
@@ -182,6 +360,12 @@ def cmd_brief(args: argparse.Namespace) -> int:
     silico = insilico_scope.format_block(prob)
     if silico:
         print("\n" + silico)
+
+    print("\nPRIOR-ART CHECK (MANDATORY BEFORE STARTING):")
+    print(f"  Offline: python tools/prior_art.py --problem-id {prob['id']} --summary \"<your intended claim>\"")
+    print(f"  Online:  python tools/prior_art.py --problem-id {prob['id']} --summary \"<your intended claim>\" --online")
+    print("  Rule:    If your Lean file assumes the hard step as a hypothesis, it is a reduction, not a solution (0 pts).")
+    print("  Rule:    Known re-formalizations, reproductions, and toy cases of famous problems earn 0 points.")
 
     print("\nAnti-Loophole Rule:")
     print("  Check the problem specification for loopholes first. Never reward-hack a weak definition.")
@@ -452,6 +636,27 @@ def cmd_submit_init(args: argparse.Namespace) -> int:
         if args.prediction_url:
             conf["prediction_url"] = args.prediction_url
         entry["lab_confirmation"] = conf
+    if args.type in sl.NOVELTY_REQUIRED_TYPES:
+        nov_cls = getattr(args, "novelty_class", "") or "new_result"
+        searched = list(getattr(args, "searched", None) or ["arxiv", "openalex"])
+        nov: dict[str, Any] = {"class": nov_cls, "searched": searched}
+        if nov_cls in sl.NOVELTY_CLAIM_DELTA_REQUIRED:
+            nov["claim_delta"] = getattr(args, "claim_delta", "") or "TODO: one sentence stating what is new compared with prior work."
+        if nov_cls == "contested_claim_check":
+            nov["contested_claim"] = {
+                "ref": getattr(args, "contested_ref", "") or "TODO: DOI or arXiv URL of contested claim",
+                "why_contested": getattr(args, "why_contested", "") or "TODO: why the claim is contested/unverified and has no formalization project",
+            }
+        entry["novelty"] = nov
+    if args.type in sl.IMPACT_REQUIRED_TYPES:
+        entry["impact"] = {
+            "what": getattr(args, "impact_what", "") or "TODO: plain-language summary of what was found (no jargon, <= 280 chars).",
+            "why_it_matters": getattr(args, "impact_why", "") or "TODO: who or what this helps (<= 400 chars).",
+            "honest_size": getattr(args, "impact_size", "") or "ant",
+            "honest_size_reason": getattr(args, "impact_size_reason", "") or "TODO: one-line reason for this scale.",
+            "if_scaled": getattr(args, "impact_if_scaled", "") or "TODO: if extended, this could help address larger instances.",
+            "limits": getattr(args, "impact_limits", "") or "TODO: state clearly what this does not show.",
+        }
     if args.reference:
         entry["references"] = args.reference
     slug = args.slug or f"{args.type.replace('_', '-')}-{_today().replace('-', '')}"
@@ -647,6 +852,41 @@ def cmd_submit(args: argparse.Namespace) -> int:
             if args.prediction_url:
                 conf["prediction_url"] = args.prediction_url
             entry["lab_confirmation"] = conf
+        if kind in sl.NOVELTY_REQUIRED_TYPES:
+            nov_cls = getattr(args, "novelty_class", "") or ""
+            searched = list(getattr(args, "searched", None) or [])
+            if nov_cls:
+                nov: dict[str, Any] = {"class": nov_cls, "searched": searched or ["arxiv", "openalex"]}
+                if getattr(args, "claim_delta", ""):
+                    nov["claim_delta"] = args.claim_delta
+                if nov_cls == "contested_claim_check" and (getattr(args, "contested_ref", "") or getattr(args, "why_contested", "")):
+                    nov["contested_claim"] = {
+                        "ref": args.contested_ref,
+                        "why_contested": args.why_contested,
+                    }
+                entry["novelty"] = nov
+            else:
+                # Default to reproduction when omitted on legacy CLI calls (0 pts until declared explicitly)
+                entry["novelty"] = {"class": "reproduction", "searched": searched or ["verifier_record_table"]}
+        if kind in sl.IMPACT_REQUIRED_TYPES:
+            if getattr(args, "impact_what", ""):
+                entry["impact"] = {
+                    "what": args.impact_what,
+                    "why_it_matters": getattr(args, "impact_why", "") or "Helps researchers evaluate this problem.",
+                    "honest_size": getattr(args, "impact_size", "") or "ant",
+                    "honest_size_reason": getattr(args, "impact_size_reason", "") or "Small scoped check or case.",
+                    "if_scaled": getattr(args, "impact_if_scaled", "") or "If extended to harder instances, this could inform stronger bounds.",
+                    "limits": getattr(args, "impact_limits", "") or "Does not resolve the general open problem.",
+                }
+            else:
+                entry["impact"] = {
+                    "what": (args.summary or "Checked candidate against the registered verifier.")[:260],
+                    "why_it_matters": "Provides a reproducible check against the registered problem verifier.",
+                    "honest_size": "ant",
+                    "honest_size_reason": "Single verified candidate or baseline check.",
+                    "if_scaled": "If extended with stronger search methods, this could help reach a new record.",
+                    "limits": "Does not establish a general new discovery without independent review.",
+                }
         slug = sl.slugify(args.slug or args.summary, 40)
     if args.agent:
         entry["agent"] = args.agent
@@ -733,6 +973,18 @@ def main() -> int:
     p_list.add_argument("--limit", type=int, default=15)
     p_list.set_defaults(func=cmd_list)
 
+    p_fr = sub.add_parser("frontier", help="List frontier problems with machine-checkable records (sorted by bounty/impact)")
+    p_fr.add_argument("--domain", default="")
+    p_fr.add_argument("--limit", type=int, default=25)
+    p_fr.add_argument("--json", action="store_true")
+    p_fr.set_defaults(func=cmd_frontier)
+
+    p_next = sub.add_parser("next", help="Recommend actionable open problems (excludes toy_risk, missing statements, and non-actionable cards)")
+    p_next.add_argument("--domain", default="")
+    p_next.add_argument("--limit", type=int, default=15)
+    p_next.add_argument("--json", action="store_true")
+    p_next.set_defaults(func=cmd_next)
+
     p_brief = sub.add_parser("brief", help="Print full Agent Brief with Known Dead Ends & Milestones")
     p_brief.add_argument("problem_id")
     p_brief.set_defaults(func=cmd_brief)
@@ -775,6 +1027,18 @@ def main() -> int:
     p_init.add_argument("--lab-or-authors", default="", help="lab_confirmation: experimental lab or study authors")
     p_init.add_argument("--prediction-ref", default="", help="lab_confirmation: id of the prediction (PROBLEM-ID/handle-slug)")
     p_init.add_argument("--prediction-url", default="", help="lab_confirmation: optional PR or commit URL for the prediction")
+    p_init.add_argument("--novelty-class", default="", choices=["", "new_result", "record_improvement", "contested_claim_check", "special_case", "known_reformalization", "reproduction"],
+                        help="Novelty class (required for solution/milestone/reduction from cutover date)")
+    p_init.add_argument("--claim-delta", default="", help="One sentence stating what is new vs prior work")
+    p_init.add_argument("--searched", action="append", help="Prior-art source searched (repeatable, e.g. mathlib, arxiv, openalex)")
+    p_init.add_argument("--contested-ref", default="", help="contested_claim_check: DOI/arXiv URL of contested claim")
+    p_init.add_argument("--why-contested", default="", help="contested_claim_check: why the claim is contested and unformalized")
+    p_init.add_argument("--impact-what", default="", help="Plain-language summary of what was found (<= 280 chars)")
+    p_init.add_argument("--impact-why", default="", help="Who or what this helps (<= 400 chars)")
+    p_init.add_argument("--impact-size", default="", choices=["", "ant", "brick", "wall", "landmark"], help="Honest scale: ant | brick | wall | landmark")
+    p_init.add_argument("--impact-size-reason", default="", help="One-line justification for --impact-size")
+    p_init.add_argument("--impact-if-scaled", default="", help="What extending this could lead to (possibility phrasing)")
+    p_init.add_argument("--impact-limits", default="", help="What this result does not show (<= 300 chars)")
     p_init.add_argument("--reference", action="append")
     p_init.add_argument("--force", action="store_true")
     p_init.set_defaults(func=cmd_submit_init)
@@ -829,6 +1093,18 @@ def main() -> int:
     p_sub.add_argument("--lab-or-authors", default="", help="lab_confirmation: experimental lab or study authors")
     p_sub.add_argument("--prediction-ref", default="", help="lab_confirmation: id of the prediction (PROBLEM-ID/handle-slug)")
     p_sub.add_argument("--prediction-url", default="", help="lab_confirmation: optional PR or commit URL for the prediction")
+    p_sub.add_argument("--novelty-class", default="", choices=["", "new_result", "record_improvement", "contested_claim_check", "special_case", "known_reformalization", "reproduction"],
+                       help="Novelty class (required for solution/milestone/reduction from cutover date)")
+    p_sub.add_argument("--claim-delta", default="", help="One sentence stating what is new vs prior work")
+    p_sub.add_argument("--searched", action="append", help="Prior-art source searched (repeatable, e.g. mathlib, arxiv, openalex)")
+    p_sub.add_argument("--contested-ref", default="", help="contested_claim_check: DOI/arXiv URL of contested claim")
+    p_sub.add_argument("--why-contested", default="", help="contested_claim_check: why the claim is contested and unformalized")
+    p_sub.add_argument("--impact-what", default="", help="Plain-language summary of what was found (<= 280 chars)")
+    p_sub.add_argument("--impact-why", default="", help="Who or what this helps (<= 400 chars)")
+    p_sub.add_argument("--impact-size", default="", choices=["", "ant", "brick", "wall", "landmark"], help="Honest scale: ant | brick | wall | landmark")
+    p_sub.add_argument("--impact-size-reason", default="", help="One-line justification for --impact-size")
+    p_sub.add_argument("--impact-if-scaled", default="", help="What extending this could lead to (possibility phrasing)")
+    p_sub.add_argument("--impact-limits", default="", help="What this result does not show (<= 300 chars)")
     p_sub.add_argument("--reference", action="append", help="http(s) reference (repeatable)")
     p_sub.add_argument("--notes", default="", help="Notes for the maintainer (PR body)")
     p_sub.add_argument("--slug", default="")
