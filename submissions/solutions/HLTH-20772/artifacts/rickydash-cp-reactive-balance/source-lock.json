@@ -1,0 +1,308 @@
+{
+  "record": "10.5281/zenodo.8220096",
+  "range_bytes": 65536,
+  "files": [
+    {
+      "name": "Zones_EMG.xlsx",
+      "url": "https://zenodo.org/api/records/8220096/files/Zones_EMG.xlsx/content",
+      "sha256": "3419a7c40a159a966d6f16e24342f3429e7cc11ea7df323dcb2d5f1ebb6fc432"
+    },
+    {
+      "name": "Zones_CoM.xlsx",
+      "url": "https://zenodo.org/api/records/8220096/files/Zones_CoM.xlsx/content",
+      "sha256": "368e59f0da918947cf7eb3d7fc11c6898d365ce1fb4a640e13e5cea5b6dcdaff"
+    },
+    {
+      "name": "Zones_IK.xlsx",
+      "url": "https://zenodo.org/api/records/8220096/files/Zones_IK.xlsx/content",
+      "sha256": "93afc423fddffb0af56aefbf26855c8b10fe9f725219b74a39333663724702f1"
+    },
+    {
+      "name": "ku-s001.docx",
+      "url": "https://journals.plos.org/ploscompbiol/article/file?type=supplementary&id=10.1371/journal.pcbi.1012209.s001",
+      "sha256": "75a9a7d638bde26b05d770612f2e8c8883bcd458ae38cc4748d78f4e4e20056a"
+    }
+  ],
+  "archives": [
+    {
+      "file": "CP1.zip",
+      "bytes": 185178323,
+      "published_archive_md5": "27c244625338cd185e1c7bff868e7ac7",
+      "tail_sha256": "3a66a857b1167e215e3ac6a0092876efaf2363dfb404bc24c97b8f48d318fe33",
+      "onset_workbook_sha256": "7b13b778fd21cd26d5138a641123f64778c1a1c345e707ee2394b8dd7b20178b"
+    },
+    {
+      "file": "CP10.zip",
+      "bytes": 250272525,
+      "published_archive_md5": "55f1e750c8455d78b1d8cd437fe1918b",
+      "tail_sha256": "912c009098ced09a9882b042325e4b5b95adc328aee4f6c02d8abe22128dccc1",
+      "onset_workbook_sha256": "d671948e28ad7ce73fc7afbe4b1d3b902ef379ab2c8350b1444b4c7cb0138e25"
+    },
+    {
+      "file": "CP11.zip",
+      "bytes": 58246492,
+      "published_archive_md5": "3abcf8277a89744e2d06ff8918cc3283",
+      "tail_sha256": "fb3da3c6547daa159a6ab0e2b834b8f6c53fd9a6d44da9dac0cb40e31b4e7324",
+      "onset_workbook_sha256": "f047be8328486219d39cdd28dbca3fe09137e6eeb3b08cdf1f6e181307c7c0c0"
+    },
+    {
+      "file": "CP12.zip",
+      "bytes": 237743054,
+      "published_archive_md5": "84a929fbdc764b60402d3c3973a1ac20",
+      "tail_sha256": "daa18dbe0a136c53b96065a906645128bb28d043bd4972201b667d1276788e9f",
+      "onset_workbook_sha256": "3b6916fb04755f1ee2716e7e195ad4076f5f05e1a7990812a0b9c0eea33f852f"
+    },
+    {
+      "file": "CP13.zip",
+      "bytes": 240178830,
+      "published_archive_md5": "b28080696c1ad90326269072787ef468",
+      "tail_sha256": "0d557678557dcac83ae4f3a4cff39d4a142a29ada8221a42012838deb387cc6a",
+      "onset_workbook_sha256": "7c72b45a34aa487a2dfc89ce34781692fba1b7191e9a23c398dfb386d34a0804"
+    },
+    {
+      "file": "CP14.zip",
+      "bytes": 64047657,
+      "published_archive_md5": "f9ad98a3726ecc9dabf1e97ef28f83ab",
+      "tail_sha256": "200a9230594c4fe8e71a0d9c6f97a970851d28c4f1fb35b5be40f4edb7b8871e",
+      "onset_workbook_sha256": "7ad83543884855d92325f0db8693043a443b27c354173bbe5aa29e970c862e6a"
+    },
+    {
+      "file": "CP15.zip",
+      "bytes": 242860900,
+      "published_archive_md5": "c1ff6176675e65791700d8ea98fb62de",
+      "tail_sha256": "979c4d28383b4406b6e360578fc1b6615d12bcd54292a675486bbf157df0db56",
+      "onset_workbook_sha256": "aa53e12d7efb63c39181dabe725501ab4f8938ac18c20d005cb56cdd6f8f94f1"
+    },
+    {
+      "file": "CP16.zip",
+      "bytes": 245971188,
+      "published_archive_md5": "55f0464f3a428b90ade5dad91bc101b6",
+      "tail_sha256": "badefa91e2a764e050607dfe4c70c97adf4e7eb486b88e42e0b392c5c48a8627",
+      "onset_workbook_sha256": "06157f89748585c268582956fee1c38a65fb4ef5c5dc24e35f80654118e01123"
+    },
+    {
+      "file": "CP17.zip",
+      "bytes": 71983711,
+      "published_archive_md5": "e4997e6eb6f90bbab308942274d09145",
+      "tail_sha256": "586d489df1b7690feaaa3ba16c65aec6137426f4dc8b6d37e883a824c7679485",
+      "onset_workbook_sha256": "b162b01859145b28b9cb973a8ab8b9ad55ffea2d1e67d3c06b51b2cbacdffbac"
+    },
+    {
+      "file": "CP19.zip",
+      "bytes": 237804961,
+      "published_archive_md5": "a7cb9b82cec95d7b92fc33835037f8ab",
+      "tail_sha256": "e596368074d8d7a3cb9a883b663851506889d2e03c8e013f7aa58d2efb079a47",
+      "onset_workbook_sha256": "7e808aa2d5ecf17cdd365cdb2b24a4743d5ecd553826763024cd68b96b93ae83"
+    },
+    {
+      "file": "CP2.zip",
+      "bytes": 243162124,
+      "published_archive_md5": "d0ebc7ee2e332ec63cfc1432f27290b9",
+      "tail_sha256": "b047f9359ec59442741222cb68f463712b325cdbad2f11f8332a450cc2d455ff",
+      "onset_workbook_sha256": "595e8fe1f9c2dc27185bbbf87d4bede7ade5bb2f8ec07b1814cbb3aa16fc01b4"
+    },
+    {
+      "file": "CP20.zip",
+      "bytes": 242997052,
+      "published_archive_md5": "c6f57ccf7f48105469828fa0cea50cca",
+      "tail_sha256": "624ccc3bbc320f0edaf445c43ab92d35f568860b82739f033c455f11acf0a2a8",
+      "onset_workbook_sha256": "8284bfaacb1987772f1abacaafce5c4579bee0b06108591f7378873340299f05"
+    },
+    {
+      "file": "CP21.zip",
+      "bytes": 249571294,
+      "published_archive_md5": "31264556fe9d7abff6814efd30b0b404",
+      "tail_sha256": "7816b2d1fb66c5375c7a852e32693b2a41d871f8f05dfaf7c69b7920fb270da1",
+      "onset_workbook_sha256": "0006a2eacfcbebc2539d83a006a2d5a6b852d25e63c165f5827403c0b50b5273"
+    },
+    {
+      "file": "CP3.zip",
+      "bytes": 243477361,
+      "published_archive_md5": "4a6863be29803c7bf9392b678a8a55ce",
+      "tail_sha256": "6ad9024f175d7fe0bddb7e29cc51f74773ac0cba12a933a90c68081d57d504c9",
+      "onset_workbook_sha256": "85ea05b7b1d842e504c90f2fd4366f29dc5ff4701f52ee56fc507c45f56037fd"
+    },
+    {
+      "file": "CP4.zip",
+      "bytes": 248758130,
+      "published_archive_md5": "e8160a3182f58da667b566e1263eb1ce",
+      "tail_sha256": "628ec9e46e5fb468f8e2240f7fc5b06464c25a02157ab75e7d1cb4dc03f98bef",
+      "onset_workbook_sha256": "2385f74bd68cd02b8166689cd9964967bfaf725bed051d000b99d188cae43cc4"
+    },
+    {
+      "file": "CP5.zip",
+      "bytes": 59782398,
+      "published_archive_md5": "b6b33be6785f81493eb0feef6b7c67cd",
+      "tail_sha256": "389e47dd14695f39d9b0339e491acfc877dcd9877b678139dc40ff362e0f0a75",
+      "onset_workbook_sha256": "d607bf3d88a6a7a0325a0e8d9265dd226b0314220873b9125f086bcd762ab322"
+    },
+    {
+      "file": "CP6.zip",
+      "bytes": 260191057,
+      "published_archive_md5": "963effeef4f0fae007242c743557f933",
+      "tail_sha256": "5325190ed3fcc9ee8ae96e690af86c4e112134292935c1a8f57234565ff352e7",
+      "onset_workbook_sha256": "a5b6e22fcb09539ab5002305397123ecdd908d7431cd5a7b3c9cd25259f11806"
+    },
+    {
+      "file": "CP7.zip",
+      "bytes": 249334676,
+      "published_archive_md5": "91e0c3798454342433e8ccfa9c128324",
+      "tail_sha256": "1fda7c896d8ba245bc191aed83b8fc592d8c029e8e6251702e6e36a5c9cc3a34",
+      "onset_workbook_sha256": "883c9c49d25f8ee1b9a048a88caaddda1a883ff776bf4c9df191651b7fbbc36c"
+    },
+    {
+      "file": "CP8.zip",
+      "bytes": 243399987,
+      "published_archive_md5": "a8933dbbce84a7a3f69b20434f0d54f6",
+      "tail_sha256": "c0ca4afc9827c32c87ba31a4fc264399926b5a37940df8f7c290c621b4f7cdac",
+      "onset_workbook_sha256": "508c8585a1f07447d43c97ae444ffb630debbdb9bebe859d95d2f411afc414e8"
+    },
+    {
+      "file": "CP9.zip",
+      "bytes": 245165236,
+      "published_archive_md5": "779d2ec0e7aeec45f44457b5992eddd8",
+      "tail_sha256": "4079b3fdef7c159c234941f4ce92cf838d74efbeb8b417fb4408189f0294b89b",
+      "onset_workbook_sha256": "81c9aad0a1984336ecd7fd6f871ea1b0635ba0b13b714de1d4cb1daaf182f5e5"
+    },
+    {
+      "file": "TD1.zip",
+      "bytes": 249379797,
+      "published_archive_md5": "13e0ab93fd544f8e4c3e1fa0966ac569",
+      "tail_sha256": "12a471938f8a1bfaa6b2a80f5bc035569f9614445f2d1f5820fc0b460c654a54",
+      "onset_workbook_sha256": "3682c83d1923e70b5ae371dab6f6e5e8c7391ab216563943803ba47c1ea94d22"
+    },
+    {
+      "file": "TD10.zip",
+      "bytes": 254805202,
+      "published_archive_md5": "3d3178750890af087872871a74724a2c",
+      "tail_sha256": "f41cf19d8c0107e56b1c7cffc7dc1b1db12e1e070f7312796c7b51aa2176c986",
+      "onset_workbook_sha256": "fb62c9e4a9cd78392bf6865fa5e10c981c859711e19f2e3d452b99a9981c08b4"
+    },
+    {
+      "file": "TD12.zip",
+      "bytes": 251921863,
+      "published_archive_md5": "c642cf18b3b8809cb3ce84f02e5767c0",
+      "tail_sha256": "e952a3c27d10d01521bcc0c25aa24bfafe7bd543007679cf692c9bd79bb36526",
+      "onset_workbook_sha256": "093ccf6081cf25f7ede43022a0c53357ac23aa9a652e53b6ad957183a653a69b"
+    },
+    {
+      "file": "TD13.zip",
+      "bytes": 245656974,
+      "published_archive_md5": "5e8c3ec0a80a349c0f24125b1adb5f92",
+      "tail_sha256": "ad4615dfef4ea8482cde95cb7845683475119fbb5fcca67608513c31c64dd12e",
+      "onset_workbook_sha256": "aca7e79b601b4501c746aed907f621f46c8802d73036d2f8d573f7aeb3a38efe"
+    },
+    {
+      "file": "TD14.zip",
+      "bytes": 246182801,
+      "published_archive_md5": "4be8ed1f7c305438f9f668132ed02dbe",
+      "tail_sha256": "33f72cb56bd4c96799f70f790a0cde65bc0bbb19abad25e1d8ab5e954ade4af5",
+      "onset_workbook_sha256": "3de80089c0c63e79cc6d6092f6865e4c877d7f844f034dbf1339bd12453ba8b7"
+    },
+    {
+      "file": "TD15.zip",
+      "bytes": 245657513,
+      "published_archive_md5": "cde4e4d97bee9cb968164105800cf43f",
+      "tail_sha256": "146555820c1314805eb65c1f6edb063a5b3a9b01a94298fdb68a8132f808195a",
+      "onset_workbook_sha256": "3f799d00b3663aa44caa1f459c9279f2b43ccae981df12d352e93be5f9260fb6"
+    },
+    {
+      "file": "TD16.zip",
+      "bytes": 232716654,
+      "published_archive_md5": "ad88570acdefeaa24117500ef1fdf895",
+      "tail_sha256": "0dfe6545fd55453145861c686348ebfe03fa0a600392b13de364371aa345bcd8",
+      "onset_workbook_sha256": "143180c891de146f8c29d7546daef6a9257c84cad25a340fb5369054299fabc6"
+    },
+    {
+      "file": "TD17.zip",
+      "bytes": 228562620,
+      "published_archive_md5": "a98b326cd3b5624dfc653b7433c4f5bc",
+      "tail_sha256": "18dad93542ef5829c1b681980af65b9d0a9c3add145388b7c98f402cfc193f71",
+      "onset_workbook_sha256": "b5dcf14e26d024abb73af3d990724700616d6eefae043f778d97dab78e3afb04"
+    },
+    {
+      "file": "TD18.zip",
+      "bytes": 235125619,
+      "published_archive_md5": "4eaaaa4749e9cf8e89c9720277090e07",
+      "tail_sha256": "d19e26e31b8eefdb846540d11d58087151d8f52667edb90ab91f0300086b89d6",
+      "onset_workbook_sha256": "89eff942b3345b451540a472e27444da5479686f0906c29df722839c27060f43"
+    },
+    {
+      "file": "TD19.zip",
+      "bytes": 240503268,
+      "published_archive_md5": "92843e461139d34008d84aac3eadea61",
+      "tail_sha256": "d417ffd1ed2e693cb773d629da34f729e66f6dc2edade674b89d77f87ef118e3",
+      "onset_workbook_sha256": "f4a808f4bb7a969b4773a088660109b675aaf146a1d9b538c57efd980eaaa684"
+    },
+    {
+      "file": "TD2.zip",
+      "bytes": 241014427,
+      "published_archive_md5": "fe74a36cf2e7e9f35432eb6de94c7b31",
+      "tail_sha256": "8295d863f362c8b1e43777a4bc83b36c8a052a72d1e213b6040f806d38435393",
+      "onset_workbook_sha256": "5edcb5aa220011315da475eb7ada2a6d07b2bdabe7fdb9b9d7b93cdf3d8129ac"
+    },
+    {
+      "file": "TD20.zip",
+      "bytes": 250499394,
+      "published_archive_md5": "e1fd73f44903b5affe2d81e52fb13b14",
+      "tail_sha256": "228df6b23bb6f6dcd37bb8ebee2edf1d719ce3700090ebf62601697431c940d9",
+      "onset_workbook_sha256": "932873ad5480b0e6addaa714feec7c6deea80d3160d59c0d86d2b4d319738eb4"
+    },
+    {
+      "file": "TD21.zip",
+      "bytes": 240548068,
+      "published_archive_md5": "c2b52b32dac97d9a379a3f31f67fec22",
+      "tail_sha256": "e1e4d724369188b1ab1c9be06199962cf79aea51fcafa4baa9efc5937e06b859",
+      "onset_workbook_sha256": "916c940caddf0070e6e2fcaf7b6422630032ef3f05a16133ddcdea5eac8935df"
+    },
+    {
+      "file": "TD23.zip",
+      "bytes": 249587055,
+      "published_archive_md5": "48cfac78642b163baf1da4dee9f616ed",
+      "tail_sha256": "561146411f7d9addd8fbae0737bfd88b289ac94bc2a7b6c59a1efe1fc7b3430d",
+      "onset_workbook_sha256": "29d9e9588a9970b5bb508360dcc52aa59b4ae6d17eefee59230f9624f97fa63d"
+    },
+    {
+      "file": "TD25.zip",
+      "bytes": 248815781,
+      "published_archive_md5": "f37bd7cedb3c8c461f17bc1b344912b8",
+      "tail_sha256": "db77f79ebc9e24c9416346eb2823f46b60be91fd1cc5e771431de8802e4bec92",
+      "onset_workbook_sha256": "8f469e95f5f2cc325a1c0397d4f452cfcee7dbe4456438a0c55e576f345d98f5"
+    },
+    {
+      "file": "TD4.zip",
+      "bytes": 243960116,
+      "published_archive_md5": "ef9858bdf694c7c16148814b6a4f7301",
+      "tail_sha256": "6483b594e9911f3d5d3e0c660eb456dde3634c8745e8ed6845f58e6a32714694",
+      "onset_workbook_sha256": "e22d4e392cfdf02c814752c09fb781223e48a2f34f8b98e5abb093ab1b609dae"
+    },
+    {
+      "file": "TD6.zip",
+      "bytes": 244019415,
+      "published_archive_md5": "26f44ce1d0d2371acbd57402364336a8",
+      "tail_sha256": "bbc9ba9c8c2602379e4cf5bdaef07015011b4d9a2952bb49ea6085c94322b28a",
+      "onset_workbook_sha256": "be3a8618d691b2635fa7132a7bb83e71317ed1ae10a6ce683674cb0ef0098e40"
+    },
+    {
+      "file": "TD7.zip",
+      "bytes": 254294102,
+      "published_archive_md5": "d51dbcd89262a3b7039b9740314e58c6",
+      "tail_sha256": "c973743a8a7566fe26b1ba361ce6d555bde6b5b661485e3a89a5aabc55a7379e",
+      "onset_workbook_sha256": "c0b0616f1f84471c1e07ea212b51e60acac640c65d6c8ab83435c2ed98a42fd8"
+    },
+    {
+      "file": "TD8.zip",
+      "bytes": 247751555,
+      "published_archive_md5": "3354090f9ff3c4faa22fcae4d02c4653",
+      "tail_sha256": "b1bb423f1fdc4e085074251123bb9fb9b64e320f6609a21b38a3640945aa4b58",
+      "onset_workbook_sha256": "f1164266385d297316e9461b52b66342b79426a9a1244cfc04bfe3dd73307cee"
+    },
+    {
+      "file": "TD9.zip",
+      "bytes": 244205345,
+      "published_archive_md5": "efa1a8c4fbc15539cb29875721285225",
+      "tail_sha256": "7681dba616b1973cc4c97437a5429d20730c9f69c3a0fe556b31571dec2af0fa",
+      "onset_workbook_sha256": "367a02569457020e280fe05cecb8fc6c6df5a49588dfa04eff8a4ca4bee3702e"
+    }
+  ]
+}

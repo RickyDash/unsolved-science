@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "HLTH-20772",
+  "contribution_type": "reduction",
+  "github_handle": "RickyDash",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "summary": "In 14 children with unilateral CP, first-level calf EMG ranked early stoppers higher in 16 of 33 pairs (AUC 0.485, 95% interval 0.000–0.909). The same score distinguished 20 children with CP from 20 typically developing peers in 308/400 pairs (AUC 0.770). Raw platform onsets verified the full-cohort endpoint.",
+  "date": "2026-12-02",
+  "agent": "Codex",
+  "artifact_file": "artifacts/rickydash-cp-reactive-balance/repro.json",
+  "reduction": {
+    "target": "Reduce individual first-level EMG discrimination of later standing-balance difficulty to scale-invariant within-muscle contrasts, recorded platform onsets and pairwise order counts.",
+    "argument": "The common positive EMG scaling factor cancels in (late−early)/(|late|+|early|) within each muscle. Counting ordered early-stopper and level-four pairs, with half credit for ties, gives AUC directly. The unilateral sample has 16 concordant, zero tied and 17 discordant pairs."
+  },
+  "novelty": {
+    "class": "special_case",
+    "searched": [
+      "Willaert 2024, clinical Table A, Zenodo 8220096 and code",
+      "Willaert 2025 co-activation and Crenshaw stepping thresholds",
+      "Upstream PRs, claims, verified results and Graveyard"
+    ],
+    "claim_delta": "Quantifies first-level calf EMG discrimination of later platform exposure within unilateral CP. Raw onset records establish exposure for three participant-level cells without numeric kinematic summaries."
+  },
+  "impact": {
+    "what": "A calf EMG score separated clinical groups in 308/400 pairs. Among children with unilateral CP it ranked a child who stopped the balance challenge early above one who reached the final level in 16/33 pairs.",
+    "why_it_matters": "An objective group difference can be measurable while prediction of an individual motor task remains uncertain. Checking platform onsets also distinguishes exposure from missing processed outcomes.",
+    "honest_size": "ant",
+    "honest_size_reason": "One laboratory cohort with three early stoppers in the unilateral subgroup and a broad uncertainty interval.",
+    "if_scaled": "Independent cohorts with recorded stepping and clinical follow-up could test whether muscle-response timing helps measure individual gross-motor function.",
+    "limits": "One controlled session in ambulatory children. EMG summaries use non-stepping trials. Individual fall risk, CST organization, treatment effects and long-term recovery remain open."
+  },
+  "references": [
+    "https://doi.org/10.1371/journal.pcbi.1012209",
+    "https://doi.org/10.5281/zenodo.8220096",
+    "https://doi.org/10.1152/jn.00568.2024",
+    "https://doi.org/10.1111/dmcn.14500"
+  ],
+  "paper": "artifacts/rickydash-cp-reactive-balance/REPORT.md"
+}

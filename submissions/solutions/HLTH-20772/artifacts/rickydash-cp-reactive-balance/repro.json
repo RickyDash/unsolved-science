@@ -1,0 +1,113 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "HLTH-20772",
+  "title": "Calf-muscle responses and later reactive-balance challenge exposure in unilateral cerebral palsy",
+  "entrypoint": {
+    "script": "analysis.py",
+    "command": "python analysis.py && python verify.py",
+    "expected_runtime_minutes": 2
+  },
+  "environment": {
+    "python": "3.12.14",
+    "requirements": "requirements.txt",
+    "hardware": "CPU"
+  },
+  "random_seed": 20772,
+  "deterministic_notes": "Score direction fixed in the local analysis plan before comparing participants. Fixed seed for 20,000 stratified participant resamples. Forty public ZIPs are read only for their 65,536-byte tails. The archive MD5, exact range SHA-256 and embedded onset-workbook SHA-256 are pinned in source-lock.json. The four complete downloaded sources are listed in datasets.",
+  "datasets": [
+    {
+      "name": "Willaert et al. platform workbook Zones_EMG.xlsx",
+      "url": "https://zenodo.org/api/records/8220096/files/Zones_EMG.xlsx/content",
+      "sha256": "3419a7c40a159a966d6f16e24342f3429e7cc11ea7df323dcb2d5f1ebb6fc432",
+      "license": "CC BY 4.0",
+      "version": "10.5281/zenodo.8220096"
+    },
+    {
+      "name": "Willaert et al. platform workbook Zones_CoM.xlsx",
+      "url": "https://zenodo.org/api/records/8220096/files/Zones_CoM.xlsx/content",
+      "sha256": "368e59f0da918947cf7eb3d7fc11c6898d365ce1fb4a640e13e5cea5b6dcdaff",
+      "license": "CC BY 4.0",
+      "version": "10.5281/zenodo.8220096"
+    },
+    {
+      "name": "Willaert et al. platform workbook Zones_IK.xlsx",
+      "url": "https://zenodo.org/api/records/8220096/files/Zones_IK.xlsx/content",
+      "sha256": "93afc423fddffb0af56aefbf26855c8b10fe9f725219b74a39333663724702f1",
+      "license": "CC BY 4.0",
+      "version": "10.5281/zenodo.8220096"
+    },
+    {
+      "name": "Willaert et al. clinical phenotypes (Supplement S1, Table A)",
+      "url": "https://journals.plos.org/ploscompbiol/article/file?type=supplementary&id=10.1371/journal.pcbi.1012209.s001",
+      "sha256": "75a9a7d638bde26b05d770612f2e8c8883bcd458ae38cc4748d78f4e4e20056a",
+      "license": "CC BY 4.0",
+      "version": "10.1371/journal.pcbi.1012209.s001"
+    }
+  ],
+  "files": [
+    {
+      "path": "analysis.py",
+      "sha256": "e6d3db3ae3e53f5f9033ed91cbb831803fa48fa66376d87d3c94183ae35b4624"
+    },
+    {
+      "path": "sources.py",
+      "sha256": "611696e58500e666dd8fe444fdd97fe755e670f73b7b3297e614fadb6bdd7d08"
+    },
+    {
+      "path": "verify.py",
+      "sha256": "ad834cb76bd26ab036ee29a9908ecf691169f46c0583a9e76b62ff6a15b5b01a"
+    },
+    {
+      "path": "source-lock.json",
+      "sha256": "7f379046fc65f813fe732eccbd066fe1e0bb880d3c3c39648a75fa8524322bc0"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "d577a714f3d1b083ea0811bd9731e3e992559f7ee40598a015fa346295c66770"
+    },
+    {
+      "path": "plan.txt",
+      "sha256": "ffac561592a619cbd2ed07a4f6132d29896a8a4681b6d915106b67f5cb6adc7f"
+    },
+    {
+      "path": "REPORT.md",
+      "sha256": "70f83d52fe67ad9f0016bc152c6e316b525f83b2d40cb904daedec811f1b46b4"
+    },
+    {
+      "path": "result.json",
+      "sha256": "f1f0636224ba942d92578a65a66cfe7b02abe886c776b56c3cf0caa8e3de21ce"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "participants with confirmed platform onsets and C3D membership",
+      "value": 40,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "unilateral CP early-stopper pairs ranked above a fourth-level participant",
+      "value": 16,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "unilateral contrast AUC",
+      "value": 0.4848484848,
+      "tolerance": 1e-09,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "all_cp contrast AUC",
+      "value": 0.6666666667,
+      "tolerance": 1e-09,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "cp_versus_td contrast AUC",
+      "value": 0.77,
+      "tolerance": 1e-09,
+      "output_file": "result.json"
+    }
+  ]
+}

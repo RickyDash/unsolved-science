@@ -1,0 +1,232 @@
+{
+  "coverage": {
+    "unilateral": {
+      "participants": 14,
+      "early_stoppers": 3,
+      "with_two_or_more_muscles": 14,
+      "with_all_three_muscles": 13
+    },
+    "all_cp": {
+      "participants": 20,
+      "early_stoppers": 5,
+      "with_two_or_more_muscles": 20,
+      "with_all_three_muscles": 17
+    },
+    "td": {
+      "participants": 20,
+      "early_stoppers": 0,
+      "with_two_or_more_muscles": 20,
+      "with_all_three_muscles": 18
+    }
+  },
+  "participants": 40,
+  "levels": {
+    "CP": {
+      "onsets": [
+        20,
+        16,
+        16,
+        15
+      ],
+      "kinematics": [
+        20,
+        15,
+        15,
+        15
+      ]
+    },
+    "TD": {
+      "onsets": [
+        20,
+        20,
+        20,
+        20
+      ],
+      "kinematics": [
+        20,
+        19,
+        20,
+        20
+      ]
+    }
+  },
+  "cp_subtypes_matched": {
+    "D": 5,
+    "H": 14,
+    "unmatched": 1
+  },
+  "within_level_raw_summary_disagreements": {
+    "CP_L2": 1,
+    "CP_L3": 1,
+    "TD_L2": 1
+  },
+  "raw_c3d_onset_subjects_in_agreement": 40,
+  "positive_onsets_per_recorded_level": [
+    4,
+    7,
+    8
+  ],
+  "bootstrap_draws": 20000,
+  "random_seed": 20772,
+  "comparisons": {
+    "unilateral": {
+      "contrast": {
+        "positive": 3,
+        "negative": 11,
+        "wins": 16,
+        "ties": 0,
+        "losses": 17,
+        "auc": 0.4848484848,
+        "interval95": [
+          0.0,
+          0.9090909091
+        ],
+        "exact_two_sided_p": 1.0,
+        "delete_one_range": [
+          0.3181818182,
+          0.7272727273
+        ]
+      },
+      "sign": {
+        "positive": 3,
+        "negative": 11,
+        "wins": 10,
+        "ties": 14,
+        "losses": 9,
+        "auc": 0.5151515152,
+        "interval95": [
+          0.1352272727,
+          0.8181818182
+        ],
+        "exact_two_sided_p": 1.0,
+        "delete_one_range": [
+          0.4090909091,
+          0.7272727273
+        ]
+      },
+      "three_muscles": {
+        "positive": 3,
+        "negative": 10,
+        "wins": 14,
+        "ties": 0,
+        "losses": 16,
+        "auc": 0.4666666667,
+        "interval95": [
+          0.0,
+          0.9
+        ],
+        "exact_two_sided_p": 0.9370629371,
+        "delete_one_range": [
+          0.3,
+          0.7
+        ]
+      }
+    },
+    "all_cp": {
+      "contrast": {
+        "positive": 5,
+        "negative": 15,
+        "wins": 50,
+        "ties": 0,
+        "losses": 25,
+        "auc": 0.6666666667,
+        "interval95": [
+          0.3466666667,
+          0.9466666667
+        ],
+        "exact_two_sided_p": 0.3055985552,
+        "delete_one_range": [
+          0.6166666667,
+          0.8166666667
+        ]
+      },
+      "sign": {
+        "positive": 5,
+        "negative": 15,
+        "wins": 36,
+        "ties": 29,
+        "losses": 10,
+        "auc": 0.6733333333,
+        "interval95": [
+          0.4,
+          0.9
+        ],
+        "exact_two_sided_p": 0.258255934,
+        "delete_one_range": [
+          0.6416666667,
+          0.8
+        ]
+      },
+      "three_muscles": {
+        "positive": 5,
+        "negative": 12,
+        "wins": 37,
+        "ties": 0,
+        "losses": 23,
+        "auc": 0.6166666667,
+        "interval95": [
+          0.2833333333,
+          0.9166666667
+        ],
+        "exact_two_sided_p": 0.5058177117,
+        "delete_one_range": [
+          0.5625,
+          0.7708333333
+        ]
+      }
+    },
+    "cp_versus_td": {
+      "contrast": {
+        "positive": 20,
+        "negative": 20,
+        "wins": 308,
+        "ties": 0,
+        "losses": 92,
+        "auc": 0.77,
+        "interval95": [
+          0.615,
+          0.9025
+        ],
+        "exact_two_sided_p": 0.0029145113,
+        "delete_one_range": [
+          0.7578947368,
+          0.8052631579
+        ]
+      },
+      "sign": {
+        "positive": 20,
+        "negative": 20,
+        "wins": 215,
+        "ties": 125,
+        "losses": 60,
+        "auc": 0.69375,
+        "interval95": [
+          0.5375,
+          0.83875
+        ],
+        "exact_two_sided_p": 0.0260136318,
+        "delete_one_range": [
+          0.6828947368,
+          0.7171052632
+        ]
+      },
+      "three_muscles": {
+        "positive": 17,
+        "negative": 18,
+        "wins": 255,
+        "ties": 0,
+        "losses": 51,
+        "auc": 0.8333333333,
+        "interval95": [
+          0.6830065359,
+          0.9509803922
+        ],
+        "exact_two_sided_p": 0.0004674672,
+        "delete_one_range": [
+          0.8229166667,
+          0.8719723183
+        ]
+      }
+    }
+  }
+}
