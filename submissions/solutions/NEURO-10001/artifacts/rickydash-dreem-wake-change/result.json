@@ -1,0 +1,275 @@
+{
+  "adjacent_start_separation_hours_range": [
+    20.114166666666666,
+    5112.9725
+  ],
+  "all_epoch_change_rmse_outer_bounds_pp": [
+    1.916389277474757,
+    10.061898976521185
+  ],
+  "all_successive_record_pairs": 206,
+  "analyses": {
+    "adjacent": {
+      "wake_minutes": {
+        "device_rmse": 12.020675155983284,
+        "device_rmse_interval95": [
+          8.052840783232634,
+          16.097767013965676
+        ],
+        "direction_pairs": {
+          "expert_tied": 2,
+          "opposite": 19,
+          "same": 181
+        },
+        "mae": 7.794680851063831,
+        "pairs": 202,
+        "people": 47,
+        "reference_perturbation_radius": 14.267127109704832,
+        "rms_device_change": 36.59569453031365,
+        "rmse_improvement": 22.45725230883837,
+        "rmse_improvement_interval95": [
+          12.838160277368788,
+          32.971584218690204
+        ],
+        "zero_change_rmse": 34.477927464821654,
+        "zero_change_rmse_interval95": [
+          25.790483136024935,
+          44.18846396248577
+        ]
+      },
+      "wake_percent": {
+        "device_rmse": 2.7758505161440787,
+        "device_rmse_interval95": [
+          2.015459525204105,
+          3.5134929733608766
+        ],
+        "direction_pairs": {
+          "opposite": 25,
+          "same": 177
+        },
+        "mae": 1.8806460635116486,
+        "pairs": 202,
+        "people": 47,
+        "reference_perturbation_radius": 3.6002346879414935,
+        "rms_device_change": 8.709665403835034,
+        "rmse_improvement": 5.615753925348564,
+        "rmse_improvement_interval95": [
+          3.4244651390306946,
+          7.9209117119707555
+        ],
+        "zero_change_rmse": 8.391604441492643,
+        "zero_change_rmse_interval95": [
+          6.301275098374508,
+          10.601254755284055
+        ]
+      }
+    },
+    "all": {
+      "wake_minutes": {
+        "device_rmse": 11.519169301567553,
+        "direction_pairs": {
+          "device_tied": 2,
+          "expert_tied": 4,
+          "opposite": 63,
+          "same": 512
+        },
+        "mae": 7.636930091185411,
+        "pairs": 581,
+        "people": 47,
+        "reference_perturbation_radius": 13.722098448850051,
+        "rms_device_change": 34.89463442495808,
+        "rmse_improvement": 21.50122559658577,
+        "zero_change_rmse": 33.02039489815332
+      },
+      "wake_percent": {
+        "device_rmse": 2.7172608577395296,
+        "direction_pairs": {
+          "opposite": 76,
+          "same": 505
+        },
+        "mae": 1.8695515748240275,
+        "pairs": 581,
+        "people": 47,
+        "reference_perturbation_radius": 3.4623361286617147,
+        "rms_device_change": 8.259801268836643,
+        "rmse_improvement": 5.318902609134532,
+        "zero_change_rmse": 8.036163466874061
+      }
+    },
+    "first_last": {
+      "wake_minutes": {
+        "device_rmse": 10.3170484811162,
+        "direction_pairs": {
+          "opposite": 7,
+          "same": 40
+        },
+        "mae": 7.5,
+        "pairs": 47,
+        "people": 47,
+        "reference_perturbation_radius": 14.910154795525507,
+        "rms_device_change": 29.898943267457437,
+        "rmse_improvement": 21.274678822761203,
+        "zero_change_rmse": 31.591727303877406
+      },
+      "wake_percent": {
+        "device_rmse": 2.6792404550265245,
+        "direction_pairs": {
+          "opposite": 8,
+          "same": 39
+        },
+        "mae": 1.9010392663481486,
+        "pairs": 47,
+        "people": 47,
+        "reference_perturbation_radius": 3.7877333711856562,
+        "rms_device_change": 7.529585543772939,
+        "rmse_improvement": 5.334401306778307,
+        "zero_change_rmse": 8.013641761804832
+      }
+    },
+    "overnight_day": {
+      "wake_minutes": {
+        "device_rmse": 13.70168700751305,
+        "direction_pairs": {
+          "expert_tied": 1,
+          "opposite": 9,
+          "same": 77
+        },
+        "mae": 9.228935185185186,
+        "pairs": 87,
+        "people": 36,
+        "reference_perturbation_radius": 11.419100618802341,
+        "rms_device_change": 36.40281805076411,
+        "rmse_improvement": 18.22183270932129,
+        "zero_change_rmse": 31.923519716834342
+      },
+      "wake_percent": {
+        "device_rmse": 3.2740885741392853,
+        "direction_pairs": {
+          "opposite": 13,
+          "same": 74
+        },
+        "mae": 2.2381888198467514,
+        "pairs": 87,
+        "people": 36,
+        "reference_perturbation_radius": 2.8055343979735494,
+        "rms_device_change": 8.774128699698407,
+        "rmse_improvement": 4.46877237965622,
+        "zero_change_rmse": 7.742860953795505
+      }
+    },
+    "shared_prefix": {
+      "wake_minutes": {
+        "device_rmse": 12.973161739989017,
+        "direction_pairs": {
+          "expert_tied": 2,
+          "opposite": 21,
+          "same": 183
+        },
+        "mae": 8.279609929078015,
+        "pairs": 206,
+        "people": 47,
+        "reference_perturbation_radius": 13.985549788623969,
+        "rms_device_change": 36.571273800291486,
+        "rmse_improvement": 21.541207248399957,
+        "zero_change_rmse": 34.51436898838897
+      },
+      "wake_percent": {
+        "device_rmse": 3.0575358413455564,
+        "direction_pairs": {
+          "opposite": 27,
+          "same": 179
+        },
+        "mae": 2.007536084894747,
+        "pairs": 206,
+        "people": 47,
+        "reference_perturbation_radius": 3.5397449928637577,
+        "rms_device_change": 8.703603731957411,
+        "rmse_improvement": 5.366572472372033,
+        "zero_change_rmse": 8.42410831371759
+      }
+    }
+  },
+  "automatic_wake_when_expert_unknown": 51,
+  "both_unknown": 2090,
+  "epochs_in_equal_length_files": 216655,
+  "epochs_jointly_staged": 211341,
+  "equal_length_nights": 251,
+  "expert_wake_when_automatic_unknown": 627,
+  "nights": 253,
+  "nights_per_person_histogram": {
+    "3": 4,
+    "4": 8,
+    "5": 12,
+    "6": 12,
+    "7": 11
+  },
+  "nights_with_any_unknown": 91,
+  "nonincreasing_start_times_in_index_order": 0,
+  "people": 47,
+  "same_binary_sequence_nights_on_common_epochs": 0,
+  "same_full_stage_sequence_nights": 0,
+  "same_wake_count_nights": 13,
+  "source": "PhysioNet BIDSleep 1.0.1",
+  "stage_table_auto_rows_expert_columns": [
+    [
+      17575,
+      1113,
+      2425,
+      660,
+      2130,
+      51
+    ],
+    [
+      2465,
+      2378,
+      3380,
+      418,
+      2139,
+      44
+    ],
+    [
+      2352,
+      8604,
+      69006,
+      2138,
+      2681,
+      112
+    ],
+    [
+      55,
+      91,
+      2292,
+      36188,
+      110,
+      7
+    ],
+    [
+      596,
+      2287,
+      1921,
+      164,
+      48173,
+      48
+    ],
+    [
+      627,
+      791,
+      1298,
+      27,
+      219,
+      2090
+    ]
+  ],
+  "stored_sleep_day_gap_median": 2.0,
+  "successive_pairs_one_stored_sleep_day_apart_before_exclusions": 88,
+  "unequal_label_lengths_auto_expert": [
+    [
+      849,
+      851
+    ],
+    [
+      935,
+      771
+    ]
+  ]
+}

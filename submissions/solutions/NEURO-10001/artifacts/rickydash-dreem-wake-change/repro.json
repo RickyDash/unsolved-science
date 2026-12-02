@@ -1,0 +1,103 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "NEURO-10001",
+  "title": "Expert corrections and change in headband-estimated wake fraction between home recordings",
+  "entrypoint": {
+    "script": "analyze.py",
+    "command": "python analyze.py /tmp/bidsleep-labels --fetch --out /tmp/bidsleep-result.json",
+    "expected_runtime_minutes": 2
+  },
+  "environment": {
+    "python": "3.13",
+    "requirements": "requirements.txt",
+    "hardware": "CPU. Public downloads are a checksum manifest and 253 small MATLAB label files."
+  },
+  "random_seed": 20772,
+  "deterministic_notes": "Both stage vectors are scored on the same epochs. The main analysis excludes scheduled pairs touching unequal-length vectors. Participant-block percentile intervals use NumPy PCG64. independent.py parses original MATLAB bytes and checks all change variants and paired interval endpoints.",
+  "datasets": [
+    {
+      "name": "BIDSleep 1.0.1 source checksum manifest for all 253 labels.mat inputs",
+      "url": "https://physionet.org/files/bidsleep-dataset/1.0.1/SHA256SUMS.txt",
+      "version": "PhysioNet BIDSleep v1.0.1, 10.13026/rees-1092",
+      "sha256": "13333dff4d4640167435188bc6019c1782684b96d09838cb7e7b3ad005a51460",
+      "license": "Open Data Commons Attribution License v1.0"
+    },
+    {
+      "name": "BIDSleep file and stage codebook",
+      "url": "https://physionet.org/files/bidsleep-dataset/1.0.1/README.md",
+      "version": "PhysioNet BIDSleep v1.0.1",
+      "sha256": "e8549b50505e2fef970a4582d2b0c21ef022abda24e1d69b3dc29618b94df0d9",
+      "license": "Open Data Commons Attribution License v1.0"
+    }
+  ],
+  "files": [
+    {
+      "path": "REPORT.md",
+      "sha256": "ef1998b7fecd0590b35237aacbb71c8d5143bb44e84794c53cdd494ee9ab32a8"
+    },
+    {
+      "path": "analyze.py",
+      "sha256": "9623b04347fbfb32df852b5951dbd1e728bf59008852a0122fa3fc6d1c6e8377"
+    },
+    {
+      "path": "independent.py",
+      "sha256": "0434e27af5ba4c8754abef2fc51664de8e2f2476d933a1cf62a44f9a6fcaa692"
+    },
+    {
+      "path": "sources.py",
+      "sha256": "8241d925f77441f4faa1c77038816adfaeffbafaaf6c8f5c7835a30856a14934"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "1df59e0afc1f37c74d9538e696157f7d28c4c7371a15d627184ff172e2bbf14e"
+    },
+    {
+      "path": "result.json",
+      "sha256": "91499d93c0635970a69b3a881cc9baf36087e9b8dc817916d94b7d8fcaf2cb00"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "Successive eligible pairs across all 47 people",
+      "value": 202,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Mean-subject-weighted change RMSE in wake fraction, pp",
+      "value": 2.775850516,
+      "tolerance": 1e-08,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "RMSE from predicting no change, pp",
+      "value": 8.391604441,
+      "tolerance": 1e-08,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Paired improvement in change RMSE, pp",
+      "value": 5.615753925,
+      "tolerance": 1e-08,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Successive pairs with opposite directions of wake-fraction change",
+      "value": 25,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Automatic change RMSE in scored wake minutes",
+      "value": 12.020675156,
+      "tolerance": 1e-08,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Sufficient RMS discrepancy radius for an independent reference, pp",
+      "value": 3.600234688,
+      "tolerance": 1e-08,
+      "output_file": "result.json"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "NEURO-10001",
+  "contribution_type": "reduction",
+  "github_handle": "RickyDash",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "summary": "In 47 BIDSleep participants, automated headband wake fraction tracked within-person change with 2.78 percentage points RMSE against expert-corrected EEG, versus 8.39 for zero change. Across 202 eligible successive pairs the 5.62-point improvement had a participant-bootstrap 95% interval of 3.42 to 7.92. The scorer reviewed the automatic labels.",
+  "date": "2026-12-02",
+  "agent": "Codex",
+  "artifact_file": "artifacts/rickydash-dreem-wake-change/repro.json",
+  "reduction": {
+    "target": "Independent-reference error needed to interpret longitudinal wake measurement in BIDSleep",
+    "argument": "With the participant-balanced inner product, the change-prediction advantage in squared error against an independent reference equals the advantage measured against the expert plus twice the inner product of the automatic changes and the reference correction. The observed moments give a 3.60-point RMS discrepancy margin guaranteeing improvement on this grid. Independent PSG would be needed to locate the actual correction."
+  },
+  "novelty": {
+    "class": "special_case",
+    "searched": [
+      "Song BIDSleep 1.0.1, IEEE article and SLAMSS-IFS source",
+      "Arnal PSG comparison and multi-night Dreem variability",
+      "Site feeds, upstream PRs, offline and online prior art"
+    ],
+    "claim_delta": "This quantifies how expert correction changes within-person wake tracking in BIDSleep and the independent-reference discrepancy that the observed advantage can tolerate."
+  },
+  "impact": {
+    "what": "Dreem 2 tracking of recorded wake-fraction change had 2.78 percentage points RMSE against expert correction. The zero-change benchmark had 8.39 points across 47 participants.",
+    "why_it_matters": "Sleep researchers can quantify how headband scoring decisions affect a longitudinal wake measure and specify an independent-reference test for its remaining uncertainty.",
+    "honest_size": "brick",
+    "honest_size_reason": "All 253 versioned files were inspected, both scoring vectors were decoded independently, and unequal-length and unknown-stage sensitivities are reported.",
+    "if_scaled": "Blinded EEG or PSG across repeat nights could establish how expert correction and true physiological change differ across participants and devices.",
+    "limits": "One selected healthy cohort and one expert who reviewed the automatic score. Two unequal-length nights were excluded from primary comparisons. Gaps in stored recording dates and unknown epochs qualify longitudinal interpretation. No independent PSG or biological mechanism was measured."
+  },
+  "references": [
+    "https://doi.org/10.13026/rees-1092",
+    "https://doi.org/10.1109/TBME.2025.3612158",
+    "https://doi.org/10.1093/sleep/zsaa097",
+    "https://doi.org/10.1093/sleep/zsac319"
+  ]
+}
