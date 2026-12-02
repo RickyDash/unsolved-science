@@ -1,0 +1,99 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10054",
+  "title": "Replay of the pulse reference window in 1,242 human heartbeat-counting trials",
+  "entrypoint": {
+    "script": "window.py",
+    "command": "python window.py /tmp/aarhus-pulse-source --fetch --out /tmp/aarhus-window-result.json",
+    "expected_runtime_minutes": 1
+  },
+  "environment": {
+    "python": "3.12.14",
+    "requirements": "requirements.txt",
+    "hardware": "CPU"
+  },
+  "random_seed": 30128000,
+  "deterministic_notes": "Fixed Systole 0.1.3 detector and source files. Change only the start of the pulse counting window and compare identical peaks. Equal participant weighting and 9,999 seeded paired resamples.",
+  "datasets": [
+    {
+      "name": "Legrand et al. Aarhus optical trial traces, counting table and source notebook",
+      "url": "https://github.com/embodied-computation-group/CardioceptionPaper/tree/2dc7db717612259b332fa3ef15e1630bb9f6aa0b/data/raw/HBC",
+      "version": "2dc7db717612259b332fa3ef15e1630bb9f6aa0b, canonical digest over 1,244 input files",
+      "sha256": "c05a9977ae1a4985fc7ebc683f3490b6592ce65c178790607a13e1d0b449df06",
+      "license": "CardioceptionPaper repository license: GNU General Public License, version 3."
+    },
+    {
+      "name": "Published Aarhus counting trial table",
+      "url": "https://raw.githubusercontent.com/embodied-computation-group/CardioceptionPaper/2dc7db717612259b332fa3ef15e1630bb9f6aa0b/data/hbc.txt",
+      "version": "2dc7db717612259b332fa3ef15e1630bb9f6aa0b",
+      "sha256": "34ddde4f0fd14518ebc93348fd3508424689408d9ad8afbb7409786ea530a5a8",
+      "license": "CardioceptionPaper repository license: GNU General Public License, version 3."
+    }
+  ],
+  "files": [
+    {
+      "path": "window.py",
+      "sha256": "ca906298cdf467e5034053d3ac2094a08239db8f1839d21f4735e2c53306606c"
+    },
+    {
+      "path": "crosscheck.py",
+      "sha256": "321a66be6b2543878dc7d8bfe6e840cc4608265b1ec1980335aa1f481a8c4f42"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "aeb6600b027ecfca05f413fb3154c84e6401b5a2049ceb00e25868cbe5a652fb"
+    },
+    {
+      "path": "REPORT.md",
+      "sha256": "b54adfc26b73895d055f78b95f94edea0c547a6a55c9cd62a8e84d75ed5f470d"
+    },
+    {
+      "path": "result.json",
+      "sha256": "782dbe4fde36eddbd188030c6b6c7eef8fc7613bdb837f24106bbc3ce9e50559"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "Waveform trials",
+      "value": 1242,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Released counts reproduced",
+      "value": 1240,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Trials with changed count",
+      "value": 685,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Detected peaks removed",
+      "value": 698,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Participants with a changed reference",
+      "value": 203,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Change in average counting score",
+      "value": 0.01063672,
+      "tolerance": 1e-08,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Nominal-window duration-adjusted tracking slope",
+      "value": 0.13639099,
+      "tolerance": 1e-08,
+      "output_file": "result.json"
+    }
+  ]
+}

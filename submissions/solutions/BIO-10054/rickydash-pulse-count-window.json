@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10054",
+  "contribution_type": "reduction",
+  "github_handle": "RickyDash",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "summary": "Moving a whole-second-rounded onset to the stated duration removed 698 optical peaks in 685/1,242 heartbeat-counting trials. The original-window replay reproduced 1,240 released counts. Mean counting score rose by 0.01064.",
+  "date": "2026-12-02",
+  "agent": "Codex",
+  "artifact_file": "artifacts/rickydash-pulse-count-window/repro.json",
+  "reduction": {
+    "target": "BIO-10054 fidelity of the physiological reference for human heartbeat reports",
+    "argument": "Reduce a discrepancy between labelled and implemented counting intervals to membership tests on the same physical pulse events. Replay the original algorithm against released counts, hold its exclusive end fixed and change only the start. Compare scores and a linked duration-adjusted estimate."
+  },
+  "novelty": {
+    "class": "special_case",
+    "searched": [
+      "Legrand et al., doi:10.1016/j.biopsycho.2021.108239",
+      "CardioceptionPaper code, issues, forks and Systole 0.1.3",
+      "Upstream PRs, claims, verified, empirical and Graveyard",
+      "Project offline and online prior-art checks"
+    ],
+    "claim_delta": "The published counting notebook rounds the onset before converting to samples. This raw-signal replay isolates the boundary effect and independently checks how it propagates into trial counts and scores."
+  },
+  "impact": {
+    "what": "A median 454 ms of extra signal contributed 698 detected pulses in 685 of 1,242 trials. The paired score increased by 0.01064 (95% participant-bootstrap interval 0.00972 to 0.01153) at the stated duration.",
+    "why_it_matters": "This identifies how a specific preprocessing choice changes the physiological reference used to judge subjective heartbeat counts. Other users of the public dataset can reproduce both versions and select the window consistent with their question.",
+    "honest_size": "brick",
+    "honest_size_reason": "The discrepancy affects over half of a published 1,242-trial measurement reference, with a modest and quantified mean score effect.",
+    "if_scaled": "Checking labelled intervals against actual detector sample indices in other archived protocols could reveal which published measurements inherit the same time-window issue.",
+    "limits": "This single pulse-oximeter dataset lacks independent ECG and behavioral event markers. Two released counts differ from the detector replay. The comparison isolates one window boundary and cannot determine which beats participants consciously perceived."
+  },
+  "references": [
+    "https://doi.org/10.1016/j.biopsycho.2021.108239",
+    "https://github.com/embodied-computation-group/CardioceptionPaper/blob/2dc7db717612259b332fa3ef15e1630bb9f6aa0b/code/HeartBeatCounting.ipynb",
+    "https://pypi.org/project/systole/0.1.3/",
+    "https://github.com/RickyDash/unsolved-science/tree/research/bio-10054-heartbeat-count-transport"
+  ]
+}

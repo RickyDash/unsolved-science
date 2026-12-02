@@ -1,0 +1,54 @@
+{
+  "source_commit": "2dc7db717612259b332fa3ef15e1630bb9f6aa0b",
+  "input_digest_sha256": "c05a9977ae1a4985fc7ebc683f3490b6592ce65c178790607a13e1d0b449df06",
+  "seed": 30128000,
+  "participant_bootstrap_replicates": 9999,
+  "participants": 207,
+  "trials": 1242,
+  "matched_archived_counts": 1240,
+  "replay_minus_archived_count_histogram": {
+    "0": 1240,
+    "1": 1,
+    "2": 1
+  },
+  "start_extension_ms": {
+    "min": 0,
+    "median": 454.0,
+    "mean": 463.7294686,
+    "max": 987,
+    "positive_duration_trials": 1237
+  },
+  "peaks_removed_histogram": {
+    "0": 557,
+    "1": 672,
+    "2": 13
+  },
+  "peaks_removed": 698,
+  "changed_trials": 685,
+  "matched_and_changed_trials": 685,
+  "participants_with_any_change": 203,
+  "replay_minus_nominal_peaks_per_trial": 0.56199678,
+  "mean_peaks_removed_bootstrap_95": [
+    0.53140097,
+    0.59098229
+  ],
+  "published_mean_counting_score": 0.63716019,
+  "replayed_mean_counting_score": 0.63706215,
+  "nominal_mean_counting_score": 0.64769887,
+  "nominal_minus_replay_mean_score": 0.01063672,
+  "mean_score_change_bootstrap_95": [
+    0.00971704,
+    0.01152996
+  ],
+  "nominal_minus_archived_mean_score_on_matched_trials": 0.01065388,
+  "linked_excess_beat_sensitivity": {
+    "published_count_slope": 0.1209314,
+    "replay_count_slope": 0.12306264,
+    "nominal_count_slope": 0.13639099,
+    "nominal_minus_replay_slope": 0.01332834,
+    "slope_change_paired_bootstrap_95": [
+      -0.02904722,
+      0.05475381
+    ]
+  }
+}
