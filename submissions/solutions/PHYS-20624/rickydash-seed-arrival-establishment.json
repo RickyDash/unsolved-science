@@ -23,5 +23,64 @@
     "https://github.com/Okidoki9903/unsolved-science/pull/1355",
     "https://doi.org/10.1002/eap.3053",
     "https://doi.org/10.5061/dryad.s7h44j1gc"
-  ]
+  ],
+  "novelty": {
+    "class": "special_case",
+    "claim_delta": "Matching three Costa Rican archives counts seed-trap non-detections alongside survival from experimental sowing and independently recorded standing stems at the same sites and treatments.",
+    "searched": [
+      "Upstream GitHub pull requests in all states",
+      "Site claims, Verified, and Graveyard",
+      "Primary studies and their public data archives"
+    ],
+    "prior_art": [
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.5061/dryad.cc2fqz6mt",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.5061/dryad.cfxpnvxjp",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1002/oik.11914",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1111/1365-2664.70116",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.3389/fenvs.2023.1353829",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://github.com/Okidoki9903/unsolved-science/pull/1355",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1002/eap.3053",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.5061/dryad.s7h44j1gc",
+        "relation": "related"
+      }
+    ]
+  },
+  "impact": {
+    "what": "Seedlings grew from sown seeds of trees whose seeds were missed by traps. In some of those cases, a separate survey found the same kind of tree was already growing in the plot.",
+    "why_it_matters": "Restoration teams can see where seed traps miss species that can grow locally and where a wider tree survey adds information.",
+    "honest_size": "ant",
+    "honest_size_reason": "The three archives match at six sites and seven target species.",
+    "if_scaled": "Repeated matched surveys could help distinguish sparse seed arrival from poor seedling survival in more forests.",
+    "limits": "Each trap array covered 8 square metres. The standing stems have unknown ages, and the different surveys did not track one natural seed cohort."
+  }
 }
