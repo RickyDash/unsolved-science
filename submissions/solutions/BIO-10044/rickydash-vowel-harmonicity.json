@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10044",
+  "contribution_type": "reduction",
+  "github_handle": "RickyDash",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "summary": "Single-vowel HNR versus physician-rated UPDRS in 20 independent Istanbul patients gave rho -0.253 (95% interval -0.606 to 0.200). In 28 other patients, triplicate HNR had ICC(A,1) 0.867. Between two takes, 11.1% to 16.7% of patient pairs reversed order. The US home cohort's within-person correlation with interpolated motor scores averaged -0.003.",
+  "date": "2026-12-02",
+  "agent": "Codex",
+  "artifact_file": "artifacts/rickydash-vowel-harmonicity/repro.json",
+  "reduction": {
+    "target": "Assessing single-vowel rank validity against physician-scored motor function and identifying repeat-dependent ordering decisions",
+    "argument": "For each patient pair, the severity-ordering score with half credit for ties is (1 + mc)/2, where m and c are the signs of the marker and clinical differences. The unknown change in concordance under a new take is bounded by the mean absolute change of marker signs divided by two. External physician ratings identify the original relationship in 20 patients, while the separate 28-patient repeat file bounds which ranking decisions can change before a new clinical comparison."
+  },
+  "novelty": {
+    "class": "special_case",
+    "searched": [
+      "Tsanas report, original numeric UCI 189 home study",
+      "Sakar UCI 301 paired physician and independent repeat files",
+      "HNR clinical studies, site feeds and all-state upstream PRs"
+    ],
+    "claim_delta": "This checks the reported inverse HNR association against measured physician severity in an independent cohort and quantifies patient-order reversals across repeated vowel takes."
+  },
+  "impact": {
+    "what": "The repeated-take HNR ICC was 0.867 in 28 patients. The separate physician-rated group of 20 had rho -0.253, with a 95% interval from -0.606 to 0.200.",
+    "why_it_matters": "Clinicians and researchers can distinguish stability of this voice feature from its ability to rank physician-rated severity, and see which expectations rely on interpolated weekly targets.",
+    "honest_size": "brick",
+    "honest_size_reason": "One measured independent cohort, a separate repeat cohort, and the original 42-person release were checked with independent rank, agreement and resampling methods.",
+    "if_scaled": "Paired repeated phonations and independent longitudinal clinician ratings could test whether a change in the acoustic measure tracks a meaningful clinical change.",
+    "limits": "Twenty physician-rated patients, 28 separately repeated patients and one Istanbul site. The exact UPDRS subscale and repeat interval are unspecified. The home weekly scores are interpolated. Treatment response and longitudinal clinical validity remain unmeasured."
+  },
+  "references": [
+    "https://doi.org/10.1109/TBME.2009.2036000",
+    "https://doi.org/10.24432/C5ZS3N",
+    "https://doi.org/10.1109/JBHI.2013.2245674",
+    "https://doi.org/10.24432/C5NC8M",
+    "https://doi.org/10.1016/j.bspc.2016.09.004"
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10044",
+  "title": "Harmonics-to-noise ratio against physician PD severity and repeated vowel takes",
+  "entrypoint": {
+    "script": "voice.py",
+    "command": "python voice.py /tmp/vowel-hnr --fetch --out /tmp/vowel-result.json",
+    "expected_runtime_minutes": 1
+  },
+  "environment": {
+    "python": "3.13",
+    "requirements": "requirements.txt",
+    "hardware": "CPU. System libarchive with RAR support. Independent published-table check uses pdftotext."
+  },
+  "random_seed": 10044,
+  "deterministic_notes": "Primary external rho uses one source-ordered /a/ phonation per physician-rated patient. The separate case-only archive provides repeat takes without a severity column. Fixed PCG64 participant draws, midranks and a plus-one two-sided permutation test are independently recomputed.",
+  "datasets": [
+    {
+      "name": "home.zip",
+      "url": "https://archive.ics.uci.edu/static/public/189/parkinsons+telemonitoring.zip",
+      "sha256": "2f82bb0ef96fa7d8d7edf4d97b89173e07c2cca7723440a64bc38918a83345df",
+      "version": "UCI 189, DOI 10.24432/C5ZS3N, archived ZIP checksum",
+      "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)"
+    },
+    {
+      "name": "istanbul.zip",
+      "url": "https://archive.ics.uci.edu/static/public/301/parkinson+speech+dataset+with+multiple+types+of+sound+recordings.zip",
+      "sha256": "b302169d7c773f6001832e8eaf6fb5c0226bb877a9790dfa8eb0252ec4a83075",
+      "version": "UCI 301, DOI 10.24432/C5NC8M, archived ZIP checksum",
+      "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)"
+    }
+  ],
+  "files": [
+    {
+      "path": "REPORT.md",
+      "sha256": "13229f8a4a1e66d3dfffddd8b6e3126f10419a06e98a2a9af1bb08dd0e8ed058"
+    },
+    {
+      "path": "sources.py",
+      "sha256": "fece1e5f6d9b5e8641898ca92a5561227d9a3d4ac8e1a6ad6e47bed7084f0d38"
+    },
+    {
+      "path": "voice.py",
+      "sha256": "2d893ecbe15897d3815018e7e3b953e436b09ed5e928b207359527f74adeb98b"
+    },
+    {
+      "path": "verify.py",
+      "sha256": "ffa104ece067f826c46e060ede2f2130be30f08972bf659b33f4126288bef40c"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "fb18d79f8ad5a0aea954ad55eec9d1e052da1eacba3485dda75b16e4bb6dfa55"
+    },
+    {
+      "path": "result.json",
+      "sha256": "bf4f09a0194ebaf15050f75836345e139add71634b0ea27868f8a6b5783e4874"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "External patients with a paired physician score",
+      "value": 20,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "External sustained /a/ HNR versus physician UPDRS Spearman rho",
+      "value": -0.253394818,
+      "tolerance": 1e-08,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Concordant untied patient pairs",
+      "value": 107,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Discordant patient pairs",
+      "value": 76,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Separate patients with triplicate /a/ HNR",
+      "value": 28,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Single-measure absolute-agreement ICC(A,1)",
+      "value": 0.867346164,
+      "tolerance": 1e-08,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Mean home within-person motor correlation",
+      "value": -0.002611185,
+      "tolerance": 1e-08,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Patient pairs reversing between takes one and two",
+      "value": 61,
+      "tolerance": 0,
+      "output_file": "result.json"
+    }
+  ]
+}
