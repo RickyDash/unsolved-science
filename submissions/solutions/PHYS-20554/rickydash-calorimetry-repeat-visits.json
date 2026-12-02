@@ -18,5 +18,22 @@
     "https://doi.org/10.1371/journal.pone.0154420",
     "https://doi.org/10.1371/journal.pone.0154420.s001",
     "https://doi.org/10.3389/felec.2021.668619"
-  ]
+  ],
+  "novelty": {
+    "class": "new_result",
+    "claim_delta": "We use each participant's two measured calorimetry visits to count when each watch's individual session error exceeds that person's reference change. The paper reports aggregate device error.",
+    "searched": [
+      "Wallen et al. 2016, main paper and S1 data",
+      "Cross-visit error and reference-variability literature",
+      "Upstream PRs, claims, verified, milestones and Graveyard"
+    ]
+  },
+  "impact": {
+    "what": "For three watches, calorie error exceeded the same person's change between two laboratory visits in 21 of 22 people.",
+    "why_it_matters": "The two visits provide an observed scale against which to interpret session calorie errors.",
+    "honest_size": "ant",
+    "honest_size_reason": "One laboratory protocol, 22 adults, four older watch models.",
+    "if_scaled": "Repeated criterion visits in other datasets could distinguish larger watch errors from ordinary variation in measured session expenditure.",
+    "limits": "Between-visit changes include physiology and calorimeter variation. Each person wore each watch on one visit, so this comparison cannot measure watch repeatability."
+  }
 }

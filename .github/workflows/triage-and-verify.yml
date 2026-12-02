@@ -1,0 +1,53 @@
+name: System-1 Triage & Universal Domain Verifiers
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  triage-and-verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - name: Checkout repository (full history for PR diff & read-only grader guard)
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: "3.12"
+
+      - name: Lock verifier & triage scripts read-only before running untrusted PR artifacts
+        run: |
+          chmod -R a-w verifiers triage scripts/ci_triage_and_verify.py
+
+      - name: Run System-1 Decision Gate & Universal Verifier unit tests
+        env:
+          TRIAGE_BACKEND: local
+          RUN_LEAN_COMPILE: "0"
+        run: python tests/test_triage_and_verifiers.py
+
+      - name: Dispatch changed PR submissions through System-1 Triage -> Domain Verifier
+        if: github.event_name == 'pull_request'
+        env:
+          BASE_REF: ${{ github.base_ref }}
+          TRIAGE_BACKEND: local
+          VERIFIER_TIMEOUT_S: "120"
+        run: python scripts/ci_triage_and_verify.py --base "origin/${BASE_REF}"
+
+      - name: Verify workflow supply-chain security invariants
+        run: python tests/test_workflow_security.py
