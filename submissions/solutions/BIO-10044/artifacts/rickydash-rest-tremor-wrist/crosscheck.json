@@ -1,0 +1,13 @@
+{
+  "training_features_checked_against_authors_model": 477,
+  "maximum_absolute_difference_in_g": 8.58e-13,
+  "training_ratings_matched": 477,
+  "held_out_wrist_trials": 380,
+  "published_table_2_values_matched": 8,
+  "largest_validation_score_difference_stored_vs_refit": 1.75e-06,
+  "independent_same_side_rmse": 0.4781609,
+  "independent_same_side_exact": 288,
+  "paired_bootstrap_draws_checked": 9999,
+  "delete_one_training_refits_checked": 25,
+  "delete_one_validation_groups_checked": 21
+}

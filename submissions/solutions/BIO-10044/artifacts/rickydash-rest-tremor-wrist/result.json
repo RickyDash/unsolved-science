@@ -1,0 +1,322 @@
+{
+  "task": "Resting tremor score 0\u20134, GENEActiv Original wrist, 20-second rating",
+  "training": {
+    "total": {
+      "trials": 477,
+      "release_labels": 25,
+      "arms": 30
+    },
+    "side": {
+      "left": {
+        "trials": 164,
+        "release_labels": 10,
+        "arms": 10
+      },
+      "right": {
+        "trials": 313,
+        "release_labels": 20,
+        "arms": 20
+      }
+    },
+    "diagnosis": {
+      "ET": {
+        "trials": 233,
+        "release_labels": 12,
+        "arms": 15
+      },
+      "PD": {
+        "trials": 244,
+        "release_labels": 13,
+        "arms": 15
+      }
+    },
+    "clinical_counts_0_to_4": [
+      321,
+      83,
+      40,
+      22,
+      11
+    ]
+  },
+  "validation": {
+    "total": {
+      "trials": 380,
+      "release_labels": 21,
+      "arms": 24
+    },
+    "side": {
+      "left": {
+        "trials": 168,
+        "release_labels": 11,
+        "arms": 11
+      },
+      "right": {
+        "trials": 212,
+        "release_labels": 13,
+        "arms": 13
+      }
+    },
+    "diagnosis": {
+      "ET": {
+        "trials": 186,
+        "release_labels": 10,
+        "arms": 12
+      },
+      "PD": {
+        "trials": 194,
+        "release_labels": 11,
+        "arms": 12
+      }
+    },
+    "clinical_counts_0_to_4": [
+      219,
+      61,
+      64,
+      25,
+      11
+    ]
+  },
+  "shared_printed_labels": 0,
+  "clinical_rows_before_wrist_availability": {
+    "training": 478,
+    "validation": 380
+  },
+  "parameters": {
+    "all": {
+      "b_intercept": -5.9488137,
+      "a_scale": 9.5216229,
+      "c_exponent": 0.088547
+    },
+    "left": {
+      "b_intercept": -35.3288603,
+      "a_scale": 39.0416138,
+      "c_exponent": 0.0186893
+    },
+    "right": {
+      "b_intercept": -4.0923505,
+      "a_scale": 7.6638407,
+      "c_exponent": 0.1190538
+    }
+  },
+  "overall": {
+    "all_arms": {
+      "trials": 380,
+      "rmse": 0.4825036,
+      "mae": 0.3204148,
+      "exact": 294,
+      "one_apart": 81,
+      "over_one_apart": 5,
+      "weighted_kappa": 0.7710813
+    },
+    "same_side": {
+      "trials": 380,
+      "rmse": 0.4781609,
+      "mae": 0.3156597,
+      "exact": 288,
+      "one_apart": 88,
+      "over_one_apart": 4,
+      "weighted_kappa": 0.7613908
+    }
+  },
+  "rmse_same_side_minus_all_arms": -0.0043427,
+  "exact_switches": {
+    "lost": 13,
+    "gained": 7
+  },
+  "by_group": {
+    "left": {
+      "all_arms": {
+        "trials": 168,
+        "rmse": 0.4414649,
+        "mae": 0.2862112,
+        "exact": 133,
+        "one_apart": 34,
+        "over_one_apart": 1,
+        "weighted_kappa": 0.7596184
+      },
+      "same_side": {
+        "trials": 168,
+        "rmse": 0.4275533,
+        "mae": 0.281146,
+        "exact": 127,
+        "one_apart": 40,
+        "over_one_apart": 1,
+        "weighted_kappa": 0.7337559
+      },
+      "clinical_counts_0_to_4": [
+        100,
+        28,
+        32,
+        7,
+        1
+      ],
+      "training_mode": {
+        "score": 0,
+        "exact_in_validation": 100
+      }
+    },
+    "right": {
+      "all_arms": {
+        "trials": 212,
+        "rmse": 0.5126971,
+        "mae": 0.3475196,
+        "exact": 161,
+        "one_apart": 47,
+        "over_one_apart": 4,
+        "weighted_kappa": 0.7759846
+      },
+      "same_side": {
+        "trials": 212,
+        "rmse": 0.5147434,
+        "mae": 0.3430102,
+        "exact": 161,
+        "one_apart": 48,
+        "over_one_apart": 3,
+        "weighted_kappa": 0.7781567
+      },
+      "clinical_counts_0_to_4": [
+        119,
+        33,
+        32,
+        18,
+        10
+      ],
+      "training_mode": {
+        "score": 0,
+        "exact_in_validation": 119
+      }
+    },
+    "ET": {
+      "all_arms": {
+        "trials": 186,
+        "rmse": 0.3013535,
+        "mae": 0.1700807,
+        "exact": 167,
+        "one_apart": 19,
+        "over_one_apart": 0,
+        "weighted_kappa": 0.2515883
+      },
+      "same_side": {
+        "trials": 186,
+        "rmse": 0.3004297,
+        "mae": 0.1729445,
+        "exact": 167,
+        "one_apart": 19,
+        "over_one_apart": 0,
+        "weighted_kappa": 0.2979738
+      },
+      "clinical_counts_0_to_4": [
+        171,
+        13,
+        2,
+        0,
+        0
+      ],
+      "training_mode": {
+        "score": 0,
+        "exact_in_validation": 171
+      }
+    },
+    "PD": {
+      "all_arms": {
+        "trials": 194,
+        "rmse": 0.6074125,
+        "mae": 0.4645497,
+        "exact": 127,
+        "one_apart": 62,
+        "over_one_apart": 5,
+        "weighted_kappa": 0.690247
+      },
+      "same_side": {
+        "trials": 194,
+        "rmse": 0.6010918,
+        "mae": 0.4524898,
+        "exact": 121,
+        "one_apart": 69,
+        "over_one_apart": 4,
+        "weighted_kappa": 0.6741985
+      },
+      "clinical_counts_0_to_4": [
+        48,
+        48,
+        62,
+        25,
+        11
+      ],
+      "training_mode": {
+        "score": 0,
+        "exact_in_validation": 48
+      }
+    }
+  },
+  "by_clinical_score": [
+    {
+      "clinical": 0,
+      "trials": 219,
+      "exact_all_arms": 201,
+      "exact_same_side": 200
+    },
+    {
+      "clinical": 1,
+      "trials": 61,
+      "exact_all_arms": 36,
+      "exact_same_side": 34
+    },
+    {
+      "clinical": 2,
+      "trials": 64,
+      "exact_all_arms": 43,
+      "exact_same_side": 40
+    },
+    {
+      "clinical": 3,
+      "trials": 25,
+      "exact_all_arms": 7,
+      "exact_same_side": 7
+    },
+    {
+      "clinical": 4,
+      "trials": 11,
+      "exact_all_arms": 7,
+      "exact_same_side": 7
+    }
+  ],
+  "stability": {
+    "equal_release_label_rmse": {
+      "all_arms": 0.4909012,
+      "same_side": 0.4842664
+    },
+    "equal_release_label_exact_fraction": {
+      "all_arms": 0.7667084,
+      "same_side": 0.7537578
+    },
+    "bootstrap_seed": 10044,
+    "bootstrap_draws": 9999,
+    "conditional_rmse_intervals": {
+      "all_arms": [
+        0.3649841,
+        0.6077329
+      ],
+      "same_side": [
+        0.3567662,
+        0.606962
+      ]
+    },
+    "paired_rmse_delta_interval": [
+      -0.0187036,
+      0.0077581
+    ],
+    "paired_exact_fraction_delta_interval": [
+      -0.0389972,
+      0.005168
+    ],
+    "delete_one_validation_label_rmse_delta_range": [
+      -0.0084759,
+      -0.0007856
+    ],
+    "delete_one_training_label_refit_rmse_delta_range": [
+      -0.0068993,
+      0.0053991
+    ]
+  }
+}

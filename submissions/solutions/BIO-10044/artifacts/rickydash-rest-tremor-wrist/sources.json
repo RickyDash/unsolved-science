@@ -1,0 +1,66 @@
+{
+  "documents": {
+    "TT01_GenerateModelsFromTrainingData.m": {
+      "url": "https://osf.io/download/hrpx7/?version=1",
+      "sha256": "8beb4e94475c33f0bf4434c8e536e6cb047a5d7006cdbc3edfb9572e6de2fa0b"
+    },
+    "TT02_ApplyModelsToValidationData.m": {
+      "url": "https://osf.io/download/jb6us/?version=1",
+      "sha256": "384800280cc22232fdbdcf9e3b43c79b629e9ff8b6afbba732ba8d8f3364442d"
+    },
+    "TT_CohensKappa.m": {
+      "url": "https://osf.io/download/geb76/?version=1",
+      "sha256": "3d3d821741fb7615dd7ec061e9dfd013f27810fad6eb10dffe24e56a02c7ba9a"
+    },
+    "TT_applyModel.m": {
+      "url": "https://osf.io/download/cfgb6/?version=1",
+      "sha256": "b84bac09e55bdb5579e723bf7b4408040d8970ccacf432daa1daad3f400b0db4"
+    },
+    "TT_butterfilter.m": {
+      "url": "https://osf.io/download/ptqrb/?version=1",
+      "sha256": "9245fefaad3a4c5ac94f3b647105ffbc7681bb330e09c1e9ff31921b432df1b2"
+    },
+    "TT_calculateAccelerometryMetrics.m": {
+      "url": "https://osf.io/download/d2u4n/?version=1",
+      "sha256": "d1e576c993811cbf0d0336f192ff8fc92f896c7927e0f76608e1d920917cfcc3"
+    },
+    "TT_calculatePowerModel.m": {
+      "url": "https://osf.io/download/asjw2/?version=1",
+      "sha256": "562a343be3d9caf3a17a7284294fdf8196e4c599b6140170d0b34d8cbea1f983"
+    },
+    "TrainingData_RestingTremor.csv": {
+      "url": "https://osf.io/download/kg9xm/?version=1",
+      "sha256": "b047e215b7305e864cbfeb107c51447603804d7b8b4629c56f308cc3b0e59e88"
+    },
+    "ValidationData_RestingTremor.csv": {
+      "url": "https://osf.io/download/u5r6s/?version=1",
+      "sha256": "bfb78d71f7d039cab6e2668e71b9c15d9bcd16017ff2b29a76cf0a53f1e5ddac"
+    },
+    "license.txt": {
+      "url": "https://osf.io/download/z9t6d/?version=1",
+      "sha256": "3b557fc40e7aa57f11ee7e5964155d3ab7108bb264597ad12a89abbc6115b2e9"
+    },
+    "paper.xml": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10611060.1/PMC10611060.1.xml",
+      "sha256": "0e9eb7b27c553f46825161beb7fe73507a1776ada485c67074e0e50acdf202ac"
+    },
+    "resting-wrist-model.mat": {
+      "url": "https://osf.io/download/ztv9d/?version=1",
+      "sha256": "459464ce6c9e36bca1fb951346777d066dc3fa951f324cf9bee1914df2dbc0d5"
+    }
+  },
+  "collections": {
+    "training": {
+      "metadata": "TrainingData_RestingTremor.csv",
+      "archive": "https://files.de-1.osf.io/v1/resources/mp5ha/providers/osfstorage/6515a4d7b0a33e03b6591dd5/?zip=",
+      "traces": 477,
+      "member_digest": "f9c5c035039a7950ad3e39f2e31cbbe706bc612d9d8a7be7477c98dd25410aba"
+    },
+    "validation": {
+      "metadata": "ValidationData_RestingTremor.csv",
+      "archive": "https://files.de-1.osf.io/v1/resources/mp5ha/providers/osfstorage/6515a4ee3d9bde03b98d8883/?zip=",
+      "traces": 380,
+      "member_digest": "aed6ab27af804a617b727e220c2ac19f48a58b527697634045641e1ad07f3f41"
+    }
+  }
+}

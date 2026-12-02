@@ -1,0 +1,129 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10044",
+  "title": "Wrist resting tremor severity under person-separated prediction in the Cologne limb split",
+  "entrypoint": {
+    "script": "validate.py",
+    "command": "python validate.py /tmp/tremor-source --fetch --out /tmp/tremor-result.json",
+    "expected_runtime_minutes": 8
+  },
+  "environment": {
+    "python": "3.12",
+    "requirements": "requirements.txt",
+    "hardware": "CPU. Version-1 OSF downloads are required for the first run."
+  },
+  "random_seed": 10044,
+  "deterministic_notes": "All 857 selected trace members are pinned by row and version-1 SHA-256 in waveforms.tsv. sources.json gives each folder's deterministic SHA-256 over sorted basename, tab, member hash, newline. The mutable ZIP transport is verified by members. The primary bootstrap resamples local held-out subject codes with both fits fixed. An independent raw parser, filter, solver, original stored model, and bootstrap implementation check the aggregate outputs.",
+  "datasets": [
+    {
+      "name": "TrainingData_RestingTremor.csv",
+      "url": "https://osf.io/download/kg9xm/?version=1",
+      "sha256": "b047e215b7305e864cbfeb107c51447603804d7b8b4629c56f308cc3b0e59e88",
+      "version": "OSF mp5ha, file version 1, October 2023; DOI 10.17605/OSF.IO/MP5HA",
+      "license": "CC BY-NC-SA 4.0 (archive license.txt)"
+    },
+    {
+      "name": "ValidationData_RestingTremor.csv",
+      "url": "https://osf.io/download/u5r6s/?version=1",
+      "sha256": "bfb78d71f7d039cab6e2668e71b9c15d9bcd16017ff2b29a76cf0a53f1e5ddac",
+      "version": "OSF mp5ha, file version 1, October 2023; DOI 10.17605/OSF.IO/MP5HA",
+      "license": "CC BY-NC-SA 4.0 (archive license.txt)"
+    },
+    {
+      "name": "resting-wrist-model.mat",
+      "url": "https://osf.io/download/ztv9d/?version=1",
+      "sha256": "459464ce6c9e36bca1fb951346777d066dc3fa951f324cf9bee1914df2dbc0d5",
+      "version": "OSF mp5ha, file version 1, October 2023; DOI 10.17605/OSF.IO/MP5HA",
+      "license": "CC BY-NC-SA 4.0 (archive license.txt)"
+    },
+    {
+      "name": "paper.xml",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10611060.1/PMC10611060.1.xml",
+      "sha256": "0e9eb7b27c553f46825161beb7fe73507a1776ada485c67074e0e50acdf202ac",
+      "version": "PMC10611060.1, Sensors 2023, DOI 10.3390/s23208621",
+      "license": "CC BY 4.0"
+    }
+  ],
+  "files": [
+    {
+      "path": "validate.py",
+      "sha256": "4a7d2bcf6aa14ac650fdf5314f0361f79461c11866d929be3df9e21b65aed157"
+    },
+    {
+      "path": "independent.py",
+      "sha256": "e4617b3465e25038cf4c36fb18a2f80c839d16afc0b414b3d6d1fa4a9e984e61"
+    },
+    {
+      "path": "sources.py",
+      "sha256": "1ad101766d09bc8c82a18145953d03a4e66ce849f9011b113d0911770c9775df"
+    },
+    {
+      "path": "sources.json",
+      "sha256": "594c272c5c1a01e18dc7c2717e093950897fdd729526301e3ba7458ca0d4ac90"
+    },
+    {
+      "path": "waveforms.tsv",
+      "sha256": "9196268cb155a32aa08338f1f532ffa50b7e052041dbd42d0d8c9201adb7e6b6"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "1872dd09c88ded41b323df20eda8769ca086377ab21721b5cadd100abfc59954"
+    },
+    {
+      "path": "result.json",
+      "sha256": "76e9415849fd3e24ee0778008f993726d3ede1ebaeb5f7d8906633a4a4d705db"
+    },
+    {
+      "path": "crosscheck.json",
+      "sha256": "54dd28f7dbeaaa8d6e0cef91d4df310b2b422ffa89985c0bfe79ae8a95f71a26"
+    },
+    {
+      "path": "REPORT.md",
+      "sha256": "b2d5dc3fb8ce33c571f3c635014ee6a3b9f6e559171155aadd6d2c5bde9a4870"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "Matched held-out wrist recordings with clinical resting-tremor score",
+      "value": 380,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Published all-arm calibration RMSE (score points)",
+      "value": 0.4825036,
+      "tolerance": 2e-06,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Per-prediction person-separated same-side calibration RMSE (score points)",
+      "value": 0.4781609,
+      "tolerance": 2e-06,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Exact clinician grades for same-side fits",
+      "value": 288,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Linearly weighted kappa for same-side fits",
+      "value": 0.7613908,
+      "tolerance": 2e-06,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Exact same-side grades in 194 Parkinson's disease trials",
+      "value": 121,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Exact same-side grades in 186 essential tremor trials",
+      "value": 167,
+      "tolerance": 0,
+      "output_file": "result.json"
+    }
+  ]
+}

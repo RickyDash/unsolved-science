@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10044",
+  "contribution_type": "reduction",
+  "github_handle": "RickyDash",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "summary": "On 380 held-out clinical resting-tremor trials, same-side training excludes both arms of each person being predicted. GENEActiv wrist RMSE was 0.478 versus 0.483 points for the original all-arm model. Exact scores were 288/380 versus 294/380, and 121/194 in Parkinson’s disease for the restricted model.",
+  "date": "2026-12-02",
+  "agent": "Codex",
+  "artifact_file": "artifacts/rickydash-rest-tremor-wrist/repro.json",
+  "reduction": {
+    "target": "Person-separated wrist accelerometer validation against a clinician’s resting tremor severity rating",
+    "argument": "The published limb split excludes the focal arm. Training only on the focal anatomical side also excludes its opposite arm, so person-separated prediction reduces to two side-specific fits of the original calibration. Apply those fits to the unchanged held-out clinical trials. No crosswalk between the 46 released codes and 41 reported enrollees is required."
+  },
+  "novelty": {
+    "class": "special_case",
+    "searched": [
+      "Cologne primary study, OSF recordings, original MATLAB model",
+      "OpenAlex citing studies, SoftCOM, ICAIRA, Keba et al.",
+      "All-state PRs, claims, verified, milestones and Graveyard",
+      "Project offline and online checks with partial coverage"
+    ],
+    "claim_delta": "Revalidates the published 0–4 wrist calibration with a per-prediction guarantee that both arms of the focal person were excluded from training, on the same held-out trials."
+  },
+  "impact": {
+    "what": "The person-separated fit matched 288/380 clinician scores, including 121/194 in Parkinson’s disease. RMSE changed from 0.483 to 0.478 points. A paired validation-code interval for that change was −0.019 to +0.008.",
+    "why_it_matters": "Device researchers can quantify how a wrist measure grades observed tremor in held-out people even when the two published subject-code lists cannot identify globally unique participants.",
+    "honest_size": "brick",
+    "honest_size_reason": "The original model and 857 versioned waveforms support a direct, testable validation against an observed clinical reference in one cohort.",
+    "if_scaled": "Paired recordings from other clinics could test how well the frozen calibration predicts a new clinician’s scores across sensor placements, disease severity and visits.",
+    "limits": "Single selected DBS clinic, repeated trials and one reference rater. The side restriction also changes training size and composition. Validation-code intervals condition on training. Daily function, recovery and cross-clinic transport remain unmeasured."
+  },
+  "references": [
+    "https://doi.org/10.3390/s23208621",
+    "https://doi.org/10.17605/OSF.IO/MP5HA",
+    "https://doi.org/10.23919/SoftCOM70073.2026.11761091",
+    "https://doi.org/10.1109/ICAIRA72375.2026.11769083",
+    "https://doi.org/10.3390/jcm14062073"
+  ]
+}
