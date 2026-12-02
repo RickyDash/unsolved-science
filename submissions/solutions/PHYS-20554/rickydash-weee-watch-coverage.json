@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "PHYS-20554",
+  "contribution_type": "reduction",
+  "github_handle": "RickyDash",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "summary": "In 435 WEEE protocol minutes, Apple Watch had 87.9% within-5-bpm agreement when reporting but documented it in 40.0% of eligible minutes. Fitbit Sense recorded 56.0% and 54.7%, respectively.",
+  "date": "2026-12-02",
+  "agent": "Codex",
+  "proof_file": "artifacts/rickydash-weee-watch-coverage/repro.json",
+  "reduction": {
+    "target": "PHYS-20554 agreement and coverage of commercial wrist HR exports against simultaneous chest ECG-derived HR",
+    "argument": "Link six prescribed stages to the common watch and chest-monitor clocks. Compare accuracy in minutes with reports, in minutes shared by both devices, and across all reference-eligible minutes. Rebuild time assignments independently and quantify sensitivity to coverage and clock assumptions."
+  },
+  "references": [
+    "https://doi.org/10.1038/s41597-022-01643-5",
+    "https://doi.org/10.5281/zenodo.6420886",
+    "https://doi.org/10.3389/felec.2021.668619"
+  ]
+}

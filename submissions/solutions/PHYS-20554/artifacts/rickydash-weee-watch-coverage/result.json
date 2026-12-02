@@ -1,0 +1,320 @@
+{
+  "scheduled_participants": 17,
+  "strictly_ordered_sessions": 16,
+  "minute_accounting": {
+    "planned_minutes": 510,
+    "removed_overlapping_phase": 37,
+    "removed_insufficient_reference": 8,
+    "removed_nonchronological_session": 30,
+    "eligible_minutes": 435
+  },
+  "participants_with_eligible_minutes": 16,
+  "all_eligible": {
+    "Apple": {
+      "eligible_minutes": 435,
+      "reported_minutes": 198,
+      "participants_reporting": 16,
+      "within_5_bpm_minutes": 174,
+      "median_absolute_difference_bpm": 1.0,
+      "mean_absolute_difference_bpm": 3.154
+    },
+    "Fitbit": {
+      "eligible_minutes": 435,
+      "reported_minutes": 425,
+      "participants_reporting": 16,
+      "within_5_bpm_minutes": 238,
+      "median_absolute_difference_bpm": 3.5,
+      "mean_absolute_difference_bpm": 12.0412
+    }
+  },
+  "both_watches_reported": {
+    "Apple": {
+      "eligible_minutes": 195,
+      "reported_minutes": 195,
+      "participants_reporting": 16,
+      "within_5_bpm_minutes": 171,
+      "median_absolute_difference_bpm": 1.0,
+      "mean_absolute_difference_bpm": 3.1923
+    },
+    "Fitbit": {
+      "eligible_minutes": 195,
+      "reported_minutes": 195,
+      "participants_reporting": 16,
+      "within_5_bpm_minutes": 118,
+      "median_absolute_difference_bpm": 2.5,
+      "mean_absolute_difference_bpm": 11.5154
+    }
+  },
+  "equal_participant_contrasts": {
+    "conditional": {
+      "paired_participants": 16,
+      "mean_apple_minus_fitbit_pp": 26.3592,
+      "apple_higher": 15,
+      "tied": 0,
+      "fitbit_higher": 1
+    },
+    "all_eligible": {
+      "paired_participants": 16,
+      "mean_apple_minus_fitbit_pp": -14.8516,
+      "apple_higher": 4,
+      "tied": 1,
+      "fitbit_higher": 11
+    }
+  },
+  "by_stage": {
+    "Sit": {
+      "Apple": {
+        "eligible_minutes": 66,
+        "reported_minutes": 31,
+        "participants_reporting": 14,
+        "within_5_bpm_minutes": 30,
+        "median_absolute_difference_bpm": 1.0,
+        "mean_absolute_difference_bpm": 1.8871
+      },
+      "Fitbit": {
+        "eligible_minutes": 66,
+        "reported_minutes": 62,
+        "participants_reporting": 14,
+        "within_5_bpm_minutes": 62,
+        "median_absolute_difference_bpm": 1.0,
+        "mean_absolute_difference_bpm": 1.2016
+      }
+    },
+    "Stand": {
+      "Apple": {
+        "eligible_minutes": 71,
+        "reported_minutes": 28,
+        "participants_reporting": 15,
+        "within_5_bpm_minutes": 27,
+        "median_absolute_difference_bpm": 1.0,
+        "mean_absolute_difference_bpm": 1.9107
+      },
+      "Fitbit": {
+        "eligible_minutes": 71,
+        "reported_minutes": 65,
+        "participants_reporting": 15,
+        "within_5_bpm_minutes": 58,
+        "median_absolute_difference_bpm": 2.0,
+        "mean_absolute_difference_bpm": 2.5077
+      }
+    },
+    "Cycle1": {
+      "Apple": {
+        "eligible_minutes": 77,
+        "reported_minutes": 23,
+        "participants_reporting": 11,
+        "within_5_bpm_minutes": 20,
+        "median_absolute_difference_bpm": 1.0,
+        "mean_absolute_difference_bpm": 3.5652
+      },
+      "Fitbit": {
+        "eligible_minutes": 77,
+        "reported_minutes": 77,
+        "participants_reporting": 16,
+        "within_5_bpm_minutes": 25,
+        "median_absolute_difference_bpm": 20.0,
+        "mean_absolute_difference_bpm": 23.2662
+      }
+    },
+    "Cycle2": {
+      "Apple": {
+        "eligible_minutes": 74,
+        "reported_minutes": 20,
+        "participants_reporting": 8,
+        "within_5_bpm_minutes": 17,
+        "median_absolute_difference_bpm": 1.0,
+        "mean_absolute_difference_bpm": 2.3
+      },
+      "Fitbit": {
+        "eligible_minutes": 74,
+        "reported_minutes": 74,
+        "participants_reporting": 16,
+        "within_5_bpm_minutes": 30,
+        "median_absolute_difference_bpm": 7.0,
+        "mean_absolute_difference_bpm": 15.5878
+      }
+    },
+    "Run1": {
+      "Apple": {
+        "eligible_minutes": 72,
+        "reported_minutes": 43,
+        "participants_reporting": 15,
+        "within_5_bpm_minutes": 36,
+        "median_absolute_difference_bpm": 1.0,
+        "mean_absolute_difference_bpm": 3.814
+      },
+      "Fitbit": {
+        "eligible_minutes": 72,
+        "reported_minutes": 72,
+        "participants_reporting": 16,
+        "within_5_bpm_minutes": 27,
+        "median_absolute_difference_bpm": 7.5,
+        "mean_absolute_difference_bpm": 12.7778
+      }
+    },
+    "Run2": {
+      "Apple": {
+        "eligible_minutes": 75,
+        "reported_minutes": 53,
+        "participants_reporting": 15,
+        "within_5_bpm_minutes": 44,
+        "median_absolute_difference_bpm": 1.5,
+        "mean_absolute_difference_bpm": 4.1604
+      },
+      "Fitbit": {
+        "eligible_minutes": 75,
+        "reported_minutes": 75,
+        "participants_reporting": 16,
+        "within_5_bpm_minutes": 36,
+        "median_absolute_difference_bpm": 6.0,
+        "mean_absolute_difference_bpm": 13.5333
+      }
+    }
+  },
+  "sensitivities": {
+    "allow_out_of_order_sessions_unique_minutes": {
+      "Apple": {
+        "eligible_minutes": 445,
+        "reported_minutes": 200,
+        "participants_reporting": 17,
+        "within_5_bpm_minutes": 176,
+        "median_absolute_difference_bpm": 1.0,
+        "mean_absolute_difference_bpm": 3.1475
+      },
+      "Fitbit": {
+        "eligible_minutes": 445,
+        "reported_minutes": 435,
+        "participants_reporting": 17,
+        "within_5_bpm_minutes": 248,
+        "median_absolute_difference_bpm": 3.0,
+        "mean_absolute_difference_bpm": 11.777
+      }
+    },
+    "require_all_60_reference_seconds": {
+      "Apple": {
+        "eligible_minutes": 434,
+        "reported_minutes": 198,
+        "participants_reporting": 16,
+        "within_5_bpm_minutes": 174,
+        "median_absolute_difference_bpm": 1.0,
+        "mean_absolute_difference_bpm": 3.154
+      },
+      "Fitbit": {
+        "eligible_minutes": 434,
+        "reported_minutes": 424,
+        "participants_reporting": 16,
+        "within_5_bpm_minutes": 237,
+        "median_absolute_difference_bpm": 3.75,
+        "mean_absolute_difference_bpm": 12.0672
+      }
+    },
+    "require_reference_confidence_80": {
+      "Apple": {
+        "eligible_minutes": 375,
+        "reported_minutes": 168,
+        "participants_reporting": 16,
+        "within_5_bpm_minutes": 155,
+        "median_absolute_difference_bpm": 1.0,
+        "mean_absolute_difference_bpm": 2.4107
+      },
+      "Fitbit": {
+        "eligible_minutes": 375,
+        "reported_minutes": 365,
+        "participants_reporting": 16,
+        "within_5_bpm_minutes": 213,
+        "median_absolute_difference_bpm": 3.0,
+        "mean_absolute_difference_bpm": 11.6342
+      }
+    },
+    "require_two_watch_seconds": {
+      "Apple": {
+        "eligible_minutes": 435,
+        "reported_minutes": 134,
+        "participants_reporting": 11,
+        "within_5_bpm_minutes": 126,
+        "median_absolute_difference_bpm": 1.0,
+        "mean_absolute_difference_bpm": 2.0
+      },
+      "Fitbit": {
+        "eligible_minutes": 435,
+        "reported_minutes": 425,
+        "participants_reporting": 16,
+        "within_5_bpm_minutes": 238,
+        "median_absolute_difference_bpm": 3.5,
+        "mean_absolute_difference_bpm": 12.0412
+      }
+    },
+    "watch_clocks_plus_5_seconds": {
+      "Apple": {
+        "eligible_minutes": 435,
+        "reported_minutes": 198,
+        "participants_reporting": 16,
+        "within_5_bpm_minutes": 172,
+        "median_absolute_difference_bpm": 1.0,
+        "mean_absolute_difference_bpm": 3.3737
+      },
+      "Fitbit": {
+        "eligible_minutes": 435,
+        "reported_minutes": 426,
+        "participants_reporting": 16,
+        "within_5_bpm_minutes": 236,
+        "median_absolute_difference_bpm": 4.0,
+        "mean_absolute_difference_bpm": 12.1549
+      }
+    },
+    "watch_clocks_minus_5_seconds": {
+      "Apple": {
+        "eligible_minutes": 435,
+        "reported_minutes": 198,
+        "participants_reporting": 16,
+        "within_5_bpm_minutes": 174,
+        "median_absolute_difference_bpm": 1.0,
+        "mean_absolute_difference_bpm": 3.0
+      },
+      "Fitbit": {
+        "eligible_minutes": 435,
+        "reported_minutes": 427,
+        "participants_reporting": 16,
+        "within_5_bpm_minutes": 245,
+        "median_absolute_difference_bpm": 3.0,
+        "mean_absolute_difference_bpm": 11.8185
+      }
+    },
+    "watch_clocks_plus_one_hour": {
+      "Apple": {
+        "eligible_minutes": 435,
+        "reported_minutes": 34,
+        "participants_reporting": 7,
+        "within_5_bpm_minutes": 4,
+        "median_absolute_difference_bpm": 34.0,
+        "mean_absolute_difference_bpm": 35.5294
+      },
+      "Fitbit": {
+        "eligible_minutes": 435,
+        "reported_minutes": 120,
+        "participants_reporting": 8,
+        "within_5_bpm_minutes": 23,
+        "median_absolute_difference_bpm": 21.75,
+        "mean_absolute_difference_bpm": 30.6333
+      }
+    },
+    "watch_clocks_minus_one_hour": {
+      "Apple": {
+        "eligible_minutes": 435,
+        "reported_minutes": 18,
+        "participants_reporting": 3,
+        "within_5_bpm_minutes": 3,
+        "median_absolute_difference_bpm": 24.5,
+        "mean_absolute_difference_bpm": 30.1667
+      },
+      "Fitbit": {
+        "eligible_minutes": 435,
+        "reported_minutes": 71,
+        "participants_reporting": 5,
+        "within_5_bpm_minutes": 16,
+        "median_absolute_difference_bpm": 14.0,
+        "mean_absolute_difference_bpm": 22.5775
+      }
+    }
+  }
+}

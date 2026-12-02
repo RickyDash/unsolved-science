@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "PHYS-20554",
+  "title": "Documented one-minute watch HR agreement against chest ECG-derived HR in WEEE",
+  "entrypoint": {
+    "script": "audit.py",
+    "command": "python audit.py /tmp/weee.zip",
+    "expected_runtime_minutes": 0.2
+  },
+  "environment": {
+    "python": "3.12.14",
+    "requirements": "requirements.txt",
+    "hardware": "CPU"
+  },
+  "random_seed": 0,
+  "deterministic_notes": "No sampling or imputation. The independent second-by-second bin reconstruction is in crosscheck.py.",
+  "datasets": [
+    {
+      "name": "WEEE, dataset.zip",
+      "url": "https://zenodo.org/api/records/6420886/files/dataset.zip/content",
+      "sha256": "44eb24c2b65523dfc9fd1fd59feefc89277a37ee5a88652c52f8dff22cd4a401",
+      "license": "CC BY 4.0",
+      "version": "Zenodo record 6420886"
+    }
+  ],
+  "files": [
+    {
+      "path": "audit.py",
+      "sha256": "aee5645c704b11a4fe4d580e8c60d61f7f5775563ac91a71bd0943b41f0dc542"
+    },
+    {
+      "path": "crosscheck.py",
+      "sha256": "b112fe5f21b0fb03f55545aca3bdd624e6504edce325917290818a374f973634"
+    },
+    {
+      "path": "result.json",
+      "sha256": "02e915c3891d58c1ce2c3aa7a2a21a61237a5b1562aa39e2cd0bd3e2c12c6312"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "7bd6b8946940b79948c548c8048e545684b91c8edc9444d8dfc0c8f76a97c0a7"
+    },
+    {
+      "path": "REPORT.md",
+      "sha256": "2fcf878f0bb1a0110c33815abee07afd1bf78e3992f832bf2df50a2570b56ff8"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "Reference-qualified, uniquely assigned primary minutes",
+      "value": 435,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Apple Watch minutes within 5 bpm",
+      "value": 174,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Fitbit Sense minutes within 5 bpm",
+      "value": 238,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Minutes with both watches reporting",
+      "value": 195,
+      "tolerance": 0,
+      "output_file": "result.json"
+    }
+  ]
+}
