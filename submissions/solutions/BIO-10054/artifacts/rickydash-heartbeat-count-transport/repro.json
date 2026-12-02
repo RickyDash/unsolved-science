@@ -1,0 +1,93 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10054",
+  "title": "External validation of duration-adjusted heartbeat reports across ECG and pulse cohorts",
+  "entrypoint": {
+    "script": "transport.py",
+    "command": "python transport.py /tmp/heartbeat-transport --fetch --out /tmp/heartbeat-transport-result.json",
+    "expected_runtime_minutes": 0.1
+  },
+  "environment": {
+    "python": "3.12.14",
+    "requirements": "requirements.txt",
+    "hardware": "CPU"
+  },
+  "random_seed": 24560697,
+  "deterministic_notes": "Exact within-person residualization and 9,999 fixed-seed independent participant resamples per cohort. Separate mixed-model refits and centered cross-products verify the results.",
+  "datasets": [
+    {
+      "name": "Puigcerver P\u00e9rez and Serrano, ECG and heartbeat reports, Valencia",
+      "url": "https://zenodo.org/api/records/24560697/files/counting_time_not_heartbeats.zip/content",
+      "version": "Zenodo 24560697 (version DOI 10.5281/zenodo.24560697), 26 November 2026",
+      "sha256": "dafe3effbf77e3f54bda98fb9e6ec8d36db52d4b145269402c11c1be4455a1f2",
+      "license": "Data CC BY 4.0; source code MIT, per archive README."
+    },
+    {
+      "name": "Legrand et al., Aarhus fingertip pulse and heartbeat-count trial table",
+      "url": "https://raw.githubusercontent.com/embodied-computation-group/CardioceptionPaper/2dc7db717612259b332fa3ef15e1630bb9f6aa0b/data/hbc.txt",
+      "version": "Git commit 2dc7db717612259b332fa3ef15e1630bb9f6aa0b, blob 8121110f0eec5f3683f352e50ca3d793dba8ba47",
+      "sha256": "34ddde4f0fd14518ebc93348fd3508424689408d9ad8afbb7409786ea530a5a8",
+      "license": "CardioceptionPaper repository LICENSE: GNU General Public License, version 3."
+    }
+  ],
+  "files": [
+    {
+      "path": "transport.py",
+      "sha256": "afb590bf8a2bcb89df0a015cdc6ae55a65fea439f103e2017809353e25a2cd55"
+    },
+    {
+      "path": "crosscheck.py",
+      "sha256": "4dcf2a4662ed30da549bae44ba6d2cb65f7618edfab89dad0f72a522f2d0b0b5"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "662ef8a9045fc26f0694a357a54a312f0724c4b441eaed56d34b4825d5406a27"
+    },
+    {
+      "path": "REPORT.md",
+      "sha256": "72a417548638dc26134c7d83847ff0788001dba1e968cbc73a14582fbd9533ed"
+    },
+    {
+      "path": "result.json",
+      "sha256": "c9ee5638eebd930423d886d79247c71b35db75df98e8cd83d42fd67af09e3984"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "Valencia participants",
+      "value": 124,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Aarhus participants",
+      "value": 207,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Original ECG slope",
+      "value": 0.13298921,
+      "tolerance": 1e-08,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "External fingertip pulse slope",
+      "value": 0.1209314,
+      "tolerance": 1e-08,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "External minus original slope",
+      "value": -0.0120578,
+      "tolerance": 1e-08,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "External counting trials",
+      "value": 1242,
+      "tolerance": 0,
+      "output_file": "result.json"
+    }
+  ]
+}

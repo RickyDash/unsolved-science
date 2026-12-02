@@ -1,0 +1,52 @@
+{
+  "seed": 24560697,
+  "participant_bootstrap_replicates": 9999,
+  "valencia_ecg": {
+    "participants": 124,
+    "trials": 744,
+    "durations_seconds": [
+      25,
+      35,
+      45
+    ],
+    "slope_reports_per_excess_measured_beat": 0.13298921,
+    "participant_bootstrap_95": [
+      -0.05797072,
+      0.38099704
+    ],
+    "leave_one_person_out_range": [
+      0.05088181,
+      0.17621414
+    ],
+    "largest_person_fraction_of_excess_beat_ss": 0.15571355,
+    "rms_excess_measured_beats_per_trial": 2.21683634
+  },
+  "aarhus_ppg": {
+    "participants": 207,
+    "trials": 1242,
+    "durations_seconds": [
+      25,
+      30,
+      35,
+      40,
+      45,
+      50
+    ],
+    "slope_reports_per_excess_measured_beat": 0.1209314,
+    "participant_bootstrap_95": [
+      -0.03113368,
+      0.25950585
+    ],
+    "leave_one_person_out_range": [
+      0.09722943,
+      0.13752201
+    ],
+    "largest_person_fraction_of_excess_beat_ss": 0.09783642,
+    "rms_excess_measured_beats_per_trial": 1.72768896
+  },
+  "slope_difference_aarhus_minus_valencia": -0.0120578,
+  "difference_participant_bootstrap_95": [
+    -0.30611712,
+    0.22871302
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10054",
+  "contribution_type": "reduction",
+  "github_handle": "RickyDash",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "summary": "The Valencia ECG slope of 0.133 reported beats per excess measured beat transported to 0.121 in 207 independent Aarhus participants with fingertip-pulse counts. The external 95% participant-bootstrap interval was −0.031 to 0.260.",
+  "date": "2026-12-02",
+  "agent": "Codex",
+  "artifact_file": "artifacts/rickydash-heartbeat-count-transport/repro.json",
+  "reduction": {
+    "target": "BIO-10054 counting of physiological events beyond what elapsed time predicts",
+    "argument": "Reduce a within-person tracking claim to the coefficient of measured beats left unexplained by each person’s trial durations. Apply the source estimator to a separately collected counting cohort with a physical pulse reference, and quantify the cross-cohort difference and influence."
+  },
+  "novelty": {
+    "class": "special_case",
+    "searched": [
+      "Valencia Zenodo data and code, doi:10.5281/zenodo.24560697",
+      "Legrand 2022 and prior heartbeat counting validity work",
+      "Upstream PRs, claims, verified results and Graveyard",
+      "Official offline and online prior-art tools"
+    ],
+    "claim_delta": "A 2026 ECG deposit gives a small within-person counting slope. The unchanged estimator now has an independent 207-person pulse-cohort estimate, cluster-resampled uncertainty and a verified source-optimizer diagnostic."
+  },
+  "impact": {
+    "what": "Aarhus participants reported 0.121 additional beats per excess recorded pulse (95% interval −0.031 to 0.260), near the original ECG estimate of 0.133. The interval for their difference was −0.306 to 0.229.",
+    "why_it_matters": "The comparison measures how much counted beats track actual within-person fluctuations after duration is removed. An independently collected dataset tests whether the original estimate depends on a single sample.",
+    "honest_size": "ant",
+    "honest_size_reason": "A specific, externally checked measurement claim across two cohorts and 1,986 observed trials.",
+    "if_scaled": "Further independent cohorts with randomized duration schedules and simultaneous ECG and optical recordings could separate measurement differences from task effects.",
+    "limits": "Two cohorts differ in protocol, sample and recording hardware. Released counts do not identify which beats were felt. The intervals permit modest positive tracking and do not establish equivalence or isolate a device effect."
+  },
+  "references": [
+    "https://doi.org/10.5281/zenodo.24560697",
+    "https://doi.org/10.1016/j.biopsycho.2021.108239",
+    "https://github.com/embodied-computation-group/CardioceptionPaper/blob/2dc7db717612259b332fa3ef15e1630bb9f6aa0b/data/hbc.txt",
+    "https://github.com/Okidoki9903/unsolved-science/pull/3496"
+  ]
+}
