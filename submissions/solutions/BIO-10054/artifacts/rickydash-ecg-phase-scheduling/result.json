@@ -1,0 +1,172 @@
+{
+  "bootstrap_draws": 9999,
+  "seed": 10054,
+  "strata": {
+    "older": {
+      "annotation_counts": {
+        "+": 12,
+        "?": 450,
+        "N": 135073,
+        "S": 669,
+        "V": 301,
+        "r": 56,
+        "s": 51
+      },
+      "cycle_counts": {
+        "180": {
+          "next_rwave_caps": 20,
+          "over_30ms": 6394,
+          "previous_rr_caps": 1
+        },
+        "270": {
+          "next_rwave_caps": 41,
+          "over_30ms": 15954,
+          "previous_rr_caps": 33
+        },
+        "90": {
+          "next_rwave_caps": 0,
+          "over_30ms": 912,
+          "previous_rr_caps": 0
+        },
+        "eligible": 131615,
+        "restricted": 128581
+      },
+      "equal_subject_mean": {
+        "180": {
+          "fraction_over_30ms": 0.05592756,
+          "median_absolute_ms": 8.35,
+          "median_signed_ms": -0.25,
+          "p90_absolute_ms": 22.4
+        },
+        "270": {
+          "fraction_over_30ms": 0.13257474,
+          "median_absolute_ms": 12.5,
+          "median_signed_ms": -0.45,
+          "p90_absolute_ms": 33.55
+        },
+        "90": {
+          "fraction_over_30ms": 0.00874706,
+          "median_absolute_ms": 4.15,
+          "median_signed_ms": -0.2,
+          "p90_absolute_ms": 11.15
+        }
+      },
+      "midpoint_checks": {
+        "fraction_over_200ms": 0.00073514,
+        "fraction_over_20ms": 0.13256347,
+        "fraction_over_26ms": 0.07746959,
+        "fraction_over_34ms": 0.04094741,
+        "last_rr_fraction_over_30ms": 0.03894713,
+        "period_median_signed_ms": -0.3,
+        "restricted_fraction_over_30ms": 0.04877215,
+        "three_minus_last_rr_fraction": 0.01698043
+      },
+      "midpoint_participant_bootstrap_95": {
+        "fraction_over_30ms": [
+          0.02909497,
+          0.09004395
+        ],
+        "median_absolute_ms": [
+          6.75,
+          10.15
+        ],
+        "three_minus_last_rr_fraction": [
+          0.00857802,
+          0.02649094
+        ]
+      },
+      "onset_digest": "eb5d92372fb5fa3752f2fe2dc2d45855186ec927867c27c89dc5c787df5a2ce1",
+      "participants": 20,
+      "sampling_hz_records": {
+        "250": 20
+      }
+    },
+    "young": {
+      "annotation_counts": {
+        "+": 63,
+        "?": 500,
+        "N": 147510,
+        "Q": 28,
+        "S": 243,
+        "V": 76,
+        "r": 405,
+        "s": 97
+      },
+      "cycle_counts": {
+        "180": {
+          "next_rwave_caps": 2,
+          "over_30ms": 37744,
+          "previous_rr_caps": 0
+        },
+        "270": {
+          "next_rwave_caps": 49,
+          "over_30ms": 59198,
+          "previous_rr_caps": 11
+        },
+        "90": {
+          "next_rwave_caps": 0,
+          "over_30ms": 9963,
+          "previous_rr_caps": 0
+        },
+        "eligible": 145114,
+        "restricted": 143226
+      },
+      "equal_subject_mean": {
+        "180": {
+          "fraction_over_30ms": 0.27148274,
+          "median_absolute_ms": 19.17875375,
+          "median_signed_ms": 0.74512012,
+          "p90_absolute_ms": 50.52578078
+        },
+        "270": {
+          "fraction_over_30ms": 0.42018148,
+          "median_absolute_ms": 28.77162162,
+          "median_signed_ms": 0.92522523,
+          "p90_absolute_ms": 75.80662162
+        },
+        "90": {
+          "fraction_over_30ms": 0.07372641,
+          "median_absolute_ms": 9.58896396,
+          "median_signed_ms": 0.18025526,
+          "p90_absolute_ms": 25.27780781
+        }
+      },
+      "midpoint_checks": {
+        "fraction_over_200ms": 0.00176104,
+        "fraction_over_20ms": 0.42018922,
+        "fraction_over_26ms": 0.3235867,
+        "fraction_over_34ms": 0.22837892,
+        "last_rr_fraction_over_30ms": 0.24315589,
+        "period_median_signed_ms": 1.7972973,
+        "restricted_fraction_over_30ms": 0.26966176,
+        "three_minus_last_rr_fraction": 0.02832685
+      },
+      "midpoint_participant_bootstrap_95": {
+        "fraction_over_30ms": [
+          0.20437343,
+          0.33997646
+        ],
+        "median_absolute_ms": [
+          15.9,
+          22.8
+        ],
+        "three_minus_last_rr_fraction": [
+          -0.00094945,
+          0.05419083
+        ]
+      },
+      "onset_digest": "db13242089d30808729f689ff0861b97fb23091b957b564277be847a0d52b5de",
+      "participants": 20,
+      "sampling_hz_records": {
+        "250": 19,
+        "333": 1
+      }
+    }
+  },
+  "tone_durations_ms": {
+    "october_2026_sketch": 20.0,
+    "paper_demonstration": 200,
+    "paper_described_release": 30,
+    "zenodo_v2_1_0": 200.0
+  }
+}

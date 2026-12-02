@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10054",
+  "contribution_type": "reduction",
+  "github_handle": "RickyDash",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "summary": "Replaying the PAT-ECG phase scheduler against 276,729 independent normal-beat cycles, modeled midpoint timing missed by over 30 ms in 27.1% of cycles for the average younger adult and 5.6% for the average older adult. Checked source versions specify different tone durations.",
+  "date": "2026-12-02",
+  "agent": "Codex",
+  "artifact_file": "artifacts/rickydash-ecg-phase-scheduling/repro.json",
+  "reduction": {
+    "target": "BIO-10054 physical reference for phase-locked heartbeat-perception stimuli",
+    "argument": "At a fixed encoder fraction, reduce prospective stimulus-phase error to the difference between the firmware command from past R waves and that fraction of the next measured interval. Replay the exact arithmetic and caps on externally annotated adult ECG recordings to quantify timing errors and their variation with target phase."
+  },
+  "novelty": {
+    "class": "special_case",
+    "searched": [
+      "PAT-ECG paper, footnotes, Zenodo v2.1.0 and Git history",
+      "PhysioNet Fantasia 1.0.0 and time-locked stimulus literature",
+      "Upstream PRs, claims, verified, milestones and Graveyard",
+      "Official offline and online prior-art tools"
+    ],
+    "claim_delta": "The task paper checked signed period differences at final trial choices. This external replay tests absolute phase error against each unseen next R wave and verifies the archived and later nominal tone durations."
+  },
+  "impact": {
+    "what": "At the midpoint, the mean participant fraction missing by more than 30 ms was 27.1% (95% interval 20.4% to 34.0%) in 20 younger adults and 5.6% (2.9% to 9.0%) in 20 older adults. Archived and later tone callbacks gave 200 and 20 ms.",
+    "why_it_matters": "Researchers can distinguish signed timing bias from absolute per-beat phase error and check which software release defines a tone-duration benchmark. The annotated next R wave gives an independent timing reference.",
+    "honest_size": "brick",
+    "honest_size_reason": "Exact firmware arithmetic on 276,729 measured normal-beat windows from an independent cohort, with direct verification of two software versions.",
+    "if_scaled": "Replays across tasks and simultaneous hardware loopback recordings could establish which portions of onset error come from heart-period variability, beat detection, clock handling or audio delivery.",
+    "limits": "External supine resting cohort, 20 people per age stratum. ECG beat annotations support the modeled timing comparison. No recorded tone, voluntary settings or perceptual judgments were available. Results cannot establish clinical or perceptual importance."
+  },
+  "references": [
+    "https://doi.org/10.1111/psyp.70415",
+    "https://doi.org/10.13026/C2RG61",
+    "https://doi.org/10.5281/zenodo.17063595",
+    "https://github.com/Shaunmac68/PAT-ECG/tree/c28c52b2ba27022d695acc8bcdae655caf38e0c7"
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10054",
+  "title": "Prospective PAT-ECG midpoint timing against the next visually verified beat in Fantasia",
+  "entrypoint": {
+    "script": "schedule.py",
+    "command": "python schedule.py /tmp/fantasia-pat-source --fetch --out /tmp/fantasia-pat.json",
+    "expected_runtime_minutes": 2
+  },
+  "environment": {
+    "python": "3.12",
+    "requirements": "requirements.txt",
+    "hardware": "CPU. Independent check needs c++ with C++11 support (tested GCC 14.2.0)."
+  },
+  "random_seed": 10054,
+  "deterministic_notes": "Exact millisecond firmware arithmetic, true sampled future interval as the reference. Participants weighted equally within age group. NumPy PCG64 draws 9,999 20-person bootstrap samples, younger then older. Per-stratum SHA over ordered per-person SHA values of onset matrices, little-endian int32 milliseconds, rows in time order and columns 90, 180, 270 degrees. Eight-decimal output.",
+  "datasets": [
+    {
+      "name": "SHA256SUMS.txt",
+      "url": "https://physionet.org/files/fantasia/1.0.0/SHA256SUMS.txt",
+      "sha256": "2bb7ba43abd719ab0814061976b25117f878f2f19e0b56acf2faf6d04630165f",
+      "version": "Fantasia 1.0.0. Individual .hea and .ecg files verified against the release checksum list.",
+      "license": "Open Data Commons Attribution License v1.0"
+    },
+    {
+      "name": "RECORDS",
+      "url": "https://physionet.org/files/fantasia/1.0.0/RECORDS",
+      "sha256": "ce7bc34a64943347908cc7ef0f4ed6269fced3c1a671103e9920ce8614624a83",
+      "version": "Fantasia 1.0.0. Individual .hea and .ecg files verified against the release checksum list.",
+      "license": "Open Data Commons Attribution License v1.0"
+    },
+    {
+      "name": "release.ino",
+      "url": "https://raw.githubusercontent.com/Shaunmac68/PAT-ECG/acaf1c89f0ca523059dbcceaa28089ee5df1ba68/Exteroceptive_Training_v2.1_Commented/Exteroceptive_Training_v2.1_Commented.ino",
+      "sha256": "24e27365881898599894f2c461cebb33da7bd1983d34fb8d007511e3b0772931",
+      "version": "Zenodo 17063595 v2.1.0, Git acaf1c89f0ca523059dbcceaa28089ee5df1ba68",
+      "license": "MIT (PAT-ECG software repository)"
+    },
+    {
+      "name": "later.ino",
+      "url": "https://raw.githubusercontent.com/Shaunmac68/PAT-ECG/c28c52b2ba27022d695acc8bcdae655caf38e0c7/Exteroceptive_Training_ALL_2026/Exteroceptive_Training_ALL_2026.ino",
+      "sha256": "36e307bf23713c20f2b43696a1dd77552a84652ab7e47e571f8787ee46e0469e",
+      "version": "October 2026 sketch, Git c28c52b2ba27022d695acc8bcdae655caf38e0c7",
+      "license": "MIT (PAT-ECG software repository)"
+    },
+    {
+      "name": "article.xml",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13627759.1/PMC13627759.1.xml",
+      "sha256": "36a2b62d31b3be81a46d5f90603df4ddffe029d96b8e842ce94f417eb9922622",
+      "version": "PMC13627759.1, journal version and footnote 2",
+      "license": "CC BY 4.0 (article permissions)"
+    }
+  ],
+  "files": [
+    {
+      "path": "schedule.py",
+      "sha256": "ca517831d0a50000cd885f14ad0b0826596df4ade450620fda76b7a327bbf150"
+    },
+    {
+      "path": "sources.py",
+      "sha256": "40ba27ce744f49be34a5748003aaa5b761ddac3f9674dee1ed3e21b6585ea4d5"
+    },
+    {
+      "path": "crosscheck.py",
+      "sha256": "f858769876781e82a25307b6339ff533cf8392fd8bb9dbb28fa83fa5427f8ba6"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "d1b7fb0db619720ba5848c4a2c4961865d4c412adcc595777295567d9f13c170"
+    },
+    {
+      "path": "result.json",
+      "sha256": "461beeba62a90f03eadb3c45e5eb7018649eb0c84cece6b13af5762ff8746025"
+    },
+    {
+      "path": "REPORT.md",
+      "sha256": "d467b0c314d67bababa25fd54be10ac13842a9b02fbb9966af492c4f75998709"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "Mean participant fraction with >30 ms midpoint error, younger cohort",
+      "value": 0.27148274,
+      "tolerance": 1e-07,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Mean participant fraction with >30 ms midpoint error, older cohort",
+      "value": 0.05592756,
+      "tolerance": 1e-07,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Total eligible normal-beat cycles across both strata",
+      "value": 276729,
+      "tolerance": 0,
+      "output_file": "result.json"
+    }
+  ]
+}
