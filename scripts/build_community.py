@@ -312,6 +312,8 @@ def verified_showcase(valid: list[sl.Result] | None = None) -> dict[str, Any]:
     tiers_cfg = ct.load_tier_config()
     reg_revs = ct.load_registered_reviewers()
     known_dois = ct.load_known_dois()
+    novelty_mults = sl.load_novelty_multipliers()
+    novelty_overrides = sl.load_novelty_overrides()
     rows: list[tuple[pathlib.Path, dict[str, Any], dict[str, Any] | None]] = []
     if valid is not None:
         for r in valid:
@@ -403,6 +405,35 @@ def verified_showcase(valid: list[sl.Result] | None = None) -> dict[str, Any]:
         entry["tier_rank"] = tier_info["rank"]
         entry["tier_label"] = tier_info["label"]
         entry["tier_multiplier"] = tier_info["multiplier"]
+        nov_ov = novelty_overrides.get(sub_rel)
+        nov_cls = sl.resolve_novelty_class(data, report=report, override=nov_ov, problem=prob)
+        nov_mult = sl.novelty_multiplier_for(
+            nov_cls, data=data, report=report, problem=prob, multipliers=novelty_mults, override=nov_ov
+        )
+        if nov_cls == "assumed_core_step":
+            if entry["evidence_level"] == "machine_checked_solution":
+                entry["evidence_level"] = "machine_checked_partial"
+            entry["display_rung"] = "checks a reduction only"
+        entry["novelty_class"] = nov_cls
+        entry["novelty_label"] = sl.NOVELTY_LABELS.get(nov_cls, nov_cls)
+        entry["novelty_multiplier"] = nov_mult
+        if nov_ov:
+            if nov_ov.get("reason"):
+                entry["novelty_reason"] = nov_ov["reason"]
+            if nov_ov.get("source"):
+                entry["novelty_source"] = nov_ov["source"]
+        raw_imp = data.get("impact") if isinstance(data.get("impact"), dict) else (nov_ov.get("impact") if isinstance(nov_ov, dict) and isinstance(nov_ov.get("impact"), dict) else None)
+        if raw_imp:
+            imp_out = dict(raw_imp)
+            if "impact" not in data and "author" not in imp_out:
+                imp_out["author"] = "maintainers (drafted)"
+            # landmark requires T4+ expert confirmation before display
+            if imp_out.get("honest_size") == "landmark" and tier_info["rank"] < 4:
+                imp_out["displayed_size"] = "wall"
+                imp_out["landmark_pending_expert_confirmation"] = True
+            else:
+                imp_out["displayed_size"] = imp_out.get("honest_size") or "ant"
+            entry["impact"] = imp_out
         entries.append(entry)
 
     dois.attach_dois_to_entries(entries, dois.load_doi_registry(ROOT))
@@ -421,6 +452,14 @@ def verified_showcase(valid: list[sl.Result] | None = None) -> dict[str, Any]:
     )
     ev_counts = {lvl: sum(1 for e in entries if e["evidence_level"] == lvl) for lvl in showcase_levels}
     tier_counts = {f"T{i}": sum(1 for e in entries if e.get("tier") == f"T{i}") for i in range(6)}
+    novelty_counts = {cls: sum(1 for e in entries if e.get("novelty_class") == cls) for cls in sl.NOVELTY_CLASSES}
+    discovery_classes = {"new_result", "record_improvement", "contested_claim_check"}
+    rechecked_classes = {"known_reformalization", "reproduction", "assumed_core_step", "special_case"}
+    novelty_split = {
+        "new_or_record": sum(1 for e in entries if e.get("novelty_class") in discovery_classes),
+        "rechecked_or_known": sum(1 for e in entries if e.get("novelty_class") in rechecked_classes),
+        "unlabeled": sum(1 for e in entries if e.get("novelty_class") == "unlabeled"),
+    }
     return {
         "updated_at": max(dates) if dates else SEED_DATE,
         "note": (
@@ -430,6 +469,8 @@ def verified_showcase(valid: list[sl.Result] | None = None) -> dict[str, Any]:
         "evidence_ladder": list(sl.EVIDENCE_LADDER),
         "evidence_counts": ev_counts,
         "tier_counts": tier_counts,
+        "novelty_counts": novelty_counts,
+        "novelty_split": novelty_split,
         "counts": {
             "lean4": lean_n,
             "machine": machine_n,
@@ -457,6 +498,8 @@ def contributor_entries(valid: list[sl.Result], signer: Signer) -> list[dict[str
     reviews_map = _load_statement_reviews()
     reg_revs = ct.load_registered_reviewers()
     known_dois = ct.load_known_dois()
+    novelty_mults = sl.load_novelty_multipliers()
+    novelty_overrides = sl.load_novelty_overrides()
     cat = sl.catalog()
     by_handle: dict[str, list[tuple[sl.Result, bool]]] = {}
     for r in valid:
@@ -482,7 +525,8 @@ def contributor_entries(valid: list[sl.Result], signer: Signer) -> list[dict[str
             text = r.data.get("summary") or r.data.get("approach", "")
             checked_sol = is_machine_checked_solution(r)
             kind = classify_verified(ROOT / r.path, r.data, r.verifier_report)
-            prob_title = (cat.get(r.data["problem_id"]) or {}).get("title") or r.data["problem_id"]
+            prob_obj = cat.get(r.data["problem_id"]) or {}
+            prob_title = prob_obj.get("title") or r.data["problem_id"]
             tier_info = ct.compute_submission_tier(
                 ROOT / r.path,
                 r.data,
@@ -494,6 +538,15 @@ def contributor_entries(valid: list[sl.Result], signer: Signer) -> list[dict[str
                 known_dois=known_dois,
                 offline=True,
             )
+            nov_ov = novelty_overrides.get(r.path)
+            nov_cls = sl.resolve_novelty_class(r.data, report=r.verifier_report, override=nov_ov, problem=prob_obj)
+            nov_mult = (
+                sl.novelty_multiplier_for(
+                    nov_cls, data=r.data, report=r.verifier_report, problem=prob_obj, multipliers=novelty_mults, override=nov_ov
+                )
+                if r.contribution_type in sl.NOVELTY_REQUIRED_TYPES
+                else 1.0
+            )
             if r.contribution_type == "solution" and not checked_sol:
                 earned = 0
                 label = "Claimed (unverified)"
@@ -501,12 +554,12 @@ def contributor_entries(valid: list[sl.Result], signer: Signer) -> list[dict[str
             else:
                 base_pts = sl.points_for(r.data) if attributed_r else 0
                 if kind in ("lean4", "machine"):
-                    earned = round(base_pts * tier_info["multiplier"])
+                    earned = round(base_pts * tier_info["multiplier"] * nov_mult)
                     tier_counts[tier_info["tier"]] += 1
                     if tier_info["rank"] > highest_tier_rank:
                         highest_tier_rank = tier_info["rank"]
                 else:
-                    earned = base_pts
+                    earned = round(base_pts * nov_mult)
                 label = "Independent replication" if r.data.get("replication_of") else TYPE_LABEL[r.contribution_type]
             points += earned
             body = {
@@ -524,6 +577,8 @@ def contributor_entries(valid: list[sl.Result], signer: Signer) -> list[dict[str
                 "machine_verified": r.verifier_report is not None or checked_sol,
                 "tier": tier_info["tier"] if (kind in ("lean4", "machine") or r.contribution_type == "solution") else None,
                 "tier_multiplier": tier_info["multiplier"] if kind in ("lean4", "machine") else 1.0,
+                "novelty_class": nov_cls if r.contribution_type in sl.NOVELTY_REQUIRED_TYPES else None,
+                "novelty_multiplier": nov_mult,
                 "certificate": signer.certificate(body),
             })
         if is_unattributed:
@@ -1201,6 +1256,7 @@ def main() -> int:
             "cell_response_prediction": sl.POINTS["cell_response_prediction"],
             "lab_confirmation": sl.POINTS["lab_confirmation"],
             "tier_multipliers": {tid: cfg["multiplier"] for tid, cfg in ct.load_tier_config().items()},
+            "novelty_multipliers": sl.load_novelty_multipliers(),
         },
         "certificates": {
             "content_addressing": "SHA-256 of canonical JSON (submission, verifier script and certificate body)",

@@ -22,5 +22,59 @@
     "https://github.com/Okidoki9903/unsolved-science/pull/44",
     "https://github.com/RickyDash/unsolved-science/tree/submit/life-20087-rickydash-rmbl-flowering-snowmelt",
     "https://github.com/RickyDash/unsolved-science/tree/submit/life-20087-rickydash-itex-flowering-snowfree"
-  ]
+  ],
+  "novelty": {
+    "class": "special_case",
+    "claim_delta": "The earlier field table fixes training data before five additional monitoring years, testing whether observed bee timing contributes to seed-set estimates beyond flowering and calendar baselines.",
+    "searched": [
+      "Upstream GitHub pull requests in all states",
+      "Site claims, Verified, and Graveyard",
+      "Primary studies and their public data archives"
+    ],
+    "prior_art": [
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1890/12-2003.1",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://esapubs.org/archive/ecol/E094/213/appendix-A.php",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1098/rspb.2019.0573",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.5061/dryad.q4fm37m",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://github.com/Okidoki9903/unsolved-science/pull/44",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://github.com/RickyDash/unsolved-science/tree/submit/life-20087-rickydash-rmbl-flowering-snowmelt",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://github.com/RickyDash/unsolved-science/tree/submit/life-20087-rickydash-itex-flowering-snowfree",
+        "relation": "related"
+      }
+    ]
+  },
+  "impact": {
+    "what": "Bee timing improved a flowering-based estimate of seed set in five later years at a Japanese forest. A simple trend over the years gave smaller errors than either estimate.",
+    "why_it_matters": "Phenology monitoring programs can compare the information gained from observing bees with a simple forecast based on previous years.",
+    "honest_size": "ant",
+    "honest_size_reason": "One woodland population supplies thirteen earlier measurements and five later ones.",
+    "if_scaled": "Longer records from other populations could test whether bee timing improves seed estimates under different seasonal conditions.",
+    "limits": "The timing test uses recorded flowering and first bee detection. The population changed over time, and five later years provide limited evidence about future trends."
+  }
 }
