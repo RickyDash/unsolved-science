@@ -1,0 +1,213 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10075",
+  "title": "Moss cover recovery after measured summer water-table rises in heated SPRUCE enclosures",
+  "entrypoint": {
+    "script": "analyze.py",
+    "command": "python analyze.py --input input --out /tmp/spruce-cover/results"
+  },
+  "environment": {
+    "python": "3.12.14",
+    "requirements": "requirements.txt",
+    "hardware": "CPU. The main and independent numerical analysis use Python's standard library and SQLite. Matplotlib renders the figure."
+  },
+  "random_seed": 0,
+  "deterministic_notes": "Fixed seasonal windows, cover and water thresholds. The independent implementation reads the original cover and daily gauges. A second water calculation uses the half-hourly measurements. The absence of two half-hourly classifications and three disagreements for an alternate datum are recorded in the audit. See study.md for source replay and future-field commands.",
+  "datasets": [
+    {
+      "name": "Sphagnum_community_composition.csv",
+      "url": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-56821f685cecdee-20260902T134236099",
+      "sha256": "a3e4219065773148db209d38786dac07c5e26250e325b86e4eb3f77e809ff35f",
+      "version": "ess-dive-eb42b4ead98eac4-20260903T165533235",
+      "license": "CC BY 4.0"
+    },
+    {
+      "name": "Sphagnum_community_composition_dd.csv",
+      "url": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-fc903dc481142cb-20260902T134236103",
+      "sha256": "6cc9a99a227b9015ac2a32efacd43da2a32deac91e416934611f46cb26be0782",
+      "version": "ess-dive-eb42b4ead98eac4-20260903T165533235",
+      "license": "CC BY 4.0"
+    },
+    {
+      "name": "SPRUCE_Sphagnum_Productivity_and_Community_Composition_20260902.pdf",
+      "url": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-fe8e60c3303e911-20260902T134436582",
+      "sha256": "0ba7ef6eeb43fd9499325750af96c79c513afc44b5af1612ff6b12eeee0f76d5",
+      "version": "ess-dive-eb42b4ead98eac4-20260903T165533235",
+      "license": "CC BY 4.0"
+    },
+    {
+      "name": "SPRUCE_EnviroSummary_R_code.zip",
+      "url": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-1edf832428f3a14-20260218T184655299",
+      "sha256": "2052adab65b64edc655f85a93add541f6c52f2c386d1fba6985d78db4d8a81b5",
+      "version": "ess-dive-967de0f11ee9f2d-20260224T151226317",
+      "license": "CC BY 4.0"
+    },
+    {
+      "name": "Hanson et al. public gauge archive, daily and half-hourly series and documentation",
+      "url": "https://www.dropbox.com/sh/s01wkbrexgx86rb/AABpewGZlg52GwJDOg7tD_yCa?dl=1",
+      "sha256": "a595c15f774cf38347466b9dc22e49d72abaff58a3012f3a85e26e0a3081521c",
+      "version": "SPRUCE.079 public release, dated 2025-04-08",
+      "license": "Public ORNL field release. Cite Hanson et al. (2020)."
+    }
+  ],
+  "files": [
+    {
+      "path": "analyze.py",
+      "sha256": "d6c37976c302c7c203f4188e5280af86014c8bf9533293b22978f0b5201df5e7"
+    },
+    {
+      "path": "check_gauges.py",
+      "sha256": "c580920f112caa23a72a9917b0639bbc34748a4c1114a77d9038be494c845230"
+    },
+    {
+      "path": "design.md",
+      "sha256": "413e3760387f98a5970f37db995cc595d612667f7e3de13810830b2b2dae4f7f"
+    },
+    {
+      "path": "extract.py",
+      "sha256": "184da663f1be97e13debbf5086f51ee4aa02ab1d6dfee6d2e48f67199a8a5b48"
+    },
+    {
+      "path": "fetch.py",
+      "sha256": "18dccea2b40cb53af243a42502a27cf80fa355526d6de33163839b282aca312b"
+    },
+    {
+      "path": "figure.py",
+      "sha256": "7b420c46a6508930c8227061b1737f84079af26d6fbe7a85ced20beaf2d3925b"
+    },
+    {
+      "path": "input/cover.csv",
+      "sha256": "01930d1cf8cc210c69132f4594711d5c0e054db7440ba477e206bbe880df2c99"
+    },
+    {
+      "path": "input/water-months.csv",
+      "sha256": "ce6616d34c77f6e44ad96a6e83eeb2e1ef6dc15494c575625dfd97d68bdab6ca"
+    },
+    {
+      "path": "october-cover.png",
+      "sha256": "a7950898556968ff61d2b3411eceef3928f320122a91815c3c3a0f28eaf46070"
+    },
+    {
+      "path": "prior-art.json",
+      "sha256": "b648dff381c4fa340fb936ae7807ba4f8947e55b44d913becbbd8d9022f51a8c"
+    },
+    {
+      "path": "prospective.py",
+      "sha256": "9bd548d7d8bf055e9514bc20a2fbc296e116ec2d46ce9af896abe99413141901"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "5aafe486c56f209d72738262d5a5033693df48d67c673e53cd47471375ebc66f"
+    },
+    {
+      "path": "results/episodes.csv",
+      "sha256": "27cd7f156dbd97ff3e9a4e3134eef96446954bb33e3094b73f0497aae726deee"
+    },
+    {
+      "path": "results/gauge-audit.json",
+      "sha256": "d10a67287b41de63d8d8ce274882f4618dca7456e2a15930dac65b3fe474eda9"
+    },
+    {
+      "path": "results/scores.json",
+      "sha256": "a636e16af07383b92ad09129f57aefc8332136217fe8e28ef6fc1d7c5f228002"
+    },
+    {
+      "path": "sources.json",
+      "sha256": "43b407bbe38e4ad4e51a7f17c7c387727f998955f19783bc4dcbcd11dbe28b8f"
+    },
+    {
+      "path": "study.md",
+      "sha256": "1ccda53c3b7209ba6bf6bddbfba70973fddc1df35c6a0881612fe4d462e26ac1"
+    },
+    {
+      "path": "verify.py",
+      "sha256": "d72537f4feb48d0799285605c59ee23911c85e747b07ca5be941234c2c037e74"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "Eligible depleted enclosure-years",
+      "value": 36,
+      "tolerance": 1e-07,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "Daily water rises of at least 10 cm",
+      "value": 15,
+      "tolerance": 1e-07,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "Qualifying rise years",
+      "value": 3,
+      "tolerance": 1e-07,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "Heated enclosures with qualifying rises",
+      "value": 7,
+      "tolerance": 1e-07,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "Immediate 10-point recoveries after rises",
+      "value": 0,
+      "tolerance": 1e-07,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "Sustained 10-point recoveries after rises",
+      "value": 0,
+      "tolerance": 1e-07,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "Year-balanced first-autumn change in percentage points",
+      "value": -6.599761905,
+      "tolerance": 1e-07,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "Year-balanced following-autumn change in percentage points",
+      "value": -7.913730159,
+      "tolerance": 1e-07,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "Within-enclosure rise-minus-other first change in points",
+      "value": -2.878571429,
+      "tolerance": 1e-07,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "Plot 17 second-autumn change for 2024 rise in points",
+      "value": 17.8,
+      "tolerance": 1e-07,
+      "output_file": "results/episodes.csv"
+    },
+    {
+      "metric": "Complete half-hourly exposure reconstructions",
+      "value": 34,
+      "tolerance": 1e-07,
+      "output_file": "results/gauge-audit.json"
+    },
+    {
+      "metric": "Matching reconstructible absolute classifications",
+      "value": 34,
+      "tolerance": 1e-07,
+      "output_file": "results/gauge-audit.json"
+    },
+    {
+      "metric": "Half-hourly absolute rises among complete cases",
+      "value": 14,
+      "tolerance": 1e-07,
+      "output_file": "results/gauge-audit.json"
+    },
+    {
+      "metric": "Matching reconstructible hollow-reference classifications",
+      "value": 31,
+      "tolerance": 1e-07,
+      "output_file": "results/gauge-audit.json"
+    }
+  ]
+}

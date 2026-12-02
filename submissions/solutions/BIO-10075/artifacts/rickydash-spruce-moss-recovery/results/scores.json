@@ -1,0 +1,2066 @@
+{
+  "primary": {
+    "eligible": 36,
+    "unknown_water": 0,
+    "rise": {
+      "episodes": 15,
+      "years": [
+        2020,
+        2022,
+        2024
+      ],
+      "plots": [
+        4,
+        8,
+        10,
+        11,
+        13,
+        16,
+        17
+      ],
+      "immediate_hits": 0,
+      "sustained_hits": 0,
+      "unknown_sustained": 0,
+      "mean_change_pp": -6.599761905,
+      "mean_later_change_pp": -7.913730159,
+      "immediate_frequency": 0,
+      "sustained_frequency": 0,
+      "sustained_bounds": [
+        0,
+        0
+      ]
+    },
+    "other": {
+      "episodes": 21,
+      "years": [
+        2019,
+        2020,
+        2021,
+        2023,
+        2024
+      ],
+      "plots": [
+        4,
+        8,
+        10,
+        11,
+        13,
+        16,
+        17
+      ],
+      "immediate_hits": 1,
+      "sustained_hits": 1,
+      "unknown_sustained": 0,
+      "mean_change_pp": -2.477985714,
+      "mean_later_change_pp": -5.217642857,
+      "immediate_frequency": 0.02857142857142857,
+      "sustained_frequency": 0.02857142857142857,
+      "sustained_bounds": [
+        0.02857142857142857,
+        0.02857142857142857
+      ]
+    },
+    "within_plot_rise_minus_other": {
+      "plots": [
+        4,
+        8,
+        10,
+        11,
+        13,
+        16,
+        17
+      ],
+      "change_pp": -2.878571429,
+      "sustained": -0.07142857142857142
+    }
+  },
+  "variants": {
+    "rise_5cm": {
+      "eligible": 36,
+      "unknown_water": 0,
+      "rise": {
+        "episodes": 19,
+        "years": [
+          2020,
+          2022,
+          2024
+        ],
+        "plots": [
+          4,
+          8,
+          10,
+          11,
+          13,
+          16,
+          17
+        ],
+        "immediate_hits": 0,
+        "sustained_hits": 0,
+        "unknown_sustained": 0,
+        "mean_change_pp": -5.291428571,
+        "mean_later_change_pp": -5.266507937,
+        "immediate_frequency": 0,
+        "sustained_frequency": 0,
+        "sustained_bounds": [
+          0,
+          0
+        ]
+      },
+      "other": {
+        "episodes": 17,
+        "years": [
+          2019,
+          2021,
+          2023,
+          2024
+        ],
+        "plots": [
+          4,
+          8,
+          10,
+          11,
+          13,
+          16,
+          17
+        ],
+        "immediate_hits": 1,
+        "sustained_hits": 1,
+        "unknown_sustained": 0,
+        "mean_change_pp": -1.019357143,
+        "mean_later_change_pp": -5.800178571,
+        "immediate_frequency": 0.03571428571428571,
+        "sustained_frequency": 0.03571428571428571,
+        "sustained_bounds": [
+          0.03571428571428571,
+          0.03571428571428571
+        ]
+      },
+      "within_plot_rise_minus_other": {
+        "plots": [
+          4,
+          8,
+          10,
+          11,
+          13,
+          16,
+          17
+        ],
+        "change_pp": -5.906666667,
+        "sustained": -0.14285714285714285
+      }
+    },
+    "rise_15cm": {
+      "eligible": 36,
+      "unknown_water": 0,
+      "rise": {
+        "episodes": 12,
+        "years": [
+          2022,
+          2024
+        ],
+        "plots": [
+          4,
+          8,
+          10,
+          11,
+          13,
+          16,
+          17
+        ],
+        "immediate_hits": 0,
+        "sustained_hits": 0,
+        "unknown_sustained": 0,
+        "mean_change_pp": -2.528142857,
+        "mean_later_change_pp": -5.033428571,
+        "immediate_frequency": 0,
+        "sustained_frequency": 0,
+        "sustained_bounds": [
+          0,
+          0
+        ]
+      },
+      "other": {
+        "episodes": 24,
+        "years": [
+          2019,
+          2020,
+          2021,
+          2023,
+          2024
+        ],
+        "plots": [
+          4,
+          8,
+          10,
+          11,
+          13,
+          16,
+          17
+        ],
+        "immediate_hits": 1,
+        "sustained_hits": 1,
+        "unknown_sustained": 0,
+        "mean_change_pp": -3.130485714,
+        "mean_later_change_pp": -5.111809524,
+        "immediate_frequency": 0.02857142857142857,
+        "sustained_frequency": 0.02857142857142857,
+        "sustained_bounds": [
+          0.02857142857142857,
+          0.02857142857142857
+        ]
+      },
+      "within_plot_rise_minus_other": {
+        "plots": [
+          4,
+          8,
+          10,
+          11,
+          13,
+          16,
+          17
+        ],
+        "change_pp": 0.261904762,
+        "sustained": -0.07142857142857142
+      }
+    },
+    "all_days": {
+      "eligible": 36,
+      "unknown_water": 4,
+      "rise": {
+        "episodes": 13,
+        "years": [
+          2020,
+          2022,
+          2024
+        ],
+        "plots": [
+          4,
+          8,
+          10,
+          11,
+          13,
+          16,
+          17
+        ],
+        "immediate_hits": 0,
+        "sustained_hits": 0,
+        "unknown_sustained": 0,
+        "mean_change_pp": -6.968333333,
+        "mean_later_change_pp": -8.114777778,
+        "immediate_frequency": 0,
+        "sustained_frequency": 0,
+        "sustained_bounds": [
+          0,
+          0
+        ]
+      },
+      "other": {
+        "episodes": 19,
+        "years": [
+          2019,
+          2020,
+          2021,
+          2023,
+          2024
+        ],
+        "plots": [
+          4,
+          8,
+          10,
+          11,
+          13,
+          16,
+          17
+        ],
+        "immediate_hits": 0,
+        "sustained_hits": 0,
+        "unknown_sustained": 0,
+        "mean_change_pp": -2.8557,
+        "mean_later_change_pp": -5.8165,
+        "immediate_frequency": 0,
+        "sustained_frequency": 0,
+        "sustained_bounds": [
+          0,
+          0
+        ]
+      },
+      "within_plot_rise_minus_other": {
+        "plots": [
+          4,
+          8,
+          10,
+          11,
+          13,
+          16,
+          17
+        ],
+        "change_pp": -0.821904762,
+        "sustained": 0
+      }
+    },
+    "baseline_under_30": {
+      "eligible": 25,
+      "unknown_water": 0,
+      "rise": {
+        "episodes": 9,
+        "years": [
+          2020,
+          2022,
+          2024
+        ],
+        "plots": [
+          4,
+          8,
+          10,
+          16,
+          17
+        ],
+        "immediate_hits": 0,
+        "sustained_hits": 0,
+        "unknown_sustained": 0,
+        "mean_change_pp": -5.493333333,
+        "mean_later_change_pp": -5.868333333,
+        "immediate_frequency": 0,
+        "sustained_frequency": 0,
+        "sustained_bounds": [
+          0,
+          0
+        ]
+      },
+      "other": {
+        "episodes": 16,
+        "years": [
+          2019,
+          2020,
+          2021,
+          2023,
+          2024
+        ],
+        "plots": [
+          4,
+          8,
+          10,
+          16,
+          17
+        ],
+        "immediate_hits": 0,
+        "sustained_hits": 0,
+        "unknown_sustained": 0,
+        "mean_change_pp": -1.986533333,
+        "mean_later_change_pp": -4.930666667,
+        "immediate_frequency": 0,
+        "sustained_frequency": 0,
+        "sustained_bounds": [
+          0,
+          0
+        ]
+      },
+      "within_plot_rise_minus_other": {
+        "plots": [
+          4,
+          8,
+          10,
+          16,
+          17
+        ],
+        "change_pp": -3.037,
+        "sustained": 0
+      }
+    },
+    "include_mixed_category": {
+      "eligible": 35,
+      "unknown_water": 0,
+      "rise": {
+        "episodes": 14,
+        "years": [
+          2020,
+          2022,
+          2024
+        ],
+        "plots": [
+          4,
+          8,
+          10,
+          11,
+          13,
+          16,
+          17
+        ],
+        "immediate_hits": 0,
+        "sustained_hits": 0,
+        "unknown_sustained": 0,
+        "mean_change_pp": -5.62352381,
+        "mean_later_change_pp": -6.546095238,
+        "immediate_frequency": 0,
+        "sustained_frequency": 0,
+        "sustained_bounds": [
+          0,
+          0
+        ]
+      },
+      "other": {
+        "episodes": 21,
+        "years": [
+          2019,
+          2020,
+          2021,
+          2023,
+          2024
+        ],
+        "plots": [
+          4,
+          8,
+          10,
+          11,
+          13,
+          16,
+          17
+        ],
+        "immediate_hits": 1,
+        "sustained_hits": 1,
+        "unknown_sustained": 0,
+        "mean_change_pp": -3.165985714,
+        "mean_later_change_pp": -5.7085,
+        "immediate_frequency": 0.02857142857142857,
+        "sustained_frequency": 0.02857142857142857,
+        "sustained_bounds": [
+          0.02857142857142857,
+          0.02857142857142857
+        ]
+      },
+      "within_plot_rise_minus_other": {
+        "plots": [
+          4,
+          8,
+          10,
+          11,
+          13,
+          16,
+          17
+        ],
+        "change_pp": -0.333333333,
+        "sustained": -0.07142857142857142
+      }
+    },
+    "gain_5pp": {
+      "eligible": 36,
+      "unknown_water": 0,
+      "rise": {
+        "episodes": 15,
+        "years": [
+          2020,
+          2022,
+          2024
+        ],
+        "plots": [
+          4,
+          8,
+          10,
+          11,
+          13,
+          16,
+          17
+        ],
+        "immediate_hits": 0,
+        "sustained_hits": 0,
+        "unknown_sustained": 0,
+        "mean_change_pp": -6.599761905,
+        "mean_later_change_pp": -7.913730159,
+        "immediate_frequency": 0,
+        "sustained_frequency": 0,
+        "sustained_bounds": [
+          0,
+          0
+        ]
+      },
+      "other": {
+        "episodes": 21,
+        "years": [
+          2019,
+          2020,
+          2021,
+          2023,
+          2024
+        ],
+        "plots": [
+          4,
+          8,
+          10,
+          11,
+          13,
+          16,
+          17
+        ],
+        "immediate_hits": 2,
+        "sustained_hits": 1,
+        "unknown_sustained": 0,
+        "mean_change_pp": -2.477985714,
+        "mean_later_change_pp": -5.217642857,
+        "immediate_frequency": 0.07857142857142857,
+        "sustained_frequency": 0.02857142857142857,
+        "sustained_bounds": [
+          0.02857142857142857,
+          0.02857142857142857
+        ]
+      },
+      "within_plot_rise_minus_other": {
+        "plots": [
+          4,
+          8,
+          10,
+          11,
+          13,
+          16,
+          17
+        ],
+        "change_pp": -2.878571429,
+        "sustained": -0.07142857142857142
+      }
+    },
+    "relative_to_hollow": {
+      "eligible": 36,
+      "unknown_water": 0,
+      "rise": {
+        "episodes": 12,
+        "years": [
+          2020,
+          2022,
+          2024
+        ],
+        "plots": [
+          4,
+          8,
+          10,
+          11,
+          13,
+          16,
+          17
+        ],
+        "immediate_hits": 0,
+        "sustained_hits": 0,
+        "unknown_sustained": 0,
+        "mean_change_pp": -6.261428571,
+        "mean_later_change_pp": -6.956507937,
+        "immediate_frequency": 0,
+        "sustained_frequency": 0,
+        "sustained_bounds": [
+          0,
+          0
+        ]
+      },
+      "other": {
+        "episodes": 24,
+        "years": [
+          2019,
+          2020,
+          2021,
+          2023,
+          2024
+        ],
+        "plots": [
+          4,
+          8,
+          10,
+          11,
+          13,
+          16,
+          17
+        ],
+        "immediate_hits": 1,
+        "sustained_hits": 1,
+        "unknown_sustained": 0,
+        "mean_change_pp": -2.612985714,
+        "mean_later_change_pp": -5.142642857,
+        "immediate_frequency": 0.02857142857142857,
+        "sustained_frequency": 0.02857142857142857,
+        "sustained_bounds": [
+          0.02857142857142857,
+          0.02857142857142857
+        ]
+      },
+      "within_plot_rise_minus_other": {
+        "plots": [
+          4,
+          8,
+          10,
+          11,
+          13,
+          16,
+          17
+        ],
+        "change_pp": -2.458809524,
+        "sustained": -0.07142857142857142
+      }
+    },
+    "both_datums": {
+      "eligible": 36,
+      "unknown_water": 0,
+      "rise": {
+        "episodes": 12,
+        "years": [
+          2020,
+          2022,
+          2024
+        ],
+        "plots": [
+          4,
+          8,
+          10,
+          11,
+          13,
+          16,
+          17
+        ],
+        "immediate_hits": 0,
+        "sustained_hits": 0,
+        "unknown_sustained": 0,
+        "mean_change_pp": -6.261428571,
+        "mean_later_change_pp": -6.956507937,
+        "immediate_frequency": 0,
+        "sustained_frequency": 0,
+        "sustained_bounds": [
+          0,
+          0
+        ]
+      },
+      "other": {
+        "episodes": 24,
+        "years": [
+          2019,
+          2020,
+          2021,
+          2023,
+          2024
+        ],
+        "plots": [
+          4,
+          8,
+          10,
+          11,
+          13,
+          16,
+          17
+        ],
+        "immediate_hits": 1,
+        "sustained_hits": 1,
+        "unknown_sustained": 0,
+        "mean_change_pp": -2.612985714,
+        "mean_later_change_pp": -5.142642857,
+        "immediate_frequency": 0.02857142857142857,
+        "sustained_frequency": 0.02857142857142857,
+        "sustained_bounds": [
+          0.02857142857142857,
+          0.02857142857142857
+        ]
+      },
+      "within_plot_rise_minus_other": {
+        "plots": [
+          4,
+          8,
+          10,
+          11,
+          13,
+          16,
+          17
+        ],
+        "change_pp": -2.458809524,
+        "sustained": -0.07142857142857142
+      }
+    },
+    "recent_release_years": {
+      "eligible": 19,
+      "unknown_water": 0,
+      "rise": {
+        "episodes": 13,
+        "years": [
+          2022,
+          2024
+        ],
+        "plots": [
+          4,
+          8,
+          10,
+          11,
+          13,
+          16,
+          17
+        ],
+        "immediate_hits": 0,
+        "sustained_hits": 0,
+        "unknown_sustained": 0,
+        "mean_change_pp": -2.799642857,
+        "mean_later_change_pp": -4.470595238,
+        "immediate_frequency": 0,
+        "sustained_frequency": 0,
+        "sustained_bounds": [
+          0,
+          0
+        ]
+      },
+      "other": {
+        "episodes": 6,
+        "years": [
+          2023,
+          2024
+        ],
+        "plots": [
+          4,
+          8,
+          10,
+          16,
+          17
+        ],
+        "immediate_hits": 0,
+        "sustained_hits": 0,
+        "unknown_sustained": 0,
+        "mean_change_pp": -1.578,
+        "mean_later_change_pp": -4.37,
+        "immediate_frequency": 0,
+        "sustained_frequency": 0,
+        "sustained_bounds": [
+          0,
+          0
+        ]
+      },
+      "within_plot_rise_minus_other": {
+        "plots": [
+          4,
+          8,
+          10,
+          16,
+          17
+        ],
+        "change_pp": -3.606,
+        "sustained": 0
+      }
+    }
+  },
+  "by_year": {
+    "2019": {
+      "eligible": 4,
+      "unknown_water": 0,
+      "rise": {
+        "episodes": 0,
+        "years": [],
+        "plots": [],
+        "immediate_hits": 0,
+        "sustained_hits": 0,
+        "unknown_sustained": 0,
+        "mean_change_pp": null,
+        "mean_later_change_pp": null,
+        "immediate_frequency": null,
+        "sustained_frequency": null,
+        "sustained_bounds": [
+          null,
+          null
+        ]
+      },
+      "other": {
+        "episodes": 4,
+        "years": [
+          2019
+        ],
+        "plots": [
+          4,
+          8,
+          10,
+          17
+        ],
+        "immediate_hits": 0,
+        "sustained_hits": 0,
+        "unknown_sustained": 0,
+        "mean_change_pp": -3.85,
+        "mean_later_change_pp": -14.075,
+        "immediate_frequency": 0,
+        "sustained_frequency": 0,
+        "sustained_bounds": [
+          0,
+          0
+        ]
+      },
+      "within_plot_rise_minus_other": {
+        "plots": [],
+        "change_pp": null,
+        "sustained": null
+      }
+    },
+    "2020": {
+      "eligible": 6,
+      "unknown_water": 0,
+      "rise": {
+        "episodes": 2,
+        "years": [
+          2020
+        ],
+        "plots": [
+          8,
+          17
+        ],
+        "immediate_hits": 0,
+        "sustained_hits": 0,
+        "unknown_sustained": 0,
+        "mean_change_pp": -14.2,
+        "mean_later_change_pp": -14.8,
+        "immediate_frequency": 0,
+        "sustained_frequency": 0,
+        "sustained_bounds": [
+          0,
+          0
+        ]
+      },
+      "other": {
+        "episodes": 4,
+        "years": [
+          2020
+        ],
+        "plots": [
+          4,
+          10,
+          13,
+          16
+        ],
+        "immediate_hits": 0,
+        "sustained_hits": 0,
+        "unknown_sustained": 0,
+        "mean_change_pp": -8.3125,
+        "mean_later_change_pp": -2.8875,
+        "immediate_frequency": 0,
+        "sustained_frequency": 0,
+        "sustained_bounds": [
+          0,
+          0
+        ]
+      },
+      "within_plot_rise_minus_other": {
+        "plots": [],
+        "change_pp": null,
+        "sustained": null
+      }
+    },
+    "2021": {
+      "eligible": 7,
+      "unknown_water": 0,
+      "rise": {
+        "episodes": 0,
+        "years": [],
+        "plots": [],
+        "immediate_hits": 0,
+        "sustained_hits": 0,
+        "unknown_sustained": 0,
+        "mean_change_pp": null,
+        "mean_later_change_pp": null,
+        "immediate_frequency": null,
+        "sustained_frequency": null,
+        "sustained_bounds": [
+          null,
+          null
+        ]
+      },
+      "other": {
+        "episodes": 7,
+        "years": [
+          2021
+        ],
+        "plots": [
+          4,
+          8,
+          10,
+          11,
+          13,
+          16,
+          17
+        ],
+        "immediate_hits": 1,
+        "sustained_hits": 1,
+        "unknown_sustained": 0,
+        "mean_change_pp": 2.928571429,
+        "mean_later_change_pp": -0.385714286,
+        "immediate_frequency": 0.14285714285714285,
+        "sustained_frequency": 0.14285714285714285,
+        "sustained_bounds": [
+          0.14285714285714285,
+          0.14285714285714285
+        ]
+      },
+      "within_plot_rise_minus_other": {
+        "plots": [],
+        "change_pp": null,
+        "sustained": null
+      }
+    },
+    "2022": {
+      "eligible": 7,
+      "unknown_water": 0,
+      "rise": {
+        "episodes": 7,
+        "years": [
+          2022
+        ],
+        "plots": [
+          4,
+          8,
+          10,
+          11,
+          13,
+          16,
+          17
+        ],
+        "immediate_hits": 0,
+        "sustained_hits": 0,
+        "unknown_sustained": 0,
+        "mean_change_pp": -3.314285714,
+        "mean_later_change_pp": -7.112857143,
+        "immediate_frequency": 0,
+        "sustained_frequency": 0,
+        "sustained_bounds": [
+          0,
+          0
+        ]
+      },
+      "other": {
+        "episodes": 0,
+        "years": [],
+        "plots": [],
+        "immediate_hits": 0,
+        "sustained_hits": 0,
+        "unknown_sustained": 0,
+        "mean_change_pp": null,
+        "mean_later_change_pp": null,
+        "immediate_frequency": null,
+        "sustained_frequency": null,
+        "sustained_bounds": [
+          null,
+          null
+        ]
+      },
+      "within_plot_rise_minus_other": {
+        "plots": [],
+        "change_pp": null,
+        "sustained": null
+      }
+    },
+    "2023": {
+      "eligible": 5,
+      "unknown_water": 0,
+      "rise": {
+        "episodes": 0,
+        "years": [],
+        "plots": [],
+        "immediate_hits": 0,
+        "sustained_hits": 0,
+        "unknown_sustained": 0,
+        "mean_change_pp": null,
+        "mean_later_change_pp": null,
+        "immediate_frequency": null,
+        "sustained_frequency": null,
+        "sustained_bounds": [
+          null,
+          null
+        ]
+      },
+      "other": {
+        "episodes": 5,
+        "years": [
+          2023
+        ],
+        "plots": [
+          4,
+          8,
+          10,
+          16,
+          17
+        ],
+        "immediate_hits": 0,
+        "sustained_hits": 0,
+        "unknown_sustained": 0,
+        "mean_change_pp": -0.756,
+        "mean_later_change_pp": -3.54,
+        "immediate_frequency": 0,
+        "sustained_frequency": 0,
+        "sustained_bounds": [
+          0,
+          0
+        ]
+      },
+      "within_plot_rise_minus_other": {
+        "plots": [],
+        "change_pp": null,
+        "sustained": null
+      }
+    },
+    "2024": {
+      "eligible": 7,
+      "unknown_water": 0,
+      "rise": {
+        "episodes": 6,
+        "years": [
+          2024
+        ],
+        "plots": [
+          4,
+          8,
+          11,
+          13,
+          16,
+          17
+        ],
+        "immediate_hits": 0,
+        "sustained_hits": 0,
+        "unknown_sustained": 0,
+        "mean_change_pp": -2.285,
+        "mean_later_change_pp": -1.828333333,
+        "immediate_frequency": 0,
+        "sustained_frequency": 0,
+        "sustained_bounds": [
+          0,
+          0
+        ]
+      },
+      "other": {
+        "episodes": 1,
+        "years": [
+          2024
+        ],
+        "plots": [
+          10
+        ],
+        "immediate_hits": 0,
+        "sustained_hits": 0,
+        "unknown_sustained": 0,
+        "mean_change_pp": -2.4,
+        "mean_later_change_pp": -5.2,
+        "immediate_frequency": 0,
+        "sustained_frequency": 0,
+        "sustained_bounds": [
+          0,
+          0
+        ]
+      },
+      "within_plot_rise_minus_other": {
+        "plots": [],
+        "change_pp": null,
+        "sustained": null
+      }
+    }
+  },
+  "omit_year": {
+    "2019": {
+      "eligible": 32,
+      "unknown_water": 0,
+      "rise": {
+        "episodes": 15,
+        "years": [
+          2020,
+          2022,
+          2024
+        ],
+        "plots": [
+          4,
+          8,
+          10,
+          11,
+          13,
+          16,
+          17
+        ],
+        "immediate_hits": 0,
+        "sustained_hits": 0,
+        "unknown_sustained": 0,
+        "mean_change_pp": -6.599761905,
+        "mean_later_change_pp": -7.913730159,
+        "immediate_frequency": 0,
+        "sustained_frequency": 0,
+        "sustained_bounds": [
+          0,
+          0
+        ]
+      },
+      "other": {
+        "episodes": 17,
+        "years": [
+          2020,
+          2021,
+          2023,
+          2024
+        ],
+        "plots": [
+          4,
+          8,
+          10,
+          11,
+          13,
+          16,
+          17
+        ],
+        "immediate_hits": 1,
+        "sustained_hits": 1,
+        "unknown_sustained": 0,
+        "mean_change_pp": -2.134982143,
+        "mean_later_change_pp": -3.003303571,
+        "immediate_frequency": 0.03571428571428571,
+        "sustained_frequency": 0.03571428571428571,
+        "sustained_bounds": [
+          0.03571428571428571,
+          0.03571428571428571
+        ]
+      },
+      "within_plot_rise_minus_other": {
+        "plots": [
+          4,
+          8,
+          10,
+          11,
+          13,
+          16,
+          17
+        ],
+        "change_pp": -3.389761905,
+        "sustained": -0.07142857142857142
+      }
+    },
+    "2020": {
+      "eligible": 30,
+      "unknown_water": 0,
+      "rise": {
+        "episodes": 13,
+        "years": [
+          2022,
+          2024
+        ],
+        "plots": [
+          4,
+          8,
+          10,
+          11,
+          13,
+          16,
+          17
+        ],
+        "immediate_hits": 0,
+        "sustained_hits": 0,
+        "unknown_sustained": 0,
+        "mean_change_pp": -2.799642857,
+        "mean_later_change_pp": -4.470595238,
+        "immediate_frequency": 0,
+        "sustained_frequency": 0,
+        "sustained_bounds": [
+          0,
+          0
+        ]
+      },
+      "other": {
+        "episodes": 17,
+        "years": [
+          2019,
+          2021,
+          2023,
+          2024
+        ],
+        "plots": [
+          4,
+          8,
+          10,
+          11,
+          13,
+          16,
+          17
+        ],
+        "immediate_hits": 1,
+        "sustained_hits": 1,
+        "unknown_sustained": 0,
+        "mean_change_pp": -1.019357143,
+        "mean_later_change_pp": -5.800178571,
+        "immediate_frequency": 0.03571428571428571,
+        "sustained_frequency": 0.03571428571428571,
+        "sustained_bounds": [
+          0.03571428571428571,
+          0.03571428571428571
+        ]
+      },
+      "within_plot_rise_minus_other": {
+        "plots": [
+          4,
+          8,
+          10,
+          11,
+          13,
+          16,
+          17
+        ],
+        "change_pp": -3.902142857,
+        "sustained": -0.14285714285714285
+      }
+    },
+    "2021": {
+      "eligible": 29,
+      "unknown_water": 0,
+      "rise": {
+        "episodes": 15,
+        "years": [
+          2020,
+          2022,
+          2024
+        ],
+        "plots": [
+          4,
+          8,
+          10,
+          11,
+          13,
+          16,
+          17
+        ],
+        "immediate_hits": 0,
+        "sustained_hits": 0,
+        "unknown_sustained": 0,
+        "mean_change_pp": -6.599761905,
+        "mean_later_change_pp": -7.913730159,
+        "immediate_frequency": 0,
+        "sustained_frequency": 0,
+        "sustained_bounds": [
+          0,
+          0
+        ]
+      },
+      "other": {
+        "episodes": 14,
+        "years": [
+          2019,
+          2020,
+          2023,
+          2024
+        ],
+        "plots": [
+          4,
+          8,
+          10,
+          13,
+          16,
+          17
+        ],
+        "immediate_hits": 0,
+        "sustained_hits": 0,
+        "unknown_sustained": 0,
+        "mean_change_pp": -3.829625,
+        "mean_later_change_pp": -6.425625,
+        "immediate_frequency": 0,
+        "sustained_frequency": 0,
+        "sustained_bounds": [
+          0,
+          0
+        ]
+      },
+      "within_plot_rise_minus_other": {
+        "plots": [
+          4,
+          8,
+          10,
+          13,
+          16,
+          17
+        ],
+        "change_pp": -0.392777778,
+        "sustained": 0
+      }
+    },
+    "2022": {
+      "eligible": 29,
+      "unknown_water": 0,
+      "rise": {
+        "episodes": 8,
+        "years": [
+          2020,
+          2024
+        ],
+        "plots": [
+          4,
+          8,
+          11,
+          13,
+          16,
+          17
+        ],
+        "immediate_hits": 0,
+        "sustained_hits": 0,
+        "unknown_sustained": 0,
+        "mean_change_pp": -8.2425,
+        "mean_later_change_pp": -8.314166667,
+        "immediate_frequency": 0,
+        "sustained_frequency": 0,
+        "sustained_bounds": [
+          0,
+          0
+        ]
+      },
+      "other": {
+        "episodes": 21,
+        "years": [
+          2019,
+          2020,
+          2021,
+          2023,
+          2024
+        ],
+        "plots": [
+          4,
+          8,
+          10,
+          11,
+          13,
+          16,
+          17
+        ],
+        "immediate_hits": 1,
+        "sustained_hits": 1,
+        "unknown_sustained": 0,
+        "mean_change_pp": -2.477985714,
+        "mean_later_change_pp": -5.217642857,
+        "immediate_frequency": 0.02857142857142857,
+        "sustained_frequency": 0.02857142857142857,
+        "sustained_bounds": [
+          0.02857142857142857,
+          0.02857142857142857
+        ]
+      },
+      "within_plot_rise_minus_other": {
+        "plots": [
+          4,
+          8,
+          11,
+          13,
+          16,
+          17
+        ],
+        "change_pp": -2.965277778,
+        "sustained": -0.08333333333333333
+      }
+    },
+    "2023": {
+      "eligible": 31,
+      "unknown_water": 0,
+      "rise": {
+        "episodes": 15,
+        "years": [
+          2020,
+          2022,
+          2024
+        ],
+        "plots": [
+          4,
+          8,
+          10,
+          11,
+          13,
+          16,
+          17
+        ],
+        "immediate_hits": 0,
+        "sustained_hits": 0,
+        "unknown_sustained": 0,
+        "mean_change_pp": -6.599761905,
+        "mean_later_change_pp": -7.913730159,
+        "immediate_frequency": 0,
+        "sustained_frequency": 0,
+        "sustained_bounds": [
+          0,
+          0
+        ]
+      },
+      "other": {
+        "episodes": 16,
+        "years": [
+          2019,
+          2020,
+          2021,
+          2024
+        ],
+        "plots": [
+          4,
+          8,
+          10,
+          11,
+          13,
+          16,
+          17
+        ],
+        "immediate_hits": 1,
+        "sustained_hits": 1,
+        "unknown_sustained": 0,
+        "mean_change_pp": -2.908482143,
+        "mean_later_change_pp": -5.637053571,
+        "immediate_frequency": 0.03571428571428571,
+        "sustained_frequency": 0.03571428571428571,
+        "sustained_bounds": [
+          0.03571428571428571,
+          0.03571428571428571
+        ]
+      },
+      "within_plot_rise_minus_other": {
+        "plots": [
+          4,
+          8,
+          10,
+          11,
+          13,
+          16,
+          17
+        ],
+        "change_pp": -2.435238095,
+        "sustained": -0.07142857142857142
+      }
+    },
+    "2024": {
+      "eligible": 29,
+      "unknown_water": 0,
+      "rise": {
+        "episodes": 9,
+        "years": [
+          2020,
+          2022
+        ],
+        "plots": [
+          4,
+          8,
+          10,
+          11,
+          13,
+          16,
+          17
+        ],
+        "immediate_hits": 0,
+        "sustained_hits": 0,
+        "unknown_sustained": 0,
+        "mean_change_pp": -8.757142857,
+        "mean_later_change_pp": -10.956428571,
+        "immediate_frequency": 0,
+        "sustained_frequency": 0,
+        "sustained_bounds": [
+          0,
+          0
+        ]
+      },
+      "other": {
+        "episodes": 20,
+        "years": [
+          2019,
+          2020,
+          2021,
+          2023
+        ],
+        "plots": [
+          4,
+          8,
+          10,
+          11,
+          13,
+          16,
+          17
+        ],
+        "immediate_hits": 1,
+        "sustained_hits": 1,
+        "unknown_sustained": 0,
+        "mean_change_pp": -2.497482143,
+        "mean_later_change_pp": -5.222053571,
+        "immediate_frequency": 0.03571428571428571,
+        "sustained_frequency": 0.03571428571428571,
+        "sustained_bounds": [
+          0.03571428571428571,
+          0.03571428571428571
+        ]
+      },
+      "within_plot_rise_minus_other": {
+        "plots": [
+          4,
+          8,
+          10,
+          11,
+          13,
+          16,
+          17
+        ],
+        "change_pp": -4.183095238,
+        "sustained": -0.07142857142857142
+      }
+    }
+  },
+  "omit_plot": {
+    "4": {
+      "eligible": 30,
+      "unknown_water": 0,
+      "rise": {
+        "episodes": 13,
+        "years": [
+          2020,
+          2022,
+          2024
+        ],
+        "plots": [
+          8,
+          10,
+          11,
+          13,
+          16,
+          17
+        ],
+        "immediate_hits": 0,
+        "sustained_hits": 0,
+        "unknown_sustained": 0,
+        "mean_change_pp": -6.716222222,
+        "mean_later_change_pp": -7.887444444,
+        "immediate_frequency": 0,
+        "sustained_frequency": 0,
+        "sustained_bounds": [
+          0,
+          0
+        ]
+      },
+      "other": {
+        "episodes": 17,
+        "years": [
+          2019,
+          2020,
+          2021,
+          2023,
+          2024
+        ],
+        "plots": [
+          8,
+          10,
+          11,
+          13,
+          16,
+          17
+        ],
+        "immediate_hits": 1,
+        "sustained_hits": 1,
+        "unknown_sustained": 0,
+        "mean_change_pp": -2.050666667,
+        "mean_later_change_pp": -4.851666667,
+        "immediate_frequency": 0.03333333333333333,
+        "sustained_frequency": 0.03333333333333333,
+        "sustained_bounds": [
+          0.03333333333333333,
+          0.03333333333333333
+        ]
+      },
+      "within_plot_rise_minus_other": {
+        "plots": [
+          8,
+          10,
+          11,
+          13,
+          16,
+          17
+        ],
+        "change_pp": -3.704166667,
+        "sustained": -0.08333333333333333
+      }
+    },
+    "8": {
+      "eligible": 30,
+      "unknown_water": 0,
+      "rise": {
+        "episodes": 12,
+        "years": [
+          2020,
+          2022,
+          2024
+        ],
+        "plots": [
+          4,
+          10,
+          11,
+          13,
+          16,
+          17
+        ],
+        "immediate_hits": 0,
+        "sustained_hits": 0,
+        "unknown_sustained": 0,
+        "mean_change_pp": -5.740666667,
+        "mean_later_change_pp": -7.286333333,
+        "immediate_frequency": 0,
+        "sustained_frequency": 0,
+        "sustained_bounds": [
+          0,
+          0
+        ]
+      },
+      "other": {
+        "episodes": 18,
+        "years": [
+          2019,
+          2020,
+          2021,
+          2023,
+          2024
+        ],
+        "plots": [
+          4,
+          10,
+          11,
+          13,
+          16,
+          17
+        ],
+        "immediate_hits": 1,
+        "sustained_hits": 1,
+        "unknown_sustained": 0,
+        "mean_change_pp": -2.3115,
+        "mean_later_change_pp": -4.565833333,
+        "immediate_frequency": 0.03333333333333333,
+        "sustained_frequency": 0.03333333333333333,
+        "sustained_bounds": [
+          0.03333333333333333,
+          0.03333333333333333
+        ]
+      },
+      "within_plot_rise_minus_other": {
+        "plots": [
+          4,
+          10,
+          11,
+          13,
+          16,
+          17
+        ],
+        "change_pp": -2.269444444,
+        "sustained": -0.08333333333333333
+      }
+    },
+    "10": {
+      "eligible": 30,
+      "unknown_water": 0,
+      "rise": {
+        "episodes": 14,
+        "years": [
+          2020,
+          2022,
+          2024
+        ],
+        "plots": [
+          4,
+          8,
+          11,
+          13,
+          16,
+          17
+        ],
+        "immediate_hits": 0,
+        "sustained_hits": 0,
+        "unknown_sustained": 0,
+        "mean_change_pp": -6.583888889,
+        "mean_later_change_pp": -7.953333333,
+        "immediate_frequency": 0,
+        "sustained_frequency": 0,
+        "sustained_bounds": [
+          0,
+          0
+        ]
+      },
+      "other": {
+        "episodes": 16,
+        "years": [
+          2019,
+          2020,
+          2021,
+          2023
+        ],
+        "plots": [
+          4,
+          8,
+          11,
+          13,
+          16,
+          17
+        ],
+        "immediate_hits": 1,
+        "sustained_hits": 1,
+        "unknown_sustained": 0,
+        "mean_change_pp": -2.86125,
+        "mean_later_change_pp": -6.197916667,
+        "immediate_frequency": 0.041666666666666664,
+        "sustained_frequency": 0.041666666666666664,
+        "sustained_bounds": [
+          0.041666666666666664,
+          0.041666666666666664
+        ]
+      },
+      "within_plot_rise_minus_other": {
+        "plots": [
+          4,
+          8,
+          11,
+          13,
+          16,
+          17
+        ],
+        "change_pp": -3.011666667,
+        "sustained": -0.08333333333333333
+      }
+    },
+    "11": {
+      "eligible": 33,
+      "unknown_water": 0,
+      "rise": {
+        "episodes": 13,
+        "years": [
+          2020,
+          2022,
+          2024
+        ],
+        "plots": [
+          4,
+          8,
+          10,
+          13,
+          16,
+          17
+        ],
+        "immediate_hits": 0,
+        "sustained_hits": 0,
+        "unknown_sustained": 0,
+        "mean_change_pp": -6.736222222,
+        "mean_later_change_pp": -7.961888889,
+        "immediate_frequency": 0,
+        "sustained_frequency": 0,
+        "sustained_bounds": [
+          0,
+          0
+        ]
+      },
+      "other": {
+        "episodes": 20,
+        "years": [
+          2019,
+          2020,
+          2021,
+          2023,
+          2024
+        ],
+        "plots": [
+          4,
+          8,
+          10,
+          13,
+          16,
+          17
+        ],
+        "immediate_hits": 1,
+        "sustained_hits": 1,
+        "unknown_sustained": 0,
+        "mean_change_pp": -2.380366667,
+        "mean_later_change_pp": -5.3105,
+        "immediate_frequency": 0.03333333333333333,
+        "sustained_frequency": 0.03333333333333333,
+        "sustained_bounds": [
+          0.03333333333333333,
+          0.03333333333333333
+        ]
+      },
+      "within_plot_rise_minus_other": {
+        "plots": [
+          4,
+          8,
+          10,
+          13,
+          16,
+          17
+        ],
+        "change_pp": -3.141666667,
+        "sustained": -0.08333333333333333
+      }
+    },
+    "13": {
+      "eligible": 32,
+      "unknown_water": 0,
+      "rise": {
+        "episodes": 13,
+        "years": [
+          2020,
+          2022,
+          2024
+        ],
+        "plots": [
+          4,
+          8,
+          10,
+          11,
+          16,
+          17
+        ],
+        "immediate_hits": 0,
+        "sustained_hits": 0,
+        "unknown_sustained": 0,
+        "mean_change_pp": -7.262444444,
+        "mean_later_change_pp": -7.541333333,
+        "immediate_frequency": 0,
+        "sustained_frequency": 0,
+        "sustained_bounds": [
+          0,
+          0
+        ]
+      },
+      "other": {
+        "episodes": 19,
+        "years": [
+          2019,
+          2020,
+          2021,
+          2023,
+          2024
+        ],
+        "plots": [
+          4,
+          8,
+          10,
+          11,
+          16,
+          17
+        ],
+        "immediate_hits": 0,
+        "sustained_hits": 0,
+        "unknown_sustained": 0,
+        "mean_change_pp": -2.714533333,
+        "mean_later_change_pp": -6.006333333,
+        "immediate_frequency": 0,
+        "sustained_frequency": 0,
+        "sustained_bounds": [
+          0,
+          0
+        ]
+      },
+      "within_plot_rise_minus_other": {
+        "plots": [
+          4,
+          8,
+          10,
+          11,
+          16,
+          17
+        ],
+        "change_pp": -3.625833333,
+        "sustained": 0
+      }
+    },
+    "16": {
+      "eligible": 31,
+      "unknown_water": 0,
+      "rise": {
+        "episodes": 13,
+        "years": [
+          2020,
+          2022,
+          2024
+        ],
+        "plots": [
+          4,
+          8,
+          10,
+          11,
+          13,
+          17
+        ],
+        "immediate_hits": 0,
+        "sustained_hits": 0,
+        "unknown_sustained": 0,
+        "mean_change_pp": -5.369333333,
+        "mean_later_change_pp": -6.703888889,
+        "immediate_frequency": 0,
+        "sustained_frequency": 0,
+        "sustained_bounds": [
+          0,
+          0
+        ]
+      },
+      "other": {
+        "episodes": 18,
+        "years": [
+          2019,
+          2020,
+          2021,
+          2023,
+          2024
+        ],
+        "plots": [
+          4,
+          8,
+          10,
+          11,
+          13,
+          17
+        ],
+        "immediate_hits": 1,
+        "sustained_hits": 1,
+        "unknown_sustained": 0,
+        "mean_change_pp": -2.078333333,
+        "mean_later_change_pp": -3.818333333,
+        "immediate_frequency": 0.03333333333333333,
+        "sustained_frequency": 0.03333333333333333,
+        "sustained_bounds": [
+          0.03333333333333333,
+          0.03333333333333333
+        ]
+      },
+      "within_plot_rise_minus_other": {
+        "plots": [
+          4,
+          8,
+          10,
+          11,
+          13,
+          17
+        ],
+        "change_pp": -1.838888889,
+        "sustained": -0.08333333333333333
+      }
+    },
+    "17": {
+      "eligible": 30,
+      "unknown_water": 0,
+      "rise": {
+        "episodes": 12,
+        "years": [
+          2020,
+          2022,
+          2024
+        ],
+        "plots": [
+          4,
+          8,
+          10,
+          11,
+          13,
+          16
+        ],
+        "immediate_hits": 0,
+        "sustained_hits": 0,
+        "unknown_sustained": 0,
+        "mean_change_pp": -7.789555556,
+        "mean_later_change_pp": -10.061888889,
+        "immediate_frequency": 0,
+        "sustained_frequency": 0,
+        "sustained_bounds": [
+          0,
+          0
+        ]
+      },
+      "other": {
+        "episodes": 18,
+        "years": [
+          2019,
+          2020,
+          2021,
+          2023,
+          2024
+        ],
+        "plots": [
+          4,
+          8,
+          10,
+          11,
+          13,
+          16
+        ],
+        "immediate_hits": 1,
+        "sustained_hits": 1,
+        "unknown_sustained": 0,
+        "mean_change_pp": -3.0415,
+        "mean_later_change_pp": -5.9725,
+        "immediate_frequency": 0.03333333333333333,
+        "sustained_frequency": 0.03333333333333333,
+        "sustained_bounds": [
+          0.03333333333333333,
+          0.03333333333333333
+        ]
+      },
+      "within_plot_rise_minus_other": {
+        "plots": [
+          4,
+          8,
+          10,
+          11,
+          13,
+          16
+        ],
+        "change_pp": -2.558333333,
+        "sustained": -0.08333333333333333
+      }
+    },
+    "20": {
+      "eligible": 36,
+      "unknown_water": 0,
+      "rise": {
+        "episodes": 15,
+        "years": [
+          2020,
+          2022,
+          2024
+        ],
+        "plots": [
+          4,
+          8,
+          10,
+          11,
+          13,
+          16,
+          17
+        ],
+        "immediate_hits": 0,
+        "sustained_hits": 0,
+        "unknown_sustained": 0,
+        "mean_change_pp": -6.599761905,
+        "mean_later_change_pp": -7.913730159,
+        "immediate_frequency": 0,
+        "sustained_frequency": 0,
+        "sustained_bounds": [
+          0,
+          0
+        ]
+      },
+      "other": {
+        "episodes": 21,
+        "years": [
+          2019,
+          2020,
+          2021,
+          2023,
+          2024
+        ],
+        "plots": [
+          4,
+          8,
+          10,
+          11,
+          13,
+          16,
+          17
+        ],
+        "immediate_hits": 1,
+        "sustained_hits": 1,
+        "unknown_sustained": 0,
+        "mean_change_pp": -2.477985714,
+        "mean_later_change_pp": -5.217642857,
+        "immediate_frequency": 0.02857142857142857,
+        "sustained_frequency": 0.02857142857142857,
+        "sustained_bounds": [
+          0.02857142857142857,
+          0.02857142857142857
+        ]
+      },
+      "within_plot_rise_minus_other": {
+        "plots": [
+          4,
+          8,
+          10,
+          11,
+          13,
+          16,
+          17
+        ],
+        "change_pp": -2.878571429,
+        "sustained": -0.07142857142857142
+      }
+    }
+  }
+}

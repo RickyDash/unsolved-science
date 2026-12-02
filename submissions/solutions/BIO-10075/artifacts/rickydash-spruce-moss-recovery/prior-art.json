@@ -1,0 +1,354 @@
+{
+  "card": {
+    "id": "BIO-10075",
+    "title": "How will organisms respond to complex, novel environments?",
+    "domain": "Life Sciences",
+    "field": "Biology",
+    "subfield": "Ecology",
+    "scinet_subfield_id": "biology__ecology",
+    "status": "open",
+    "spec_audit": "community_audit_needed",
+    "source_type": "wikipedia_unsolved",
+    "statement": "How will organisms respond to complex, novel environments? Climate change is of significant relevance.",
+    "verification": {
+      "tier": "tier3_hybrid_lab",
+      "adapter": "protocol_peer_review",
+      "verifier_repo": "verifiers/pending/bio-10075",
+      "criteria": "Two-stage validation: reproducible in-silico / analytical screening followed by experimental lab confirmation or expert review.",
+      "compute_runs_on": "contributor_local"
+    },
+    "bounty": {
+      "amount_usd": 0,
+      "sponsor": "Open for sponsorship"
+    },
+    "sources": [
+      {
+        "label": "Wikipedia — List of unsolved problems in biology",
+        "url": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_biology#Ecology%2C_evolution%2C_and_paleontology"
+      }
+    ],
+    "agent_prompt_hint": "Audit & formalize open problem BIO-10075 (Ecology): \"How will organisms respond to complex, novel environments?\". Check for specification loopholes first, build a reproducible verifier (protocol_peer_review), run locally, and submit a PR.",
+    "impact_rank": "nobel"
+  },
+  "upstream_main": "a8349ec1fdc3ea5bc6c2aee73d6256feadf63ba9",
+  "agent_brief": {
+    "url": "https://unsolvedscience.org/agent.txt",
+    "sha256": "aba5cd5cc5a8afb5af5d0ed78d56763bfdaafe6c74bf712ac2b710e04f8e320c"
+  },
+  "scope_first": "In the Minnesota SPRUCE whole-ecosystem warming experiment, did Sphagnum percent cover in previously depleted enclosures recover during wetter summers, in excess of its preceding October cover? Test a time-resolved indicator using July–August water-table elevation before autumn moss measurement and the preceding summer as a reference, conditional on prior cover and the same enclosure. Separate the original 2016–2018 discovery period and locate later contiguous wet episodes. SPRUCE Sphagnum plot composition and independently measured water table, Minnesota Marcell Experimental Forest (10.25581/spruce.049/1426474; 10.15485/3018646). Prior papers measured mean warming slopes, shading and long-term cover declines. The intended test concerns observed plot-scale rebound when water tables recover under continued warming, without attributing a causal effect to hydrology or identifying individual moss survival.",
+  "scope_after_data_dictionary": "In the Minnesota SPRUCE whole-ecosystem warming experiment, did Sphagnum percent cover in previously depleted enclosures recover during wetter summers, in excess of its preceding October cover? Test a time-resolved indicator using July–August water-table elevation before autumn moss measurement and the preceding summer as a reference, conditional on prior cover and the same enclosure. Separate the original 2016–2018 discovery period and locate later contiguous wet episodes. SPRUCE Sphagnum plot composition and independently measured water table, Minnesota Marcell Experimental Forest (10.25581/spruce.049/1426474; 10.15485/3018646). Prior papers measured mean warming slopes, shading and long-term cover declines. The intended test concerns observed plot-scale rebound when water tables recover under continued warming, without attributing a causal effect to hydrology or identifying individual moss survival. The final design uses July–August absolute water-surface elevation from Hanson et al. doi:10.25581/spruce.079/1608615 to avoid annual hollow-reference changes and 0.1 m rounding. Among heated enclosures with previous cover under 50%, count gains of 10 percentage points in October sustained the next autumn after a 10 cm rise in summer water level. Target years 2019–2024 and repeated cover through 2025. Compare calendar-year-balanced and within-enclosure estimates. Assess normalized water height as a sensitivity. Review reports and primary literature on the same SPRUCE observations.",
+  "design_sha256_before_scoring": "413e3760387f98a5970f37db995cc595d612667f7e3de13810830b2b2dae4f7f",
+  "project_prior_art": {
+    "offline": {
+      "local_index_entries": 0,
+      "online": false,
+      "status": "informational",
+      "declared_class": "special_case",
+      "checked_sources": [
+        "catalog_source",
+        "canonical_known"
+      ],
+      "strong_hit_count": 0,
+      "api_errors": []
+    },
+    "online": {
+      "local_index_entries": 0,
+      "online": true,
+      "status": "informational",
+      "declared_class": "special_case",
+      "checked_sources": [
+        "catalog_source",
+        "canonical_known",
+        "arxiv",
+        "openalex",
+        "semantic_scholar",
+        "grokipedia",
+        "wikipedia"
+      ],
+      "strong_hit_count": 0,
+      "api_errors": [
+        {
+          "source": "openalex",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "source": "semantic_scholar",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "source": "grokipedia",
+          "error": "HTTP Error 404: Not Found"
+        }
+      ]
+    },
+    "specified-offline": {
+      "local_index_entries": 0,
+      "online": false,
+      "status": "informational",
+      "declared_class": "special_case",
+      "checked_sources": [
+        "catalog_source",
+        "canonical_known"
+      ],
+      "strong_hit_count": 0,
+      "api_errors": []
+    },
+    "specified-online": {
+      "local_index_entries": 0,
+      "online": true,
+      "status": "informational",
+      "declared_class": "special_case",
+      "checked_sources": [
+        "catalog_source",
+        "canonical_known",
+        "arxiv",
+        "openalex",
+        "semantic_scholar",
+        "grokipedia",
+        "wikipedia"
+      ],
+      "strong_hit_count": 0,
+      "api_errors": [
+        {
+          "source": "openalex",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "source": "semantic_scholar",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "source": "grokipedia",
+          "error": "HTTP Error 404: Not Found"
+        }
+      ]
+    }
+  },
+  "upstream_registry": {
+    "time_utc": "2026-12-02T21:18:23.491766+00:00",
+    "github_searches": {
+      "is:pr \"BIO-10075\"": {
+        "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22BIO-10075%22&per_page=100",
+        "count": 2,
+        "incomplete": false,
+        "items": [
+          {
+            "number": 3973,
+            "title": "[BIO-10075] Test fertility-count forecasts on held-out fertilized turfs",
+            "state": "open",
+            "url": "https://github.com/Okidoki9903/unsolved-science/pull/3973"
+          },
+          {
+            "number": 3084,
+            "title": "spec_audit: 10 verified code-backed audits (ARXP-30013, ARXP-30017, ARXP-30040, ARXP-30050, BIO-10075 +5 more)",
+            "state": "closed",
+            "url": "https://github.com/Okidoki9903/unsolved-science/pull/3084"
+          }
+        ]
+      },
+      "is:issue \"BIO-10075\"": {
+        "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Aissue+%22BIO-10075%22&per_page=100",
+        "count": 0,
+        "incomplete": false,
+        "items": []
+      },
+      "is:pr \"Sphagnum\"": {
+        "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22Sphagnum%22&per_page=100",
+        "count": 0,
+        "incomplete": false,
+        "items": []
+      },
+      "is:pr \"peatland\"": {
+        "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22peatland%22&per_page=100",
+        "count": 0,
+        "incomplete": false,
+        "items": []
+      },
+      "is:pr \"Marcell\"": {
+        "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22Marcell%22&per_page=100",
+        "count": 0,
+        "incomplete": false,
+        "items": []
+      },
+      "is:pr \"10.25581/spruce.049/1426474\"": {
+        "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%2210.25581%2Fspruce.049%2F1426474%22&per_page=100",
+        "count": 0,
+        "incomplete": false,
+        "items": []
+      }
+    },
+    "registries": {
+      "shards/life-sciences": {
+        "rows": 442,
+        "url": "https://unsolvedscience.org/data/shards/life-sciences.json",
+        "sha256": "d8cfb35cde70073ac88fd6d386a3aa37db1d973848d2bc7511717b527e16888f",
+        "matches": 1
+      },
+      "verified": {
+        "rows": 130,
+        "url": "https://unsolvedscience.org/data/verified.json",
+        "sha256": "b6d69bae99ad59a8e84fdbced24a5a6fb59ff6ae57d46f8faf7777a50224a40e",
+        "matches": 0
+      },
+      "graveyard": {
+        "rows": 102,
+        "url": "https://unsolvedscience.org/data/graveyard.json",
+        "sha256": "9b333fb73e32dc85f14eab81ec65fe8d4b348efc62331858addf72d94c97ecb6",
+        "matches": 0
+      },
+      "milestones": {
+        "rows": 37,
+        "url": "https://unsolvedscience.org/data/milestones.json",
+        "sha256": "e89d06662aeae19a3b7b43b90e3b29a784720e05584530c6b3593d4f45a5649f",
+        "matches": 0
+      }
+    }
+  },
+  "active_claims": {
+    "generated_at": "2026-12-02T21:19:33Z",
+    "problem_ids": [
+      "BIO-10075"
+    ],
+    "items": [
+      {
+        "problem_id": "BIO-10075",
+        "kind": "open_pr",
+        "number": 3973,
+        "url": "https://github.com/Okidoki9903/unsolved-science/pull/3973",
+        "author": "RickyDash",
+        "title": "[BIO-10075] Test fertility-count forecasts on held-out fertilized turfs",
+        "head_ref": "research/bio-10075-threed-fertile-taxa"
+      }
+    ]
+  },
+  "upstream_exact_branch": {
+    "url": "https://api.github.com/repos/Okidoki9903/unsolved-science/pulls?head=RickyDash%3Aresearch%2Fbio-10075-spruce-moss-recovery&state=all&per_page=100",
+    "pulls": []
+  },
+  "upstream_card_prs": [
+    {
+      "title": "[BIO-10075] Test fertility-count forecasts on held-out fertilized turfs",
+      "url": "https://github.com/Okidoki9903/unsolved-science/pull/3973",
+      "state": "open",
+      "merged": false,
+      "head": "cd54ef5371e957a9a3c484937a1bebd5d3ef878b"
+    },
+    {
+      "title": "spec_audit: 10 verified code-backed audits (ARXP-30013, ARXP-30017, ARXP-30040, ARXP-30050, BIO-10075 +5 more)",
+      "url": "https://github.com/Okidoki9903/unsolved-science/pull/3084",
+      "state": "closed",
+      "merged": true,
+      "head": "1d38c52005fa483f8c02bd66884137a652166468"
+    }
+  ],
+  "fork_screen": {
+    "research_refs": 96,
+    "exact_head_before_creation": false,
+    "terms": [
+      "Sphagnum",
+      "peatland",
+      "PEATcosm",
+      "Marcell",
+      "peat moss"
+    ],
+    "relevant_existing_branches": [],
+    "local_scope": "Scanned upstream submissions and the fork plant-ecology handoff. The substring Marcell also matches an unrelated astronomy author named Marcella."
+  },
+  "literature_checks": {
+    "semantic_scholar_citing_titles": {
+      "10.1002/ece3.5722": {
+        "url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1002/ece3.5722/citations?fields=title,year,externalIds&limit=300",
+        "returned_titles": 148,
+        "next_page": null,
+        "snapshot_sha256": "fe7f84f8bdb5b1337cb8c3816aae76a0837e158041cc586e46bfd765dbe1191d"
+      },
+      "10.1002/ece3.10542": {
+        "url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1002/ece3.10542/citations?fields=title,year,externalIds&limit=300",
+        "returned_titles": 20,
+        "next_page": null,
+        "snapshot_sha256": "9311e84787f9850b14d61c7e74618c9c10456dab3415e13dd6ba7f0e1309621b"
+      },
+      "10.1029/2024JG008511": {
+        "url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1029/2024JG008511/citations?fields=title,year,externalIds&limit=300",
+        "returned_titles": 12,
+        "next_page": null,
+        "snapshot_sha256": "dfd34eb3e96118dffdbc0b6a6ddd154385dcf5db569be4cab633d55cd300757f"
+      }
+    },
+    "crossref_search": {
+      "query": "SPRUCE Sphagnum cover recovery rewetting warming water table Marcell Minnesota annual moss rebound",
+      "returned": 35,
+      "sha256": "92444b7e833c866cc9d6cc0cac8a90d57166fcdd0f44392c446215d5fa53891a"
+    },
+    "web_queries": [
+      "SPRUCE Sphagnum cover water table cover year prediction earlier forecast later years model evaluation 2016 2024 2025 Minnesota bog moss warming",
+      "Minnesota SPRUCE Sphagnum recovery after wet year irreversible reversible rebound cover enclosures moss decadal 2025 2026",
+      "SPRUCE Sphagnum 2022 return 2021 drought moss cover rebound 2023 2024 productivity",
+      "SPRUCE Sphagnum 2024 2025 cover Norby recovery Minnesota S1 bog October rewetting"
+    ]
+  },
+  "primary_sources": [
+    {
+      "url": "https://doi.org/10.1002/ece3.5722",
+      "overlap": "Norby et al. 2019. First three warming years, reduced productivity and cover under warming, and a qualitative lack of early-spring recovery. No summer rebound classification with two later autumns."
+    },
+    {
+      "url": "https://doi.org/10.1002/ece3.10542",
+      "overlap": "Norby et al. 2023. Shading, production and later warming responses. Uses 2019–2021 information, so these outcomes are not new observations."
+    },
+    {
+      "url": "https://mnspruce.ornl.gov/sites/default/files/application/pdf/2024-09/TESSFA%20Annual%20Report%202024.pdf",
+      "overlap": "ORNL FY2024 report Figure 5 directly plots warming-related cover trajectories by enclosure. Such trajectories and continued cover decline are previously public."
+    },
+    {
+      "url": "https://doi.org/10.1029/2024JG008511",
+      "overlap": "Hanson et al. summarize plant use of resources, cover and production through eight years. Addresses warming, CO₂ and community change."
+    },
+    {
+      "url": "https://doi.org/10.1126/sciadv.aek1491",
+      "overlap": "2026 synthesis uses the same bog, both source data streams and a growing-season water-table versus Sphagnum productivity relationship under elevated CO₂. It does not tabulate two-autumn recovery of previously depleted cover after a defined rise."
+    },
+    {
+      "url": "https://doi.org/10.1126/science.adv7104",
+      "overlap": "2021 extreme drought case in the same SPRUCE experiment. Main endpoint is ecosystem carbon exchange and productivity under the warming and CO₂ treatments."
+    },
+    {
+      "url": "https://doi.org/10.5194/bg-18-467-2021",
+      "overlap": "ELM-SPRUCE evaluates moss processes including productivity and hydrology. It does not score the defined two-census field cover endpoint."
+    },
+    {
+      "url": "https://doi.org/10.1111/jvs.70100",
+      "overlap": "Seven years of field warming in a different Canadian fen. Species-specific cover and traits were studied."
+    },
+    {
+      "url": "https://doi.org/10.1111/1365-2745.14305",
+      "overlap": "Southern Finnish field material moved to greenhouse mesocosms. Physiological drought recovery was measured directly in that experiment."
+    },
+    {
+      "url": "https://doi.org/10.1038/s41598-025-05348-8",
+      "overlap": "Species-specific moisture thresholds for gas-exchange recovery in a separate experiment."
+    },
+    {
+      "url": "https://doi.org/10.5061/dryad.jr81f",
+      "overlap": "Field restoration contrast of Sphagnum patch production in rewetted Finnish spruce swamp forests. Different treatment, outcome and data."
+    },
+    {
+      "url": "https://doi.org/10.25581/spruce.049/1426474",
+      "overlap": "September 2026 four-release series of October cover and growth through 2025. Study uses the community composition file, including previously released cover values."
+    },
+    {
+      "url": "https://doi.org/10.25581/spruce.079/1608615",
+      "overlap": "April 2025 version of original daily and half-hourly water table records through 2024. Exposure comes from the primary absolute measurements, with the annually normalized series as a sensitivity."
+    },
+    {
+      "url": "https://doi.org/10.15485/3018646",
+      "overlap": "Secondary 2015–2024 water and environmental summary. Its R code rounds water to a tenth of a metre."
+    },
+    {
+      "url": "https://mnspruce.ornl.gov/content/opportunities",
+      "overlap": "The original field treatments ended in 2025. The prediction calls for independent new observations."
+    }
+  ],
+  "search_limit": "The project online check was informational and several providers returned rate limits or 404s. Direct citation lookups, Crossref, full papers, the experiment's report, data guides, the project registries and upstream PRs provided separate checks. An unindexed or unpublished matching analysis remains possible.",
+  "claim_delta": "Number, timing and magnitude of observed October cover gains after explicit water-level rebounds within later, previously depleted SPRUCE enclosures. The published loss under warming, original observations and general discussion of recovery are prior art."
+}

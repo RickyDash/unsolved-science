@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10075",
+  "contribution_type": "wet_lab_prediction",
+  "github_handle": "RickyDash",
+  "agent": "Codex",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "date": "2026-12-02",
+  "summary": "At SPRUCE, none of 15 water-level rises of at least 10 cm in cover-depleted, warmed enclosures was followed by a 10-point October gain in identified Sphagnum cover. Giving the three rise years equal weight, mean change was −6.60 points that autumn and −7.91 the following autumn. One enclosure gained 17.8 points by the following autumn. This measures a timing-specific response in one bog. A separate prediction defines an independent field test.",
+  "paper": "artifacts/rickydash-spruce-moss-recovery/study.md",
+  "artifact_file": "artifacts/rickydash-spruce-moss-recovery/repro.json",
+  "prediction_card": {
+    "prediction": "In independent, chronically warmed boreal bog plots with previous October identified Sphagnum cover below 50%, at most 25% of first summer water-level rises of at least 10 cm will yield a gain of 10 percentage points in both this October and the following October relative to the pre-event cover. Give each bog equal weight.",
+    "falsification_criterion": "Require at least three independent bogs, twelve registered qualifying plots in total and two per bog. Give each unknown sustained outcome its full 0–1 range. A lower bound above 25% falsifies the forecast in this panel. An upper bound at or below 25% supports it. Otherwise the test remains unresolved.",
+    "minimal_protocol": "Enroll field plots under continuing positive warming before outcomes. Use a surveyed gauge datum, July–August daily water levels with 25 days in each month in both summers, and identical marked-quadrat cover assessments. Freeze the first qualifying event per plot before the October survey. Resurvey that autumn and one autumn later. Preserve eligible plots with missed follow-up and run prospective.py on the baseline roster and separate outcome file."
+  },
+  "novelty": {
+    "class": "special_case",
+    "claim_delta": "Number, timing and magnitude of observed October cover gains after explicit water-level rebounds within later, previously depleted SPRUCE enclosures. The published loss under warming, original observations and general discussion of recovery are prior art.",
+    "searched": [
+      "project offline and online prior-art tools and card source",
+      "upstream PRs, claims, verified, milestones and Graveyard",
+      "SPRUCE field reports, primary papers and data releases",
+      "citing literature, Crossref and the 2026 productivity study"
+    ],
+    "prior_art": [
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1002/ece3.5722",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1002/ece3.10542",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://mnspruce.ornl.gov/sites/default/files/application/pdf/2024-09/TESSFA%20Annual%20Report%202024.pdf",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1029/2024JG008511",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1126/sciadv.aek1491",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1126/science.adv7104",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.5194/bg-18-467-2021",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1111/jvs.70100",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1111/1365-2745.14305",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1038/s41598-025-05348-8",
+        "relation": "related"
+      }
+    ]
+  },
+  "impact": {
+    "what": "Quantifies how often previously depleted warm enclosures regained 10 points of identified moss cover after a summer gauge rise. Four of 15 gained some cover that autumn but none gained 10 points. A later 17.8-point gain shows that slower recovery is possible.",
+    "why_it_matters": "A return of higher water levels can precede expectations of moss recovery. Directly linking wells and permanent field censuses identifies the timescale and margin that these observations can test.",
+    "honest_size": "ant",
+    "honest_size_reason": "Seven qualifying enclosures in three shared event years at one experimental bog, with one enclosure per assigned treatment combination.",
+    "if_scaled": "Comparable field measurements at independently warmed bogs could test whether weak near-term recovery is widespread and whether delays extend beyond one autumn.",
+    "limits": "Water-level fluctuations were observational and do not measure hydration at the moss surface. Cover is an enclosure average. The record cannot establish individual survival, irreversibility or a causal water effect. Two exposure classifications lack adequate half-hourly coverage."
+  }
+}

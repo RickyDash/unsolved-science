@@ -1,0 +1,3 @@
+# Numerical analyses, downloads and verification use the Python standard library.
+# Plot rendering in the archived environment uses this version.
+matplotlib==3.10.8

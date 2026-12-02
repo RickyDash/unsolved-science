@@ -1,0 +1,115 @@
+{
+  "period": "July and August 2018\u20132024",
+  "values_in_halfhour_only": 42,
+  "values_in_daily_only": 56,
+  "compared_daily_values": {
+    "absolute": {
+      "overlap_days": 5125,
+      "median_abs_difference_mm": 0.266667,
+      "max_abs_difference_mm": 921.955556,
+      "within_1mm_days": 4894
+    },
+    "hollow": {
+      "overlap_days": 5105,
+      "median_abs_difference_mm": 0.6375,
+      "max_abs_difference_mm": 122.554167,
+      "within_1mm_days": 3215
+    }
+  },
+  "half_hour_counts_per_valid_day": {
+    "3": 4,
+    "8": 2,
+    "9": 6,
+    "11": 6,
+    "17": 6,
+    "18": 8,
+    "19": 4,
+    "20": 8,
+    "21": 18,
+    "22": 4,
+    "23": 4,
+    "24": 2,
+    "25": 6,
+    "26": 4,
+    "27": 2,
+    "28": 4,
+    "30": 2,
+    "31": 4,
+    "33": 6,
+    "34": 4,
+    "35": 2,
+    "36": 4,
+    "37": 2,
+    "40": 2,
+    "41": 14,
+    "42": 10,
+    "43": 16,
+    "44": 18,
+    "45": 24,
+    "46": 20,
+    "47": 33,
+    "48": 9999,
+    "49": 24
+  },
+  "eligible_episode_comparison": {
+    "absolute": {
+      "scored": 34,
+      "matching": 34,
+      "rise_count": 14,
+      "max_abs_change_difference_mm": 32.0208,
+      "unavailable": [
+        [
+          10,
+          2022
+        ],
+        [
+          10,
+          2023
+        ]
+      ],
+      "different": []
+    },
+    "hollow": {
+      "scored": 34,
+      "matching": 31,
+      "rise_count": 14,
+      "max_abs_change_difference_mm": 50.540155,
+      "unavailable": [
+        [
+          10,
+          2022
+        ],
+        [
+          10,
+          2023
+        ]
+      ],
+      "different": [
+        {
+          "plot": 4,
+          "year": 2020,
+          "archive_change_mm": 85.516129032,
+          "half_hour_change_mm": 119.560683,
+          "archive_class": 0,
+          "half_hour_class": 1
+        },
+        {
+          "plot": 13,
+          "year": 2020,
+          "archive_change_mm": 91.838709677,
+          "half_hour_change_mm": 126.111156,
+          "archive_class": 0,
+          "half_hour_class": 1
+        },
+        {
+          "plot": 16,
+          "year": 2020,
+          "archive_change_mm": 79.580645161,
+          "half_hour_change_mm": 118.534745,
+          "archive_class": 0,
+          "half_hour_class": 1
+        }
+      ]
+    }
+  }
+}

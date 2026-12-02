@@ -1,0 +1,90 @@
+{
+  "field_program": "SPRUCE, S1 bog at the Marcell Experimental Forest, Minnesota, USA. Oak Ridge National Laboratory and USDA Forest Service.",
+  "sources": [
+    {
+      "citation": "Norby R J; Childs J; Basalyga J; Weston D (2018): SPRUCE Sphagnum Productivity and Community Composition in Experimental Plots, Marcell Experimental Forest, Minnesota, 2016-2025. ORNL Terrestrial Ecosystem Science SFA. Dataset. doi:10.25581/spruce.049/1426474",
+      "doi": "https://doi.org/10.25581/spruce.049/1426474",
+      "release": "ess-dive-eb42b4ead98eac4-20260903T165533235",
+      "version_date": "2026-09-02 (fourth release)",
+      "access": "https://api.ess-dive.lbl.gov/packages/ess-dive-eb42b4ead98eac4-20260903T165533235",
+      "rights": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "citation": "Hanson PJ, Phillips JR, Nettles WR, Pearson KJ, Hook LA (2020). SPRUCE Plot-Level Water Table Data Assessments for Absolute Elevations and Height with Respect to Mean Hollows Beginning in 2015. ORNL Terrestrial Ecosystem Science SFA.",
+      "doi": "https://doi.org/10.25581/spruce.079/1608615",
+      "version_date": "April 8, 2025 release of the field files, through December 2024.",
+      "access": "https://mnspruce.ornl.gov/datasets/spruce-plot-level-water-table-data-assessments-for-absolute-elevations-and-height-with",
+      "rights": "Publicly released by the agency. No separate license was listed in DataCite. Only summer totals are distributed here. Cite the original collectors."
+    },
+    {
+      "citation": "Salmon V G; Griffiths N A; Ruggles T A; Warren J M; Hanson P J; Phillips J R; Riggs J S; IV W R N; Krassovski M B; Pearson K J; Hook L A (2026): SPRUCE Whole Ecosystem Warming (WEW) Environmental Data and Water Table Summaries, Marcell Experimental Forest, Minnesota, 2015-2024. ORNL Terrestrial Ecosystem Science SFA. Dataset. doi:10.15485/3018646",
+      "doi": "https://doi.org/10.15485/3018646",
+      "release": "ess-dive-967de0f11ee9f2d-20260224T151226317",
+      "access": "https://api.ess-dive.lbl.gov/packages/ess-dive-967de0f11ee9f2d-20260224T151226317",
+      "rights": "http://creativecommons.org/licenses/by/4.0/",
+      "use": "The accompanying R script documents rounding daily and monthly water variables to one decimal metre. The archived estimates instead use the original measurements."
+    }
+  ],
+  "field_definitions": {
+    "cover": "October visual cover on 25 permanent 5 by 5 cm spots per enclosure, averaged by the field team. AngFal_Hum + AngFal_Hol + Mag_Hum. These are three groups that collectively include the named species. The separate other category mixes rare Sphagnum and lichen. The release supplies plot averages.",
+    "water": "Absolute daily WTelev in metres above sea level and WTNorm relative to the contemporaneous average hollow, each with -9999 denoting missing water. True calendar leap days are retained.",
+    "precision": "The original daily file records 0.001 m. The analysis keeps integer millimetre sums and valid day counts in both calendar months. The 0.1 m summaries are unsuitable for assigning a 0.10 m rise on their own.",
+    "calibration": "Hanson et al. document sensor recalibration and corrections, along with year-specific hollow reference heights. Archive normalization can use a reference date after August. The sensitivity uses the released normalized heights.",
+    "data_quality": "The cover guide describes observation scores to the nearest 10% at each spot. The analysis retains the printed plot means, which include values to two decimal places. No individual-quadrat records or observer error estimates are distributed in this release.",
+    "distributed_cover": "The distributed cover CSV retains all original fields and records and normalizes the line endings to LF. The source file hash refers to the original bytes."
+  },
+  "downloads": [
+    {
+      "name": "Sphagnum_community_composition.csv",
+      "file": "Sphagnum_community_composition.csv",
+      "url": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-56821f685cecdee-20260902T134236099",
+      "sha256": "a3e4219065773148db209d38786dac07c5e26250e325b86e4eb3f77e809ff35f",
+      "version": "ess-dive-eb42b4ead98eac4-20260903T165533235",
+      "license": "CC BY 4.0"
+    },
+    {
+      "name": "Sphagnum_community_composition_dd.csv",
+      "file": "Sphagnum_community_composition_dd.csv",
+      "url": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-fc903dc481142cb-20260902T134236103",
+      "sha256": "6cc9a99a227b9015ac2a32efacd43da2a32deac91e416934611f46cb26be0782",
+      "version": "ess-dive-eb42b4ead98eac4-20260903T165533235",
+      "license": "CC BY 4.0"
+    },
+    {
+      "name": "SPRUCE_Sphagnum_Productivity_and_Community_Composition_20260902.pdf",
+      "file": "SPRUCE_Sphagnum_Productivity_and_Community_Composition_20260902.pdf",
+      "url": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-fe8e60c3303e911-20260902T134436582",
+      "sha256": "0ba7ef6eeb43fd9499325750af96c79c513afc44b5af1612ff6b12eeee0f76d5",
+      "version": "ess-dive-eb42b4ead98eac4-20260903T165533235",
+      "license": "CC BY 4.0"
+    },
+    {
+      "name": "SPRUCE_EnviroSummary_R_code.zip",
+      "file": "SPRUCE_EnviroSummary_R_code.zip",
+      "url": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-1edf832428f3a14-20260218T184655299",
+      "sha256": "2052adab65b64edc655f85a93add541f6c52f2c386d1fba6985d78db4d8a81b5",
+      "version": "ess-dive-967de0f11ee9f2d-20260224T151226317",
+      "license": "CC BY 4.0"
+    },
+    {
+      "name": "Hanson et al. public gauge archive, daily and half-hourly series and documentation",
+      "file": "original-water-download",
+      "url": "https://www.dropbox.com/sh/s01wkbrexgx86rb/AABpewGZlg52GwJDOg7tD_yCa?dl=1",
+      "sha256": "a595c15f774cf38347466b9dc22e49d72abaff58a3012f3a85e26e0a3081521c",
+      "version": "SPRUCE.079 public release, dated 2025-04-08",
+      "license": "Public ORNL field release. Cite Hanson et al. (2020).",
+      "members": {
+        "WEW_Daily_WT_Updated_20250408.csv": "9dd62708fb7c692428efd956ccb7dd10b5d6073910d216e0d981df5902456014",
+        "WEW_Daily_WT_Updated_20250408_dd.csv": "9e0b93b155b8038363637cafc88f77a5addc6ec7e616dc84ad3b77f24df4f514",
+        "WEW_WT_HalfHour_Updated_20250408.csv": "f6194c8982ca528a2a59e017189258eee701de0ceeb8c37891e215cecd2ff7af",
+        "WEW_WT_HalfHour_Updated_20250408_dd.csv": "d4830e4df0387c0d385b51390b419008a05ec21c8a98455b266f09e70f28ac48",
+        "SPRUCE_Plot-Level_Water_Table_Assessments_20250408.pdf": "a678c77413c8592e01b591daaa592af01f6816357250e8d4756d13353a057e25"
+      },
+      "extract": [
+        "WEW_Daily_WT_Updated_20250408.csv",
+        "WEW_Daily_WT_Updated_20250408_dd.csv",
+        "SPRUCE_Plot-Level_Water_Table_Assessments_20250408.pdf"
+      ]
+    }
+  ]
+}
