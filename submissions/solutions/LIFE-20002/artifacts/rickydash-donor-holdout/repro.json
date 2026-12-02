@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "LIFE-20002",
+  "title": "Biological donor isolation under batch holdout",
+  "entrypoint": {
+    "script": "audit.py",
+    "command": "python audit.py immune.h5ad mouse.h5ad > rerun.json",
+    "expected_runtime_minutes": 0.1
+  },
+  "environment": {
+    "python": "3.12.14",
+    "requirements": "requirements.txt",
+    "hardware": "CPU"
+  },
+  "random_seed": 0,
+  "deterministic_notes": "Exhaustive one-group holdouts. No random sampling.",
+  "datasets": [
+    {
+      "name": "Open Problems immune-atlas test resource",
+      "url": "https://openproblems-data.s3.amazonaws.com/resources_test/common/cxg_immune_cell_atlas/dataset.h5ad",
+      "sha256": "ebd4d9fb921da72b505e219161f7c418fae9131123411cca635696b538106b5c",
+      "license": "CC BY 4.0 (underlying CELLxGENE data)"
+    },
+    {
+      "name": "Open Problems mouse pancreatic islet atlas test resource",
+      "url": "https://openproblems-data.s3.amazonaws.com/resources_test/common/cxg_mouse_pancreas_atlas/dataset.h5ad",
+      "sha256": "a7d5b80c9c6c523935266a88eb0ade94a78cf0e4749f77edeb4fdc4883fb3c0e",
+      "license": "CC BY 4.0 (underlying CELLxGENE data)"
+    }
+  ],
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "e27b3d9c31fd7446a3f72748e2189c9e435157c4f803540a5451cc419eabcac3"
+    },
+    {
+      "path": "audit.py",
+      "sha256": "14cfb683f52fcb1ef74288f5c7fc295a7186dc3797313d5b31cda9408151f1fa"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "08c3f127ef5d8b23861729956e5244e8e79e949f310533dd939d514863edfce1"
+    },
+    {
+      "path": "results.json",
+      "sha256": "eb66753272886752741c64d22a0a636d675aa3d5bec6a70fef7ca46b1f79ae22"
+    },
+    {
+      "path": "verify.py",
+      "sha256": "8cd25ca7e833860b4012ea2edc7adf5559b28d74e38ea1a36552e7b99f58ae27"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "Default folds with shared donors",
+      "value": 0,
+      "output_file": "results.json"
+    },
+    {
+      "metric": "Default folds with shared source datasets",
+      "value": 6,
+      "output_file": "results.json"
+    },
+    {
+      "metric": "Human tissue control query cells with shared donors",
+      "value": 600,
+      "output_file": "results.json"
+    }
+  ]
+}

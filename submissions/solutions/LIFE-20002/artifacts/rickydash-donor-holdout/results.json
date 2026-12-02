@@ -1,0 +1,370 @@
+{
+  "human_immune": {
+    "batch_donor_counts": [
+      [
+        "A29",
+        "1b9d8702-5af8-4142-85ed-020eb06ec4f6",
+        "A29",
+        256
+      ],
+      [
+        "A31",
+        "1b9d8702-5af8-4142-85ed-020eb06ec4f6",
+        "A31",
+        181
+      ],
+      [
+        "A35",
+        "1b9d8702-5af8-4142-85ed-020eb06ec4f6",
+        "A35",
+        163
+      ]
+    ],
+    "batch_holdouts": [
+      {
+        "held_out": "A29",
+        "query_cells": 256,
+        "query_cells_with_reference_donor": 0,
+        "query_donors": 1,
+        "reference_cells": 344,
+        "reference_donors": 2,
+        "shared_donors": 0,
+        "shared_source_datasets": [
+          "1b9d8702-5af8-4142-85ed-020eb06ec4f6"
+        ],
+        "tissues_only_in_query": {
+          "sigmoid colon": 1,
+          "transverse colon": 4
+        }
+      },
+      {
+        "held_out": "A31",
+        "query_cells": 181,
+        "query_cells_with_reference_donor": 0,
+        "query_donors": 1,
+        "reference_cells": 419,
+        "reference_donors": 2,
+        "shared_donors": 0,
+        "shared_source_datasets": [
+          "1b9d8702-5af8-4142-85ed-020eb06ec4f6"
+        ],
+        "tissues_only_in_query": {
+          "duodenum": 10,
+          "thymus": 4
+        }
+      },
+      {
+        "held_out": "A35",
+        "query_cells": 163,
+        "query_cells_with_reference_donor": 0,
+        "query_donors": 1,
+        "reference_cells": 437,
+        "reference_donors": 2,
+        "shared_donors": 0,
+        "shared_source_datasets": [
+          "1b9d8702-5af8-4142-85ed-020eb06ec4f6"
+        ],
+        "tissues_only_in_query": {
+          "blood": 16
+        }
+      }
+    ],
+    "cells": 600,
+    "input_sha256": "ebd4d9fb921da72b505e219161f7c418fae9131123411cca635696b538106b5c",
+    "source_dataset_url": "https://cellxgene.cziscience.com/collections/62ef75e4-cbea-454e-a0ce-998ec40223d3",
+    "tissue_holdouts_positive_control": [
+      {
+        "held_out": "blood",
+        "query_cells": 16,
+        "query_cells_with_reference_donor": 16,
+        "query_donors": 1,
+        "reference_cells": 584,
+        "reference_donors": 3,
+        "shared_donors": 1,
+        "shared_source_datasets": [
+          "1b9d8702-5af8-4142-85ed-020eb06ec4f6"
+        ],
+        "tissues_only_in_query": {
+          "blood": 16
+        }
+      },
+      {
+        "held_out": "bone marrow",
+        "query_cells": 34,
+        "query_cells_with_reference_donor": 34,
+        "query_donors": 3,
+        "reference_cells": 566,
+        "reference_donors": 3,
+        "shared_donors": 3,
+        "shared_source_datasets": [
+          "1b9d8702-5af8-4142-85ed-020eb06ec4f6"
+        ],
+        "tissues_only_in_query": {
+          "bone marrow": 34
+        }
+      },
+      {
+        "held_out": "caecum",
+        "query_cells": 13,
+        "query_cells_with_reference_donor": 13,
+        "query_donors": 3,
+        "reference_cells": 587,
+        "reference_donors": 3,
+        "shared_donors": 3,
+        "shared_source_datasets": [
+          "1b9d8702-5af8-4142-85ed-020eb06ec4f6"
+        ],
+        "tissues_only_in_query": {
+          "caecum": 13
+        }
+      },
+      {
+        "held_out": "duodenum",
+        "query_cells": 10,
+        "query_cells_with_reference_donor": 10,
+        "query_donors": 1,
+        "reference_cells": 590,
+        "reference_donors": 3,
+        "shared_donors": 1,
+        "shared_source_datasets": [
+          "1b9d8702-5af8-4142-85ed-020eb06ec4f6"
+        ],
+        "tissues_only_in_query": {
+          "duodenum": 10
+        }
+      },
+      {
+        "held_out": "ileum",
+        "query_cells": 9,
+        "query_cells_with_reference_donor": 9,
+        "query_donors": 2,
+        "reference_cells": 591,
+        "reference_donors": 3,
+        "shared_donors": 2,
+        "shared_source_datasets": [
+          "1b9d8702-5af8-4142-85ed-020eb06ec4f6"
+        ],
+        "tissues_only_in_query": {
+          "ileum": 9
+        }
+      },
+      {
+        "held_out": "liver",
+        "query_cells": 40,
+        "query_cells_with_reference_donor": 40,
+        "query_donors": 3,
+        "reference_cells": 560,
+        "reference_donors": 3,
+        "shared_donors": 3,
+        "shared_source_datasets": [
+          "1b9d8702-5af8-4142-85ed-020eb06ec4f6"
+        ],
+        "tissues_only_in_query": {
+          "liver": 40
+        }
+      },
+      {
+        "held_out": "lung",
+        "query_cells": 78,
+        "query_cells_with_reference_donor": 78,
+        "query_donors": 2,
+        "reference_cells": 522,
+        "reference_donors": 3,
+        "shared_donors": 2,
+        "shared_source_datasets": [
+          "1b9d8702-5af8-4142-85ed-020eb06ec4f6"
+        ],
+        "tissues_only_in_query": {
+          "lung": 78
+        }
+      },
+      {
+        "held_out": "mesenteric lymph node",
+        "query_cells": 109,
+        "query_cells_with_reference_donor": 109,
+        "query_donors": 3,
+        "reference_cells": 491,
+        "reference_donors": 3,
+        "shared_donors": 3,
+        "shared_source_datasets": [
+          "1b9d8702-5af8-4142-85ed-020eb06ec4f6"
+        ],
+        "tissues_only_in_query": {
+          "mesenteric lymph node": 109
+        }
+      },
+      {
+        "held_out": "omentum",
+        "query_cells": 2,
+        "query_cells_with_reference_donor": 2,
+        "query_donors": 2,
+        "reference_cells": 598,
+        "reference_donors": 3,
+        "shared_donors": 2,
+        "shared_source_datasets": [
+          "1b9d8702-5af8-4142-85ed-020eb06ec4f6"
+        ],
+        "tissues_only_in_query": {
+          "omentum": 2
+        }
+      },
+      {
+        "held_out": "sigmoid colon",
+        "query_cells": 1,
+        "query_cells_with_reference_donor": 1,
+        "query_donors": 1,
+        "reference_cells": 599,
+        "reference_donors": 3,
+        "shared_donors": 1,
+        "shared_source_datasets": [
+          "1b9d8702-5af8-4142-85ed-020eb06ec4f6"
+        ],
+        "tissues_only_in_query": {
+          "sigmoid colon": 1
+        }
+      },
+      {
+        "held_out": "skeletal muscle tissue",
+        "query_cells": 11,
+        "query_cells_with_reference_donor": 11,
+        "query_donors": 2,
+        "reference_cells": 589,
+        "reference_donors": 3,
+        "shared_donors": 2,
+        "shared_source_datasets": [
+          "1b9d8702-5af8-4142-85ed-020eb06ec4f6"
+        ],
+        "tissues_only_in_query": {
+          "skeletal muscle tissue": 11
+        }
+      },
+      {
+        "held_out": "spleen",
+        "query_cells": 128,
+        "query_cells_with_reference_donor": 128,
+        "query_donors": 3,
+        "reference_cells": 472,
+        "reference_donors": 3,
+        "shared_donors": 3,
+        "shared_source_datasets": [
+          "1b9d8702-5af8-4142-85ed-020eb06ec4f6"
+        ],
+        "tissues_only_in_query": {
+          "spleen": 128
+        }
+      },
+      {
+        "held_out": "thoracic lymph node",
+        "query_cells": 141,
+        "query_cells_with_reference_donor": 141,
+        "query_donors": 3,
+        "reference_cells": 459,
+        "reference_donors": 3,
+        "shared_donors": 3,
+        "shared_source_datasets": [
+          "1b9d8702-5af8-4142-85ed-020eb06ec4f6"
+        ],
+        "tissues_only_in_query": {
+          "thoracic lymph node": 141
+        }
+      },
+      {
+        "held_out": "thymus",
+        "query_cells": 4,
+        "query_cells_with_reference_donor": 4,
+        "query_donors": 1,
+        "reference_cells": 596,
+        "reference_donors": 3,
+        "shared_donors": 1,
+        "shared_source_datasets": [
+          "1b9d8702-5af8-4142-85ed-020eb06ec4f6"
+        ],
+        "tissues_only_in_query": {
+          "thymus": 4
+        }
+      },
+      {
+        "held_out": "transverse colon",
+        "query_cells": 4,
+        "query_cells_with_reference_donor": 4,
+        "query_donors": 1,
+        "reference_cells": 596,
+        "reference_donors": 3,
+        "shared_donors": 1,
+        "shared_source_datasets": [
+          "1b9d8702-5af8-4142-85ed-020eb06ec4f6"
+        ],
+        "tissues_only_in_query": {
+          "transverse colon": 4
+        }
+      }
+    ]
+  },
+  "mouse_islet": {
+    "batch_donor_counts": [
+      [
+        "mouse_pancreatic_islet_atlas_Hrovatin__Fltp_2y__MUC13974",
+        "49e4ffcc-5444-406d-bdee-577127404ba8",
+        "mouse_pancreatic_islet_atlas_Hrovatin__Fltp_2y__MUC13974",
+        266
+      ],
+      [
+        "mouse_pancreatic_islet_atlas_Hrovatin__Fltp_2y__MUC13975",
+        "49e4ffcc-5444-406d-bdee-577127404ba8",
+        "mouse_pancreatic_islet_atlas_Hrovatin__Fltp_2y__MUC13975",
+        123
+      ],
+      [
+        "mouse_pancreatic_islet_atlas_Hrovatin__Fltp_2y__MUC13976",
+        "49e4ffcc-5444-406d-bdee-577127404ba8",
+        "mouse_pancreatic_islet_atlas_Hrovatin__Fltp_2y__MUC13976",
+        211
+      ]
+    ],
+    "batch_holdouts": [
+      {
+        "held_out": "mouse_pancreatic_islet_atlas_Hrovatin__Fltp_2y__MUC13974",
+        "query_cells": 266,
+        "query_cells_with_reference_donor": 0,
+        "query_donors": 1,
+        "reference_cells": 334,
+        "reference_donors": 2,
+        "shared_donors": 0,
+        "shared_source_datasets": [
+          "49e4ffcc-5444-406d-bdee-577127404ba8"
+        ],
+        "tissues_only_in_query": {}
+      },
+      {
+        "held_out": "mouse_pancreatic_islet_atlas_Hrovatin__Fltp_2y__MUC13975",
+        "query_cells": 123,
+        "query_cells_with_reference_donor": 0,
+        "query_donors": 1,
+        "reference_cells": 477,
+        "reference_donors": 2,
+        "shared_donors": 0,
+        "shared_source_datasets": [
+          "49e4ffcc-5444-406d-bdee-577127404ba8"
+        ],
+        "tissues_only_in_query": {}
+      },
+      {
+        "held_out": "mouse_pancreatic_islet_atlas_Hrovatin__Fltp_2y__MUC13976",
+        "query_cells": 211,
+        "query_cells_with_reference_donor": 0,
+        "query_donors": 1,
+        "reference_cells": 389,
+        "reference_donors": 2,
+        "shared_donors": 0,
+        "shared_source_datasets": [
+          "49e4ffcc-5444-406d-bdee-577127404ba8"
+        ],
+        "tissues_only_in_query": {}
+      }
+    ],
+    "cells": 600,
+    "input_sha256": "a7d5b80c9c6c523935266a88eb0ade94a78cf0e4749f77edeb4fdc4883fb3c0e",
+    "source_dataset_url": "https://cellxgene.cziscience.com/collections/296237e2-393d-4e31-b590-b03f74ac5070",
+    "tissue_holdouts_positive_control": []
+  }
+}

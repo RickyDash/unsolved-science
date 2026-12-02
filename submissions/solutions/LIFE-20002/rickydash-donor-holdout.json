@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "LIFE-20002",
+  "contribution_type": "spec_audit",
+  "github_handle": "RickyDash",
+  "models_or_engines": [
+    "unknown"
+  ],
+  "summary": "Verify annotated donor isolation in two archived label-projection fixtures and show why a configurable batch split needs donor-overlap checks.",
+  "date": "2026-12-02",
+  "agent": "OpenAI Codex",
+  "artifact_file": "artifacts/rickydash-donor-holdout/repro.json",
+  "spec_issue": {
+    "loophole": "Label projection checks membership in an arbitrary grouping column. Disjoint values in that column do not guarantee disjoint biological donors.",
+    "proposed_fix": "Record the grouping field and donor provenance, and assert disjoint validated donor keys whenever results are called donor-held-out. Check source dataset identity separately for study-transfer claims."
+  },
+  "payload": {
+    "default_folds": 6,
+    "default_folds_with_shared_donors": 0,
+    "default_folds_with_shared_source_dataset": 6,
+    "human_tissue_control_folds": 15,
+    "human_tissue_control_query_cells_with_reference_donor": 600,
+    "limitations": "Two prepared fixtures with three annotated donor keys apiece. Metadata audit only. Donor keys are scoped by source dataset; physical specimen identity and score impact were not measured."
+  }
+}
