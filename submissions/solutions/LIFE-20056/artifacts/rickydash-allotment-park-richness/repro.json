@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "LIFE-20056",
+  "title": "Region-matched allotment and park visitor and visited-plant taxon richness",
+  "entrypoint": {
+    "script": "analyze.py",
+    "command": "python analyze.py sites.xlsx interactions.xlsx",
+    "expected_runtime_minutes": 0.1
+  },
+  "environment": {
+    "python": "3.12.14",
+    "requirements": "requirements.txt",
+    "hardware": "CPU"
+  },
+  "random_seed": 20056,
+  "deterministic_notes": "Exact hypergeometric expectations and fixed-seed within-city region bootstrap. Instructions in README.md.",
+  "datasets": [
+    {
+      "name": "Baldock et al., Supplementary Data 1",
+      "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41559-018-0769-y/MediaObjects/41559_2018_769_MOESM7_ESM.xlsx",
+      "sha256": "f3d317ac005fe05c9f56b8921c140cef1b2f3073ce58da1ac0a76ed926a0c14c",
+      "version": "Article version of record, 2019",
+      "license": "Publisher supplementary material; separate open-data license unspecified; source files not bundled."
+    },
+    {
+      "name": "Baldock et al., Supplementary Data 5",
+      "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41559-018-0769-y/MediaObjects/41559_2018_769_MOESM11_ESM.xlsx",
+      "sha256": "aa64747543b9a95a98cea6502c56b0aaba039ae850898aa3cb1935b96f3132d0",
+      "version": "Article version of record, 2019",
+      "license": "Publisher supplementary material; separate open-data license unspecified; source files not bundled."
+    }
+  ],
+  "files": [
+    {
+      "path": "analyze.py",
+      "sha256": "ad1669119b48ea2c2d87c875244180f7787418e65ff6bd80953c15d136d7cd7a"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "5ab8a239c1418483ead11ccd73008173fdd3af6ae97f912357ede24da823b30a"
+    },
+    {
+      "path": "results.json",
+      "sha256": "dcea87feafda7f685321353fee91ca219f6609f19ef5ffc48ec1d3dcf02f5b12"
+    },
+    {
+      "path": "README.md",
+      "sha256": "e29ce264c84e8874e4832b5b5697757aa75b7d3409c4cb5f5f269b6713a63db4"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "visitor_observed_eligible equal-city allotment minus park taxa",
+      "value": 6.839782,
+      "tolerance": 1e-06,
+      "output_file": "results.json"
+    },
+    {
+      "metric": "visitor_pair_minimum equal-city allotment minus park taxa",
+      "value": -0.067595,
+      "tolerance": 1e-06,
+      "output_file": "results.json"
+    },
+    {
+      "metric": "visited_plant_observed_eligible equal-city allotment minus park taxa",
+      "value": 7.415476,
+      "tolerance": 1e-06,
+      "output_file": "results.json"
+    },
+    {
+      "metric": "visited_plant_pair_minimum equal-city allotment minus park taxa",
+      "value": 2.2962,
+      "tolerance": 1e-06,
+      "output_file": "results.json"
+    }
+  ]
+}
