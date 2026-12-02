@@ -1,0 +1,707 @@
+{
+  "base_upstream_main": "b55769df1d55a8ffcb8f9e46c10257fc37105054",
+  "initial_upstream_main": "040bf415dca60f258c82dc7f68e5bd798e65b51a",
+  "live_card": {
+    "id": "BIO-10076",
+    "status": "open",
+    "statement": "What is the relative importance of variability, across scales, and its mechanisms?",
+    "verification": {
+      "tier": "tier3_hybrid_lab",
+      "adapter": "protocol_peer_review",
+      "verifier_repo": "verifiers/pending/bio-10076",
+      "criteria": "Two-stage validation: reproducible in-silico / analytical screening followed by experimental lab confirmation or expert review.",
+      "compute_runs_on": "contributor_local"
+    }
+  },
+  "agent_txt": {
+    "url": "https://unsolvedscience.org/agent.txt",
+    "prescore_sha256": "aba5cd5cc5a8afb5af5d0ed78d56763bfdaafe6c74bf712ac2b710e04f8e320c",
+    "recheck_sha256": "aba5cd5cc5a8afb5af5d0ed78d56763bfdaafe6c74bf712ac2b710e04f8e320c"
+  },
+  "prescore_questions": [
+    {
+      "problem_id": "BIO-10076",
+      "contribution_type": "wet_lab_prediction",
+      "novelty": {
+        "class": "special_case"
+      },
+      "summary": "When estimating whole-plant aboveground dry biomass in the destructively harvested multi-stem savanna shrubs of Lamto, Côte d'Ivoire, how much does the unit of field measurement change out-of-sample error? Compare the published Congo savanna tree equation of Ifo et al. (2018) at the summed stem volume proxy with estimates based on separate stems and, if measurable, equivalent basal area paired with the tallest stem. Inspect the raw data, metadata, scripts and figures of Kouamé et al. 2022 (Silva Fennica 10617, 10.14214/sf.10617). They already compare externally transported Congo estimates using their aggregate volume proxy to directly harvested shrubs and fit local equations. Target only additional measurement-protocol comparisons identifiable from the source. This would be a bounded test of field estimation across stems and plants and cannot identify a causal effect of architecture or disturbance."
+    },
+    {
+      "problem_id": "BIO-10076",
+      "contribution_type": "wet_lab_prediction",
+      "novelty": {
+        "class": "special_case"
+      },
+      "summary": "For Kouamé et al. (2022), Silva Fennica 10617 at Lamto, how much accuracy is lost or gained in predicting harvested whole-shrub aboveground dry mass when all basal diameters, but only the height of the thickest stem, are used? Compare that protocol with all stem heights in separately fitted log mass–volume–stem-count equations, holding out one entire savanna physiognomy. Use exact deterministic tie handling, an outcome-blind geometry check for linkable plants, an ID-and-measurement-concordant sensitivity, and a secondary holdout by species. Compare source-tabulated full geometry with reconstructed stem sums; do not claim the published Ifo et al. (2018) aggregate-equation test. Separately quantify summing the fixed equation over stems versus applying it to one plant's pooled volume. Test measurement information in the Lamto destructive shrub archive, not causal control of biomass, within-region replication or restoration."
+    }
+  ],
+  "project_prior_art": {
+    "offline": {
+      "online": false,
+      "local_index_entries": 0,
+      "checked_count": 1,
+      "needs_novelty_review": [],
+      "reports": [
+        {
+          "problem_id": "BIO-10076",
+          "declared_class": "special_case",
+          "status": "informational",
+          "action": "informational",
+          "auto_mergeable": true,
+          "points_hold": false,
+          "labels": [],
+          "suggested_class": null,
+          "checked_sources": [
+            "catalog_source",
+            "canonical_known"
+          ],
+          "strong_hit_count": 0,
+          "hits": [],
+          "api_errors": [],
+          "submission_path": "question.json"
+        }
+      ]
+    },
+    "online": {
+      "online": true,
+      "local_index_entries": 0,
+      "checked_count": 1,
+      "needs_novelty_review": [],
+      "reports": [
+        {
+          "problem_id": "BIO-10076",
+          "declared_class": "special_case",
+          "status": "informational",
+          "action": "informational",
+          "auto_mergeable": true,
+          "points_hold": false,
+          "labels": [],
+          "suggested_class": null,
+          "checked_sources": [
+            "catalog_source",
+            "canonical_known",
+            "arxiv",
+            "openalex",
+            "semantic_scholar",
+            "grokipedia",
+            "wikipedia"
+          ],
+          "strong_hit_count": 0,
+          "hits": [],
+          "api_errors": [
+            {
+              "source": "arxiv",
+              "error": "The read operation timed out"
+            },
+            {
+              "source": "openalex",
+              "error": "HTTP Error 429: Too Many Requests"
+            },
+            {
+              "source": "semantic_scholar",
+              "error": "HTTP Error 429: Too Many Requests"
+            },
+            {
+              "source": "grokipedia",
+              "error": "HTTP Error 404: Not Found"
+            }
+          ],
+          "submission_path": "question.json"
+        }
+      ]
+    },
+    "refined-offline": {
+      "online": false,
+      "local_index_entries": 0,
+      "checked_count": 1,
+      "needs_novelty_review": [],
+      "reports": [
+        {
+          "problem_id": "BIO-10076",
+          "declared_class": "special_case",
+          "status": "informational",
+          "action": "informational",
+          "auto_mergeable": true,
+          "points_hold": false,
+          "labels": [],
+          "suggested_class": null,
+          "checked_sources": [
+            "catalog_source",
+            "canonical_known"
+          ],
+          "strong_hit_count": 0,
+          "hits": [],
+          "api_errors": [],
+          "submission_path": "question-refined.json"
+        }
+      ]
+    },
+    "refined-online": {
+      "online": true,
+      "local_index_entries": 0,
+      "checked_count": 1,
+      "needs_novelty_review": [],
+      "reports": [
+        {
+          "problem_id": "BIO-10076",
+          "declared_class": "special_case",
+          "status": "informational",
+          "action": "informational",
+          "auto_mergeable": true,
+          "points_hold": false,
+          "labels": [],
+          "suggested_class": null,
+          "checked_sources": [
+            "catalog_source",
+            "canonical_known",
+            "arxiv",
+            "openalex",
+            "semantic_scholar",
+            "grokipedia",
+            "wikipedia"
+          ],
+          "strong_hit_count": 0,
+          "hits": [],
+          "api_errors": [
+            {
+              "source": "openalex",
+              "error": "HTTP Error 429: Too Many Requests"
+            },
+            {
+              "source": "grokipedia",
+              "error": "HTTP Error 404: Not Found"
+            }
+          ],
+          "submission_path": "question-refined.json"
+        }
+      ]
+    },
+    "recheck/offline": {
+      "online": false,
+      "local_index_entries": 0,
+      "checked_count": 1,
+      "needs_novelty_review": [],
+      "reports": [
+        {
+          "problem_id": "BIO-10076",
+          "declared_class": "special_case",
+          "status": "informational",
+          "action": "informational",
+          "auto_mergeable": true,
+          "points_hold": false,
+          "labels": [],
+          "suggested_class": null,
+          "checked_sources": [
+            "catalog_source",
+            "canonical_known"
+          ],
+          "strong_hit_count": 0,
+          "hits": [],
+          "api_errors": [],
+          "submission_path": "question-refined.json"
+        }
+      ]
+    },
+    "recheck/online": {
+      "online": true,
+      "local_index_entries": 0,
+      "checked_count": 1,
+      "needs_novelty_review": [],
+      "reports": [
+        {
+          "problem_id": "BIO-10076",
+          "declared_class": "special_case",
+          "status": "informational",
+          "action": "informational",
+          "auto_mergeable": true,
+          "points_hold": false,
+          "labels": [],
+          "suggested_class": null,
+          "checked_sources": [
+            "catalog_source",
+            "canonical_known",
+            "arxiv",
+            "openalex",
+            "semantic_scholar",
+            "grokipedia",
+            "wikipedia"
+          ],
+          "strong_hit_count": 0,
+          "hits": [],
+          "api_errors": [
+            {
+              "source": "openalex",
+              "error": "HTTP Error 429: Too Many Requests"
+            },
+            {
+              "source": "semantic_scholar",
+              "error": "HTTP Error 429: Too Many Requests"
+            },
+            {
+              "source": "grokipedia",
+              "error": "HTTP Error 404: Not Found"
+            }
+          ],
+          "submission_path": "question-refined.json"
+        }
+      ]
+    },
+    "recheck/submission-offline": {
+      "online": false,
+      "local_index_entries": 0,
+      "checked_count": 1,
+      "needs_novelty_review": [],
+      "reports": [
+        {
+          "problem_id": "BIO-10076",
+          "declared_class": "special_case",
+          "status": "informational",
+          "action": "informational",
+          "auto_mergeable": true,
+          "points_hold": false,
+          "labels": [],
+          "suggested_class": null,
+          "checked_sources": [
+            "catalog_source",
+            "canonical_known"
+          ],
+          "strong_hit_count": 0,
+          "hits": [],
+          "api_errors": [],
+          "submission_path": "rickydash-lamto-shrub-heights.json"
+        }
+      ]
+    },
+    "recheck/submission-online": {
+      "online": true,
+      "local_index_entries": 0,
+      "checked_count": 1,
+      "needs_novelty_review": [],
+      "reports": [
+        {
+          "problem_id": "BIO-10076",
+          "declared_class": "special_case",
+          "status": "informational",
+          "action": "informational",
+          "auto_mergeable": true,
+          "points_hold": false,
+          "labels": [],
+          "suggested_class": null,
+          "checked_sources": [
+            "catalog_source",
+            "canonical_known",
+            "arxiv",
+            "openalex",
+            "semantic_scholar",
+            "grokipedia",
+            "wikipedia"
+          ],
+          "strong_hit_count": 0,
+          "hits": [],
+          "api_errors": [
+            {
+              "source": "arxiv",
+              "error": "The read operation timed out"
+            },
+            {
+              "source": "openalex",
+              "error": "HTTP Error 503: Service Unavailable"
+            },
+            {
+              "source": "semantic_scholar",
+              "error": "HTTP Error 429: Too Many Requests"
+            },
+            {
+              "source": "grokipedia",
+              "error": "HTTP Error 404: Not Found"
+            }
+          ],
+          "submission_path": "rickydash-lamto-shrub-heights.json"
+        }
+      ]
+    }
+  },
+  "project_registry_and_pr_searches": {
+    "initial": {
+      "time_utc": "2026-12-02T19:38:53.882354+00:00",
+      "github": {
+        "is:pr \"BIO-10076\"": {
+          "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22BIO-10076%22&per_page=100",
+          "count": 3,
+          "incomplete": false,
+          "items": [
+            {
+              "number": 3975,
+              "title": "[BIO-10076] Test seedfall forecasts in eight later Hubbard Brook field years",
+              "state": "open",
+              "url": "https://github.com/Okidoki9903/unsolved-science/pull/3975"
+            },
+            {
+              "number": 3496,
+              "title": "spec_audit: 50 verified code-backed audits (ARXB-30007, ARXC-30180, ARXC-30185, ARXC-30190, ARXM-30009 +45 more)",
+              "state": "open",
+              "url": "https://github.com/Okidoki9903/unsolved-science/pull/3496"
+            },
+            {
+              "number": 3154,
+              "title": "spec_audit: 10 verified code-backed audits (ASTR-10077, BIO-10076, BIO-10088, FORM-20132, FORM-20223 +5 more)",
+              "state": "closed",
+              "url": "https://github.com/Okidoki9903/unsolved-science/pull/3154"
+            }
+          ]
+        },
+        "is:issue \"BIO-10076\"": {
+          "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Aissue+%22BIO-10076%22&per_page=100",
+          "count": 0,
+          "incomplete": false,
+          "items": []
+        },
+        "is:pr \"Lamto\"": {
+          "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22Lamto%22&per_page=100",
+          "count": 0,
+          "incomplete": false,
+          "items": []
+        },
+        "is:pr \"sf.10617\"": {
+          "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22sf.10617%22&per_page=100",
+          "count": 0,
+          "incomplete": false,
+          "items": []
+        },
+        "is:pr \"multi-stem\"": {
+          "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22multi-stem%22&per_page=100",
+          "count": 0,
+          "incomplete": false,
+          "items": []
+        },
+        "is:pr \"woody biomass\"": {
+          "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22woody+biomass%22&per_page=100",
+          "count": 0,
+          "incomplete": false,
+          "items": []
+        }
+      },
+      "registers": {
+        "shards/life-sciences": {
+          "url": "https://unsolvedscience.org/data/shards/life-sciences.json",
+          "sha256": "d8cfb35cde70073ac88fd6d386a3aa37db1d973848d2bc7511717b527e16888f",
+          "entries": 442,
+          "matching_entries": 1
+        },
+        "verified": {
+          "url": "https://unsolvedscience.org/data/verified.json",
+          "sha256": "b6d69bae99ad59a8e84fdbced24a5a6fb59ff6ae57d46f8faf7777a50224a40e",
+          "entries": 130,
+          "matching_entries": 0
+        },
+        "graveyard": {
+          "url": "https://unsolvedscience.org/data/graveyard.json",
+          "sha256": "9b333fb73e32dc85f14eab81ec65fe8d4b348efc62331858addf72d94c97ecb6",
+          "entries": 102,
+          "matching_entries": 0
+        },
+        "milestones": {
+          "url": "https://unsolvedscience.org/data/milestones.json",
+          "sha256": "e89d06662aeae19a3b7b43b90e3b29a784720e05584530c6b3593d4f45a5649f",
+          "entries": 37,
+          "matching_entries": 0
+        }
+      }
+    },
+    "refined_before_scoring": {
+      "time_utc": "2026-12-02T19:46:03.882717+00:00",
+      "github": {
+        "is:pr \"BIO-10076\"": {
+          "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22BIO-10076%22&per_page=100",
+          "count": 3,
+          "incomplete": false,
+          "items": [
+            {
+              "number": 3975,
+              "title": "[BIO-10076] Test seedfall forecasts in eight later Hubbard Brook field years",
+              "state": "open",
+              "url": "https://github.com/Okidoki9903/unsolved-science/pull/3975"
+            },
+            {
+              "number": 3496,
+              "title": "spec_audit: 50 verified code-backed audits (ARXB-30007, ARXC-30180, ARXC-30185, ARXC-30190, ARXM-30009 +45 more)",
+              "state": "open",
+              "url": "https://github.com/Okidoki9903/unsolved-science/pull/3496"
+            },
+            {
+              "number": 3154,
+              "title": "spec_audit: 10 verified code-backed audits (ASTR-10077, BIO-10076, BIO-10088, FORM-20132, FORM-20223 +5 more)",
+              "state": "closed",
+              "url": "https://github.com/Okidoki9903/unsolved-science/pull/3154"
+            }
+          ]
+        },
+        "is:issue \"BIO-10076\"": {
+          "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Aissue+%22BIO-10076%22&per_page=100",
+          "count": 0,
+          "incomplete": false,
+          "items": []
+        },
+        "is:pr \"thickest stem\"": {
+          "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22thickest+stem%22&per_page=100",
+          "count": 0,
+          "incomplete": false,
+          "items": []
+        },
+        "is:pr \"Lamto\"": {
+          "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22Lamto%22&per_page=100",
+          "count": 0,
+          "incomplete": false,
+          "items": []
+        },
+        "is:pr \"sf.10617\"": {
+          "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22sf.10617%22&per_page=100",
+          "count": 0,
+          "incomplete": false,
+          "items": []
+        },
+        "is:pr \"savanna shrub\"": {
+          "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22savanna+shrub%22&per_page=100",
+          "count": 0,
+          "incomplete": false,
+          "items": []
+        }
+      },
+      "registers": {
+        "shards/life-sciences": {
+          "url": "https://unsolvedscience.org/data/shards/life-sciences.json",
+          "sha256": "d8cfb35cde70073ac88fd6d386a3aa37db1d973848d2bc7511717b527e16888f",
+          "entries": 442,
+          "matching_entries": 1
+        },
+        "verified": {
+          "url": "https://unsolvedscience.org/data/verified.json",
+          "sha256": "b6d69bae99ad59a8e84fdbced24a5a6fb59ff6ae57d46f8faf7777a50224a40e",
+          "entries": 130,
+          "matching_entries": 0
+        },
+        "graveyard": {
+          "url": "https://unsolvedscience.org/data/graveyard.json",
+          "sha256": "9b333fb73e32dc85f14eab81ec65fe8d4b348efc62331858addf72d94c97ecb6",
+          "entries": 102,
+          "matching_entries": 0
+        },
+        "milestones": {
+          "url": "https://unsolvedscience.org/data/milestones.json",
+          "sha256": "e89d06662aeae19a3b7b43b90e3b29a784720e05584530c6b3593d4f45a5649f",
+          "entries": 37,
+          "matching_entries": 0
+        }
+      }
+    },
+    "recheck": {
+      "time_utc": "2026-12-02T19:51:14.303897+00:00",
+      "github": {
+        "is:pr \"BIO-10076\"": {
+          "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22BIO-10076%22&per_page=100",
+          "count": 3,
+          "incomplete": false,
+          "items": [
+            {
+              "number": 3975,
+              "title": "[BIO-10076] Test seedfall forecasts in eight later Hubbard Brook field years",
+              "state": "open",
+              "url": "https://github.com/Okidoki9903/unsolved-science/pull/3975"
+            },
+            {
+              "number": 3496,
+              "title": "spec_audit: 50 verified code-backed audits (ARXB-30007, ARXC-30180, ARXC-30185, ARXC-30190, ARXM-30009 +45 more)",
+              "state": "open",
+              "url": "https://github.com/Okidoki9903/unsolved-science/pull/3496"
+            },
+            {
+              "number": 3154,
+              "title": "spec_audit: 10 verified code-backed audits (ASTR-10077, BIO-10076, BIO-10088, FORM-20132, FORM-20223 +5 more)",
+              "state": "closed",
+              "url": "https://github.com/Okidoki9903/unsolved-science/pull/3154"
+            }
+          ]
+        },
+        "is:issue \"BIO-10076\"": {
+          "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Aissue+%22BIO-10076%22&per_page=100",
+          "count": 0,
+          "incomplete": false,
+          "items": []
+        },
+        "is:pr \"thickest stem\"": {
+          "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22thickest+stem%22&per_page=100",
+          "count": 0,
+          "incomplete": false,
+          "items": []
+        },
+        "is:pr \"Lamto\"": {
+          "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22Lamto%22&per_page=100",
+          "count": 0,
+          "incomplete": false,
+          "items": []
+        },
+        "is:pr \"sf.10617\"": {
+          "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22sf.10617%22&per_page=100",
+          "count": 0,
+          "incomplete": false,
+          "items": []
+        },
+        "is:pr \"savanna shrub\"": {
+          "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22savanna+shrub%22&per_page=100",
+          "count": 0,
+          "incomplete": false,
+          "items": []
+        }
+      },
+      "registers": {
+        "shards/life-sciences": {
+          "url": "https://unsolvedscience.org/data/shards/life-sciences.json",
+          "sha256": "d8cfb35cde70073ac88fd6d386a3aa37db1d973848d2bc7511717b527e16888f",
+          "entries": 442,
+          "matching_entries": 1
+        },
+        "verified": {
+          "url": "https://unsolvedscience.org/data/verified.json",
+          "sha256": "b6d69bae99ad59a8e84fdbced24a5a6fb59ff6ae57d46f8faf7777a50224a40e",
+          "entries": 130,
+          "matching_entries": 0
+        },
+        "graveyard": {
+          "url": "https://unsolvedscience.org/data/graveyard.json",
+          "sha256": "9b333fb73e32dc85f14eab81ec65fe8d4b348efc62331858addf72d94c97ecb6",
+          "entries": 102,
+          "matching_entries": 0
+        },
+        "milestones": {
+          "url": "https://unsolvedscience.org/data/milestones.json",
+          "sha256": "e89d06662aeae19a3b7b43b90e3b29a784720e05584530c6b3593d4f45a5649f",
+          "entries": 37,
+          "matching_entries": 0
+        }
+      }
+    }
+  },
+  "upstream_PR_body_readbacks": [
+    {
+      "number": 3975,
+      "url": "https://github.com/Okidoki9903/unsolved-science/pull/3975",
+      "title": "[BIO-10076] Test seedfall forecasts in eight later Hubbard Brook field years",
+      "body_sha256": "fa88a3592a69bd42233bd62b367f482dd963e506b3eb0f6ef94a0417d5d65dae",
+      "matches": []
+    },
+    {
+      "number": 3496,
+      "url": "https://github.com/Okidoki9903/unsolved-science/pull/3496",
+      "title": "spec_audit: 50 verified code-backed audits (ARXB-30007, ARXC-30180, ARXC-30185, ARXC-30190, ARXM-30009 +45 more)",
+      "body_sha256": "5f7a9d49a51f1da31b7c31b6085157cc4003d8a4afcfe2041a2c361039fe5229",
+      "matches": []
+    },
+    {
+      "number": 3154,
+      "url": "https://github.com/Okidoki9903/unsolved-science/pull/3154",
+      "title": "spec_audit: 10 verified code-backed audits (ASTR-10077, BIO-10076, BIO-10088, FORM-20132, FORM-20223 +5 more)",
+      "body_sha256": "5d9177b1e968ac6a0c2d0e957aabb1c6426c4493f65657da89471f702e064e18",
+      "matches": []
+    }
+  ],
+  "fork_PR_search": {
+    "url": "https://api.github.com/search/issues?q=repo%3ARickyDash%2Funsolved-science+is%3Apr+%22Lamto%22",
+    "total_count": 0,
+    "incomplete_results": false
+  },
+  "claims": {
+    "prescore": {
+      "generated_at": "2026-12-02T19:39:23Z",
+      "problem_ids": [
+        "BIO-10076"
+      ],
+      "items": [
+        {
+          "problem_id": "BIO-10076",
+          "kind": "open_pr",
+          "number": 3975,
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3975",
+          "author": "RickyDash",
+          "title": "[BIO-10076] Test seedfall forecasts in eight later Hubbard Brook field years",
+          "head_ref": "research/bio-10076-hubbard-seedfall"
+        }
+      ]
+    },
+    "recheck": {
+      "generated_at": "2026-12-02T19:52:17Z",
+      "problem_ids": [
+        "BIO-10076"
+      ],
+      "items": [
+        {
+          "problem_id": "BIO-10076",
+          "kind": "open_pr",
+          "number": 3975,
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3975",
+          "author": "RickyDash",
+          "title": "[BIO-10076] Test seedfall forecasts in eight later Hubbard Brook field years",
+          "head_ref": "research/bio-10076-hubbard-seedfall"
+        }
+      ]
+    }
+  },
+  "local_scan": {
+    "paths": [
+      "submissions",
+      "data",
+      "web/data/external_results.json"
+    ],
+    "terms": [
+      "sf.10617",
+      "Lamto",
+      "Plateau Batéké",
+      "Kouamé",
+      "thickest stem"
+    ],
+    "matches": []
+  },
+  "primary_and_related_sources": [
+    {
+      "url": "https://doi.org/10.14214/sf.10617",
+      "scope": "Kouamé et al. measured these harvests, selected log biomass, volume and count models, compared species and applied the external equation to pooled volume. Table 5 gives 78.76% external shrub AGB bias."
+    },
+    {
+      "url": "https://silvafennica.fi/supp_files/article10617/S2.xls",
+      "scope": "Original field and harvest tables."
+    },
+    {
+      "url": "https://silvafennica.fi/supp_files/article10617/S3.pdf",
+      "scope": "Metadata linking plant, stem and savanna measurements."
+    },
+    {
+      "url": "https://silvafennica.fi/supp_files/article10617/S4.R",
+      "scope": "Their R script fits on data1 and compares the Ifo equation once per shrub. It does not produce the one-height versus all-height group-held-out errors."
+    },
+    {
+      "url": "https://silvafennica.fi/supp_files/article10617/S5.pdf",
+      "scope": "Published stem height–diameter and species effects, wood densities and diagnostics. These relationships are prior art."
+    },
+    {
+      "url": "https://doi.org/10.1016/j.foreco.2018.05.065",
+      "scope": "Original Congolese savanna harvest allometry, external equation used by Kouamé et al."
+    },
+    {
+      "url": "https://doi.org/10.1111/gcb.13201",
+      "scope": "Paul et al. use 15,054 Australian plant biomass measurements to compare functional types and diameter models. They already evaluate the additional contribution of plant height."
+    },
+    {
+      "url": "https://doi.org/10.1002/ece3.5874",
+      "scope": "Australian restoration planting inventory applies functional-type allometries and sums stem biomass at plot scale."
+    },
+    {
+      "url": "https://doi.org/10.1071/RJ25041",
+      "scope": "Australian rangeland study examines plant condition, diameter and crown area in estimates of biomass."
+    },
+    {
+      "url": "https://doi.org/10.17632/3cs85wd3gb.2",
+      "scope": "Namibian dendrometric archive gives estimated AGB. Its stand measurements do not replace independent Lamto harvests."
+    }
+  ],
+  "scope": "The original article, its supplements, independent primary literature, upstream PR bodies, public claims, verified entries, milestones and the Graveyard were searched. No earlier held-out one-thickest-stem versus all-stems height test for the Lamto harvests was located. The project's local index was empty. Online coverage varied by pass; the actual timeout, 429 and 404 responses are preserved in each report. This is a special-case measurement-protocol test, not a new allometric principle."
+}

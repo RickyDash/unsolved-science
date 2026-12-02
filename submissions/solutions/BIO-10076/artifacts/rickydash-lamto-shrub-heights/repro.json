@@ -1,0 +1,173 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10076",
+  "title": "One versus all stem heights in held-out Lamto savanna shrub harvests",
+  "entrypoint": {
+    "script": "analyze.py",
+    "command": "python analyze.py --input input/S2.xls --out /tmp/lamto-shrub-results"
+  },
+  "environment": {
+    "python": "3.12.14",
+    "requirements": "requirements.txt",
+    "hardware": "CPU. xlrd and NumPy for primary processing; Calamine and scalar regression sums for the independent calculation."
+  },
+  "random_seed": 0,
+  "deterministic_notes": "Fixed source hash and deterministic linkage, OLS, folds and tie order. verify.py checks both parsers, 90 linkage decisions, 87 compatible predictor sets, 244 held-out rows, 1708 predictions, all reported fold scores and frozen coefficients within relative and absolute tolerance 1e-10.",
+  "datasets": [
+    {
+      "name": "Kouamé et al. Lamto harvested plants and individual stems, Supplementary file S2",
+      "url": "https://silvafennica.fi/supp_files/article10617/S2.xls",
+      "version": "Silva Fennica 56(2), article 10617 (2022). Original supplementary XLS, retrieved 2026-12-02.",
+      "sha256": "3be58f102a297d6842502233c70f9dbb1a47b2b915f19f518bd3dd63cf1a05c5",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "files": [
+    {
+      "path": "analyze.py",
+      "sha256": "ead77eb2fbe91af478a15e0fe54bb82aae6e335d9e8d388b41fb4de3c5a80f5d"
+    },
+    {
+      "path": "design.md",
+      "sha256": "a0b420b3aa41a258bc9979ba21365bdf17b4897d1d292d36ff01a6822b2b61f1"
+    },
+    {
+      "path": "fetch.py",
+      "sha256": "e14de8cdef3500f42fc411e0b338bcd9f6f98401aab3cebf86c7dcbec63287cf"
+    },
+    {
+      "path": "figure.py",
+      "sha256": "365851bd0bef17b08e5dc67794a951fde65caab5f001647d191539c4cd6670ad"
+    },
+    {
+      "path": "input/S2.xls",
+      "sha256": "3be58f102a297d6842502233c70f9dbb1a47b2b915f19f518bd3dd63cf1a05c5"
+    },
+    {
+      "path": "lamto-heights.png",
+      "sha256": "f6c3fd17a0bf63eb418703c5131e40aa994f66ba70cb20d141a2f4cb3f69f6c5"
+    },
+    {
+      "path": "prior-art.json",
+      "sha256": "0aabc5b0548449e05eeb26239b64bd9de90998773657babe9780c7e0d3e785a3"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "a82afeb56c8cd8be35abf110dd88989da5f73c662e5ba60a64fdd4d74c3775cb"
+    },
+    {
+      "path": "results/held-out.csv",
+      "sha256": "c3084ce868524a4e750fccdd06110d04ee2cee46ff0f8c34e4302b5f30774590"
+    },
+    {
+      "path": "results/linkage.csv",
+      "sha256": "891b8302fdb236485789694186020da18bf6846f5095cd44e5ccc39c558c932e"
+    },
+    {
+      "path": "results/predictors.csv",
+      "sha256": "26f61b9e68616d468fa295c26fa9c7fa507f7f0de8d8bda8ddd86d677115f6c1"
+    },
+    {
+      "path": "results/scores.json",
+      "sha256": "d5138c771e820b1014bdb72e3cce06c3bc9e91d2fe40e6e8ce4eff37408d6f62"
+    },
+    {
+      "path": "sources.json",
+      "sha256": "e34ce976da87d0933305c31eafb80a06d08a8cac39288d98fdbcffcb235207ce"
+    },
+    {
+      "path": "study.md",
+      "sha256": "97aed96065cdad5c4d75124ae1a61e3fb5d20b68217219ae67d83e8439e2eaaf"
+    },
+    {
+      "path": "verify.py",
+      "sha256": "b0070dc18a2f7c18102e8bc0a5f309d1345c8c2277f470fb184dd611ee9b515c"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "primary shrubs with matching IDs and geometry",
+      "value": 35,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "all measured primary stem heights",
+      "value": 326,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "omitted height readings on primary shrubs",
+      "value": 291,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "additional geometry-only links",
+      "value": 52,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "unresolved plant records",
+      "value": 3,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "primary all-height mean absolute log error",
+      "value": 0.3765761264195063,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "primary thickest-stem mean absolute log error",
+      "value": 0.37211705892871144,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "primary one minus all log loss",
+      "value": -0.004459067490794825,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "primary diameter and count mean absolute log error",
+      "value": 0.34936106091433883,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "expanded one minus all log loss",
+      "value": 0.016456667261997637,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "primary species-held-out one minus all log loss",
+      "value": 0.010323828164382686,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "published external bias from current archive",
+      "value": 77.84355756439581,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "primary pooled external percent bias",
+      "value": 46.52089731928359,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "primary stemwise external percent bias",
+      "value": 70.54621408897606,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    }
+  ]
+}

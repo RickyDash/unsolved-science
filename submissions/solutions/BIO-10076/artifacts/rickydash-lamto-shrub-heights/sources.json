@@ -1,0 +1,74 @@
+{
+  "dataset": {
+    "name": "Kouamé et al. Lamto harvested plants and individual stems, Supplementary file S2",
+    "url": "https://silvafennica.fi/supp_files/article10617/S2.xls",
+    "version": "Silva Fennica 56(2), article 10617 (2022). Original supplementary XLS, retrieved 2026-12-02.",
+    "sha256": "3be58f102a297d6842502233c70f9dbb1a47b2b915f19f518bd3dd63cf1a05c5",
+    "license": "CC BY-SA 4.0"
+  },
+  "authors": [
+    "Yao Anicet Gervais Kouamé",
+    "Mathieu Millan",
+    "Aya Brigitte N'Dri",
+    "Tristan Charles-Dominique",
+    "Marcel Konan",
+    "Adama Bakayoko",
+    "Jacques Gignoux"
+  ],
+  "article": "Multispecies allometric equations for shrubs and trees biomass prediction in a Guinean savanna (West Africa)",
+  "article_doi": "https://doi.org/10.14214/sf.10617",
+  "publisher": "https://silvafennica.fi/article/10617",
+  "input": "input/S2.xls",
+  "input_bytes": 211456,
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "attribution": "Source workbook by the article authors, included unmodified. Derived tables, figure and study are adaptations under CC BY-SA 4.0.",
+  "checked_files": [
+    {
+      "url": "https://silvafennica.fi/supp_files/article10617/S2.xls",
+      "sha256": "3be58f102a297d6842502233c70f9dbb1a47b2b915f19f518bd3dd63cf1a05c5",
+      "bytes": 211456,
+      "use": "Original input workbook, five sheets; the primary join uses data1 and data2."
+    },
+    {
+      "url": "https://silvafennica.fi/supp_files/article10617/S3.pdf",
+      "sha256": "ad7949376e499f594871c5df272e445b67645d578df2930319db0b84b8bb33da",
+      "bytes": 141966,
+      "use": "Author definitions of the five tables, variables, species and savanna codes."
+    },
+    {
+      "url": "https://silvafennica.fi/supp_files/article10617/S4.R",
+      "sha256": "7d2b229699db48a4abcb82e0938f59494d254f3fbe6cd0c523556c26cc6438c4",
+      "bytes": 30883,
+      "use": "Analysis script confirming the original unit of the shrub volume proxy, regression and Ifo comparison in section III."
+    },
+    {
+      "url": "https://silvafennica.fi/supp_files/article10617/S5.pdf",
+      "sha256": "6911d0fb237c38870e7cf26567ed7c6a18729f758e2a3baf05047d639eacf8d9",
+      "bytes": 797164,
+      "use": "Supplementary analyses, including the height–diameter relationship and species densities."
+    },
+    {
+      "url": "https://silvafennica.fi/pdf/10617",
+      "sha256": "52790ba76648279efb2ddb80ab0c2b2463abaf53bb278082e9b8cc501edefd6c",
+      "bytes": 2344747,
+      "use": "Harvest, dry-mass calculation, sampling design, Tables 3 and 5."
+    }
+  ],
+  "variable_units": {
+    "data1.Site": "DSS dense shrubby, OSS open shrubby, WS woody savanna (physiognomies only).",
+    "data1.AGB": "kg dry aboveground mass from weighed harvest and dried subsamples.",
+    "data1.r": "Species wood specific density in g/cm³, compiled from prior sources.",
+    "data2.db": "Each stem's basal diameter in cm.",
+    "data2.h": "Each stem's total height in m.",
+    "data1.n": "Number of stems, numeric.",
+    "data1.Db": "Equivalent basal diameter in cm.",
+    "data1.Db2H": "Sum of squared stem basal diameter times stem height, in cm² m.",
+    "data1.rDb2H": "Archived density times summed volume proxy, used only for the Table 5 reference check."
+  },
+  "external_equation": {
+    "primary_source": "https://doi.org/10.1016/j.foreco.2018.05.065",
+    "as_implemented_by_field_authors": "https://silvafennica.fi/supp_files/article10617/S4.R",
+    "expression": "0.0931 * (rho * sum(db_i^2 h_i))^0.9135",
+    "target": "whole-plant aboveground dry kg"
+  }
+}

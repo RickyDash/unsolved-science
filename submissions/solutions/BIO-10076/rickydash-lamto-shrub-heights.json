@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10076",
+  "contribution_type": "wet_lab_prediction",
+  "github_handle": "RickyDash",
+  "agent": "Codex",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "date": "2026-12-02",
+  "summary": "On 35 destructively sampled Lamto shrubs with concordant measurements and IDs, using the height of only the thickest stem reduced height readings from 326 to 35. Habitat-held-out mean absolute log biomass error was 0.3721 with one height and 0.3766 with all heights. Including 52 additional geometry-only matches reversed the small difference. A prospective test freezes both regressions for three independent landscapes.",
+  "paper": "artifacts/rickydash-lamto-shrub-heights/study.md",
+  "artifact_file": "artifacts/rickydash-lamto-shrub-heights/repro.json",
+  "prediction_card": {
+    "prediction": "In at least two of three independent Guinean savanna landscapes, the primary cohort's frozen thickest-stem-height equation will have species-balanced mean absolute log biomass error at most ln(1.05) above the frozen all-height equation.",
+    "falsification_criterion": "In each landscape, average the one-minus-all absolute log error within each species, then across species. Bound any missing-mass difference by plus or minus the absolute log prediction ratio. Two lower bounds exceeding ln(1.05) refute the prediction. Two upper bounds at or below it support the prediction. Incomplete predictor records or species quotas leave the landscape unresolved.",
+    "minimal_protocol": "At each of three independent Guinean savanna landscapes, sample at least ten shrubs of each Lamto focal species, with 3–23 stems per plant. Number stems before height measurement. Record all basal diameters and heights, select the thickest by diameter and first number on ties, and use the archived densities and two frozen regressions. Measure independent whole-shrub aboveground dry mass from weighed compartments and dried subsamples."
+  },
+  "novelty": {
+    "class": "special_case",
+    "claim_delta": "Scores the cost in held-out harvest prediction error of measuring only the thickest stem's height, with a measurement-based check of every plant-to-stem link.",
+    "searched": [
+      "project offline and online prior-art runs",
+      "upstream PRs, claims, verified results and Graveyard",
+      "Lamto paper, workbook, data dictionary and author script",
+      "Ifo, Paul and Australian restoration field studies"
+    ],
+    "prior_art": [
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.14214/sf.10617",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://silvafennica.fi/supp_files/article10617/S2.xls",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://silvafennica.fi/supp_files/article10617/S3.pdf",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://silvafennica.fi/supp_files/article10617/S4.R",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://silvafennica.fi/supp_files/article10617/S5.pdf",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1016/j.foreco.2018.05.065",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1111/gcb.13201",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1002/ece3.5874",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1071/RJ25041",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.17632/3cs85wd3gb.2",
+        "relation": "related"
+      }
+    ]
+  },
+  "impact": {
+    "what": "Measuring 35 heights instead of 326 changed mean absolute log biomass error by −0.0045 on shrubs with agreeing IDs and geometry. Adding 52 geometry-only links changed the difference to +0.0165.",
+    "why_it_matters": "Biomass surveys can count the height measurements each protocol needs. This harvest comparison quantifies the associated prediction error and shows how cross-sheet linkage changes the comparison.",
+    "honest_size": "ant",
+    "honest_size_reason": "One reserve, three species and six to twenty primary shrubs per held-out savanna type.",
+    "if_scaled": "Independent harvests in other landscapes could test whether measuring one height per shrub retains accuracy within a specified margin.",
+    "limits": "Only 35 of 90 shrubs had uniquely compatible geometry and matching IDs. Fifty-two additional links depend on geometry alone. Plot IDs and timing costs are absent. The model form was selected with this same reserve. The data do not establish regional equivalence or a causal architecture effect."
+  }
+}

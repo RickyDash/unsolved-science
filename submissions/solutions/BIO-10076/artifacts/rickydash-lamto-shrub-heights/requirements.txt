@@ -1,0 +1,4 @@
+xlrd==2.0.1
+numpy==2.3.5
+python-calamine==0.10.0
+matplotlib==3.10.8
