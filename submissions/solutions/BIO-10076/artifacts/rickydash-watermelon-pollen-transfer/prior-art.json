@@ -1,0 +1,515 @@
+{
+  "prescore_time_utc": "2026-12-02T19:24:09.694859+00:00",
+  "recheck_time_utc": "2026-12-02T19:29:47.373644+00:00",
+  "upstream_main": "040bf415dca60f258c82dc7f68e5bd798e65b51a",
+  "agent_txt": {
+    "url": "https://unsolvedscience.org/agent.txt",
+    "sha256": "aba5cd5cc5a8afb5af5d0ed78d56763bfdaafe6c74bf712ac2b710e04f8e320c",
+    "recheck_sha256": "aba5cd5cc5a8afb5af5d0ed78d56763bfdaafe6c74bf712ac2b710e04f8e320c"
+  },
+  "card": {
+    "id": "BIO-10076",
+    "status": "open",
+    "statement": "What is the relative importance of variability, across scales, and its mechanisms?",
+    "verification": {
+      "tier": "tier3_hybrid_lab",
+      "adapter": "protocol_peer_review",
+      "verifier_repo": "verifiers/pending/bio-10076",
+      "criteria": "Two-stage validation: reproducible in-silico / analytical screening followed by experimental lab confirmation or expert review.",
+      "compute_runs_on": "contributor_local"
+    }
+  },
+  "prescore_question": {
+    "problem_id": "BIO-10076",
+    "contribution_type": "wet_lab_prediction",
+    "novelty": {
+      "class": "special_case"
+    },
+    "summary": "Can a median for watermelon pollen deposited in one honeybee visit transfer to later California field years, and how much does the nectar protocol used to measure it matter? Score the published northern California median of 21 grains per Apis mellifera visit, a 2011 southern California pooled median, and separate 2011 bagged control and nectar-extracted medians against pollen on individual female watermelon stigmas in the 2012 and 2013 Cecala, Lau and Leong field seasons. Use Dryad 10.6086/D1NH38 v5 (Zenodo 5005636), study 10.1111/een.12890, Kremen et al. 2002 and 2004. Hold both later years out completely, report year-, farm- and protocol-specific absolute errors, median calibration and coverage; distinguish the known treatment contrasts and published cross-study comparisons from a fixed forecast evaluated in later, untouched data. Quantify regional and protocol transfer; pollen viability, fruit set and yield were not measured by this endpoint."
+  },
+  "project_prior_art": {
+    "offline": {
+      "online": false,
+      "local_index_entries": 0,
+      "checked_count": 1,
+      "needs_novelty_review": [],
+      "reports": [
+        {
+          "problem_id": "BIO-10076",
+          "declared_class": "special_case",
+          "status": "informational",
+          "action": "informational",
+          "auto_mergeable": true,
+          "points_hold": false,
+          "labels": [],
+          "suggested_class": null,
+          "checked_sources": [
+            "catalog_source",
+            "canonical_known"
+          ],
+          "strong_hit_count": 0,
+          "hits": [],
+          "api_errors": [],
+          "submission_path": "question.json"
+        }
+      ]
+    },
+    "online": {
+      "online": true,
+      "local_index_entries": 0,
+      "checked_count": 1,
+      "needs_novelty_review": [],
+      "reports": [
+        {
+          "problem_id": "BIO-10076",
+          "declared_class": "special_case",
+          "status": "informational",
+          "action": "informational",
+          "auto_mergeable": true,
+          "points_hold": false,
+          "labels": [],
+          "suggested_class": null,
+          "checked_sources": [
+            "catalog_source",
+            "canonical_known",
+            "arxiv",
+            "openalex",
+            "semantic_scholar",
+            "grokipedia",
+            "wikipedia"
+          ],
+          "strong_hit_count": 0,
+          "hits": [],
+          "api_errors": [
+            {
+              "source": "openalex",
+              "error": "HTTP Error 429: Too Many Requests"
+            },
+            {
+              "source": "grokipedia",
+              "error": "HTTP Error 404: Not Found"
+            }
+          ],
+          "submission_path": "question.json"
+        }
+      ]
+    },
+    "recheck/offline": {
+      "online": false,
+      "local_index_entries": 0,
+      "checked_count": 1,
+      "needs_novelty_review": [],
+      "reports": [
+        {
+          "problem_id": "BIO-10076",
+          "declared_class": "special_case",
+          "status": "informational",
+          "action": "informational",
+          "auto_mergeable": true,
+          "points_hold": false,
+          "labels": [],
+          "suggested_class": null,
+          "checked_sources": [
+            "catalog_source",
+            "canonical_known"
+          ],
+          "strong_hit_count": 0,
+          "hits": [],
+          "api_errors": [],
+          "submission_path": "question.json"
+        }
+      ]
+    },
+    "recheck/online": {
+      "online": true,
+      "local_index_entries": 0,
+      "checked_count": 1,
+      "needs_novelty_review": [],
+      "reports": [
+        {
+          "problem_id": "BIO-10076",
+          "declared_class": "special_case",
+          "status": "informational",
+          "action": "informational",
+          "auto_mergeable": true,
+          "points_hold": false,
+          "labels": [],
+          "suggested_class": null,
+          "checked_sources": [
+            "catalog_source",
+            "canonical_known",
+            "arxiv",
+            "openalex",
+            "semantic_scholar",
+            "grokipedia",
+            "wikipedia"
+          ],
+          "strong_hit_count": 0,
+          "hits": [],
+          "api_errors": [
+            {
+              "source": "openalex",
+              "error": "HTTP Error 429: Too Many Requests"
+            },
+            {
+              "source": "semantic_scholar",
+              "error": "HTTP Error 429: Too Many Requests"
+            },
+            {
+              "source": "grokipedia",
+              "error": "HTTP Error 404: Not Found"
+            }
+          ],
+          "submission_path": "question.json"
+        }
+      ]
+    },
+    "recheck/submission-offline": {
+      "online": false,
+      "local_index_entries": 0,
+      "checked_count": 1,
+      "needs_novelty_review": [],
+      "reports": [
+        {
+          "problem_id": "BIO-10076",
+          "declared_class": "special_case",
+          "status": "informational",
+          "action": "informational",
+          "auto_mergeable": true,
+          "points_hold": false,
+          "labels": [],
+          "suggested_class": null,
+          "checked_sources": [
+            "catalog_source",
+            "canonical_known"
+          ],
+          "strong_hit_count": 0,
+          "hits": [],
+          "api_errors": [],
+          "submission_path": "submissions/solutions/BIO-10076/rickydash-watermelon-pollen-transfer.json"
+        }
+      ]
+    },
+    "recheck/submission-online": {
+      "online": true,
+      "local_index_entries": 0,
+      "checked_count": 1,
+      "needs_novelty_review": [],
+      "reports": [
+        {
+          "problem_id": "BIO-10076",
+          "declared_class": "special_case",
+          "status": "informational",
+          "action": "informational",
+          "auto_mergeable": true,
+          "points_hold": false,
+          "labels": [],
+          "suggested_class": null,
+          "checked_sources": [
+            "catalog_source",
+            "canonical_known",
+            "arxiv",
+            "openalex",
+            "semantic_scholar",
+            "grokipedia",
+            "wikipedia"
+          ],
+          "strong_hit_count": 0,
+          "hits": [],
+          "api_errors": [
+            {
+              "source": "openalex",
+              "error": "HTTP Error 429: Too Many Requests"
+            },
+            {
+              "source": "semantic_scholar",
+              "error": "HTTP Error 429: Too Many Requests"
+            },
+            {
+              "source": "grokipedia",
+              "error": "HTTP Error 404: Not Found"
+            }
+          ],
+          "submission_path": "submissions/solutions/BIO-10076/rickydash-watermelon-pollen-transfer.json"
+        }
+      ]
+    }
+  },
+  "upstream_prs_and_issues": {
+    "initial": {
+      "is:pr \"BIO-10076\"": {
+        "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22BIO-10076%22&per_page=100",
+        "count": 3,
+        "incomplete": false,
+        "items": [
+          {
+            "number": 3975,
+            "title": "[BIO-10076] Test seedfall forecasts in eight later Hubbard Brook field years",
+            "state": "open",
+            "url": "https://github.com/Okidoki9903/unsolved-science/pull/3975"
+          },
+          {
+            "number": 3496,
+            "title": "spec_audit: 50 verified code-backed audits (ARXB-30007, ARXC-30180, ARXC-30185, ARXC-30190, ARXM-30009 +45 more)",
+            "state": "open",
+            "url": "https://github.com/Okidoki9903/unsolved-science/pull/3496"
+          },
+          {
+            "number": 3154,
+            "title": "spec_audit: 10 verified code-backed audits (ASTR-10077, BIO-10076, BIO-10088, FORM-20132, FORM-20223 +5 more)",
+            "state": "closed",
+            "url": "https://github.com/Okidoki9903/unsolved-science/pull/3154"
+          }
+        ]
+      },
+      "is:issue \"BIO-10076\"": {
+        "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Aissue+%22BIO-10076%22&per_page=100",
+        "count": 0,
+        "incomplete": false,
+        "items": []
+      },
+      "is:pr \"Cecala\"": {
+        "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22Cecala%22&per_page=100",
+        "count": 0,
+        "incomplete": false,
+        "items": []
+      },
+      "is:pr \"watermelon\"": {
+        "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22watermelon%22&per_page=100",
+        "count": 0,
+        "incomplete": false,
+        "items": []
+      },
+      "is:pr \"pollen deposition\"": {
+        "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22pollen+deposition%22&per_page=100",
+        "count": 0,
+        "incomplete": false,
+        "items": []
+      },
+      "is:pr \"D1NH38\"": {
+        "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22D1NH38%22&per_page=100",
+        "count": 0,
+        "incomplete": false,
+        "items": []
+      }
+    },
+    "recheck": {
+      "is:pr \"BIO-10076\"": {
+        "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22BIO-10076%22&per_page=100",
+        "count": 3,
+        "incomplete": false,
+        "items": [
+          {
+            "number": 3975,
+            "title": "[BIO-10076] Test seedfall forecasts in eight later Hubbard Brook field years",
+            "state": "open",
+            "url": "https://github.com/Okidoki9903/unsolved-science/pull/3975"
+          },
+          {
+            "number": 3496,
+            "title": "spec_audit: 50 verified code-backed audits (ARXB-30007, ARXC-30180, ARXC-30185, ARXC-30190, ARXM-30009 +45 more)",
+            "state": "open",
+            "url": "https://github.com/Okidoki9903/unsolved-science/pull/3496"
+          },
+          {
+            "number": 3154,
+            "title": "spec_audit: 10 verified code-backed audits (ASTR-10077, BIO-10076, BIO-10088, FORM-20132, FORM-20223 +5 more)",
+            "state": "closed",
+            "url": "https://github.com/Okidoki9903/unsolved-science/pull/3154"
+          }
+        ]
+      },
+      "is:issue \"BIO-10076\"": {
+        "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Aissue+%22BIO-10076%22&per_page=100",
+        "count": 0,
+        "incomplete": false,
+        "items": []
+      },
+      "is:pr \"Cecala\"": {
+        "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22Cecala%22&per_page=100",
+        "count": 0,
+        "incomplete": false,
+        "items": []
+      },
+      "is:pr \"watermelon\"": {
+        "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22watermelon%22&per_page=100",
+        "count": 0,
+        "incomplete": false,
+        "items": []
+      },
+      "is:pr \"pollen deposition\"": {
+        "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22pollen+deposition%22&per_page=100",
+        "count": 0,
+        "incomplete": false,
+        "items": []
+      },
+      "is:pr \"D1NH38\"": {
+        "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22D1NH38%22&per_page=100",
+        "count": 0,
+        "incomplete": false,
+        "items": []
+      }
+    }
+  },
+  "readback_pr_bodies": [
+    {
+      "number": 3975,
+      "title": "[BIO-10076] Test seedfall forecasts in eight later Hubbard Brook field years",
+      "url": "https://github.com/Okidoki9903/unsolved-science/pull/3975",
+      "body_sha256": "fa88a3592a69bd42233bd62b367f482dd963e506b3eb0f6ef94a0417d5d65dae",
+      "matches": []
+    },
+    {
+      "number": 3496,
+      "title": "spec_audit: 50 verified code-backed audits (ARXB-30007, ARXC-30180, ARXC-30185, ARXC-30190, ARXM-30009 +45 more)",
+      "url": "https://github.com/Okidoki9903/unsolved-science/pull/3496",
+      "body_sha256": "5f7a9d49a51f1da31b7c31b6085157cc4003d8a4afcfe2041a2c361039fe5229",
+      "matches": []
+    },
+    {
+      "number": 3154,
+      "title": "spec_audit: 10 verified code-backed audits (ASTR-10077, BIO-10076, BIO-10088, FORM-20132, FORM-20223 +5 more)",
+      "url": "https://github.com/Okidoki9903/unsolved-science/pull/3154",
+      "body_sha256": "5d9177b1e968ac6a0c2d0e957aabb1c6426c4493f65657da89471f702e064e18",
+      "matches": []
+    }
+  ],
+  "claims": {
+    "initial": {
+      "generated_at": "2026-12-02T19:24:40Z",
+      "problem_ids": [
+        "BIO-10076"
+      ],
+      "items": [
+        {
+          "problem_id": "BIO-10076",
+          "kind": "open_pr",
+          "number": 3975,
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3975",
+          "author": "RickyDash",
+          "title": "[BIO-10076] Test seedfall forecasts in eight later Hubbard Brook field years",
+          "head_ref": "research/bio-10076-hubbard-seedfall"
+        }
+      ]
+    },
+    "recheck": {
+      "generated_at": "2026-12-02T19:30:10Z",
+      "problem_ids": [
+        "BIO-10076"
+      ],
+      "items": [
+        {
+          "problem_id": "BIO-10076",
+          "kind": "open_pr",
+          "number": 3975,
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3975",
+          "author": "RickyDash",
+          "title": "[BIO-10076] Test seedfall forecasts in eight later Hubbard Brook field years",
+          "head_ref": "research/bio-10076-hubbard-seedfall"
+        }
+      ]
+    }
+  },
+  "public_registers": {
+    "initial": {
+      "shards/life-sciences": {
+        "url": "https://unsolvedscience.org/data/shards/life-sciences.json",
+        "sha256": "d8cfb35cde70073ac88fd6d386a3aa37db1d973848d2bc7511717b527e16888f",
+        "rows": 442,
+        "matches": 1
+      },
+      "verified": {
+        "url": "https://unsolvedscience.org/data/verified.json",
+        "sha256": "b6d69bae99ad59a8e84fdbced24a5a6fb59ff6ae57d46f8faf7777a50224a40e",
+        "rows": 130,
+        "matches": 0
+      },
+      "graveyard": {
+        "url": "https://unsolvedscience.org/data/graveyard.json",
+        "sha256": "9b333fb73e32dc85f14eab81ec65fe8d4b348efc62331858addf72d94c97ecb6",
+        "rows": 102,
+        "matches": 0
+      },
+      "milestones": {
+        "url": "https://unsolvedscience.org/data/milestones.json",
+        "sha256": "e89d06662aeae19a3b7b43b90e3b29a784720e05584530c6b3593d4f45a5649f",
+        "rows": 37,
+        "matches": 0
+      }
+    },
+    "recheck": {
+      "shards/life-sciences": {
+        "url": "https://unsolvedscience.org/data/shards/life-sciences.json",
+        "sha256": "d8cfb35cde70073ac88fd6d386a3aa37db1d973848d2bc7511717b527e16888f",
+        "rows": 442,
+        "matches": 1
+      },
+      "verified": {
+        "url": "https://unsolvedscience.org/data/verified.json",
+        "sha256": "b6d69bae99ad59a8e84fdbced24a5a6fb59ff6ae57d46f8faf7777a50224a40e",
+        "rows": 130,
+        "matches": 0
+      },
+      "graveyard": {
+        "url": "https://unsolvedscience.org/data/graveyard.json",
+        "sha256": "9b333fb73e32dc85f14eab81ec65fe8d4b348efc62331858addf72d94c97ecb6",
+        "rows": 102,
+        "matches": 0
+      },
+      "milestones": {
+        "url": "https://unsolvedscience.org/data/milestones.json",
+        "sha256": "e89d06662aeae19a3b7b43b90e3b29a784720e05584530c6b3593d4f45a5649f",
+        "rows": 37,
+        "matches": 0
+      }
+    }
+  },
+  "local_search": {
+    "paths": [
+      "submissions",
+      "data"
+    ],
+    "terms": [
+      "D1NH38",
+      "een.12890",
+      "Cecala",
+      "Citrullus lanatus"
+    ],
+    "matching_files": []
+  },
+  "primary_and_related_sources": [
+    {
+      "ref": "https://doi.org/10.1073/pnas.262413599",
+      "scope": "Measured visitors on protected, newly opened female watermelon flowers. The northern California analysis used typical deposition per visit and observed visit rates to estimate pollination per day."
+    },
+    {
+      "ref": "https://doi.org/10.1111/j.1461-0248.2004.00662.x",
+      "scope": "Explicit 21-grain median per honeybee visit. The authors estimated landscape-level pollination service."
+    },
+    {
+      "ref": "https://doi.org/10.1111/een.12890",
+      "scope": "Already tested effects of bagging, nectar extraction and visitor behavior. Supplementary Table S4 already contrasts six studies, including Kremen, with observations in this release. The proposed new score instead holds out entire later years and estimates the incremental prediction value of local protocol-matched medians."
+    },
+    {
+      "ref": "https://doi.org/10.6086/D1NH38",
+      "scope": "The same experiment's original field records by recipient flower and treatment. Version 5, with a field dictionary."
+    },
+    {
+      "ref": "https://zenodo.org/records/5005636",
+      "scope": "Versioned mirror of the Dryad workbook, with matching size and source digests."
+    },
+    {
+      "ref": "https://doi.org/10.1002/ecy.1876",
+      "scope": "Mid-Atlantic watermelon and blueberry study pools per-visit coefficients across sites to model temporal variance of effective pollination. Its watermelon coefficients exclude managed honeybees."
+    },
+    {
+      "ref": "https://doi.org/10.1038/ncomms8414",
+      "scope": "Multicrop study compares species-group frequency, per-visit efficiency and total pollination across crop-years. Its crop pollination quantities and visitor samples differ from this early-to-late honeybee assay test."
+    },
+    {
+      "ref": "https://doi.org/10.1007/s10980-025-02220-y",
+      "scope": "Later California landscape study uses visitor-class coefficients with visitation to estimate pollen delivery. It does not assess individual stigma-level forecast errors for the specified protocol and held-out seasons."
+    }
+  ],
+  "search_limits": "The project index contained zero entries. OpenAlex and Semantic Scholar returned 429, and Grokipedia returned 404 in the prescore and recheck runs. The publisher's landing page described Table S4; the supplementary document itself returned 403. Source publisher text, both benchmark papers, the full Dryad workbook, repository PR bodies, the verified list, claims, milestones and the Graveyard were checked. No held-out single-flower loss calculation for these three fixed forecasts on the specified years was found. The direct comparison of earlier and later study averages and the nectar-treatment effects are previously published."
+}

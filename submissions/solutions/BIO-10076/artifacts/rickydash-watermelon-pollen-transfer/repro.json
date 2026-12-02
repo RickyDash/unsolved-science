@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10076",
+  "title": "Single-visit watermelon pollen forecasts across later field years and nectar protocols",
+  "entrypoint": {
+    "script": "analyze.py",
+    "command": "python analyze.py --input input/watermelon.data.xlsx --out /tmp/watermelon-pollen-results"
+  },
+  "environment": {
+    "python": "3.12.14",
+    "requirements": "requirements.txt",
+    "hardware": "CPU. openpyxl reads the source for the primary calculation. An independent XML reader and NumPy verify forecasts. Matplotlib renders the figure."
+  },
+  "random_seed": 0,
+  "deterministic_notes": "Three frozen medians, complete-case errors and sharp missing-count difference bounds. No random fitting or resampling. verify.py checks individual records, all cells, both bound comparisons and training-date omissions within absolute tolerance 1e-10.",
+  "datasets": [
+    {
+      "name": "Cecala, Lau and Leong, single-visit pollen on watermelon stigmas",
+      "url": "https://zenodo.org/api/records/5005636/files/watermelon.data.xlsx/content",
+      "version": "Dryad v5, version 66550, 22 May 2020. Zenodo record 5005636.",
+      "sha256": "f4a5cae6d02005616eeb9c0df76496c8530496a054e2eb6b116ffc9e19bda314",
+      "license": "CC0-1.0"
+    }
+  ],
+  "files": [
+    {
+      "path": "analyze.py",
+      "sha256": "7d84481a5cb25594a47eb09e0fcac413d974a99fa27f5286b3ab8b663ce0f659"
+    },
+    {
+      "path": "design.md",
+      "sha256": "93c695109b195e9efef6c1fd3328e3c6502828bf994cddb133f84cac610c4f0b"
+    },
+    {
+      "path": "fetch.py",
+      "sha256": "1cd274570462c079cf28cfeb25a451cd0c2dcab4e4433f7324d330fcf3efd67e"
+    },
+    {
+      "path": "figure.py",
+      "sha256": "89255f01226dcb61d8bcf5e71a646d15e0e230e034ab9adf591ad8357e1aaf0f"
+    },
+    {
+      "path": "input/watermelon.data.xlsx",
+      "sha256": "f4a5cae6d02005616eeb9c0df76496c8530496a054e2eb6b116ffc9e19bda314"
+    },
+    {
+      "path": "pollen-transfer.png",
+      "sha256": "4e9650802be24cb20a3bf4802bb49c8fdb60536d6c1d6bee9c24b718bafe864a"
+    },
+    {
+      "path": "prior-art.json",
+      "sha256": "e41770b6eb6d16c4aac2522b33810b4b21dfa68493580ded6e0a8bc013fdc897"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "20e660cbba13e1bbdaf464d81ff02d9aab9a38e05f614e4e9cc73284ba1ee8bf"
+    },
+    {
+      "path": "results/cells.csv",
+      "sha256": "0251fbe8aaa46c17adb6c751b1af1a8538a552ffc93cf253d0372f1acc2f08b5"
+    },
+    {
+      "path": "results/scores.json",
+      "sha256": "fec3a7830fb8bfc567110a13efe2a9c6271df742b3bb86574715ce18ecea974f"
+    },
+    {
+      "path": "results/visits.csv",
+      "sha256": "9292092a873b99b8cd34e2f7b3076001edaa8748e4ee6dcfdec59c9d83f53127"
+    },
+    {
+      "path": "sources.json",
+      "sha256": "f80886418968c5c203be589d32e1b460d06e1c8534bcc65b462578a9c86e00c6"
+    },
+    {
+      "path": "study.md",
+      "sha256": "21d154f522fd95acd288fc275608211540c2b5f6798f63089a4e07292fb78ed2"
+    },
+    {
+      "path": "verify.py",
+      "sha256": "b8e0ffb3f155f55d982c63eb0f89399ceeb041022b04e5ec706f4388edfcf675"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "2011 calibration flowers",
+      "value": 48,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "later measured flowers",
+      "value": 121,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "later recorded flowers",
+      "value": 125,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2011 pooled median in grains",
+      "value": 22.0,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2011 retained-nectar median in grains",
+      "value": 38,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2011 extracted-nectar median in grains",
+      "value": 8,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "MAE for published median",
+      "value": 60.431974204285424,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "MAE for pooled local median",
+      "value": 60.23710214270855,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "MAE for protocol-specific local medians",
+      "value": 57.26274183482421,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "protocol minus pooled MAE",
+      "value": -2.9743603078843392,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "retained-nectar protocol minus pooled MAE",
+      "value": -6.952153110047853,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "extracted-nectar protocol minus pooled MAE",
+      "value": 1.0034324942791741,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "full cohort lower bound on protocol minus pooled MAE",
+      "value": -3.2763339920948615,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "full cohort upper bound on protocol minus pooled MAE",
+      "value": -2.5263339920948615,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    }
+  ]
+}

@@ -1,0 +1,441 @@
+{
+  "field_support": {
+    "2011": {
+      "rows": 48,
+      "known_pollen": 48,
+      "dated": 44,
+      "dates": [
+        "2011-07-06",
+        "2011-07-07",
+        "2011-07-11",
+        "2011-07-12",
+        "2011-07-13",
+        "2011-07-15"
+      ],
+      "protocol_n": {
+        "control": 23,
+        "extracted": 25
+      },
+      "farms": [
+        "A"
+      ]
+    },
+    "2012": {
+      "rows": 80,
+      "known_pollen": 76,
+      "dated": 0,
+      "dates": [],
+      "protocol_n": {
+        "control": 40,
+        "extracted": 40
+      },
+      "farms": [
+        "C"
+      ]
+    },
+    "2013": {
+      "rows": 45,
+      "known_pollen": 45,
+      "dated": 45,
+      "dates": [
+        "2013-08-08",
+        "2013-08-09",
+        "2013-08-14"
+      ],
+      "protocol_n": {
+        "extracted": 23,
+        "control": 22
+      },
+      "farms": [
+        "A"
+      ]
+    }
+  },
+  "frozen": {
+    "external": 21,
+    "local_pooled": 22.0,
+    "local_protocol": {
+      "control": 38,
+      "extracted": 8
+    }
+  },
+  "holdout": {
+    "equal_year_and_protocol": {
+      "external": 60.431974204285424,
+      "local_pooled": 60.23710214270855,
+      "local_protocol": 57.26274183482421,
+      "protocol_minus_pooled": -2.9743603078843392,
+      "protocol_minus_external": -3.1692323694612057,
+      "pooled_minus_external": -0.19487206157686643
+    },
+    "by_year": {
+      "2012": {
+        "external": 50.76315789473684,
+        "local_pooled": 50.578947368421055,
+        "local_protocol": 47.6578947368421,
+        "protocol_minus_pooled": -2.9210526315789522,
+        "protocol_minus_external": -3.10526315789474,
+        "pooled_minus_external": -0.1842105263157876
+      },
+      "2013": {
+        "external": 70.100790513834,
+        "local_pooled": 69.89525691699605,
+        "local_protocol": 66.86758893280633,
+        "protocol_minus_pooled": -3.0276679841897263,
+        "protocol_minus_external": -3.2332015810276715,
+        "pooled_minus_external": -0.20553359683794525
+      }
+    },
+    "by_protocol": {
+      "control": {
+        "external": 80.10765550239235,
+        "local_pooled": 79.61722488038278,
+        "local_protocol": 72.66507177033492,
+        "protocol_minus_pooled": -6.952153110047853,
+        "protocol_minus_external": -7.442583732057422,
+        "pooled_minus_external": -0.4904306220095691
+      },
+      "extracted": {
+        "external": 40.75629290617849,
+        "local_pooled": 40.85697940503432,
+        "local_protocol": 41.860411899313505,
+        "protocol_minus_pooled": 1.0034324942791741,
+        "protocol_minus_external": 1.1041189931350104,
+        "pooled_minus_external": 0.10068649885583625
+      }
+    },
+    "flower_weighted": {
+      "external": 57.78512396694215,
+      "local_pooled": 57.59504132231405,
+      "local_protocol": 54.66942148760331,
+      "protocol_minus_pooled": -2.9256198347107443,
+      "protocol_minus_external": -3.115702479338843,
+      "pooled_minus_external": -0.19008264462809876
+    },
+    "cells": [
+      {
+        "year": 2012,
+        "farm": "C",
+        "protocol": "control",
+        "observed_n": 38,
+        "missing_n": 2,
+        "observed_median": 58.0,
+        "cell_median_mae": 59.36842105263158,
+        "external": 69.57894736842105,
+        "local_pooled": 69.05263157894737,
+        "local_protocol": 62.421052631578945,
+        "protocol_minus_pooled": -6.631578947368425,
+        "protocol_minus_external": -7.15789473684211,
+        "pooled_minus_external": -0.526315789473685,
+        "external_forecast": 21,
+        "external_below": 9,
+        "external_equal": 0,
+        "external_above": 29,
+        "local_pooled_forecast": 22.0,
+        "local_pooled_below": 9,
+        "local_pooled_equal": 0,
+        "local_pooled_above": 29,
+        "local_protocol_forecast": 38,
+        "local_protocol_below": 14,
+        "local_protocol_equal": 0,
+        "local_protocol_above": 24
+      },
+      {
+        "year": 2012,
+        "farm": "C",
+        "protocol": "extracted",
+        "observed_n": 38,
+        "missing_n": 2,
+        "observed_median": 14.5,
+        "cell_median_mae": 31.57894736842105,
+        "external": 31.94736842105263,
+        "local_pooled": 32.10526315789474,
+        "local_protocol": 32.89473684210526,
+        "protocol_minus_pooled": 0.7894736842105203,
+        "protocol_minus_external": 0.9473684210526301,
+        "pooled_minus_external": 0.15789473684210975,
+        "external_forecast": 21,
+        "external_below": 21,
+        "external_equal": 1,
+        "external_above": 16,
+        "local_pooled_forecast": 22.0,
+        "local_pooled_below": 22,
+        "local_pooled_equal": 0,
+        "local_pooled_above": 16,
+        "local_protocol_forecast": 8,
+        "local_protocol_below": 10,
+        "local_protocol_equal": 1,
+        "local_protocol_above": 27
+      },
+      {
+        "year": 2013,
+        "farm": "A",
+        "protocol": "control",
+        "observed_n": 22,
+        "missing_n": 0,
+        "observed_median": 96.0,
+        "cell_median_mae": 74.0909090909091,
+        "external": 90.63636363636364,
+        "local_pooled": 90.18181818181819,
+        "local_protocol": 82.9090909090909,
+        "protocol_minus_pooled": -7.2727272727272805,
+        "protocol_minus_external": -7.727272727272734,
+        "pooled_minus_external": -0.45454545454545325,
+        "external_forecast": 21,
+        "external_below": 6,
+        "external_equal": 0,
+        "external_above": 16,
+        "local_pooled_forecast": 22.0,
+        "local_pooled_below": 6,
+        "local_pooled_equal": 0,
+        "local_pooled_above": 16,
+        "local_protocol_forecast": 38,
+        "local_protocol_below": 6,
+        "local_protocol_equal": 0,
+        "local_protocol_above": 16
+      },
+      {
+        "year": 2013,
+        "farm": "A",
+        "protocol": "extracted",
+        "observed_n": 23,
+        "missing_n": 0,
+        "observed_median": 20,
+        "cell_median_mae": 49.52173913043478,
+        "external": 49.56521739130435,
+        "local_pooled": 49.608695652173914,
+        "local_protocol": 50.82608695652174,
+        "protocol_minus_pooled": 1.217391304347828,
+        "protocol_minus_external": 1.2608695652173907,
+        "pooled_minus_external": 0.043478260869562746,
+        "external_forecast": 21,
+        "external_below": 12,
+        "external_equal": 0,
+        "external_above": 11,
+        "local_pooled_forecast": 22.0,
+        "local_pooled_below": 12,
+        "local_pooled_equal": 0,
+        "local_pooled_above": 11,
+        "local_protocol_forecast": 8,
+        "local_protocol_below": 8,
+        "local_protocol_equal": 0,
+        "local_protocol_above": 15
+      }
+    ]
+  },
+  "full_cohort_difference_bounds": {
+    "local_pooled": {
+      "lower": -3.2763339920948615,
+      "upper": -2.5263339920948615,
+      "by_cell": {
+        "2012/control": {
+          "lower": -7.1,
+          "upper": -5.5
+        },
+        "2012/extracted": {
+          "lower": 0.05,
+          "upper": 1.45
+        },
+        "2013/control": {
+          "lower": -7.2727272727272725,
+          "upper": -7.2727272727272725
+        },
+        "2013/extracted": {
+          "lower": 1.2173913043478262,
+          "upper": 1.2173913043478262
+        }
+      }
+    },
+    "external": {
+      "lower": -3.466600790513834,
+      "upper": -2.716600790513834,
+      "by_cell": {
+        "2012/control": {
+          "lower": -7.65,
+          "upper": -5.95
+        },
+        "2012/extracted": {
+          "lower": 0.25,
+          "upper": 1.55
+        },
+        "2013/control": {
+          "lower": -7.7272727272727275,
+          "upper": -7.7272727272727275
+        },
+        "2013/extracted": {
+          "lower": 1.2608695652173914,
+          "upper": 1.2608695652173914
+        }
+      }
+    }
+  },
+  "sensitivity": {
+    "omit_one_training_date": {
+      "2011-07-06": {
+        "training_n": 46,
+        "frozen": {
+          "external": 21,
+          "local_pooled": 22.0,
+          "local_protocol": {
+            "control": 44,
+            "extracted": 8
+          }
+        },
+        "mae": {
+          "external": 60.431974204285424,
+          "local_pooled": 60.23710214270855,
+          "local_protocol": 56.23881838984814,
+          "protocol_minus_pooled": -3.998283752860413,
+          "protocol_minus_external": -4.193155814437279,
+          "pooled_minus_external": -0.19487206157686643
+        }
+      },
+      "2011-07-07": {
+        "training_n": 46,
+        "frozen": {
+          "external": 21,
+          "local_pooled": 20.0,
+          "local_protocol": {
+            "control": 38.0,
+            "extracted": 7.5
+          }
+        },
+        "mae": {
+          "external": 60.431974204285424,
+          "local_pooled": 60.640004160599126,
+          "local_protocol": 57.359995839400874,
+          "protocol_minus_pooled": -3.280008321198255,
+          "protocol_minus_external": -3.071978364884547,
+          "pooled_minus_external": 0.20802995631370802
+        }
+      },
+      "2011-07-11": {
+        "training_n": 42,
+        "frozen": {
+          "external": 21,
+          "local_pooled": 15.5,
+          "local_protocol": {
+            "control": 31,
+            "extracted": 8
+          }
+        },
+        "mae": {
+          "external": 60.431974204285424,
+          "local_pooled": 61.885687539005616,
+          "local_protocol": 58.6634595381735,
+          "protocol_minus_pooled": -3.2222280008321187,
+          "protocol_minus_external": -1.7685146661119227,
+          "pooled_minus_external": 1.453713334720196
+        }
+      },
+      "2011-07-12": {
+        "training_n": 39,
+        "frozen": {
+          "external": 21,
+          "local_pooled": 21,
+          "local_protocol": {
+            "control": 38,
+            "extracted": 7.0
+          }
+        },
+        "mae": {
+          "external": 60.431974204285424,
+          "local_pooled": 60.431974204285424,
+          "local_protocol": 57.45724984397753,
+          "protocol_minus_pooled": -2.974724360307887,
+          "protocol_minus_external": -2.974724360307887,
+          "pooled_minus_external": 0.0
+        }
+      },
+      "2011-07-13": {
+        "training_n": 34,
+        "frozen": {
+          "external": 21,
+          "local_pooled": 19.5,
+          "local_protocol": {
+            "control": 41.0,
+            "extracted": 7.0
+          }
+        },
+        "mae": {
+          "external": 60.431974204285424,
+          "local_pooled": 60.77462554607863,
+          "local_protocol": 56.91897233201581,
+          "protocol_minus_pooled": -3.855653214062822,
+          "protocol_minus_external": -3.5130018722696086,
+          "pooled_minus_external": 0.3426513417932133
+        }
+      },
+      "2011-07-15": {
+        "training_n": 37,
+        "frozen": {
+          "external": 21,
+          "local_pooled": 31,
+          "local_protocol": {
+            "control": 38,
+            "extracted": 15.5
+          }
+        },
+        "mae": {
+          "external": 60.431974204285424,
+          "local_pooled": 59.01586228416892,
+          "local_protocol": 56.66319950072811,
+          "protocol_minus_pooled": -2.352662783440816,
+          "protocol_minus_external": -3.768774703557315,
+          "pooled_minus_external": -1.4161119201164993
+        }
+      }
+    },
+    "omit_undated_training": {
+      "training_n": 44,
+      "frozen": {
+        "external": 21,
+        "local_pooled": 20.0,
+        "local_protocol": {
+          "control": 41.0,
+          "extracted": 7.5
+        }
+      },
+      "mae": {
+        "external": 60.431974204285424,
+        "local_pooled": 60.640004160599126,
+        "local_protocol": 56.82171832743914,
+        "protocol_minus_pooled": -3.818285833159977,
+        "protocol_minus_external": -3.610255876846269,
+        "pooled_minus_external": 0.20802995631370802
+      }
+    },
+    "shared_training_dates": [
+      "2011-07-07",
+      "2011-07-12",
+      "2011-07-13"
+    ],
+    "shared_training_dates_only": {
+      "training_n": 25,
+      "frozen": {
+        "external": 21,
+        "local_pooled": 30,
+        "local_protocol": {
+          "control": 37.5,
+          "extracted": 16
+        }
+      },
+      "mae": {
+        "external": 60.431974204285424,
+        "local_pooled": 59.07972748075723,
+        "local_protocol": 56.75405658414812,
+        "protocol_minus_pooled": -2.3256708966091084,
+        "protocol_minus_external": -3.6779176201372996,
+        "pooled_minus_external": -1.3522467235281912
+      }
+    },
+    "date_balanced_2013": {
+      "external": 69.48452380952381,
+      "local_pooled": 69.26190476190476,
+      "local_protocol": 66.11428571428571,
+      "protocol_minus_pooled": -3.1476190476190467,
+      "protocol_minus_external": -3.3702380952380944,
+      "pooled_minus_external": -0.22261904761904816
+    }
+  }
+}

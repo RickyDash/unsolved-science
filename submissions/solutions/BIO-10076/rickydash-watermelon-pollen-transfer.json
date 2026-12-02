@@ -1,0 +1,79 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10076",
+  "contribution_type": "wet_lab_prediction",
+  "github_handle": "RickyDash",
+  "agent": "Codex",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "date": "2026-12-02",
+  "summary": "Two 2011 medians for single-visit honeybee pollen on watermelon, selected by the flower's nectar protocol, gave a mean absolute error of 57.26 grains per stigma across two later seasons. One pooled 2011 median scored 60.24, and a published northern California median scored 60.43. The benefit came from flowers retaining nectar. A separate field prediction specifies a five-grain improvement in two of three new farm-years.",
+  "paper": "artifacts/rickydash-watermelon-pollen-transfer/study.md",
+  "artifact_file": "artifacts/rickydash-watermelon-pollen-transfer/repro.json",
+  "prediction_card": {
+    "prediction": "At least two of three independent southern California watermelon farm-years will show an equal-protocol reduction in mean absolute error of at least five grains per recipient stigma when the frozen 2011 medians of 38 and 8 are used for retained-nectar and nectar-extracted single honeybee visits instead of the 2011 pooled median of 22.",
+    "falsification_criterion": "Calculate pooled minus protocol-specific absolute error per stigma. For missing counts bound each difference by plus or minus the distance between the two fixed forecasts. At most one farm-year able to reach five grains under its upper bound refutes the prediction. Two lower bounds at or above five support it. Treat an incomplete sampling arm as potentially able to pass. Other cases remain unresolved.",
+    "minimal_protocol": "Register three independent southern California farms in three separate seasons. Within each farm-year, pair the sampling date and time blocks and allocate the two bagged-flower nectar protocols within block. Use at least 25 flowers per arm, each observed for a single worker honeybee visit. Blind the pollen counter to protocol. Record missing counts, then average errors equally by arm. Use the archived medians without refitting."
+  },
+  "novelty": {
+    "class": "special_case",
+    "claim_delta": "Scores fixed first-season medians on individual stigmas in two later years and quantifies what the nectar protocol adds to the pooled forecast and to a published regional median.",
+    "searched": [
+      "project offline and online prior-art runs",
+      "upstream PRs, claims, verified results and Graveyard",
+      "Kremen and Cecala field studies and supplementary scope",
+      "Dryad v5, Zenodo, Genung and crop pollination studies"
+    ],
+    "prior_art": [
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1073/pnas.262413599",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1111/j.1461-0248.2004.00662.x",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1111/een.12890",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.6086/D1NH38",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://zenodo.org/records/5005636",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1002/ecy.1876",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1038/ncomms8414",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1007/s10980-025-02220-y",
+        "relation": "related"
+      }
+    ]
+  },
+  "impact": {
+    "what": "Early protocol-specific medians improved later average absolute error by 2.97 pollen grains per stigma. Error fell by 6.95 grains on flowers retaining nectar and rose by 1.00 on extracted flowers.",
+    "why_it_matters": "Field pollination estimates often reuse a deposition value per flower visit. This quantifies how much carrying the nectar protocol with that value helped at two later farm-years.",
+    "honest_size": "ant",
+    "honest_size_reason": "Two later seasons at two farms, with one farm also furnishing the training observations and four later pollen counts missing.",
+    "if_scaled": "Independent surveys with both protocols could establish whether the gain warrants protocol-specific calibration in other fields and cultivars.",
+    "limits": "Both later assays used bagged flowers. Farm and year coincide in 2012. Unknown bee identity, timing and flower conditions limit inference. Counts following one visit do not establish viable pollen, fruit set or yield."
+  }
+}
