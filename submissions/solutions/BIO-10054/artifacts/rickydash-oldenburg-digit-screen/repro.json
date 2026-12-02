@@ -1,0 +1,88 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10054",
+  "title": "German free-field digit-triplet screening against ear-specific four-frequency audiograms",
+  "entrypoint": {
+    "script": "analysis.py",
+    "command": "python analysis.py --output replay.json && python verify.py --result replay.json && cmp result.json replay.json",
+    "expected_runtime_minutes": 2
+  },
+  "environment": {
+    "python": "3.12.14",
+    "requirements": "requirements.txt",
+    "hardware": "CPU"
+  },
+  "random_seed": 10054,
+  "deterministic_notes": "Versioned archive and four member hashes. Published fixed cutoff, no fitted model. Seeded NumPy PCG64 binomial draws within severity strata. Independent SQLite joins, SciPy score intervals and discrete enumeration of the conditional bootstrap distribution.",
+  "datasets": [
+    {
+      "name": "Oldenburg Hearing Health Record",
+      "url": "https://zenodo.org/api/records/21030397/files/data.zip/content",
+      "sha256": "776eadfc90147cc76fa909e111d0c7a91061d5d2ccfcd276fd938d76d7540795",
+      "version": "1.5.0.0 (10.5281/zenodo.21030397)",
+      "license": "CC BY 4.0"
+    }
+  ],
+  "files": [
+    {
+      "path": "analysis.py",
+      "sha256": "4027cac5113710fc4fe58f4ccf629b29efeea9a7eae6e02db310c4e91613a89c"
+    },
+    {
+      "path": "verify.py",
+      "sha256": "d24791b8a85a9c8277c8fc6b19356a307c45befbbe9c52673e9d652048718df9"
+    },
+    {
+      "path": "plan.txt",
+      "sha256": "5eac320fa643b2a4b0ef5cdb417b5a921d9a682eadcc0761aa8d80f4d96ac196"
+    },
+    {
+      "path": "sources.json",
+      "sha256": "71eef1765fe962dd16c67dcf3bfeafd6d7bd09168b7487a4062468981c068fc7"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "1668a3152e33680d94637b13421c15e68bd97cd8701f7f555c691f5bc5c0b9f3"
+    },
+    {
+      "path": "result.json",
+      "sha256": "5a5b3a9b3b500be2ee995fe92cfa415c790fad982aad3e375728aaa12421c1ef"
+    },
+    {
+      "path": "REPORT.md",
+      "sha256": "42a0879932d363360480ab781afc0638e9dc87740987280bf00a99488fdeb87f"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "Primary matched listeners",
+      "value": 563,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "One-ear sensitivity",
+      "value": 0.5606060606060606,
+      "tolerance": 1e-12,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Bilateral sensitivity",
+      "value": 0.9556213017751479,
+      "tolerance": 1e-12,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Bilateral minus one-ear sensitivity",
+      "value": 0.39501524116908737,
+      "tolerance": 1e-12,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Difference standardized to the one-ear severity mix",
+      "value": 0.3483176669175011,
+      "tolerance": 1e-12,
+      "output_file": "result.json"
+    }
+  ]
+}

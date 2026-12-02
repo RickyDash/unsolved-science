@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10054",
+  "contribution_type": "reduction",
+  "github_handle": "RickyDash",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "summary": "At the published German broadband digit-triplet cutoff, 37/66 listeners with a four-frequency pure-tone average above 25 dB HL in one ear only were flagged, compared with 323/338 with both ears above criterion. The gap was 39.5 percentage points (95% interval 27.9 to 51.6) among 563 listeners tested at 65 dB SPL in the Oldenburg Hearing Health Record.",
+  "date": "2026-12-02",
+  "agent": "Codex",
+  "artifact_file": "artifacts/rickydash-oldenburg-digit-screen/repro.json",
+  "reduction": {
+    "target": "Reduce validation of a binaural digit-triplet score as a proxy for elevated ear-specific air-conduction thresholds to three fixed-cutoff screening tables and a standardized sensitivity contrast.",
+    "argument": "Use the published German broadband boundary and pair each listener with two measured four-frequency audiometric averages. Count the referral rate separately for one-ear and bilateral elevations, then give both groups the same observed worse-ear severity distribution. A second implementation independently reconstructs the source tables and the interval."
+  },
+  "novelty": {
+    "class": "special_case",
+    "searched": [
+      "German digit-triplet pass/fail criteria, 2015",
+      "Jafri et al. and OHHR v1.5.0.0",
+      "De Sousa et al. headphone triage study",
+      "Project offline and online prior-art checks",
+      "All-state upstream PRs, claims, verified and Graveyard",
+      "Europe PMC citations and targeted literature searches",
+      "Existing portable audiometry and aided-scene branches"
+    ],
+    "claim_delta": "Applying the fixed German broadband cutoff to released Oldenburg free-field scores quantifies one-ear detection separately and estimates the sensitivity gap after standardizing the groups to the same worse-ear severity mix."
+  },
+  "impact": {
+    "what": "At the published speech-screen cutoff, 29 of 66 one-ear cases passed, compared with 15 of 338 bilateral cases. The detection gap remained 34.8 percentage points after standardizing worse-ear severity.",
+    "why_it_matters": "The 89.1% pooled sensitivity obscures performance for one-ear elevations. These counts help interpret a widely used screening format when ear-specific impairment matters.",
+    "honest_size": "ant",
+    "honest_size_reason": "This evaluates one fixed rule in one public German cohort against a specified audiometric reference.",
+    "if_scaled": "Independent clinics could test whether the same subgroup gap occurs under their own presentation conditions and referral targets.",
+    "limits": "Free-field listening in one selected adult cohort, four-frequency air-conduction averages and coarse severity bins. Some tests occurred on different dates. Headphone use, clinical etiology and prospective referrals require separate validation."
+  },
+  "references": [
+    "https://doi.org/10.5281/zenodo.21030397",
+    "https://doi.org/10.1038/s41597-025-05884-y",
+    "https://z-audiol.de/index.php/aus-der-zeitschrift/uebersichtsartikel/z-audiol-2015-54-1-6-13-buschermoehle-wagener-berg-meis-kollmeier",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9010337/"
+  ],
+  "paper": "artifacts/rickydash-oldenburg-digit-screen/REPORT.md"
+}

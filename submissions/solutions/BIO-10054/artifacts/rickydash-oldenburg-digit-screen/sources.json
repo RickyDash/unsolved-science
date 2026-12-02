@@ -1,0 +1,28 @@
+{
+  "record_doi": "10.5281/zenodo.21030397",
+  "version": "1.5.0.0",
+  "release_date": "2026-06-29",
+  "license": "CC BY 4.0",
+  "credit": "Jafri and colleagues, Oldenburg Hearing Health Record, collected at Hörzentrum Oldenburg, 2013–2015.",
+  "archive_url": "https://zenodo.org/api/records/21030397/files/data.zip/content",
+  "archive_sha256": "776eadfc90147cc76fa909e111d0c7a91061d5d2ccfcd276fd938d76d7540795",
+  "archive_md5_as_deposited": "ad16209672fc92843f6cedb0e9277b6f",
+  "archive_bytes": 10771907,
+  "members_sha256": {
+    "data/data/audiogram.json": "66708c8b06bf48efcd74350040551ac992a119217d7fde74fe10afcb1ade7a02",
+    "data/data/audiogram_line.json": "54b038668ee764e6a79f94abe9270525cada9920bdb0c783b576382add437001",
+    "data/data/audiogram_point.json": "911c57b5b7e66641407810ddb4bd805c8fa59e94a9d2fac4496162dced4636b8",
+    "data/data/digit_triplets_test.json": "0f3f45bb1412e96c9127f31c82c02d4ebadfa1a5744a18f86b8ff99a36d3cfcb"
+  },
+  "documentation": [
+    "data/MethodsDescription.pdf",
+    "data/metadata/digit_triplets_test_schema.json",
+    "data/metadata/audiogram_schema.json",
+    "data/metadata/audiogram_line_schema.json",
+    "data/metadata/audiogram_point_schema.json"
+  ],
+  "cohort_publication": "https://doi.org/10.1038/s41597-025-05884-y",
+  "threshold_publication": "https://z-audiol.de/index.php/aus-der-zeitschrift/uebersichtsartikel/z-audiol-2015-54-1-6-13-buschermoehle-wagener-berg-meis-kollmeier",
+  "alternative_test_context": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9010337/",
+  "project_card_source": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_biology#Cognition_and_psychology"
+}

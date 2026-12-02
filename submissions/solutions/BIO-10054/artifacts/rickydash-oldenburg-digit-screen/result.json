@@ -1,0 +1,452 @@
+{
+  "complete_by_noise_db_spl": {
+    "65": 563,
+    "80": 11
+  },
+  "flow": {
+    "audiogram_listeners": 581,
+    "audiogram_only": 0,
+    "complete": 574,
+    "incomplete_bilateral_reference": 7,
+    "screen_listeners": 581
+  },
+  "primary": {
+    "both_minus_one": {
+      "difference": 0.39501524116908737,
+      "interval95": [
+        0.27859741662942805,
+        0.5160382536206357
+      ]
+    },
+    "n": 563,
+    "score_ties": 0,
+    "sensitivity_both": {
+      "count": 323,
+      "interval95": [
+        0.9280782420758211,
+        0.9729242315929887
+      ],
+      "rate": 0.9556213017751479,
+      "total": 338
+    },
+    "sensitivity_either": {
+      "count": 360,
+      "interval95": [
+        0.8569476519490076,
+        0.9178632290088504
+      ],
+      "rate": 0.8910891089108911,
+      "total": 404
+    },
+    "sensitivity_one": {
+      "count": 37,
+      "interval95": [
+        0.4408263537999137,
+        0.6737187908045056
+      ],
+      "rate": 0.5606060606060606,
+      "total": 66
+    },
+    "specificity_better_ear_definition": {
+      "count": 162,
+      "interval95": [
+        0.6580162456574198,
+        0.7745976719001072
+      ],
+      "rate": 0.72,
+      "total": 225
+    },
+    "specificity_neither": {
+      "count": 133,
+      "interval95": [
+        0.7711842443948407,
+        0.8858965799535734
+      ],
+      "rate": 0.8364779874213837,
+      "total": 159
+    }
+  },
+  "primary_date_gap_days": {
+    "maximum": 573,
+    "median": 0,
+    "same_day": 428,
+    "within_30_days": 440
+  },
+  "sensitivity_checks": {
+    "boundary_minus_5_1": {
+      "both_minus_one": {
+        "difference": 0.6228258920566614,
+        "interval95": [
+          0.5233816459371259,
+          0.6827394196470451
+        ]
+      },
+      "n": 563,
+      "score_ties": 0,
+      "sensitivity_both": {
+        "count": 231,
+        "interval95": [
+          0.6320196146463175,
+          0.73072164098658
+        ],
+        "rate": 0.6834319526627219,
+        "total": 338
+      },
+      "sensitivity_either": {
+        "count": 235,
+        "interval95": [
+          0.5330337661143322,
+          0.6287938229464861
+        ],
+        "rate": 0.5816831683168316,
+        "total": 404
+      },
+      "sensitivity_one": {
+        "count": 4,
+        "interval95": [
+          0.023818614832318348,
+          0.1457290867856422
+        ],
+        "rate": 0.06060606060606061,
+        "total": 66
+      },
+      "specificity_better_ear_definition": {
+        "count": 221,
+        "interval95": [
+          0.955189350178653,
+          0.9930653984070377
+        ],
+        "rate": 0.9822222222222222,
+        "total": 225
+      },
+      "specificity_neither": {
+        "count": 159,
+        "interval95": [
+          0.9764098230971759,
+          1.0
+        ],
+        "rate": 1.0,
+        "total": 159
+      }
+    },
+    "include_80_db_spl": {
+      "both_minus_one": {
+        "difference": 0.3964139967005297,
+        "interval95": [
+          0.2801894077294754,
+          0.5173610182373742
+        ]
+      },
+      "n": 574,
+      "score_ties": 0,
+      "sensitivity_both": {
+        "count": 334,
+        "interval95": [
+          0.9303055416167205,
+          0.9737832269372844
+        ],
+        "rate": 0.9570200573065902,
+        "total": 349
+      },
+      "sensitivity_either": {
+        "count": 371,
+        "interval95": [
+          0.8606577697933618,
+          0.9200672351302518
+        ],
+        "rate": 0.8939759036144578,
+        "total": 415
+      },
+      "sensitivity_one": {
+        "count": 37,
+        "interval95": [
+          0.4408263537999137,
+          0.6737187908045056
+        ],
+        "rate": 0.5606060606060606,
+        "total": 66
+      },
+      "specificity_better_ear_definition": {
+        "count": 162,
+        "interval95": [
+          0.6580162456574198,
+          0.7745976719001072
+        ],
+        "rate": 0.72,
+        "total": 225
+      },
+      "specificity_neither": {
+        "count": 133,
+        "interval95": [
+          0.7711842443948407,
+          0.8858965799535734
+        ],
+        "rate": 0.8364779874213837,
+        "total": 159
+      }
+    },
+    "pta_above_20": {
+      "both_minus_one": {
+        "difference": 0.5620222544750846,
+        "interval95": [
+          0.42387137899124355,
+          0.6797472305443656
+        ]
+      },
+      "n": 563,
+      "score_ties": 0,
+      "sensitivity_both": {
+        "count": 359,
+        "interval95": [
+          0.8893834479298208,
+          0.9434389801155971
+        ],
+        "rate": 0.9205128205128205,
+        "total": 390
+      },
+      "sensitivity_either": {
+        "count": 378,
+        "interval95": [
+          0.8172885243144814,
+          0.8831836315729129
+        ],
+        "rate": 0.8532731376975169,
+        "total": 443
+      },
+      "sensitivity_one": {
+        "count": 19,
+        "interval95": [
+          0.2430195255280877,
+          0.49308858444640535
+        ],
+        "rate": 0.3584905660377358,
+        "total": 53
+      },
+      "specificity_better_ear_definition": {
+        "count": 146,
+        "interval95": [
+          0.7824508622659807,
+          0.8904682642418953
+        ],
+        "rate": 0.8439306358381503,
+        "total": 173
+      },
+      "specificity_neither": {
+        "count": 112,
+        "interval95": [
+          0.8739486959646967,
+          0.9658346931390938
+        ],
+        "rate": 0.9333333333333333,
+        "total": 120
+      }
+    },
+    "same_recorded_day": {
+      "both_minus_one": {
+        "difference": 0.34212448860315603,
+        "interval95": [
+          0.2197632956935911,
+          0.4718591454928641
+        ]
+      },
+      "n": 428,
+      "score_ties": 0,
+      "sensitivity_both": {
+        "count": 217,
+        "interval95": [
+          0.8960774639405118,
+          0.9604301281091829
+        ],
+        "rate": 0.9353448275862069,
+        "total": 232
+      },
+      "sensitivity_either": {
+        "count": 252,
+        "interval95": [
+          0.8220338019367782,
+          0.9003883460608496
+        ],
+        "rate": 0.865979381443299,
+        "total": 291
+      },
+      "sensitivity_one": {
+        "count": 35,
+        "interval95": [
+          0.46593401255337397,
+          0.7091096641280723
+        ],
+        "rate": 0.5932203389830508,
+        "total": 59
+      },
+      "specificity_better_ear_definition": {
+        "count": 138,
+        "interval95": [
+          0.6367519055263463,
+          0.7635654283847279
+        ],
+        "rate": 0.7040816326530612,
+        "total": 196
+      },
+      "specificity_neither": {
+        "count": 114,
+        "interval95": [
+          0.7606696681246771,
+          0.8854468998374064
+        ],
+        "rate": 0.8321167883211679,
+        "total": 137
+      }
+    },
+    "strictly_above_minus_7_1": {
+      "both_minus_one": {
+        "difference": 0.39501524116908737,
+        "interval95": [
+          0.27859741662942805,
+          0.5160382536206357
+        ]
+      },
+      "n": 563,
+      "score_ties": 0,
+      "sensitivity_both": {
+        "count": 323,
+        "interval95": [
+          0.9280782420758211,
+          0.9729242315929887
+        ],
+        "rate": 0.9556213017751479,
+        "total": 338
+      },
+      "sensitivity_either": {
+        "count": 360,
+        "interval95": [
+          0.8569476519490076,
+          0.9178632290088504
+        ],
+        "rate": 0.8910891089108911,
+        "total": 404
+      },
+      "sensitivity_one": {
+        "count": 37,
+        "interval95": [
+          0.4408263537999137,
+          0.6737187908045056
+        ],
+        "rate": 0.5606060606060606,
+        "total": 66
+      },
+      "specificity_better_ear_definition": {
+        "count": 162,
+        "interval95": [
+          0.6580162456574198,
+          0.7745976719001072
+        ],
+        "rate": 0.72,
+        "total": 225
+      },
+      "specificity_neither": {
+        "count": 133,
+        "interval95": [
+          0.7711842443948407,
+          0.8858965799535734
+        ],
+        "rate": 0.8364779874213837,
+        "total": 159
+      }
+    }
+  },
+  "units": {
+    "PTA": "dB HL",
+    "SRT": "dB SNR",
+    "noise": "dB SPL",
+    "rates": "proportions"
+  },
+  "worse_ear_severity": {
+    "both_minus_one": 0.3483176669175011,
+    "cells": {
+      "25_to_40": {
+        "both": {
+          "count": 98,
+          "interval95": [
+            0.8098857474187109,
+            0.9302650733115743
+          ],
+          "rate": 0.8828828828828829,
+          "total": 111
+        },
+        "one": {
+          "count": 30,
+          "interval95": [
+            0.46181437747589366,
+            0.7239161026974346
+          ],
+          "rate": 0.6,
+          "total": 50
+        }
+      },
+      "40_to_55": {
+        "both": {
+          "count": 141,
+          "interval95": [
+            0.9611907282841454,
+            0.9987557857734521
+          ],
+          "rate": 0.9929577464788732,
+          "total": 142
+        },
+        "one": {
+          "count": 2,
+          "interval95": [
+            0.08221892400405678,
+            0.6410655481673806
+          ],
+          "rate": 0.2857142857142857,
+          "total": 7
+        }
+      },
+      "over_55": {
+        "both": {
+          "count": 84,
+          "interval95": [
+            0.9363282911750609,
+            0.9979202128653358
+          ],
+          "rate": 0.9882352941176471,
+          "total": 85
+        },
+        "one": {
+          "count": 5,
+          "interval95": [
+            0.26665129349549316,
+            0.8112214789023353
+          ],
+          "rate": 0.5555555555555556,
+          "total": 9
+        }
+      }
+    },
+    "common_strata": [
+      "25_to_40",
+      "40_to_55",
+      "over_55"
+    ],
+    "conditional_bootstrap95": [
+      0.22263941278025778,
+      0.4733525589873974
+    ],
+    "one_ear_weights": {
+      "25_to_40": 0.7575757575757576,
+      "40_to_55": 0.10606060606060606,
+      "over_55": 0.13636363636363635
+    },
+    "replicates": 20000,
+    "retained": {
+      "both": 338,
+      "one": 66
+    },
+    "seed": 10054,
+    "standardized_sensitivity": {
+      "both": 0.9089237275235618,
+      "one": 0.5606060606060607
+    }
+  }
+}
