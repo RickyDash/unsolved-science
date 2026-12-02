@@ -1,0 +1,154 @@
+{
+  "available_people": 76,
+  "conditions_in_order": [
+    "S0N0",
+    "S0N90",
+    "LivingRoom1",
+    "LivingRoom2",
+    "Pub",
+    "Underground"
+  ],
+  "only_unaided": 45,
+  "published_SQL": {
+    "all_four_95_percent": [
+      7.45198973,
+      37.47321661
+    ],
+    "all_four_inside": 6,
+    "average_participant_coverage_percent": 54.83870968,
+    "benefit_correlations": [
+      [
+        1.0,
+        0.67961817,
+        0.7138916,
+        0.75425313,
+        0.80541096,
+        0.75188285
+      ],
+      [
+        0.67961817,
+        1.0,
+        0.7116268,
+        0.6480015,
+        0.75983479,
+        0.67343129
+      ],
+      [
+        0.7138916,
+        0.7116268,
+        1.0,
+        0.67349995,
+        0.7952919,
+        0.69379092
+      ],
+      [
+        0.75425313,
+        0.6480015,
+        0.67349995,
+        1.0,
+        0.70958818,
+        0.60468201
+      ],
+      [
+        0.80541096,
+        0.75983479,
+        0.7952919,
+        0.70958818,
+        1.0,
+        0.7588654
+      ],
+      [
+        0.75188285,
+        0.67343129,
+        0.69379092,
+        0.60468201,
+        0.7588654,
+        1.0
+      ]
+    ],
+    "counts_above_by_scene": [
+      9,
+      7,
+      6,
+      5
+    ],
+    "counts_below_by_scene": [
+      8,
+      7,
+      6,
+      8
+    ],
+    "counts_inside_by_scene": [
+      14,
+      17,
+      19,
+      18
+    ],
+    "distribution_number_inside": [
+      6,
+      1,
+      11,
+      7,
+      6
+    ],
+    "mean_coverage_bootstrap_95_percent": [
+      43.5483871,
+      66.12903226
+    ],
+    "means_benefit_db": [
+      2.59354839,
+      5.28064516,
+      4.29354839,
+      3.55483871,
+      3.58709677,
+      3.2
+    ],
+    "participants": 31,
+    "people_all_four_within_2db": 21,
+    "rmse_by_scene_db": {
+      "personal_midpoint_fitted": [
+        2.4135163,
+        2.22749129,
+        1.66586032,
+        2.15908239
+      ],
+      "personal_midpoint_with_offset": [
+        2.36994491,
+        2.26690562,
+        1.69057025,
+        2.13495381
+      ],
+      "scene_mean": [
+        3.72249319,
+        3.26640475,
+        2.9191399,
+        3.1116448
+      ]
+    },
+    "rmse_db": {
+      "personal_midpoint_fitted": 2.13444991,
+      "personal_midpoint_with_offset": 2.13140538,
+      "scene_mean": 3.26841195
+    },
+    "rmse_reduction_bootstrap_95_db": [
+      [
+        0.32923373,
+        2.12757223
+      ],
+      [
+        0.29340605,
+        2.00229347
+      ]
+    ],
+    "rmse_reduction_db": [
+      1.13700657,
+      1.13396203
+    ],
+    "scene_observations_inside": 68,
+    "scene_observations_within_2db": 111,
+    "standard_equal": 0,
+    "standard_second_lower": 6,
+    "worst_excursion_median_db": 1.0,
+    "worst_excursion_p90_db": 3.9
+  }
+}

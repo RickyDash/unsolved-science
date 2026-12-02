@@ -1,0 +1,161 @@
+{
+  "full_release_MAT_workbook_different_thresholds": 36,
+  "full_release_max_threshold_difference_db": 3.1,
+  "matched_MAT_Data_and_Param_endpoints": 642,
+  "matched_SQL_and_workbook_nontraining_thresholds": 642,
+  "original_MAT_results": {
+    "all_four_95_percent": [
+      7.45198973,
+      37.47321661
+    ],
+    "all_four_inside": 6,
+    "average_participant_coverage_percent": 54.83870968,
+    "benefit_correlations": [
+      [
+        1.0,
+        0.67652477,
+        0.71634878,
+        0.75425313,
+        0.80378395,
+        0.75188285
+      ],
+      [
+        0.67652477,
+        1.0,
+        0.70567165,
+        0.64897745,
+        0.75872619,
+        0.67302397
+      ],
+      [
+        0.71634878,
+        0.70567165,
+        1.0,
+        0.67230582,
+        0.7914985,
+        0.694618
+      ],
+      [
+        0.75425313,
+        0.64897745,
+        0.67230582,
+        1.0,
+        0.71131664,
+        0.60468201
+      ],
+      [
+        0.80378395,
+        0.75872619,
+        0.7914985,
+        0.71131664,
+        1.0,
+        0.75842498
+      ],
+      [
+        0.75188285,
+        0.67302397,
+        0.694618,
+        0.60468201,
+        0.75842498,
+        1.0
+      ]
+    ],
+    "counts_above_by_scene": [
+      9,
+      7,
+      6,
+      5
+    ],
+    "counts_below_by_scene": [
+      8,
+      7,
+      6,
+      8
+    ],
+    "counts_inside_by_scene": [
+      14,
+      17,
+      19,
+      18
+    ],
+    "distribution_number_inside": [
+      6,
+      1,
+      11,
+      7,
+      6
+    ],
+    "mean_coverage_bootstrap_95_percent": [
+      43.5483871,
+      66.12903226
+    ],
+    "means_benefit_db": [
+      2.59354839,
+      5.31612903,
+      4.27419355,
+      3.55483871,
+      3.59677419,
+      3.2
+    ],
+    "participants": 31,
+    "people_all_four_within_2db": 21,
+    "rmse_by_scene_db": {
+      "personal_midpoint_fitted": [
+        2.41254513,
+        2.21841444,
+        1.67700282,
+        2.15521357
+      ],
+      "personal_midpoint_with_offset": [
+        2.36957919,
+        2.25595631,
+        1.6901167,
+        2.12753509
+      ],
+      "scene_mean": [
+        3.70515257,
+        3.26640475,
+        2.92959231,
+        3.1116448
+      ]
+    },
+    "rmse_db": {
+      "personal_midpoint_fitted": 2.13301551,
+      "personal_midpoint_with_offset": 2.12644918,
+      "scene_mean": 3.26582302
+    },
+    "rmse_reduction_bootstrap_95_db": [
+      [
+        0.34667723,
+        2.12776479
+      ],
+      [
+        0.31010966,
+        2.00057159
+      ]
+    ],
+    "rmse_reduction_db": [
+      1.13937384,
+      1.13280751
+    ],
+    "scene_observations_inside": 68,
+    "scene_observations_within_2db": 111,
+    "standard_equal": 0,
+    "standard_second_lower": 6,
+    "worst_excursion_median_db": 1.0,
+    "worst_excursion_p90_db": 3.9
+  },
+  "own_aid_MAT_workbook_different_thresholds": 10,
+  "own_aid_different_benefits_of_186": 10,
+  "own_aid_different_cells_within_2db_of_124": 0,
+  "own_aid_different_covered_cells_of_124": 0,
+  "own_aid_max_threshold_difference_db": 0.4,
+  "own_aid_paired_input_thresholds": 372,
+  "participants_by_hearing_status": {
+    "hearing_impaired_without_aids": 25,
+    "normal_hearing": 20,
+    "own_hearing_aid": 31
+  },
+  "published_table2_benefit_correlations_matched": 15,
+  "trials_per_session_at_50_percent_target": 20
+}

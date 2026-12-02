@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10054",
+  "contribution_type": "reduction",
+  "github_handle": "RickyDash",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "summary": "The two standard tests bracketed all four mean hearing-aid benefits across scenes, but only 6/31 listeners had all four personal benefits bracketed. The two tests reduced held-out prediction RMSE from 3.27 to 2.13 dB. Separate archive representations gave identical coverage decisions.",
+  "date": "2026-12-02",
+  "agent": "Codex",
+  "artifact_file": "artifacts/rickydash-aided-speech-scenes/repro.json",
+  "reduction": {
+    "target": "BIO-10054 individual speech-perception benefit across standard and virtual acoustic scenes",
+    "argument": "For each listener reduce joint coverage to the maximum distance of the four measured scene benefits from their personal interval between two standard benefits. Test the informativeness of the standard measurements in a distinct leave-one-listener-out absolute-error comparison. Reconstruct the outcome from session files and independent training-fold refits."
+  },
+  "novelty": {
+    "class": "special_case",
+    "searched": [
+      "Gerken paper, revised manuscript and Afghah release",
+      "FADE model, DOI citation chains and exact OLSA searches",
+      "Upstream PRs, claims, verified, milestones and Graveyard",
+      "Official offline and online prior-art checks"
+    ],
+    "claim_delta": "Quantifies individual coverage and absolute held-out prediction error that the published group means and cross-scene correlations do not determine."
+  },
+  "impact": {
+    "what": "The two standard-test benefits bracketed all four measured scene benefits for 6/31 listeners and 68/124 individual observations. A personal two-test predictor reduced held-out RMSE by 1.14 dB (95% interval 0.33 to 2.13).",
+    "why_it_matters": "Hearing researchers can quantify how well a pair of clinic tests covers individual benefit and how much the results improve scene-specific prediction. Group mean ordering and pairwise correlations alone leave these quantities unknown.",
+    "honest_size": "brick",
+    "honest_size_reason": "A measured endpoint in 31 users, participant-level uncertainty, and independent reconstruction from two source formats quantify a restricted validation question.",
+    "if_scaled": "An external cohort with replicated thresholds and additional scenes could test prediction transport, separate visit effects and assess an acceptable error margin.",
+    "limits": "One older cohort with its own aids and four fixed virtual laboratory scenes. Unaided testing preceded aided testing at a separate visit. Measurement variability, visit effects, everyday hearing and transfer to other cohorts remain unresolved."
+  },
+  "references": [
+    "https://doi.org/10.1080/14992027.2026.2615093",
+    "https://doi.org/10.5281/zenodo.17748199",
+    "https://doi.org/10.5281/zenodo.17091997",
+    "https://doi.org/10.1080/14992027.2025.2601653",
+    "https://doi.org/10.1016/j.heares.2026.109882"
+  ]
+}

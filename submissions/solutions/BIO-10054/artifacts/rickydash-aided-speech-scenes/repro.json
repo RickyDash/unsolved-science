@@ -1,0 +1,111 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10054",
+  "title": "Within-person coverage of hearing-aid benefit across virtual listening scenes",
+  "entrypoint": {
+    "script": "scenes.py",
+    "command": "python scenes.py /tmp/aided-scenes-source --fetch --out /tmp/aided-scenes.json",
+    "expected_runtime_minutes": 1
+  },
+  "environment": {
+    "python": "3.12",
+    "requirements": "requirements.txt",
+    "hardware": "CPU. Independent document check uses Poppler pdftotext."
+  },
+  "random_seed": 10054,
+  "deterministic_notes": "Thresholds in the SQL release are fixed-point tenths. Closed participant intervals and positive benefit equal to unaided minus aided thresholds. Equal participant and scene weights. NumPy PCG64 samples 9,999 sets of 31 participants in numeric key order. All copies of the held-out listener are omitted during every refit.",
+  "datasets": [
+    {
+      "name": "sql.zip",
+      "url": "https://zenodo.org/api/records/17091997/files/SQL%20files.zip/content",
+      "sha256": "2a1e1bbb66ab12c50b7999f6e06efad080179a11b6c872f5dd76e744b5610b8a",
+      "version": "A FAIR and Open-Access Database of Audiological Perceptual Measures, Zenodo 17091997",
+      "license": "CC BY 4.0 (versioned Zenodo record)"
+    },
+    {
+      "name": "source.zip",
+      "url": "https://zenodo.org/api/records/17091997/files/Source%20and%20Excel%20files.zip/content",
+      "sha256": "eccde620af388216f5e39b0a1b8f571ebc70b1cbb316f1d3864cf53308650dca",
+      "version": "A FAIR and Open-Access Database of Audiological Perceptual Measures, Zenodo 17091997",
+      "license": "CC BY 4.0 (versioned Zenodo record)"
+    },
+    {
+      "name": "dictionary.zip",
+      "url": "https://zenodo.org/api/records/17091997/files/General%20Information.zip/content",
+      "sha256": "79b76c8a6b4b9c75ade83ff8b6a5ea88463fdc99533f39d7860b5fd2ba4a17fe",
+      "version": "A FAIR and Open-Access Database of Audiological Perceptual Measures, Zenodo 17091997",
+      "license": "CC BY 4.0 (versioned Zenodo record)"
+    },
+    {
+      "name": "study.pdf",
+      "url": "https://zenodo.org/api/records/17748199/files/Perceptual%20measures%20of%20normal-hearing%20and%20hearing-impaired%20listeners%20across%20defined%20virtual%20acoustic%20scenes.pdf/content",
+      "sha256": "f07ea39be6cb28dbadbac3e75cad0733636ec11c585b5cb40745d178f0366f27",
+      "version": "Gerken et al. revised manuscript, Zenodo 17748199, linked to DOI 10.1080/14992027.2026.2615093",
+      "license": "CC BY 4.0 (Zenodo manuscript version)"
+    }
+  ],
+  "files": [
+    {
+      "path": "scenes.py",
+      "sha256": "99d76df40254ee1a101abe8d47efad144cf5b8f04cf0b132733f5068a131b248"
+    },
+    {
+      "path": "crosscheck.py",
+      "sha256": "a321c73bf512512282b76b679841d6500b6ba2e22999ec3e784a7bc6d6b979a0"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "deca955f643ad994d28e2d55a8d1029193dabdb62b5650ee63edbd8762b0126b"
+    },
+    {
+      "path": "result.json",
+      "sha256": "5ef8b8fcaf55a69827ee5412a890cb328aa5a47be7b8e0d37a792d4cadcc1f66"
+    },
+    {
+      "path": "source-check.json",
+      "sha256": "a2aa65ed56a031803699752385d76c7f76e33512e33a70c8e8a7549ca9096e4a"
+    },
+    {
+      "path": "REPORT.md",
+      "sha256": "5b7828eca084cf67f5af2672409baac794dbf37d308f803089773efe3aa8302d"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "Listeners whose two standard gains bracket all four measured scene benefits, of 31",
+      "value": 6,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Listener-scene measurements inside the personal standard-test range, of 124",
+      "value": 68,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Held-out RMSE of the calibrated personal midpoint in dB",
+      "value": 2.13140538,
+      "tolerance": 1e-07,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Held-out RMSE reduction over scene means in dB",
+      "value": 1.13700657,
+      "tolerance": 1e-07,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Workbook thresholds differing from the original session thresholds, of 642",
+      "value": 36,
+      "tolerance": 0,
+      "output_file": "source-check.json"
+    },
+    {
+      "metric": "Within-person coverage decisions changing between source files, of 124",
+      "value": 0,
+      "tolerance": 0,
+      "output_file": "source-check.json"
+    }
+  ]
+}
