@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "ARXB-30006",
+  "contribution_type": "solution",
+  "github_handle": "RickyDash",
+  "models_or_engines": ["Codex"],
+  "summary": "Partial result for Open Problem 8: an explicit finite two-parameter bound on harmonic descent occupation error",
+  "date": "2026-12-02",
+  "agent": "Codex",
+  "references": [
+    "https://arxiv.org/html/2303.02529v3#S4.SS7",
+    "https://arxiv.org/abs/2412.12319",
+    "https://arxiv.org/abs/2611.00347",
+    "https://arxiv.org/abs/2505.24821v3",
+    "https://github.com/Okidoki9903/unsolved-science/pull/3836"
+  ],
+  "artifact_file": "artifacts/rickydash-uniform-occupation/proof.md"
+}
