@@ -1,0 +1,235 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "LIFE-20087",
+  "contribution_type": "solution",
+  "github_handle": "RickyDash",
+  "models_or_engines": [
+    "unknown"
+  ],
+  "summary": "Compare regional snowmelt with calendar baselines for held-out first flowering",
+  "date": "2026-12-02",
+  "payload": {
+    "question": "For six monitored forb species at Rocky Mountain Biological Laboratory, does observed regional snowmelt date predict mean plot first-flowering date in later years better than calendar-only baselines?",
+    "scope": "A time-blocked hindcast for the climate monitoring component of the LIFE-20087 plant conservation frontier. The merged habitat benchmark in upstream PR #44 addresses a different target.",
+    "method": "Keep only years flagged Observed in the regional Snowmelt.txt record. For each species and year take the arithmetic mean of first observed flowering day over plots with dates. Fit per-species historical mean, linear calendar-year and linear regional snowmelt models on years before the cutoff. Primary cutoff 2004 approximates final third of observed years. For the aggregate, average absolute errors across available species within year, then give each year equal weight. Include two nearby cutoffs as overlapping sensitivity checks.",
+    "result": "In 2004–2016 across 74 observed species-years, equal-year MAE was 4.39 days with regional snowmelt, 8.08 with linear calendar year, and 9.27 with historical mean. Snowmelt had lower MAE than both baselines for each species and beat the calendar trend in 9 of 13 years.",
+    "limitations": "A retrospective, one-site evaluation conditional on that year's observed regional snowmelt and on plots and species with recorded flowering. Plot composition can change; unavailable dates do not imply zero flowering. Cutoffs are analytical choices, and their overlapping test years do not supply independent evidence. The study estimates neither causal effects nor transfer to other sites. The benchmark uses the observed regional series in place of the archive's regression-estimated plot snowmelt. It excludes photoperiod and heat sums measured at the flowering date. A site-specific historical benchmark without a registered verifier.",
+    "sources": {
+      "catalog_source": "https://doi.org/10.3389/fcosc.2020.600943",
+      "original_study": "https://doi.org/10.1111/nph.15029",
+      "original_dataset": "https://doi.org/10.5061/dryad.qr5vd",
+      "archival_mirror": "https://doi.org/10.5281/zenodo.4936749"
+    },
+    "reproduction": "Run python3 flowering_hindcast.py from the artifacts directory with Python 3.10+ and HTTPS access. The script checks the two source byte hashes and prints all scores as JSON.",
+    "scores": {
+      "model_order": [
+        "historical_mean",
+        "linear_year",
+        "linear_snowmelt"
+      ],
+      "plot_flowering_records": 1065,
+      "species_years_flowering_before_regional_melt": 0,
+      "primary": {
+        "first_test_year": 2004,
+        "test_years": 13,
+        "equal_year_mae_days": [
+          9.265811,
+          8.081783,
+          4.391387
+        ],
+        "years_snow_beats_linear_year": 9,
+        "species": {
+          "Boechera_stricta": {
+            "training_years": 26,
+            "test_years": 13,
+            "mae_days": [
+              9.221598,
+              7.729562,
+              3.150381
+            ]
+          },
+          "Delphinium_nuttallianum": {
+            "training_years": 26,
+            "test_years": 13,
+            "mae_days": [
+              8.812806,
+              8.12622,
+              3.388902
+            ]
+          },
+          "Erigeron_speciosus": {
+            "training_years": 26,
+            "test_years": 13,
+            "mae_days": [
+              8.040652,
+              6.303446,
+              4.506122
+            ]
+          },
+          "Lathyrus_leucanthus": {
+            "training_years": 26,
+            "test_years": 13,
+            "mae_days": [
+              7.727367,
+              9.000985,
+              4.052304
+            ]
+          },
+          "Mertensia_fusiformis": {
+            "training_years": 26,
+            "test_years": 13,
+            "mae_days": [
+              12.524134,
+              9.599973,
+              6.478522
+            ]
+          },
+          "Vicia_americana": {
+            "training_years": 21,
+            "test_years": 9,
+            "mae_days": [
+              7.5,
+              6.598255,
+              4.769759
+            ]
+          }
+        }
+      },
+      "cutoff_sensitivity": [
+        {
+          "first_test_year": 2001,
+          "test_years": 16,
+          "equal_year_mae_days": [
+            10.714574,
+            9.495394,
+            5.318339
+          ],
+          "years_snow_beats_linear_year": 12,
+          "species": {
+            "Boechera_stricta": {
+              "training_years": 23,
+              "test_years": 16,
+              "mae_days": [
+                11.134278,
+                9.242956,
+                5.029189
+              ]
+            },
+            "Delphinium_nuttallianum": {
+              "training_years": 23,
+              "test_years": 16,
+              "mae_days": [
+                10.175246,
+                8.738132,
+                4.279584
+              ]
+            },
+            "Erigeron_speciosus": {
+              "training_years": 23,
+              "test_years": 16,
+              "mae_days": [
+                9.799935,
+                10.838329,
+                5.017378
+              ]
+            },
+            "Lathyrus_leucanthus": {
+              "training_years": 23,
+              "test_years": 16,
+              "mae_days": [
+                9.381205,
+                8.513673,
+                4.687819
+              ]
+            },
+            "Mertensia_fusiformis": {
+              "training_years": 23,
+              "test_years": 16,
+              "mae_days": [
+                13.874793,
+                10.731472,
+                7.848904
+              ]
+            },
+            "Vicia_americana": {
+              "training_years": 18,
+              "test_years": 12,
+              "mae_days": [
+                8.541667,
+                7.641996,
+                4.816124
+              ]
+            }
+          }
+        },
+        {
+          "first_test_year": 2007,
+          "test_years": 10,
+          "equal_year_mae_days": [
+            8.738468,
+            8.453608,
+            3.843712
+          ],
+          "years_snow_beats_linear_year": 7,
+          "species": {
+            "Boechera_stricta": {
+              "training_years": 29,
+              "test_years": 10,
+              "mae_days": [
+                9.195846,
+                8.05112,
+                2.909448
+              ]
+            },
+            "Delphinium_nuttallianum": {
+              "training_years": 29,
+              "test_years": 10,
+              "mae_days": [
+                7.601133,
+                9.183852,
+                2.328608
+              ]
+            },
+            "Erigeron_speciosus": {
+              "training_years": 29,
+              "test_years": 10,
+              "mae_days": [
+                7.796897,
+                6.18258,
+                4.4007
+              ]
+            },
+            "Lathyrus_leucanthus": {
+              "training_years": 29,
+              "test_years": 10,
+              "mae_days": [
+                6.985287,
+                9.88251,
+                4.133047
+              ]
+            },
+            "Mertensia_fusiformis": {
+              "training_years": 29,
+              "test_years": 10,
+              "mae_days": [
+                12.279458,
+                10.1586,
+                5.323777
+              ]
+            },
+            "Vicia_americana": {
+              "training_years": 23,
+              "test_years": 7,
+              "mae_days": [
+                6.767081,
+                5.658132,
+                4.038204
+              ]
+            }
+          }
+        }
+      ]
+    }
+  },
+  "proof_file": "artifacts/rickydash-rmbl-flowering-snowmelt/flowering_hindcast.py"
+}
