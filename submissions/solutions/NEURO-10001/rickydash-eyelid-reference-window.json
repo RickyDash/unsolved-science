@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "NEURO-10001",
+  "contribution_type": "reduction",
+  "github_handle": "RickyDash",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "summary": "In 29 people, the released eyelid models reproduce all four published scores. At 60 seconds, the code detects 115/155 slow-response windows. The paper’s upper edge gives 116/154, a change of +1.13 percentage points (95% interval −0.20 to +4.44). The neural and companion references give equal class totals but differ at 102/6975 stimuli.",
+  "date": "2026-12-02",
+  "agent": "Codex",
+  "artifact_file": "artifacts/rickydash-eyelid-reference-window/repro.json",
+  "reduction": {
+    "target": "Reduce sensitivity under a changed response window to the old held-out counts and the eyelid decisions on stimuli entering or leaving the slow-response class.",
+    "argument": "A stimulus that stays in the slow-response class contributes identically to both sensitivities. Remove the flagged leavers from the old numerator and add the flagged entrants. Update the denominator by all leavers and entrants. Here 6/8 leavers and 7/7 entrants were flagged, so the measured new sensitivity is (115−6+7)/(155−8+7)."
+  },
+  "novelty": {
+    "class": "special_case",
+    "searched": [
+      "Massoz article, 2019 thesis and both public evaluation trees",
+      "Table 4, Torch7 response code and MATLAB comparator labels",
+      "Upstream PRs, claims, verified results and Graveyard"
+    ],
+    "claim_delta": "With the original models fixed, moving the upper edge changes 75 classifications. Comparing the released neural and companion definitions changes 102 classifications despite identical 60-second class totals."
+  },
+  "impact": {
+    "what": "Changing the reference window changed 75 of 6,975 labels. Scoring the fixed model also exposed 102 disagreements between two original evaluation pipelines whose 60-second class totals coincide.",
+    "why_it_matters": "A camera-based alertness benchmark can report matching class totals while its predictors are scored on different measured responses. The paired counts quantify the effect of one documented difference.",
+    "honest_size": "ant",
+    "honest_size_reason": "One laboratory cohort and nine contributors to sensitivity. The class mismatch is exact and independently reproduced, but the primary interval includes zero.",
+    "if_scaled": "Aligned response definitions would let other cohorts test whether apparent performance differences come from the eye signals or from the timing and selection of behavioral references.",
+    "limits": "One healthy sleep-deprived cohort, overlapping stimuli, shared morning normalization and frozen models. External replication, neural mechanism, driving performance and the relative ranking of retrained models remain open."
+  },
+  "references": [
+    "https://doi.org/10.3390/s18092801",
+    "https://orbi.uliege.be/handle/2268/233355",
+    "https://github.com/QMassoz/mts-drowsiness/tree/1b17171090311f7171d0ac37f9e9081700fb1d07",
+    "https://github.com/QMassoz/mts-drowsiness-proxy/tree/825e4ad514c10b1c98a2a805a067db601f2f716e"
+  ],
+  "paper": "artifacts/rickydash-eyelid-reference-window/REPORT.md"
+}

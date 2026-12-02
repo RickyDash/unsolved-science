@@ -1,0 +1,134 @@
+{
+  "decisions_matched": 27900,
+  "decision_sha256": "67662c25fd8fd4b6067966fb3e2062c99af5d3cd2c46a542abc4376349fe8b1d",
+  "people": 29,
+  "sessions": 82,
+  "anchors": 6975,
+  "pure_class_confusions_reproduced": 8,
+  "three_category_transitions_reproduced": 4,
+  "paired_resamples": 10000,
+  "primary_95_pp": [
+    -0.198772,
+    4.444444
+  ],
+  "companion_reference_with_frozen_neural_predictions": [
+    {
+      "TN_FP_FN_TP": [
+        3506,
+        1346,
+        264,
+        375
+      ],
+      "intermediate": 1484
+    },
+    {
+      "TN_FP_FN_TP": [
+        4386,
+        692,
+        82,
+        228
+      ],
+      "intermediate": 1587
+    },
+    {
+      "TN_FP_FN_TP": [
+        4723,
+        494,
+        54,
+        178
+      ],
+      "intermediate": 1526
+    },
+    {
+      "TN_FP_FN_TP": [
+        5065,
+        280,
+        39,
+        116
+      ],
+      "intermediate": 1475
+    }
+  ],
+  "neural_code_vs_companion_reference_at_same_anchors": [
+    {
+      "changed": 7,
+      "old_by_new": [
+        [
+          4845,
+          0,
+          0
+        ],
+        [
+          7,
+          1484,
+          0
+        ],
+        [
+          0,
+          0,
+          639
+        ]
+      ]
+    },
+    {
+      "changed": 270,
+      "old_by_new": [
+        [
+          4987,
+          112,
+          1
+        ],
+        [
+          90,
+          1439,
+          30
+        ],
+        [
+          1,
+          36,
+          279
+        ]
+      ]
+    },
+    {
+      "changed": 171,
+      "old_by_new": [
+        [
+          5149,
+          72,
+          0
+        ],
+        [
+          68,
+          1439,
+          16
+        ],
+        [
+          0,
+          15,
+          216
+        ]
+      ]
+    },
+    {
+      "changed": 102,
+      "old_by_new": [
+        [
+          5304,
+          41,
+          0
+        ],
+        [
+          41,
+          1424,
+          10
+        ],
+        [
+          0,
+          10,
+          145
+        ]
+      ]
+    }
+  ]
+}

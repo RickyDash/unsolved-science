@@ -1,0 +1,1533 @@
+{
+  "released_people_sessions": [
+    32,
+    88
+  ],
+  "people": 29,
+  "sessions": 82,
+  "responses_in_included_sessions": 7709,
+  "scored_anchors": 6975,
+  "nonpositive_adjusted_responses": 0,
+  "tied_logit_pairs": 0,
+  "sorted_prediction_bytes_sha256": "67662c25fd8fd4b6067966fb3e2062c99af5d3cd2c46a542abc4376349fe8b1d",
+  "timescales_seconds": [
+    5,
+    15,
+    30,
+    60
+  ],
+  "reference": {
+    "code_3s": [
+      {
+        "TN": 3501,
+        "FP": 1344,
+        "FN": 264,
+        "TP": 375,
+        "sensitivity_pct": 58.685446,
+        "specificity_pct": 72.260062,
+        "accuracy_pct": 70.678337,
+        "balanced_accuracy_pct": 65.472754,
+        "intermediate": 1491
+      },
+      {
+        "TN": 4401,
+        "FP": 699,
+        "FN": 89,
+        "TP": 227,
+        "sensitivity_pct": 71.835443,
+        "specificity_pct": 86.294118,
+        "accuracy_pct": 85.450517,
+        "balanced_accuracy_pct": 79.06478,
+        "intermediate": 1559
+      },
+      {
+        "TN": 4722,
+        "FP": 499,
+        "FN": 56,
+        "TP": 175,
+        "sensitivity_pct": 75.757576,
+        "specificity_pct": 90.442444,
+        "accuracy_pct": 89.820249,
+        "balanced_accuracy_pct": 83.10001,
+        "intermediate": 1523
+      },
+      {
+        "TN": 5067,
+        "FP": 278,
+        "FN": 40,
+        "TP": 115,
+        "sensitivity_pct": 74.193548,
+        "specificity_pct": 94.798877,
+        "accuracy_pct": 94.218182,
+        "balanced_accuracy_pct": 84.496213,
+        "intermediate": 1475
+      }
+    ],
+    "paper_5s": [
+      {
+        "TN": 3501,
+        "FP": 1344,
+        "FN": 264,
+        "TP": 375,
+        "sensitivity_pct": 58.685446,
+        "specificity_pct": 72.260062,
+        "accuracy_pct": 70.678337,
+        "balanced_accuracy_pct": 65.472754,
+        "intermediate": 1491
+      },
+      {
+        "TN": 4376,
+        "FP": 682,
+        "FN": 87,
+        "TP": 231,
+        "sensitivity_pct": 72.641509,
+        "specificity_pct": 86.51641,
+        "accuracy_pct": 85.695685,
+        "balanced_accuracy_pct": 79.57896,
+        "intermediate": 1599
+      },
+      {
+        "TN": 4711,
+        "FP": 493,
+        "FN": 57,
+        "TP": 179,
+        "sensitivity_pct": 75.847458,
+        "specificity_pct": 90.526518,
+        "accuracy_pct": 89.889706,
+        "balanced_accuracy_pct": 83.186988,
+        "intermediate": 1535
+      },
+      {
+        "TN": 5047,
+        "FP": 278,
+        "FN": 38,
+        "TP": 116,
+        "sensitivity_pct": 75.324675,
+        "specificity_pct": 94.779343,
+        "accuracy_pct": 94.232524,
+        "balanced_accuracy_pct": 85.052009,
+        "intermediate": 1496
+      }
+    ],
+    "recorded_end_3s": [
+      {
+        "TN": 3501,
+        "FP": 1344,
+        "FN": 264,
+        "TP": 375,
+        "sensitivity_pct": 58.685446,
+        "specificity_pct": 72.260062,
+        "accuracy_pct": 70.678337,
+        "balanced_accuracy_pct": 65.472754,
+        "intermediate": 1491
+      },
+      {
+        "TN": 4400,
+        "FP": 701,
+        "FN": 89,
+        "TP": 227,
+        "sensitivity_pct": 71.835443,
+        "specificity_pct": 86.257597,
+        "accuracy_pct": 85.416282,
+        "balanced_accuracy_pct": 79.04652,
+        "intermediate": 1558
+      },
+      {
+        "TN": 4724,
+        "FP": 498,
+        "FN": 55,
+        "TP": 174,
+        "sensitivity_pct": 75.982533,
+        "specificity_pct": 90.463424,
+        "accuracy_pct": 89.855072,
+        "balanced_accuracy_pct": 83.222978,
+        "intermediate": 1524
+      },
+      {
+        "TN": 5066,
+        "FP": 278,
+        "FN": 41,
+        "TP": 118,
+        "sensitivity_pct": 74.213836,
+        "specificity_pct": 94.797904,
+        "accuracy_pct": 94.203162,
+        "balanced_accuracy_pct": 84.50587,
+        "intermediate": 1472
+      }
+    ],
+    "recorded_end_5s": [
+      {
+        "TN": 3501,
+        "FP": 1344,
+        "FN": 264,
+        "TP": 375,
+        "sensitivity_pct": 58.685446,
+        "specificity_pct": 72.260062,
+        "accuracy_pct": 70.678337,
+        "balanced_accuracy_pct": 65.472754,
+        "intermediate": 1491
+      },
+      {
+        "TN": 4375,
+        "FP": 684,
+        "FN": 87,
+        "TP": 231,
+        "sensitivity_pct": 72.641509,
+        "specificity_pct": 86.479541,
+        "accuracy_pct": 85.661149,
+        "balanced_accuracy_pct": 79.560525,
+        "intermediate": 1598
+      },
+      {
+        "TN": 4713,
+        "FP": 492,
+        "FN": 56,
+        "TP": 178,
+        "sensitivity_pct": 76.068376,
+        "specificity_pct": 90.54755,
+        "accuracy_pct": 89.924618,
+        "balanced_accuracy_pct": 83.307963,
+        "intermediate": 1536
+      },
+      {
+        "TN": 5046,
+        "FP": 278,
+        "FN": 39,
+        "TP": 118,
+        "sensitivity_pct": 75.159236,
+        "specificity_pct": 94.778362,
+        "accuracy_pct": 94.216384,
+        "balanced_accuracy_pct": 84.968799,
+        "intermediate": 1494
+      }
+    ],
+    "onset_only_3s": [
+      {
+        "TN": 3501,
+        "FP": 1344,
+        "FN": 264,
+        "TP": 375,
+        "sensitivity_pct": 58.685446,
+        "specificity_pct": 72.260062,
+        "accuracy_pct": 70.678337,
+        "balanced_accuracy_pct": 65.472754,
+        "intermediate": 1491
+      },
+      {
+        "TN": 4395,
+        "FP": 701,
+        "FN": 87,
+        "TP": 222,
+        "sensitivity_pct": 71.84466,
+        "specificity_pct": 86.244113,
+        "accuracy_pct": 85.420907,
+        "balanced_accuracy_pct": 79.044387,
+        "intermediate": 1570
+      },
+      {
+        "TN": 4716,
+        "FP": 498,
+        "FN": 55,
+        "TP": 173,
+        "sensitivity_pct": 75.877193,
+        "specificity_pct": 90.448792,
+        "accuracy_pct": 89.838295,
+        "balanced_accuracy_pct": 83.162992,
+        "intermediate": 1533
+      },
+      {
+        "TN": 5069,
+        "FP": 278,
+        "FN": 41,
+        "TP": 115,
+        "sensitivity_pct": 73.717949,
+        "specificity_pct": 94.800823,
+        "accuracy_pct": 94.203162,
+        "balanced_accuracy_pct": 84.259386,
+        "intermediate": 1472
+      }
+    ],
+    "onset_only_5s": [
+      {
+        "TN": 3501,
+        "FP": 1344,
+        "FN": 264,
+        "TP": 375,
+        "sensitivity_pct": 58.685446,
+        "specificity_pct": 72.260062,
+        "accuracy_pct": 70.678337,
+        "balanced_accuracy_pct": 65.472754,
+        "intermediate": 1491
+      },
+      {
+        "TN": 4377,
+        "FP": 688,
+        "FN": 82,
+        "TP": 228,
+        "sensitivity_pct": 73.548387,
+        "specificity_pct": 86.416584,
+        "accuracy_pct": 85.674419,
+        "balanced_accuracy_pct": 79.982486,
+        "intermediate": 1600
+      },
+      {
+        "TN": 4711,
+        "FP": 493,
+        "FN": 54,
+        "TP": 178,
+        "sensitivity_pct": 76.724138,
+        "specificity_pct": 90.526518,
+        "accuracy_pct": 89.937454,
+        "balanced_accuracy_pct": 83.625328,
+        "intermediate": 1539
+      },
+      {
+        "TN": 5051,
+        "FP": 278,
+        "FN": 39,
+        "TP": 116,
+        "sensitivity_pct": 74.83871,
+        "specificity_pct": 94.783261,
+        "accuracy_pct": 94.219548,
+        "balanced_accuracy_pct": 84.810986,
+        "intermediate": 1491
+      }
+    ],
+    "unfloored_overlap_5s": [
+      {
+        "TN": 3501,
+        "FP": 1344,
+        "FN": 264,
+        "TP": 375,
+        "sensitivity_pct": 58.685446,
+        "specificity_pct": 72.260062,
+        "accuracy_pct": 70.678337,
+        "balanced_accuracy_pct": 65.472754,
+        "intermediate": 1491
+      },
+      {
+        "TN": 4375,
+        "FP": 680,
+        "FN": 86,
+        "TP": 230,
+        "sensitivity_pct": 72.78481,
+        "specificity_pct": 86.547972,
+        "accuracy_pct": 85.738224,
+        "balanced_accuracy_pct": 79.666391,
+        "intermediate": 1604
+      },
+      {
+        "TN": 4709,
+        "FP": 492,
+        "FN": 56,
+        "TP": 179,
+        "sensitivity_pct": 76.170213,
+        "specificity_pct": 90.540281,
+        "accuracy_pct": 89.919058,
+        "balanced_accuracy_pct": 83.355247,
+        "intermediate": 1539
+      },
+      {
+        "TN": 5046,
+        "FP": 279,
+        "FN": 39,
+        "TP": 116,
+        "sensitivity_pct": 74.83871,
+        "specificity_pct": 94.760563,
+        "accuracy_pct": 94.19708,
+        "balanced_accuracy_pct": 84.799637,
+        "intermediate": 1495
+      }
+    ]
+  },
+  "comparison": {
+    "paper_minus_code": [
+      {
+        "delta_sensitivity_pp": 0.0,
+        "percentile_95_pp": [
+          0.0,
+          0.0
+        ],
+        "valid_resamples": 10000,
+        "all_resamples": 10000,
+        "people_with_drowsy_code_paper_both": [
+          29,
+          29,
+          29
+        ],
+        "changed_labels": 0,
+        "old_by_new": [
+          [
+            4845,
+            0,
+            0
+          ],
+          [
+            0,
+            1491,
+            0
+          ],
+          [
+            0,
+            0,
+            639
+          ]
+        ],
+        "marked_drowsy_in_each_cell": [
+          [
+            1344,
+            0,
+            0
+          ],
+          [
+            0,
+            687,
+            0
+          ],
+          [
+            0,
+            0,
+            375
+          ]
+        ]
+      },
+      {
+        "delta_sensitivity_pp": 0.806066,
+        "percentile_95_pp": [
+          -1.336881,
+          2.462585
+        ],
+        "valid_resamples": 10000,
+        "all_resamples": 10000,
+        "people_with_drowsy_code_paper_both": [
+          22,
+          22,
+          22
+        ],
+        "changed_labels": 199,
+        "old_by_new": [
+          [
+            5002,
+            97,
+            1
+          ],
+          [
+            56,
+            1480,
+            23
+          ],
+          [
+            0,
+            22,
+            294
+          ]
+        ],
+        "marked_drowsy_in_each_cell": [
+          [
+            670,
+            28,
+            1
+          ],
+          [
+            12,
+            562,
+            14
+          ],
+          [
+            0,
+            11,
+            216
+          ]
+        ]
+      },
+      {
+        "delta_sensitivity_pp": 0.089882,
+        "percentile_95_pp": [
+          -2.815478,
+          3.033719
+        ],
+        "valid_resamples": 10000,
+        "all_resamples": 10000,
+        "people_with_drowsy_code_paper_both": [
+          13,
+          12,
+          12
+        ],
+        "changed_labels": 128,
+        "old_by_new": [
+          [
+            5161,
+            60,
+            0
+          ],
+          [
+            43,
+            1465,
+            15
+          ],
+          [
+            0,
+            10,
+            221
+          ]
+        ],
+        "marked_drowsy_in_each_cell": [
+          [
+            484,
+            15,
+            0
+          ],
+          [
+            9,
+            477,
+            11
+          ],
+          [
+            0,
+            7,
+            168
+          ]
+        ]
+      },
+      {
+        "delta_sensitivity_pp": 1.131127,
+        "percentile_95_pp": [
+          -0.198772,
+          4.444444
+        ],
+        "valid_resamples": 10000,
+        "all_resamples": 10000,
+        "people_with_drowsy_code_paper_both": [
+          9,
+          9,
+          9
+        ],
+        "changed_labels": 75,
+        "old_by_new": [
+          [
+            5305,
+            40,
+            0
+          ],
+          [
+            20,
+            1448,
+            7
+          ],
+          [
+            0,
+            8,
+            147
+          ]
+        ],
+        "marked_drowsy_in_each_cell": [
+          [
+            274,
+            4,
+            0
+          ],
+          [
+            4,
+            339,
+            7
+          ],
+          [
+            0,
+            6,
+            109
+          ]
+        ]
+      }
+    ],
+    "recorded_end_difference": [
+      {
+        "delta_sensitivity_pp": 0.0,
+        "percentile_95_pp": [
+          0.0,
+          0.0
+        ],
+        "valid_resamples": 10000,
+        "all_resamples": 10000,
+        "people_with_drowsy_code_paper_both": [
+          29,
+          29,
+          29
+        ],
+        "changed_labels": 0,
+        "old_by_new": [
+          [
+            4845,
+            0,
+            0
+          ],
+          [
+            0,
+            1491,
+            0
+          ],
+          [
+            0,
+            0,
+            639
+          ]
+        ],
+        "marked_drowsy_in_each_cell": [
+          [
+            1344,
+            0,
+            0
+          ],
+          [
+            0,
+            687,
+            0
+          ],
+          [
+            0,
+            0,
+            375
+          ]
+        ]
+      },
+      {
+        "delta_sensitivity_pp": 0.806066,
+        "percentile_95_pp": [
+          -1.342105,
+          2.459521
+        ],
+        "valid_resamples": 10000,
+        "all_resamples": 10000,
+        "people_with_drowsy_code_paper_both": [
+          22,
+          22,
+          22
+        ],
+        "changed_labels": 199,
+        "old_by_new": [
+          [
+            5003,
+            97,
+            1
+          ],
+          [
+            56,
+            1479,
+            23
+          ],
+          [
+            0,
+            22,
+            294
+          ]
+        ],
+        "marked_drowsy_in_each_cell": [
+          [
+            672,
+            28,
+            1
+          ],
+          [
+            12,
+            560,
+            14
+          ],
+          [
+            0,
+            11,
+            216
+          ]
+        ]
+      },
+      {
+        "delta_sensitivity_pp": 0.085843,
+        "percentile_95_pp": [
+          -2.834338,
+          3.052457
+        ],
+        "valid_resamples": 10000,
+        "all_resamples": 10000,
+        "people_with_drowsy_code_paper_both": [
+          13,
+          12,
+          12
+        ],
+        "changed_labels": 128,
+        "old_by_new": [
+          [
+            5162,
+            60,
+            0
+          ],
+          [
+            43,
+            1466,
+            15
+          ],
+          [
+            0,
+            10,
+            219
+          ]
+        ],
+        "marked_drowsy_in_each_cell": [
+          [
+            483,
+            15,
+            0
+          ],
+          [
+            9,
+            479,
+            11
+          ],
+          [
+            0,
+            7,
+            167
+          ]
+        ]
+      },
+      {
+        "delta_sensitivity_pp": 0.945399,
+        "percentile_95_pp": [
+          -0.268817,
+          3.894771
+        ],
+        "valid_resamples": 10000,
+        "all_resamples": 10000,
+        "people_with_drowsy_code_paper_both": [
+          10,
+          10,
+          10
+        ],
+        "changed_labels": 74,
+        "old_by_new": [
+          [
+            5304,
+            40,
+            0
+          ],
+          [
+            20,
+            1446,
+            6
+          ],
+          [
+            0,
+            8,
+            151
+          ]
+        ],
+        "marked_drowsy_in_each_cell": [
+          [
+            274,
+            4,
+            0
+          ],
+          [
+            4,
+            337,
+            6
+          ],
+          [
+            0,
+            6,
+            112
+          ]
+        ]
+      }
+    ],
+    "onset_only_difference": [
+      {
+        "delta_sensitivity_pp": 0.0,
+        "percentile_95_pp": [
+          0.0,
+          0.0
+        ],
+        "valid_resamples": 10000,
+        "all_resamples": 10000,
+        "people_with_drowsy_code_paper_both": [
+          29,
+          29,
+          29
+        ],
+        "changed_labels": 0,
+        "old_by_new": [
+          [
+            4845,
+            0,
+            0
+          ],
+          [
+            0,
+            1491,
+            0
+          ],
+          [
+            0,
+            0,
+            639
+          ]
+        ],
+        "marked_drowsy_in_each_cell": [
+          [
+            1344,
+            0,
+            0
+          ],
+          [
+            0,
+            687,
+            0
+          ],
+          [
+            0,
+            0,
+            375
+          ]
+        ]
+      },
+      {
+        "delta_sensitivity_pp": 1.703727,
+        "percentile_95_pp": [
+          -0.600514,
+          3.570275
+        ],
+        "valid_resamples": 10000,
+        "all_resamples": 10000,
+        "people_with_drowsy_code_paper_both": [
+          22,
+          22,
+          22
+        ],
+        "changed_labels": 201,
+        "old_by_new": [
+          [
+            5005,
+            90,
+            1
+          ],
+          [
+            60,
+            1485,
+            25
+          ],
+          [
+            0,
+            25,
+            284
+          ]
+        ],
+        "marked_drowsy_in_each_cell": [
+          [
+            673,
+            27,
+            1
+          ],
+          [
+            15,
+            559,
+            17
+          ],
+          [
+            0,
+            12,
+            210
+          ]
+        ]
+      },
+      {
+        "delta_sensitivity_pp": 0.846945,
+        "percentile_95_pp": [
+          -1.851421,
+          3.773631
+        ],
+        "valid_resamples": 10000,
+        "all_resamples": 10000,
+        "people_with_drowsy_code_paper_both": [
+          13,
+          12,
+          12
+        ],
+        "changed_labels": 126,
+        "old_by_new": [
+          [
+            5157,
+            57,
+            0
+          ],
+          [
+            47,
+            1473,
+            13
+          ],
+          [
+            0,
+            9,
+            219
+          ]
+        ],
+        "marked_drowsy_in_each_cell": [
+          [
+            483,
+            15,
+            0
+          ],
+          [
+            10,
+            480,
+            10
+          ],
+          [
+            0,
+            5,
+            168
+          ]
+        ]
+      },
+      {
+        "delta_sensitivity_pp": 1.120761,
+        "percentile_95_pp": [
+          -0.41385,
+          4.448937
+        ],
+        "valid_resamples": 10000,
+        "all_resamples": 10000,
+        "people_with_drowsy_code_paper_both": [
+          10,
+          10,
+          10
+        ],
+        "changed_labels": 73,
+        "old_by_new": [
+          [
+            5310,
+            37,
+            0
+          ],
+          [
+            19,
+            1445,
+            8
+          ],
+          [
+            0,
+            9,
+            147
+          ]
+        ],
+        "marked_drowsy_in_each_cell": [
+          [
+            274,
+            4,
+            0
+          ],
+          [
+            4,
+            339,
+            7
+          ],
+          [
+            0,
+            6,
+            109
+          ]
+        ]
+      }
+    ],
+    "recorded_vs_adjusted_5s": [
+      {
+        "delta_sensitivity_pp": 0.0,
+        "percentile_95_pp": [
+          0.0,
+          0.0
+        ],
+        "valid_resamples": 10000,
+        "all_resamples": 10000,
+        "people_with_drowsy_code_paper_both": [
+          29,
+          29,
+          29
+        ],
+        "changed_labels": 0,
+        "old_by_new": [
+          [
+            4845,
+            0,
+            0
+          ],
+          [
+            0,
+            1491,
+            0
+          ],
+          [
+            0,
+            0,
+            639
+          ]
+        ],
+        "marked_drowsy_in_each_cell": [
+          [
+            1344,
+            0,
+            0
+          ],
+          [
+            0,
+            687,
+            0
+          ],
+          [
+            0,
+            0,
+            375
+          ]
+        ]
+      },
+      {
+        "delta_sensitivity_pp": 0.0,
+        "percentile_95_pp": [
+          -0.2574,
+          0.292608
+        ],
+        "valid_resamples": 10000,
+        "all_resamples": 10000,
+        "people_with_drowsy_code_paper_both": [
+          22,
+          22,
+          22
+        ],
+        "changed_labels": 9,
+        "old_by_new": [
+          [
+            5055,
+            3,
+            0
+          ],
+          [
+            4,
+            1594,
+            1
+          ],
+          [
+            0,
+            1,
+            317
+          ]
+        ],
+        "marked_drowsy_in_each_cell": [
+          [
+            681,
+            1,
+            0
+          ],
+          [
+            3,
+            597,
+            1
+          ],
+          [
+            0,
+            1,
+            230
+          ]
+        ]
+      },
+      {
+        "delta_sensitivity_pp": 0.220918,
+        "percentile_95_pp": [
+          -0.250775,
+          1.0
+        ],
+        "valid_resamples": 10000,
+        "all_resamples": 10000,
+        "people_with_drowsy_code_paper_both": [
+          12,
+          12,
+          12
+        ],
+        "changed_labels": 5,
+        "old_by_new": [
+          [
+            5203,
+            1,
+            0
+          ],
+          [
+            2,
+            1533,
+            0
+          ],
+          [
+            0,
+            2,
+            234
+          ]
+        ],
+        "marked_drowsy_in_each_cell": [
+          [
+            492,
+            1,
+            0
+          ],
+          [
+            0,
+            499,
+            0
+          ],
+          [
+            0,
+            1,
+            178
+          ]
+        ]
+      },
+      {
+        "delta_sensitivity_pp": -0.16544,
+        "percentile_95_pp": [
+          -2.144006,
+          0.611654
+        ],
+        "valid_resamples": 10000,
+        "all_resamples": 10000,
+        "people_with_drowsy_code_paper_both": [
+          9,
+          10,
+          9
+        ],
+        "changed_labels": 6,
+        "old_by_new": [
+          [
+            5323,
+            2,
+            0
+          ],
+          [
+            1,
+            1492,
+            3
+          ],
+          [
+            0,
+            0,
+            154
+          ]
+        ],
+        "marked_drowsy_in_each_cell": [
+          [
+            278,
+            0,
+            0
+          ],
+          [
+            0,
+            347,
+            2
+          ],
+          [
+            0,
+            0,
+            116
+          ]
+        ]
+      }
+    ],
+    "unfloored_vs_frame_5s": [
+      {
+        "delta_sensitivity_pp": 0.0,
+        "percentile_95_pp": [
+          0.0,
+          0.0
+        ],
+        "valid_resamples": 10000,
+        "all_resamples": 10000,
+        "people_with_drowsy_code_paper_both": [
+          29,
+          29,
+          29
+        ],
+        "changed_labels": 0,
+        "old_by_new": [
+          [
+            4845,
+            0,
+            0
+          ],
+          [
+            0,
+            1491,
+            0
+          ],
+          [
+            0,
+            0,
+            639
+          ]
+        ],
+        "marked_drowsy_in_each_cell": [
+          [
+            1344,
+            0,
+            0
+          ],
+          [
+            0,
+            687,
+            0
+          ],
+          [
+            0,
+            0,
+            375
+          ]
+        ]
+      },
+      {
+        "delta_sensitivity_pp": 0.143301,
+        "percentile_95_pp": [
+          -0.581436,
+          1.043767
+        ],
+        "valid_resamples": 10000,
+        "all_resamples": 10000,
+        "people_with_drowsy_code_paper_both": [
+          22,
+          22,
+          22
+        ],
+        "changed_labels": 17,
+        "old_by_new": [
+          [
+            5051,
+            7,
+            0
+          ],
+          [
+            4,
+            1593,
+            2
+          ],
+          [
+            0,
+            4,
+            314
+          ]
+        ],
+        "marked_drowsy_in_each_cell": [
+          [
+            679,
+            3,
+            0
+          ],
+          [
+            1,
+            599,
+            1
+          ],
+          [
+            0,
+            2,
+            229
+          ]
+        ]
+      },
+      {
+        "delta_sensitivity_pp": 0.322755,
+        "percentile_95_pp": [
+          0.0,
+          1.080042
+        ],
+        "valid_resamples": 10000,
+        "all_resamples": 10000,
+        "people_with_drowsy_code_paper_both": [
+          12,
+          12,
+          12
+        ],
+        "changed_labels": 8,
+        "old_by_new": [
+          [
+            5199,
+            5,
+            0
+          ],
+          [
+            2,
+            1533,
+            0
+          ],
+          [
+            0,
+            1,
+            235
+          ]
+        ],
+        "marked_drowsy_in_each_cell": [
+          [
+            492,
+            1,
+            0
+          ],
+          [
+            0,
+            499,
+            0
+          ],
+          [
+            0,
+            0,
+            179
+          ]
+        ]
+      },
+      {
+        "delta_sensitivity_pp": -0.485966,
+        "percentile_95_pp": [
+          -3.402475,
+          1.129023
+        ],
+        "valid_resamples": 10000,
+        "all_resamples": 10000,
+        "people_with_drowsy_code_paper_both": [
+          9,
+          10,
+          9
+        ],
+        "changed_labels": 7,
+        "old_by_new": [
+          [
+            5323,
+            2,
+            0
+          ],
+          [
+            2,
+            1492,
+            2
+          ],
+          [
+            0,
+            1,
+            153
+          ]
+        ],
+        "marked_drowsy_in_each_cell": [
+          [
+            278,
+            0,
+            0
+          ],
+          [
+            1,
+            348,
+            0
+          ],
+          [
+            0,
+            0,
+            116
+          ]
+        ]
+      }
+    ],
+    "onset_vs_overlap_5s": [
+      {
+        "delta_sensitivity_pp": 0.0,
+        "percentile_95_pp": [
+          0.0,
+          0.0
+        ],
+        "valid_resamples": 10000,
+        "all_resamples": 10000,
+        "people_with_drowsy_code_paper_both": [
+          29,
+          29,
+          29
+        ],
+        "changed_labels": 0,
+        "old_by_new": [
+          [
+            4845,
+            0,
+            0
+          ],
+          [
+            0,
+            1491,
+            0
+          ],
+          [
+            0,
+            0,
+            639
+          ]
+        ],
+        "marked_drowsy_in_each_cell": [
+          [
+            1344,
+            0,
+            0
+          ],
+          [
+            0,
+            687,
+            0
+          ],
+          [
+            0,
+            0,
+            375
+          ]
+        ]
+      },
+      {
+        "delta_sensitivity_pp": 0.906878,
+        "percentile_95_pp": [
+          -0.380958,
+          2.567411
+        ],
+        "valid_resamples": 10000,
+        "all_resamples": 10000,
+        "people_with_drowsy_code_paper_both": [
+          22,
+          22,
+          22
+        ],
+        "changed_labels": 66,
+        "old_by_new": [
+          [
+            5039,
+            19,
+            0
+          ],
+          [
+            25,
+            1567,
+            7
+          ],
+          [
+            1,
+            14,
+            303
+          ]
+        ],
+        "marked_drowsy_in_each_cell": [
+          [
+            675,
+            7,
+            0
+          ],
+          [
+            12,
+            583,
+            6
+          ],
+          [
+            1,
+            8,
+            222
+          ]
+        ]
+      },
+      {
+        "delta_sensitivity_pp": 0.87668,
+        "percentile_95_pp": [
+          -0.207686,
+          2.601289
+        ],
+        "valid_resamples": 10000,
+        "all_resamples": 10000,
+        "people_with_drowsy_code_paper_both": [
+          12,
+          12,
+          12
+        ],
+        "changed_labels": 38,
+        "old_by_new": [
+          [
+            5188,
+            16,
+            0
+          ],
+          [
+            16,
+            1518,
+            1
+          ],
+          [
+            0,
+            5,
+            231
+          ]
+        ],
+        "marked_drowsy_in_each_cell": [
+          [
+            491,
+            2,
+            0
+          ],
+          [
+            2,
+            496,
+            1
+          ],
+          [
+            0,
+            2,
+            177
+          ]
+        ]
+      },
+      {
+        "delta_sensitivity_pp": -0.485966,
+        "percentile_95_pp": [
+          -5.019668,
+          1.650955
+        ],
+        "valid_resamples": 10000,
+        "all_resamples": 10000,
+        "people_with_drowsy_code_paper_both": [
+          9,
+          10,
+          9
+        ],
+        "changed_labels": 21,
+        "old_by_new": [
+          [
+            5319,
+            6,
+            0
+          ],
+          [
+            10,
+            1483,
+            3
+          ],
+          [
+            0,
+            2,
+            152
+          ]
+        ],
+        "marked_drowsy_in_each_cell": [
+          [
+            278,
+            0,
+            0
+          ],
+          [
+            0,
+            349,
+            0
+          ],
+          [
+            0,
+            0,
+            116
+          ]
+        ]
+      }
+    ]
+  }
+}

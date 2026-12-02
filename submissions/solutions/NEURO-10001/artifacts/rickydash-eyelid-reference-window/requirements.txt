@@ -1,0 +1,5 @@
+numpy==2.3.5
+scipy==1.17.0
+torch==2.6.0
+torchfile==0.1.0
+threadpoolctl==3.6.0

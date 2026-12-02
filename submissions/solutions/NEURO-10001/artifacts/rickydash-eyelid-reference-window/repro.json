@@ -1,0 +1,137 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "NEURO-10001",
+  "title": "Held-out eyelid predictions and two response-window definitions in a psychomotor vigilance test",
+  "entrypoint": {
+    "script": "analyze.py",
+    "command": "python analyze.py /tmp/eyelid-data --fetch --out /tmp/eyelid-result.json",
+    "expected_runtime_minutes": 2
+  },
+  "environment": {
+    "python": "3.12.14",
+    "requirements": "requirements.txt",
+    "hardware": "64-bit Linux CPU with 2 GB available RAM. The two compressed source archives total 104 MB. See REPORT.md for the CPU PyTorch wheel."
+  },
+  "random_seed": 10001,
+  "deterministic_notes": "Fixed published fold networks. C-order uint8 decision stream sorted by participant, visit, stimulus, then output. PCG64 resamples entire participants with both references. verify.py reads separate CSV inputs, uses an independent CPU inference and direct clock parser, reconstructs the button-response endpoint and checks the confidence interval.",
+  "datasets": [
+    {
+      "name": "original.zip",
+      "version": "mts-drowsiness@1b17171090311f7171d0ac37f9e9081700fb1d07",
+      "url": "https://codeload.github.com/QMassoz/mts-drowsiness/zip/1b17171090311f7171d0ac37f9e9081700fb1d07",
+      "sha256": "8496c698e3c22391706c27103b201cfe9a1f2e59574dd9fcf36c96649059e54a",
+      "license": "Public research release linked by the authors. No separate data license is stated in this archive."
+    },
+    {
+      "name": "proxy.zip",
+      "version": "mts-drowsiness-proxy@825e4ad514c10b1c98a2a805a067db601f2f716e",
+      "url": "https://codeload.github.com/QMassoz/mts-drowsiness-proxy/zip/825e4ad514c10b1c98a2a805a067db601f2f716e",
+      "sha256": "2c5f056ffc0f294e361b1096dd46970e9992b2044ac430f83b3f69a14acada15",
+      "license": "Public research release linked by the authors. No separate data license is stated in this archive."
+    }
+  ],
+  "files": [
+    {
+      "path": "REPORT.md",
+      "sha256": "3b187220dde266d57dffdcc4766f83aeb6b228569e5b8870a95e1dc4beb4afae"
+    },
+    {
+      "path": "plan.txt",
+      "sha256": "978bf0139444382c1811df3ceca4a495c12a8f4dbb099f00a23c2a1923b94207"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "f108f482b1222e99055c4ad3cd334e579f86bfd87573fe3bfbc792aed9a79fdf"
+    },
+    {
+      "path": "sources.py",
+      "sha256": "13da444865ae27e1dfa2803beee77ec2e38eb9411b4758cc48c0352ae60cbf6b"
+    },
+    {
+      "path": "reference.py",
+      "sha256": "b35f92387760d41973908ebf64eebc523b71cef28c1522cf650d1206e6814aaf"
+    },
+    {
+      "path": "inference.py",
+      "sha256": "355cffb377dc45987c900dc426ed811e5cfb7acd47e3f55b15a32169fe96da20"
+    },
+    {
+      "path": "analyze.py",
+      "sha256": "38aae397f132930fa684d528a891e85f1fadcea899b254b7a776a0b17d835e5c"
+    },
+    {
+      "path": "verify.py",
+      "sha256": "2ee961c678d50a46f628de8f8e7e356ca4ea19506c3351a608fe79d77d4b82bc"
+    },
+    {
+      "path": "result.json",
+      "sha256": "346b939046aa63f30526ff569a21cd97236fa5e25475421c972d334eda24538d"
+    },
+    {
+      "path": "verification.json",
+      "sha256": "c08bbb9fc71dd6cd0372dc5c2e4db8172cf888082349852983b48dd3d4eee955"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "Eligible visual stimuli",
+      "value": 6975,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Drowsy examples under the neural implementation",
+      "value": 155,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Detected drowsy examples under the published upper edge",
+      "value": 116,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Drowsy examples under the published upper edge",
+      "value": 154,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Paired 60-second sensitivity change in percentage points",
+      "value": 1.131127,
+      "tolerance": 1e-06,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Lower 95 percent confidence endpoint in points",
+      "value": -0.198772,
+      "tolerance": 1e-06,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Upper 95 percent confidence endpoint in points",
+      "value": 4.444444,
+      "tolerance": 1e-06,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Three-class changes for the single upper-edge change",
+      "value": 75,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Validated binary model predictions",
+      "value": 27900,
+      "tolerance": 0,
+      "output_file": "verification.json"
+    },
+    {
+      "metric": "Different 60-second labels between released neural and companion definitions",
+      "value": 102,
+      "tolerance": 0,
+      "output_file": "verification.json"
+    }
+  ]
+}
