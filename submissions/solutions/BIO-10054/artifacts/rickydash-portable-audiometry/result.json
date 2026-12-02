@@ -1,0 +1,307 @@
+{
+  "by_device": {
+    "AMTAS": {
+      "above_30": [
+        1,
+        19
+      ],
+      "all_measured_people": 58,
+      "cells": [
+        [
+          [
+            74,
+            0
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        [
+          [
+            6,
+            1
+          ],
+          [
+            2,
+            20
+          ]
+        ]
+      ],
+      "complete_ears": 106,
+      "complete_people": 53,
+      "either_test_specificity_percent": 96.1038961,
+      "first_complete_ears": 112,
+      "first_sensitivity_percent": 75.86206897,
+      "first_specificity_percent": 96.1038961,
+      "manual_ears": 116,
+      "manual_positive_ears": 33,
+      "manual_positive_people": 17,
+      "mean_first_minus_manual_db": -1.79245283,
+      "mean_repeat_minus_manual_db": -2.5,
+      "near_boundary_25_to_30": [
+        5,
+        10
+      ],
+      "people_with_persistent_miss": 6,
+      "persistent_miss": {
+        "ears": 6,
+        "exact_resampling_95_percent": [
+          7.69230769,
+          34.61538462
+        ],
+        "manual_positive_complete": 29,
+        "percent": 20.68965517,
+        "percentile_95_percent": [
+          7.69230769,
+          34.7826087
+        ],
+        "valid_draws": 9999
+      },
+      "persistent_miss_count_bounds_all_manual_positive": [
+        6,
+        7
+      ],
+      "person_rate_exact_95_percent": [
+        14.20974831,
+        61.67163366
+      ],
+      "repeat_complete_ears": 108,
+      "repeat_sensitivity_percent": 72.4137931,
+      "same_category_ears": 101,
+      "same_category_percent": 95.28301887
+    },
+    "R-App": {
+      "above_30": [
+        2,
+        17
+      ],
+      "all_measured_people": 58,
+      "cells": [
+        [
+          [
+            71,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            8,
+            1
+          ],
+          [
+            1,
+            19
+          ]
+        ]
+      ],
+      "complete_ears": 101,
+      "complete_people": 53,
+      "either_test_specificity_percent": 98.61111111,
+      "first_complete_ears": 109,
+      "first_sensitivity_percent": 68.96551724,
+      "first_specificity_percent": 98.61111111,
+      "manual_ears": 116,
+      "manual_positive_ears": 33,
+      "manual_positive_people": 17,
+      "mean_first_minus_manual_db": -2.3019802,
+      "mean_repeat_minus_manual_db": -2.63613861,
+      "near_boundary_25_to_30": [
+        6,
+        12
+      ],
+      "people_with_persistent_miss": 7,
+      "persistent_miss": {
+        "ears": 8,
+        "exact_resampling_95_percent": [
+          11.11111111,
+          46.15384615
+        ],
+        "manual_positive_complete": 29,
+        "percent": 27.5862069,
+        "percentile_95_percent": [
+          11.42857143,
+          46.15384615
+        ],
+        "valid_draws": 9999
+      },
+      "persistent_miss_count_bounds_all_manual_positive": [
+        8,
+        11
+      ],
+      "person_rate_exact_95_percent": [
+        18.44369618,
+        67.07528461
+      ],
+      "repeat_complete_ears": 104,
+      "repeat_sensitivity_percent": 68.96551724,
+      "same_category_ears": 99,
+      "same_category_percent": 98.01980198
+    },
+    "fine slider": {
+      "above_30": [
+        3,
+        51
+      ],
+      "all_measured_people": 37,
+      "cells": [
+        [
+          [
+            18,
+            2
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            5,
+            0
+          ],
+          [
+            0,
+            49
+          ]
+        ]
+      ],
+      "complete_ears": 74,
+      "complete_people": 37,
+      "either_test_specificity_percent": 90.0,
+      "first_complete_ears": 74,
+      "first_sensitivity_percent": 90.74074074,
+      "first_specificity_percent": 100.0,
+      "manual_ears": 74,
+      "manual_positive_ears": 54,
+      "manual_positive_people": 27,
+      "mean_first_minus_manual_db": -4.91554054,
+      "mean_repeat_minus_manual_db": -5.625,
+      "near_boundary_25_to_30": [
+        2,
+        3
+      ],
+      "people_with_persistent_miss": 3,
+      "persistent_miss": {
+        "ears": 5,
+        "exact_resampling_95_percent": [
+          0.0,
+          20.83333333
+        ],
+        "manual_positive_complete": 54,
+        "percent": 9.25925926,
+        "percentile_95_percent": [
+          0.0,
+          21.15384615
+        ],
+        "valid_draws": 9999
+      },
+      "persistent_miss_count_bounds_all_manual_positive": [
+        5,
+        5
+      ],
+      "person_rate_exact_95_percent": [
+        2.35274544,
+        29.15869243
+      ],
+      "repeat_complete_ears": 74,
+      "repeat_sensitivity_percent": 90.74074074,
+      "same_category_ears": 72,
+      "same_category_percent": 97.2972973
+    }
+  },
+  "plos_table2": {
+    "grades": {
+      "AMTAS": [
+        82,
+        20,
+        3,
+        1
+      ],
+      "R-App": [
+        86,
+        17,
+        3,
+        0
+      ],
+      "manual": [
+        78,
+        26,
+        2,
+        0
+      ]
+    },
+    "manual_by_device_2x2": {
+      "AMTAS": [
+        [
+          75,
+          3
+        ],
+        [
+          7,
+          21
+        ]
+      ],
+      "R-App": [
+        [
+          77,
+          1
+        ],
+        [
+          9,
+          19
+        ]
+      ]
+    },
+    "n": 106
+  },
+  "slider_PTA_components_censored": 0,
+  "slider_table3": {
+    "1000": {
+      "mean_absolute": 6.62162162,
+      "mean_slider_minus_manual": -5.67567568,
+      "n": 74,
+      "sd_absolute": 5.55841384,
+      "sd_signed": 6.53359728
+    },
+    "2000": {
+      "mean_absolute": 7.16216216,
+      "mean_slider_minus_manual": -5.94594595,
+      "n": 74,
+      "sd_absolute": 6.361328,
+      "sd_signed": 7.525103
+    },
+    "250": {
+      "mean_absolute": 8.85135135,
+      "mean_slider_minus_manual": -7.22972973,
+      "n": 74,
+      "sd_absolute": 6.22342555,
+      "sd_signed": 8.07252621
+    },
+    "4000": {
+      "mean_absolute": 5.40540541,
+      "mean_slider_minus_manual": -0.27027027,
+      "n": 74,
+      "sd_absolute": 6.45090823,
+      "sd_signed": 8.43556934
+    },
+    "500": {
+      "mean_absolute": 8.71621622,
+      "mean_slider_minus_manual": -7.77027027,
+      "n": 74,
+      "sd_absolute": 5.30319178,
+      "sd_signed": 6.62818246
+    },
+    "8000": {
+      "mean_absolute": 6.83333333,
+      "mean_slider_minus_manual": 0.0,
+      "n": 60,
+      "sd_absolute": 6.82509494,
+      "sd_signed": 9.69885543
+    }
+  }
+}

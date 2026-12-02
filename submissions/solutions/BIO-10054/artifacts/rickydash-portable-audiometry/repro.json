@@ -1,0 +1,94 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10054",
+  "title": "Repeated portable audiometry results against manual four-frequency hearing thresholds",
+  "entrypoint": {
+    "script": "audiometry.py",
+    "command": "python audiometry.py /tmp/odense-pta-source --fetch --out /tmp/odense-pta.json",
+    "expected_runtime_minutes": 1
+  },
+  "environment": {
+    "python": "3.12",
+    "requirements": "requirements.txt",
+    "hardware": "CPU. The independent verifier requires pdftotext (Poppler)."
+  },
+  "random_seed": 10054,
+  "deterministic_notes": "Each device uses the same PCG64 seed and 9,999 resamples of participants in workbook order, including all complete ears from each selected person. A separate exact convolution checks the bootstrap distribution conditional on nonzero denominators.",
+  "datasets": [
+    {
+      "name": "plos.xlsx",
+      "url": "https://journals.plos.org/plosone/article/file?type=supplementary&id=info:doi/10.1371/journal.pone.0291412.s001",
+      "sha256": "31cf7fbb43d0d741f7f49ba5319f12e769b606f714a07b232d18438f52f21f2f",
+      "version": "PLOS S1 Dataset, DOI 10.1371/journal.pone.0291412.s001",
+      "license": "CC BY 4.0 (source article or Zenodo record)"
+    },
+    {
+      "name": "slider.xlsx",
+      "url": "https://zenodo.org/api/records/10421978/files/Development%20and%20evaluation%20of%20a%20novel%20user-operated%20slider%20based%20audiometry%20method.xlsx/content",
+      "sha256": "9d0506bfa2e8fa7e7a3696703f010c5d857502f1d264768b9d30d1e9855ff98f",
+      "version": "Zenodo version 10421978, DOI 10.5281/zenodo.10421978",
+      "license": "CC BY 4.0 (source article or Zenodo record)"
+    },
+    {
+      "name": "plos.xml",
+      "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0291412&type=manuscript",
+      "sha256": "b259525e162297ab55b1d1bae5746caa4af356f6fce21822819f20fa2fa4c344",
+      "version": "PLOS publication, DOI 10.1371/journal.pone.0291412, 2023",
+      "license": "CC BY 4.0 (source article or Zenodo record)"
+    }
+  ],
+  "files": [
+    {
+      "path": "audiometry.py",
+      "sha256": "2520959d03a7fbdbbc0acaf020690010a206aa18073af08da59e26027389ce32"
+    },
+    {
+      "path": "crosscheck.py",
+      "sha256": "455b812be6c21c04f8a311691871d7b21e96499e03250d24525991b4f9fae9b1"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "deca955f643ad994d28e2d55a8d1029193dabdb62b5650ee63edbd8762b0126b"
+    },
+    {
+      "path": "result.json",
+      "sha256": "a2dade211060804336fb6d0d491fba40971ee9856a927aa553f583641374ec23"
+    },
+    {
+      "path": "REPORT.md",
+      "sha256": "5d06a4b9bed1b26bf8edc441ff31143d26e7122ad5b42b0f74617696f415f0f7"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "R-App complete ears retaining the same classification in two tests",
+      "value": 99,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "R-App ears at or below 25 dB HL twice despite positive manual reference, of 29",
+      "value": 8,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "AMTAS ears at or below 25 dB HL twice despite positive manual reference, of 29",
+      "value": 6,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Fine-slider ears at or below 25 dB HL twice despite positive manual reference, of 54",
+      "value": 5,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "R-App first tests at or below 25 when manual exceeded 25 on the published 106-ear sample",
+      "value": 9,
+      "tolerance": 0,
+      "output_file": "result.json"
+    }
+  ]
+}

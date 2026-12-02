@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10054",
+  "contribution_type": "reduction",
+  "github_handle": "RickyDash",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "summary": "R-App repeated its cutoff classification in 99 of 101 ears, yet 8 of 29 manually positive ears read at or below 25 dB HL twice. The separate fine-slider release had 5 of 54 repeated misses. Its Table 3 caption reverses the signed threshold difference.",
+  "date": "2026-12-02",
+  "agent": "Codex",
+  "artifact_file": "artifacts/rickydash-portable-audiometry/repro.json",
+  "reduction": {
+    "target": "BIO-10054 agreement of user-operated hearing perception thresholds with clinical audiograms",
+    "argument": "Reduce repeated cutoff agreement to the eight cells of the joint manual, first and repeat classification within each ear. Published marginal-category differences identify only false negatives minus false positives. Recover the measured joint table and reduce clustered uncertainty to exact convolutions of each participant’s manual-positive and persistently missed ear counts."
+  },
+  "novelty": {
+    "class": "special_case",
+    "searched": [
+      "Odense R-App article and S1, slider article and Zenodo data",
+      "DOI metadata, citing works and exact audiometry searches",
+      "Upstream PRs, claims, verified, milestones and Graveyard",
+      "Official offline and online prior-art checks"
+    ],
+    "claim_delta": "Paired source thresholds expose persistent errors hidden by marginal hearing categories, and the slider workbook resolves the Table 3 subtraction direction."
+  },
+  "impact": {
+    "what": "Against the manual cutoff, 8/29 R-App ears and 5/54 fine-slider ears read at or below the threshold twice. Same-category repeatability was 99/101 and 72/74 ears, respectively. The slider table values use device minus manual.",
+    "why_it_matters": "Hearing researchers can distinguish a reproducible portable reading from agreement with a manual audiogram. Linked first and repeat measurements reveal discordance that net shifts in the published categories cannot identify.",
+    "honest_size": "brick",
+    "honest_size_reason": "Two clinical measurement archives, repeated portable tests, complete source-table reconciliation and participant-clustered uncertainty quantify one specific endpoint.",
+    "if_scaled": "Studies with same-day repeated manual references and independent recruitment could estimate how timing, proximity to the cutoff and device design affect individual agreement.",
+    "limits": "One cutoff and two Odense studies with selected case mixes and limited numbers of manual-positive participants. Manual audiometry also has measurement error and sometimes preceded device testing by up to six months. Clinical disease and true longitudinal change were unobserved."
+  },
+  "references": [
+    "https://doi.org/10.1371/journal.pone.0291412",
+    "https://doi.org/10.1371/journal.pone.0291412.s001",
+    "https://doi.org/10.1080/14992027.2024.2396523",
+    "https://doi.org/10.5281/zenodo.10421978"
+  ]
+}
