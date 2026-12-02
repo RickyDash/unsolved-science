@@ -1,0 +1,70 @@
+[
+  {
+    "name": "aus-data.csv",
+    "url": "https://raw.githubusercontent.com/traitecoevo/austraits.build/d908635da2ac6b7013c0e4f5b0fc1b608ff33b3e/data/Westoby_2003/data.csv",
+    "version": "d908635da2ac6b7013c0e4f5b0fc1b608ff33b3e",
+    "license": "CC BY 4.0. Cite Westoby and Wright and the AusTraits data descriptor.",
+    "use": "Westoby and Wright 2003, harmonized input with original author taxon names.",
+    "sha256": "f6dced35d05858d48cbb178469e6337e7356afb4d377b7e96d563726cc1d31c5"
+  },
+  {
+    "name": "aus-corners-data.csv",
+    "url": "https://raw.githubusercontent.com/traitecoevo/austraits.build/d908635da2ac6b7013c0e4f5b0fc1b608ff33b3e/data/Westoby_2003/raw/corners%20data.csv",
+    "version": "d908635da2ac6b7013c0e4f5b0fc1b608ff33b3e",
+    "license": "CC BY 4.0. Cite Westoby and Wright and the AusTraits data descriptor.",
+    "use": "Original investigator file deposited with the Australian archive.",
+    "sha256": "3097280a0f649e6462dc0c47c5a603d83025dcd307e5759748d5d00da626db25"
+  },
+  {
+    "name": "aus-metadata.yml",
+    "url": "https://raw.githubusercontent.com/traitecoevo/austraits.build/d908635da2ac6b7013c0e4f5b0fc1b608ff33b3e/data/Westoby_2003/metadata.yml",
+    "version": "d908635da2ac6b7013c0e4f5b0fc1b608ff33b3e",
+    "license": "CC BY 4.0. Cite Westoby and Wright and the AusTraits data descriptor.",
+    "use": "Field protocols and taxon name notes.",
+    "sha256": "64789a0fe7fd98a0a10376474299f7ec12e57ce79c87e88319646de33cb244e0"
+  },
+  {
+    "name": "aus-table2.csv",
+    "url": "https://link.springer.com/article/10.1007/s00442-003-1231-6/tables/2",
+    "version": "Published Table 2 of the 2003 article. Digest is of its normalized identifying and numeric columns.",
+    "license": "Publisher copyright. Numerical facts used with attribution.",
+    "use": "Independent, more precise printed Australian values.",
+    "sha256": "f6848d12fe99a013e63694b5fe17718ac2d3aaec9a4129c6bdf09b9a1f729641",
+    "transform": "numerical_table",
+    "observed_html_sha256": "d4fa470dae2504252573551dde4e5574bba5beab00b7af54ec09d893c1ab73c3"
+  },
+  {
+    "name": "aus-exponent.csv",
+    "url": "https://link.springer.com/article/10.1007/s00442-003-1231-6/figures/2",
+    "version": "2003 Figure 2c. Digest of the numerical coefficient and its reported bounds.",
+    "license": "Publisher copyright. Three numerical facts extracted with attribution.",
+    "use": "Common Australian SMA exponent for individual leaf area on twig area.",
+    "sha256": "eeb12596456977c21f1b58a1b131e5358dcd16116b174d7666c12d5f4b073cc6",
+    "transform": "slope_caption",
+    "observed_html_sha256": "1e4461991ed46f655c23f1195c2b17a2e9d156e0b02033954e26e34050b59303"
+  },
+  {
+    "name": "ficus-main.xml",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5611361/fullTextXML",
+    "version": "2017 version of record, PMC5611361",
+    "license": "CC BY 4.0, Fan, Sterck, Zhang, Fu and Hao.",
+    "use": "JATS full text, Table 2 ILA vs SA.",
+    "sha256": "0e4a10980a2f75db55ec0a2f11a667e1d9c7bf83b6f974c6926b4be5b346089d"
+  },
+  {
+    "name": "ficus.pdf",
+    "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2017.01619/pdf",
+    "version": "2017 version of record, DOI 10.3389/fpls.2017.01619",
+    "license": "CC BY 4.0, Fan, Sterck, Zhang, Fu and Hao.",
+    "use": "Printed coefficient cross-check and displayed stem-size range, Figure 1A.",
+    "sha256": "792e8e8c1305d331b43629cd8c69d0ef3352fdcef5754c4a940dd6c0915df10a"
+  },
+  {
+    "name": "waikato.pdf",
+    "url": "https://ir.canterbury.ac.nz/server/api/core/bitstreams/2d997ba0-5bac-4622-9454-dc5424ba5332/content",
+    "version": "2020 corrected article, Canterbury bitstream 2d997ba0-5bac-4622-9454-dc5424ba5332.",
+    "license": "Copyright New Zealand Natural Sciences. Numerical facts extracted with attribution.",
+    "use": "Published Table 1 and its leaf-count conventions.",
+    "sha256": "d98b5d889916298083a5098a1d5ff998a9ed9613dc5bc78482a8c9086f4c89c1"
+  }
+]

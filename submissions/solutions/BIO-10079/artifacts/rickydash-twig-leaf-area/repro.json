@@ -1,0 +1,222 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10079",
+  "title": "External one-reference forecasts of typical individual leaf area",
+  "entrypoint": {
+    "script": "analyze.py",
+    "command": "python analyze.py input/taxa.csv /tmp/twig-leaf-score"
+  },
+  "environment": {
+    "python": "3.12.14",
+    "requirements": "requirements.txt",
+    "hardware": "CPU, standard-library scoring. Poppler 25.03.0, pandas, NumPy, lxml and PyMuPDF for source extraction and independent verification."
+  },
+  "random_seed": 0,
+  "deterministic_notes": "Complete enumeration of within-site taxon pairs and fixed published coefficients. The study gives commands for a fresh source replay. Two HTML resources have hashes of the normalized numeric tables, with original HTML digests in sources.json.",
+  "datasets": [
+    {
+      "name": "aus-data.csv",
+      "url": "https://raw.githubusercontent.com/traitecoevo/austraits.build/d908635da2ac6b7013c0e4f5b0fc1b608ff33b3e/data/Westoby_2003/data.csv",
+      "sha256": "f6dced35d05858d48cbb178469e6337e7356afb4d377b7e96d563726cc1d31c5",
+      "version": "d908635da2ac6b7013c0e4f5b0fc1b608ff33b3e",
+      "license": "CC BY 4.0. Cite Westoby and Wright and the AusTraits data descriptor."
+    },
+    {
+      "name": "aus-corners-data.csv",
+      "url": "https://raw.githubusercontent.com/traitecoevo/austraits.build/d908635da2ac6b7013c0e4f5b0fc1b608ff33b3e/data/Westoby_2003/raw/corners%20data.csv",
+      "sha256": "3097280a0f649e6462dc0c47c5a603d83025dcd307e5759748d5d00da626db25",
+      "version": "d908635da2ac6b7013c0e4f5b0fc1b608ff33b3e",
+      "license": "CC BY 4.0. Cite Westoby and Wright and the AusTraits data descriptor."
+    },
+    {
+      "name": "aus-metadata.yml",
+      "url": "https://raw.githubusercontent.com/traitecoevo/austraits.build/d908635da2ac6b7013c0e4f5b0fc1b608ff33b3e/data/Westoby_2003/metadata.yml",
+      "sha256": "64789a0fe7fd98a0a10376474299f7ec12e57ce79c87e88319646de33cb244e0",
+      "version": "d908635da2ac6b7013c0e4f5b0fc1b608ff33b3e",
+      "license": "CC BY 4.0. Cite Westoby and Wright and the AusTraits data descriptor."
+    },
+    {
+      "name": "aus-table2.csv",
+      "url": "https://link.springer.com/article/10.1007/s00442-003-1231-6/tables/2",
+      "sha256": "f6848d12fe99a013e63694b5fe17718ac2d3aaec9a4129c6bdf09b9a1f729641",
+      "version": "Published Table 2 of the 2003 article. Digest is of its normalized identifying and numeric columns.",
+      "license": "Publisher copyright. Numerical facts used with attribution."
+    },
+    {
+      "name": "aus-exponent.csv",
+      "url": "https://link.springer.com/article/10.1007/s00442-003-1231-6/figures/2",
+      "sha256": "eeb12596456977c21f1b58a1b131e5358dcd16116b174d7666c12d5f4b073cc6",
+      "version": "2003 Figure 2c. Digest of the numerical coefficient and its reported bounds.",
+      "license": "Publisher copyright. Three numerical facts extracted with attribution."
+    },
+    {
+      "name": "ficus-main.xml",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5611361/fullTextXML",
+      "sha256": "0e4a10980a2f75db55ec0a2f11a667e1d9c7bf83b6f974c6926b4be5b346089d",
+      "version": "2017 version of record, PMC5611361",
+      "license": "CC BY 4.0, Fan, Sterck, Zhang, Fu and Hao."
+    },
+    {
+      "name": "ficus.pdf",
+      "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2017.01619/pdf",
+      "sha256": "792e8e8c1305d331b43629cd8c69d0ef3352fdcef5754c4a940dd6c0915df10a",
+      "version": "2017 version of record, DOI 10.3389/fpls.2017.01619",
+      "license": "CC BY 4.0, Fan, Sterck, Zhang, Fu and Hao."
+    },
+    {
+      "name": "waikato.pdf",
+      "url": "https://ir.canterbury.ac.nz/server/api/core/bitstreams/2d997ba0-5bac-4622-9454-dc5424ba5332/content",
+      "sha256": "d98b5d889916298083a5098a1d5ff998a9ed9613dc5bc78482a8c9086f4c89c1",
+      "version": "2020 corrected article, Canterbury bitstream 2d997ba0-5bac-4622-9454-dc5424ba5332.",
+      "license": "Copyright New Zealand Natural Sciences. Numerical facts extracted with attribution."
+    }
+  ],
+  "files": [
+    {
+      "path": "analyze.py",
+      "sha256": "74b319e2465a39d81f745e87c0a770228f328b7a9e4d627e47bd45073bfcdbea"
+    },
+    {
+      "path": "design.md",
+      "sha256": "7253a984fc7249649a105e6a4a02c9fbf390718dd437b7893a515933d989b993"
+    },
+    {
+      "path": "extract.py",
+      "sha256": "f9ccc390bebe1a50b074ab7b1976416e3863d463a1db94081b2e8c842f2d759e"
+    },
+    {
+      "path": "fetch.py",
+      "sha256": "82f90b57c826774134f17a7daeeb76e37d4fb7f6dee0020af9ae4afb6d42f1a8"
+    },
+    {
+      "path": "input/taxa.csv",
+      "sha256": "1d6a349f37b6b1f50dae5f32942537cbcc0c2443cf7ee8cf0927de439f7a8f2f"
+    },
+    {
+      "path": "prior-art.json",
+      "sha256": "c95ca28d5105cbfaf93ac346cfd34d10cad2bce4a332e3becb43619b65afeae6"
+    },
+    {
+      "path": "prospective.py",
+      "sha256": "f06f318578286f96819868252029504a784c8c6fc2aa3269cf9b7980a320a35a"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "775226ab39b85beb1a35fb6e619f5f648703edbfd0943d2f841074f9dc056888"
+    },
+    {
+      "path": "results/independent.json",
+      "sha256": "5718bdd9f3d4cd879562acead90678b9bd598ed9461a3a41731809223dbbb3ae"
+    },
+    {
+      "path": "results/pair-errors.csv",
+      "sha256": "db3e7a9d3d871278aeee1bf6be834475c9cd1217857c3b0771bd50f917d9a8d4"
+    },
+    {
+      "path": "results/scores.json",
+      "sha256": "f307ae9722bf8f16a89bb2c554b18be49f0ac12f80f4da8a2252d85832e17eb5"
+    },
+    {
+      "path": "sources.json",
+      "sha256": "a5206cc78fda430200ad9cb424b9a86b3915c391d4ced3b996843e9288ccee89"
+    },
+    {
+      "path": "study.md",
+      "sha256": "6c44d77ace34e265c7bcd05c59d95aa0c892b3679596fc7d6b91c7bfc3cc742d"
+    },
+    {
+      "path": "test_prospective.py",
+      "sha256": "5c18f341645008cd6e811a8a86f249c6a622d34877e8b9cfdacc55d96409ed4d"
+    },
+    {
+      "path": "verify.py",
+      "sha256": "175bc0474604ecfdd5b5c8d9fa55eedd666924fabec9e446cc48f223976e8f78"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "Australia fig mean absolute log10 error",
+      "value": 0.6229191985683543,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "Australia isometry mean absolute log10 error",
+      "value": 0.6096392243647873,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "Australia reference mean absolute log10 error",
+      "value": 0.9425507316086826,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "Australia fig improvement against copying the reference",
+      "value": 0.3391133467105824,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "Australia fig fraction at least tenfold wrong",
+      "value": 0.20205350205350206,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "New Zealand australian_slope mean absolute log10 error",
+      "value": 0.5665794864648027,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "New Zealand fig mean absolute log10 error",
+      "value": 0.6553788998974169,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "New Zealand isometry mean absolute log10 error",
+      "value": 0.6395979736035955,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "New Zealand reference mean absolute log10 error",
+      "value": 0.9749879365327934,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "New Zealand fig improvement against copying the reference",
+      "value": 0.3278081960397943,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "New Zealand fig fraction at least tenfold wrong",
+      "value": 0.2246376811594203,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "Waikato within-divaricate relative gain",
+      "value": -0.6880786690950955,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "Independently verified pair-model errors",
+      "value": 3126,
+      "tolerance": 1e-08,
+      "output_file": "results/independent.json"
+    },
+    {
+      "metric": "More precise Australian Table 2 relative gain",
+      "value": 0.3389187223174005,
+      "tolerance": 1e-08,
+      "output_file": "results/independent.json"
+    }
+  ]
+}

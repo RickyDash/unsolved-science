@@ -1,0 +1,668 @@
+{
+  "Australia": {
+    "genera": 38,
+    "leave_one_genus_out_gain": {
+      "Acacia": 0.36415801710544693,
+      "Angophora": 0.34056205548059704,
+      "Baeckea": 0.336722042218319,
+      "Banksia": 0.3333524766278273,
+      "Bertya": 0.3375664795478607,
+      "Beyeria": 0.3516299710907305,
+      "Boronia": 0.3412510595582832,
+      "Bossiaea": 0.33826973430279916,
+      "Brachychiton": 0.32903367442549275,
+      "Cassinia": 0.33975624398353516,
+      "Corymbia": 0.344943537930952,
+      "Dillwynia": 0.33837776953481385,
+      "Dodonaea": 0.35408988230768074,
+      "Epacris": 0.33447298471979414,
+      "Eremophila": 0.34609019487557613,
+      "Eucalyptus": 0.3378792299837554,
+      "Eutaxia": 0.31999186168948507,
+      "Geijera": 0.33720260592085843,
+      "Gompholobium": 0.33993531778407327,
+      "Grevillea": 0.3389690927833892,
+      "Hakea": 0.3426896508563917,
+      "Hibbertia": 0.33917397212711364,
+      "Isopogon": 0.3380714200836161,
+      "Lambertia": 0.3387143911823415,
+      "Leptospermum": 0.33918116584808655,
+      "Leucopogon": 0.33484302001511895,
+      "Melaleuca": 0.32793574586042573,
+      "Micrantheum": 0.33448296190963284,
+      "Olearia": 0.34077042167023947,
+      "Persoonia": 0.34033396846308217,
+      "Petrophile": 0.3356504375731224,
+      "Philotheca": 0.32255806954184313,
+      "Phyllanthus": 0.3389519541758974,
+      "Phyllota": 0.3438032858013603,
+      "Pimelea": 0.340354237686589,
+      "Pultenaea": 0.34461942306080884,
+      "Santalum": 0.3405675122275589,
+      "Senna": 0.34025138258135407
+    },
+    "overall": {
+      "fig_minus_isometry_log10": 0.013279974203566969,
+      "fig_relative_gain": 0.3391133467105824,
+      "models": {
+        "fig": {
+          "at_least_tenfold_error": 0.20205350205350206,
+          "geometric_fold_error": 4.196808941849338,
+          "mae_log10": 0.6229191985683543,
+          "within_two": 0.2850080475080475
+        },
+        "isometry": {
+          "at_least_tenfold_error": 0.20255994005994005,
+          "geometric_fold_error": 4.07042000770636,
+          "mae_log10": 0.6096392243647873,
+          "within_two": 0.281472693972694
+        },
+        "reference": {
+          "at_least_tenfold_error": 0.38603479853479855,
+          "geometric_fold_error": 8.760940515715212,
+          "mae_log10": 0.9425507316086826,
+          "within_two": 0.1940892440892441
+        }
+      },
+      "pairs_by_site": {
+        "Mallee": 91,
+        "Sydney": 528,
+        "Woodland": 55
+      },
+      "sites_scored": 3
+    },
+    "records": 58,
+    "sensitivity": {
+      "between_genera": {
+        "fig_minus_isometry_log10": 0.013887052751100026,
+        "fig_relative_gain": 0.3401594505345865,
+        "models": {
+          "fig": {
+            "at_least_tenfold_error": 0.2085588299237087,
+            "geometric_fold_error": 4.2973056955387445,
+            "mae_log10": 0.6331962489977024,
+            "within_two": 0.2771645598190385
+          },
+          "isometry": {
+            "at_least_tenfold_error": 0.2092234951266183,
+            "geometric_fold_error": 4.162068237631955,
+            "mae_log10": 0.6193091962466024,
+            "within_two": 0.27356076334433643
+          },
+          "reference": {
+            "at_least_tenfold_error": 0.3962964622551484,
+            "geometric_fold_error": 9.112133887061885,
+            "mae_log10": 0.9596200923248842,
+            "within_two": 0.18359446958721057
+          }
+        },
+        "pairs_by_site": {
+          "Mallee": 86,
+          "Sydney": 519,
+          "Woodland": 54
+        },
+        "sites_scored": 3
+      },
+      "both_stems_5_to_75_mm2": {
+        "fig_minus_isometry_log10": 0.0019912142468621052,
+        "fig_relative_gain": 0.16825196729941871,
+        "models": {
+          "fig": {
+            "at_least_tenfold_error": 0.08333333333333333,
+            "geometric_fold_error": 3.478422528207788,
+            "mae_log10": 0.5413823351490267,
+            "within_two": 0.2777777777777778
+          },
+          "isometry": {
+            "at_least_tenfold_error": 0.08333333333333333,
+            "geometric_fold_error": 3.4625106741048643,
+            "mae_log10": 0.5393911209021646,
+            "within_two": 0.2777777777777778
+          },
+          "reference": {
+            "at_least_tenfold_error": 0.1388888888888889,
+            "geometric_fold_error": 4.476071787703538,
+            "mae_log10": 0.6508970431721086,
+            "within_two": 0.2777777777777778
+          }
+        },
+        "pairs_by_site": {
+          "Mallee": 0,
+          "Sydney": 36,
+          "Woodland": 0
+        },
+        "sites_scored": 1
+      },
+      "stem_ratio_at_most_15": {
+        "fig_minus_isometry_log10": 0.010928690052761758,
+        "fig_relative_gain": 0.3044871083550053,
+        "models": {
+          "fig": {
+            "at_least_tenfold_error": 0.19206743174130414,
+            "geometric_fold_error": 4.098795937360098,
+            "mae_log10": 0.6126562970711896,
+            "within_two": 0.2849353736331072
+          },
+          "isometry": {
+            "at_least_tenfold_error": 0.19228352037088667,
+            "geometric_fold_error": 3.996939798576367,
+            "mae_log10": 0.6017276070184279,
+            "within_two": 0.27959783337148886
+          },
+          "reference": {
+            "at_least_tenfold_error": 0.35623449696304804,
+            "geometric_fold_error": 7.6009835608741145,
+            "mae_log10": 0.8808697932574097,
+            "within_two": 0.20393643972071676
+          }
+        },
+        "pairs_by_site": {
+          "Mallee": 87,
+          "Sydney": 461,
+          "Woodland": 55
+        },
+        "sites_scored": 3
+      },
+      "within_genus": {
+        "fig_minus_isometry_log10": -0.0019862557210522103,
+        "fig_relative_gain": 0.27097752901481453,
+        "models": {
+          "fig": {
+            "at_least_tenfold_error": 0.037037037037037035,
+            "geometric_fold_error": 2.054032557184681,
+            "mae_log10": 0.3126073230458724,
+            "within_two": 0.6148148148148148
+          },
+          "isometry": {
+            "at_least_tenfold_error": 0.037037037037037035,
+            "geometric_fold_error": 2.063448236946716,
+            "mae_log10": 0.3145935787669246,
+            "within_two": 0.6148148148148148
+          },
+          "reference": {
+            "at_least_tenfold_error": 0.1111111111111111,
+            "geometric_fold_error": 2.684129171641409,
+            "mae_log10": 0.42880341208607947,
+            "within_two": 0.6148148148148148
+          }
+        },
+        "pairs_by_site": {
+          "Mallee": 5,
+          "Sydney": 9,
+          "Woodland": 1
+        },
+        "sites_scored": 3
+      }
+    },
+    "sites": {
+      "Mallee": {
+        "fig_minus_isometry_log10": 0.01007379040769818,
+        "fig_relative_gain": 0.29723820195231754,
+        "models": {
+          "fig": {
+            "at_least_tenfold_error": 0.26373626373626374,
+            "geometric_fold_error": 4.463716396693779,
+            "mae_log10": 0.6496965938005814,
+            "within_two": 0.26373626373626374
+          },
+          "isometry": {
+            "at_least_tenfold_error": 0.27472527472527475,
+            "geometric_fold_error": 4.36136870922617,
+            "mae_log10": 0.6396228033928832,
+            "within_two": 0.26373626373626374
+          },
+          "reference": {
+            "at_least_tenfold_error": 0.3956043956043956,
+            "geometric_fold_error": 8.404085895795633,
+            "mae_log10": 0.9244904825582159,
+            "within_two": 0.18681318681318682
+          }
+        },
+        "pairs_by_site": {
+          "Mallee": 91
+        },
+        "sites_scored": 1
+      },
+      "Sydney": {
+        "fig_minus_isometry_log10": 0.019170951942349745,
+        "fig_relative_gain": 0.41328542778194777,
+        "models": {
+          "fig": {
+            "at_least_tenfold_error": 0.19696969696969696,
+            "geometric_fold_error": 4.268065677931245,
+            "mae_log10": 0.6302310938226428,
+            "within_two": 0.2821969696969697
+          },
+          "isometry": {
+            "at_least_tenfold_error": 0.1875,
+            "geometric_fold_error": 4.083759350504662,
+            "mae_log10": 0.611060141880293,
+            "within_two": 0.2897727272727273
+          },
+          "reference": {
+            "at_least_tenfold_error": 0.4715909090909091,
+            "geometric_fold_error": 11.862325384685784,
+            "mae_log10": 1.0741698325986313,
+            "within_two": 0.1590909090909091
+          }
+        },
+        "pairs_by_site": {
+          "Sydney": 528
+        },
+        "sites_scored": 1
+      },
+      "Woodland": {
+        "fig_minus_isometry_log10": 0.010595180260652981,
+        "fig_relative_gain": 0.2897036478610572,
+        "models": {
+          "fig": {
+            "at_least_tenfold_error": 0.14545454545454545,
+            "geometric_fold_error": 3.8799837623236586,
+            "mae_log10": 0.5888299080818387,
+            "within_two": 0.3090909090909091
+          },
+          "isometry": {
+            "at_least_tenfold_error": 0.14545454545454545,
+            "geometric_fold_error": 3.786471809463976,
+            "mae_log10": 0.5782347278211857,
+            "within_two": 0.2909090909090909
+          },
+          "reference": {
+            "at_least_tenfold_error": 0.2909090909090909,
+            "geometric_fold_error": 6.745154156576142,
+            "mae_log10": 0.8289918796692006,
+            "within_two": 0.23636363636363636
+          }
+        },
+        "pairs_by_site": {
+          "Woodland": 55
+        },
+        "sites_scored": 1
+      }
+    },
+    "stem_support": {
+      "Mallee": {
+        "inside_fig_interior": 0,
+        "max_mm2": 4.0,
+        "min_mm2": 0.2,
+        "taxa": 14
+      },
+      "Sydney": {
+        "inside_fig_interior": 9,
+        "max_mm2": 17.4,
+        "min_mm2": 0.2,
+        "taxa": 33
+      },
+      "Woodland": {
+        "inside_fig_interior": 1,
+        "max_mm2": 6.6,
+        "min_mm2": 0.5,
+        "taxa": 11
+      }
+    },
+    "unique_named_taxa": 57
+  },
+  "New Zealand": {
+    "genera": 4,
+    "leave_one_genus_out_gain": {
+      "Coprosma": 0.21400872468648327,
+      "Melicytus": 0.39127981474125306,
+      "Pittosporum": 0.3601625280752699,
+      "Sophora": 0.31596830066278814
+    },
+    "overall": {
+      "fig_minus_isometry_log10": 0.01578092629382144,
+      "fig_relative_gain": 0.3278081960397943,
+      "models": {
+        "australian_slope": {
+          "at_least_tenfold_error": 0.18840579710144928,
+          "geometric_fold_error": 3.6862050220627314,
+          "mae_log10": 0.5665794864648027,
+          "within_two": 0.37681159420289856
+        },
+        "fig": {
+          "at_least_tenfold_error": 0.2246376811594203,
+          "geometric_fold_error": 4.522503377762968,
+          "mae_log10": 0.6553788998974169,
+          "within_two": 0.2644927536231884
+        },
+        "isometry": {
+          "at_least_tenfold_error": 0.21014492753623187,
+          "geometric_fold_error": 4.361119365117602,
+          "mae_log10": 0.6395979736035955,
+          "within_two": 0.2717391304347826
+        },
+        "reference": {
+          "at_least_tenfold_error": 0.4927536231884058,
+          "geometric_fold_error": 9.440346533203412,
+          "mae_log10": 0.9749879365327934,
+          "within_two": 0.26811594202898553
+        }
+      },
+      "pairs_by_site": {
+        "Waikato": 276
+      },
+      "sites_scored": 1
+    },
+    "records": 24,
+    "sensitivity": {
+      "across_habits": {
+        "fig_minus_isometry_log10": 0.03638714195606396,
+        "fig_relative_gain": 0.39192114883079143,
+        "models": {
+          "australian_slope": {
+            "at_least_tenfold_error": 0.2097902097902098,
+            "geometric_fold_error": 3.829893569717957,
+            "mae_log10": 0.5831867053716426,
+            "within_two": 0.3776223776223776
+          },
+          "fig": {
+            "at_least_tenfold_error": 0.3916083916083916,
+            "geometric_fold_error": 7.807285285694086,
+            "mae_log10": 0.8925000491916384,
+            "within_two": 0.0979020979020979
+          },
+          "isometry": {
+            "at_least_tenfold_error": 0.36363636363636365,
+            "geometric_fold_error": 7.1798092662663455,
+            "mae_log10": 0.8561129072355744,
+            "within_two": 0.11888111888111888
+          },
+          "reference": {
+            "at_least_tenfold_error": 0.8251748251748252,
+            "geometric_fold_error": 29.35873659351077,
+            "mae_log10": 1.4677373624745331,
+            "within_two": 0.04895104895104895
+          }
+        },
+        "pairs_by_site": {
+          "Waikato": 143
+        },
+        "sites_scored": 1
+      },
+      "between_genera": {
+        "fig_minus_isometry_log10": 0.014196804960572407,
+        "fig_relative_gain": 0.3211122289404419,
+        "models": {
+          "australian_slope": {
+            "at_least_tenfold_error": 0.19289340101522842,
+            "geometric_fold_error": 3.6659095229070497,
+            "mae_log10": 0.5641817420808896,
+            "within_two": 0.39086294416243655
+          },
+          "fig": {
+            "at_least_tenfold_error": 0.2182741116751269,
+            "geometric_fold_error": 4.463492388833963,
+            "mae_log10": 0.6496747985497301,
+            "within_two": 0.27918781725888325
+          },
+          "isometry": {
+            "at_least_tenfold_error": 0.20304568527918782,
+            "geometric_fold_error": 4.319942772078228,
+            "mae_log10": 0.6354779935891577,
+            "within_two": 0.2893401015228426
+          },
+          "reference": {
+            "at_least_tenfold_error": 0.4873096446700508,
+            "geometric_fold_error": 9.056687111235115,
+            "mae_log10": 0.9569693640758404,
+            "within_two": 0.26903553299492383
+          }
+        },
+        "pairs_by_site": {
+          "Waikato": 197
+        },
+        "sites_scored": 1
+      },
+      "both_stems_5_to_75_mm2": {
+        "fig_minus_isometry_log10": -0.0011249456000979041,
+        "fig_relative_gain": 0.08440300591421226,
+        "models": {
+          "australian_slope": {
+            "at_least_tenfold_error": 0.0,
+            "geometric_fold_error": 1.963976153749565,
+            "mae_log10": 0.2931362103563026,
+            "within_two": 0.6
+          },
+          "fig": {
+            "at_least_tenfold_error": 0.0,
+            "geometric_fold_error": 1.7786083261706818,
+            "mae_log10": 0.2500803210402088,
+            "within_two": 0.7333333333333333
+          },
+          "isometry": {
+            "at_least_tenfold_error": 0.0,
+            "geometric_fold_error": 1.7832213970269943,
+            "mae_log10": 0.2512052666403067,
+            "within_two": 0.7333333333333333
+          },
+          "reference": {
+            "at_least_tenfold_error": 0.0,
+            "geometric_fold_error": 1.8755714770845255,
+            "mae_log10": 0.2731336195461311,
+            "within_two": 0.6
+          }
+        },
+        "pairs_by_site": {
+          "Waikato": 15
+        },
+        "sites_scored": 1
+      },
+      "diameter_second_moment": {
+        "fig_minus_isometry_log10": 0.015962675160611228,
+        "fig_relative_gain": 0.330255121186924,
+        "models": {
+          "australian_slope": {
+            "at_least_tenfold_error": 0.18478260869565216,
+            "geometric_fold_error": 3.624710943272782,
+            "mae_log10": 0.5592733789768193,
+            "within_two": 0.3804347826086957
+          },
+          "fig": {
+            "at_least_tenfold_error": 0.213768115942029,
+            "geometric_fold_error": 4.49772789076782,
+            "mae_log10": 0.6529931773973667,
+            "within_two": 0.2608695652173913
+          },
+          "isometry": {
+            "at_least_tenfold_error": 0.1956521739130435,
+            "geometric_fold_error": 4.335413266579177,
+            "mae_log10": 0.6370305022367555,
+            "within_two": 0.2644927536231884
+          },
+          "reference": {
+            "at_least_tenfold_error": 0.4927536231884058,
+            "geometric_fold_error": 9.440346533203412,
+            "mae_log10": 0.9749879365327934,
+            "within_two": 0.26811594202898553
+          }
+        },
+        "pairs_by_site": {
+          "Waikato": 276
+        },
+        "sites_scored": 1
+      },
+      "stem_ratio_at_most_15": {
+        "fig_minus_isometry_log10": 0.012064553712174297,
+        "fig_relative_gain": 0.29025462963238563,
+        "models": {
+          "australian_slope": {
+            "at_least_tenfold_error": 0.19923371647509577,
+            "geometric_fold_error": 3.740600674338921,
+            "mae_log10": 0.5729413478165695,
+            "within_two": 0.37547892720306514
+          },
+          "fig": {
+            "at_least_tenfold_error": 0.22988505747126436,
+            "geometric_fold_error": 4.491731239178058,
+            "mae_log10": 0.6524137625418162,
+            "within_two": 0.2796934865900383
+          },
+          "isometry": {
+            "at_least_tenfold_error": 0.21839080459770116,
+            "geometric_fold_error": 4.368669683723382,
+            "mae_log10": 0.6403492088296419,
+            "within_two": 0.2796934865900383
+          },
+          "reference": {
+            "at_least_tenfold_error": 0.46360153256704983,
+            "geometric_fold_error": 8.30275622691648,
+            "mae_log10": 0.9192222870068132,
+            "within_two": 0.2835249042145594
+          }
+        },
+        "pairs_by_site": {
+          "Waikato": 261
+        },
+        "sites_scored": 1
+      },
+      "within_divaricate": {
+        "fig_minus_isometry_log10": -0.015852324866257428,
+        "fig_relative_gain": -0.6880786690950955,
+        "models": {
+          "australian_slope": {
+            "at_least_tenfold_error": 0.2545454545454545,
+            "geometric_fold_error": 4.043241756531457,
+            "mae_log10": 0.6067297097701293,
+            "within_two": 0.36363636363636365
+          },
+          "fig": {
+            "at_least_tenfold_error": 0.0,
+            "geometric_fold_error": 2.3268115977620165,
+            "mae_log10": 0.3667612198295679,
+            "within_two": 0.509090909090909
+          },
+          "isometry": {
+            "at_least_tenfold_error": 0.0,
+            "geometric_fold_error": 2.4133124017749235,
+            "mae_log10": 0.3826135446958253,
+            "within_two": 0.4909090909090909
+          },
+          "reference": {
+            "at_least_tenfold_error": 0.0,
+            "geometric_fold_error": 1.6491701995952168,
+            "mae_log10": 0.2172654785254602,
+            "within_two": 0.7272727272727273
+          }
+        },
+        "pairs_by_site": {
+          "Waikato": 55
+        },
+        "sites_scored": 1
+      },
+      "within_genus": {
+        "fig_minus_isometry_log10": 0.01973120354255653,
+        "fig_relative_gain": 0.3434751379701493,
+        "models": {
+          "australian_slope": {
+            "at_least_tenfold_error": 0.17721518987341772,
+            "geometric_fold_error": 3.7373061180940725,
+            "mae_log10": 0.572558671827219,
+            "within_two": 0.34177215189873417
+          },
+          "fig": {
+            "at_least_tenfold_error": 0.24050632911392406,
+            "geometric_fold_error": 4.673078229315623,
+            "mae_log10": 0.6696030513593705,
+            "within_two": 0.22784810126582278
+          },
+          "isometry": {
+            "at_least_tenfold_error": 0.22784810126582278,
+            "geometric_fold_error": 4.465518036180596,
+            "mae_log10": 0.649871847816814,
+            "within_two": 0.22784810126582278
+          },
+          "reference": {
+            "at_least_tenfold_error": 0.5063291139240507,
+            "geometric_fold_error": 10.469364636700718,
+            "mae_log10": 1.0199203260773468,
+            "within_two": 0.26582278481012656
+          }
+        },
+        "pairs_by_site": {
+          "Waikato": 79
+        },
+        "sites_scored": 1
+      },
+      "within_nondivaricate": {
+        "fig_minus_isometry_log10": 0.0003083618592529813,
+        "fig_relative_gain": 0.29994151970326094,
+        "models": {
+          "australian_slope": {
+            "at_least_tenfold_error": 0.10256410256410256,
+            "geometric_fold_error": 3.219747862639368,
+            "mae_log10": 0.5078218635741479,
+            "within_two": 0.38461538461538464
+          },
+          "fig": {
+            "at_least_tenfold_error": 0.07692307692307693,
+            "geometric_fold_error": 2.6556403551630967,
+            "mae_log10": 0.42416925957252005,
+            "within_two": 0.3974358974358974
+          },
+          "isometry": {
+            "at_least_tenfold_error": 0.07692307692307693,
+            "geometric_fold_error": 2.653755441632245,
+            "mae_log10": 0.42386089771326707,
+            "within_two": 0.3974358974358974
+          },
+          "reference": {
+            "at_least_tenfold_error": 0.23076923076923078,
+            "geometric_fold_error": 4.035575397848285,
+            "mae_log10": 0.6059054657729798,
+            "within_two": 0.34615384615384615
+          }
+        },
+        "pairs_by_site": {
+          "Waikato": 78
+        },
+        "sites_scored": 1
+      }
+    },
+    "sites": {
+      "Waikato": {
+        "fig_minus_isometry_log10": 0.01578092629382144,
+        "fig_relative_gain": 0.3278081960397943,
+        "models": {
+          "australian_slope": {
+            "at_least_tenfold_error": 0.18840579710144928,
+            "geometric_fold_error": 3.6862050220627314,
+            "mae_log10": 0.5665794864648027,
+            "within_two": 0.37681159420289856
+          },
+          "fig": {
+            "at_least_tenfold_error": 0.2246376811594203,
+            "geometric_fold_error": 4.522503377762968,
+            "mae_log10": 0.6553788998974169,
+            "within_two": 0.2644927536231884
+          },
+          "isometry": {
+            "at_least_tenfold_error": 0.21014492753623187,
+            "geometric_fold_error": 4.361119365117602,
+            "mae_log10": 0.6395979736035955,
+            "within_two": 0.2717391304347826
+          },
+          "reference": {
+            "at_least_tenfold_error": 0.4927536231884058,
+            "geometric_fold_error": 9.440346533203412,
+            "mae_log10": 0.9749879365327934,
+            "within_two": 0.26811594202898553
+          }
+        },
+        "pairs_by_site": {
+          "Waikato": 276
+        },
+        "sites_scored": 1
+      }
+    },
+    "stem_support": {
+      "Waikato": {
+        "inside_fig_interior": 6,
+        "max_mm2": 12.503617301103718,
+        "min_mm2": 0.4778362426110076,
+        "taxa": 24
+      }
+    },
+    "unique_named_taxa": 24
+  }
+}

@@ -1,0 +1,606 @@
+{
+  "problem_card": {
+    "id": "BIO-10079",
+    "title": "Why are all leaves the size they are, and not an order of magnitude larger or smaller?",
+    "domain": "Life Sciences",
+    "field": "Biology",
+    "subfield": "Marine Biology",
+    "scinet_subfield_id": "biology__marine-biology",
+    "status": "open",
+    "spec_audit": "community_audit_needed",
+    "source_type": "wikipedia_unsolved",
+    "statement": "Why are all leaves the size they are, and not an order of magnitude larger or smaller? How is the upper limit on leaf size set?",
+    "verification": {
+      "tier": "tier3_hybrid_lab",
+      "adapter": "protocol_peer_review",
+      "verifier_repo": "verifiers/pending/bio-10079",
+      "criteria": "Two-stage validation: reproducible in-silico / analytical screening followed by experimental lab confirmation or expert review.",
+      "compute_runs_on": "contributor_local"
+    },
+    "bounty": {
+      "amount_usd": 0,
+      "sponsor": "Open for sponsorship"
+    },
+    "sources": [
+      {
+        "label": "Wikipedia — List of unsolved problems in biology",
+        "url": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_biology#Ecology%2C_evolution%2C_and_paleontology"
+      }
+    ],
+    "agent_prompt_hint": "Audit & formalize open problem BIO-10079 (Marine Biology): \"Why are all leaves the size they are, and not an order of magnitude larger or smaller?\". Check for specification loopholes first, build a reproducible verifier (protocol_peer_review), run locally, and submit a PR.",
+    "impact_rank": "nobel"
+  },
+  "upstream_base": "a8349ec1fdc3ea5bc6c2aee73d6256feadf63ba9",
+  "project_brief": {
+    "url": "https://unsolvedscience.org/agent.txt",
+    "sha256": "aba5cd5cc5a8afb5af5d0ed78d56763bfdaafe6c74bf712ac2b710e04f8e320c"
+  },
+  "question_before_scoring": "External one-reference forecast of typical individual leaf area using Fan et al. 2017 Table 2 Ficus exponent 0.939 and within-site twig cross-section ratios. Test on Westoby and Wright 2003 AusTraits species means from three eastern Australian habitats and Maurin and Lusk 2020 Waikato Table 1, correcting opposite leaves. Compare reference-only and isometry, apply the published Australian 1.80 in Waikato, and quantify factor-of-ten prediction failures. Known leaf–twig correlations and known New Zealand habit differences establish prior art.",
+  "design_sha256_before_scoring": "7253a984fc7249649a105e6a4a02c9fbf390718dd437b7893a515933d989b993",
+  "exact_registry_time_utc": "2026-12-02T23:13:01.500284+00:00",
+  "upstream_queries": {
+    "is:pr \"BIO-10079\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22BIO-10079%22&per_page=100",
+      "count": 3,
+      "incomplete": false,
+      "items": [
+        {
+          "number": 3568,
+          "title": "[BIO-10079] Test area proxies against grass leaf width thresholds",
+          "state": "open",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3568"
+        },
+        {
+          "number": 3871,
+          "title": "[BIO-10079] Bound temperature prediction from leaf area using direct field measurements",
+          "state": "open",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3871"
+        },
+        {
+          "number": 3857,
+          "title": "[BIO-10079] Quantify how sampling effort and geography affect upper leaf sizes",
+          "state": "open",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3857"
+        }
+      ]
+    },
+    "is:issue \"BIO-10079\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Aissue+%22BIO-10079%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"Corner\" \"twig\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22Corner%22+%22twig%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"pith width\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22pith+width%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"Westoby\" \"twig\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22Westoby%22+%22twig%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"xksn02vgh\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22xksn02vgh%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"Maurin\" \"twig\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22Maurin%22+%22twig%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"0.939\" \"Ficus\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%220.939%22+%22Ficus%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"10.1007/s00442-003-1231-6\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%2210.1007%2Fs00442-003-1231-6%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"divaricate\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22divaricate%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"research/bio-10079-twig-leaf-area\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22research%2Fbio-10079-twig-leaf-area%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    }
+  },
+  "public_claims": {
+    "generated_at": "2026-12-02T23:01:53Z",
+    "problem_ids": [
+      "BIO-10079"
+    ],
+    "items": [
+      {
+        "problem_id": "BIO-10079",
+        "kind": "open_pr",
+        "number": 3568,
+        "url": "https://github.com/Okidoki9903/unsolved-science/pull/3568",
+        "author": "siddsg7",
+        "title": "[BIO-10079] Test area proxies against grass leaf width thresholds",
+        "head_ref": "siddsg7/bio-10079-grass-area-width"
+      },
+      {
+        "problem_id": "BIO-10079",
+        "kind": "open_pr",
+        "number": 3857,
+        "url": "https://github.com/Okidoki9903/unsolved-science/pull/3857",
+        "author": "RickyDash",
+        "title": "[BIO-10079] Quantify how sampling effort and geography affect upper leaf sizes",
+        "head_ref": "evidence/bio-10079-leaf-geography"
+      },
+      {
+        "problem_id": "BIO-10079",
+        "kind": "open_pr",
+        "number": 3871,
+        "url": "https://github.com/Okidoki9903/unsolved-science/pull/3871",
+        "author": "RickyDash",
+        "title": "[BIO-10079] Bound temperature prediction from leaf area using direct field measurements",
+        "head_ref": "research/bio-10079-measured-thermal-load"
+      }
+    ]
+  },
+  "fork_refs_examined": 161,
+  "exact_head_prior_prs": [],
+  "registry": {
+    "shards/life-sciences": {
+      "rows": 442,
+      "url": "https://unsolvedscience.org/data/shards/life-sciences.json",
+      "sha256": "d8cfb35cde70073ac88fd6d386a3aa37db1d973848d2bc7511717b527e16888f",
+      "matches": 1
+    },
+    "verified": {
+      "rows": 130,
+      "url": "https://unsolvedscience.org/data/verified.json",
+      "sha256": "b6d69bae99ad59a8e84fdbced24a5a6fb59ff6ae57d46f8faf7777a50224a40e",
+      "matches": 0
+    },
+    "graveyard": {
+      "rows": 102,
+      "url": "https://unsolvedscience.org/data/graveyard.json",
+      "sha256": "9b333fb73e32dc85f14eab81ec65fe8d4b348efc62331858addf72d94c97ecb6",
+      "matches": 0
+    },
+    "milestones": {
+      "rows": 37,
+      "url": "https://unsolvedscience.org/data/milestones.json",
+      "sha256": "e89d06662aeae19a3b7b43b90e3b29a784720e05584530c6b3593d4f45a5649f",
+      "matches": 0
+    }
+  },
+  "project_prior_art": [
+    {
+      "scope": "offline",
+      "raw_sha256": "902e57f8fb62fea4fc6b98c779d9c1373816bbfe7af52c37dbb9a15422323f02",
+      "local_index_entries": 0,
+      "status": "informational",
+      "strong_hit_count": 0,
+      "checked_sources": [
+        "catalog_source",
+        "canonical_known"
+      ],
+      "api_errors": []
+    },
+    {
+      "scope": "online",
+      "raw_sha256": "da4a51a671e60f69bcc8bf6e548b5771fda39f3a4ef52f862e8831a7af018389",
+      "local_index_entries": 0,
+      "status": "informational",
+      "strong_hit_count": 0,
+      "checked_sources": [
+        "catalog_source",
+        "canonical_known",
+        "arxiv",
+        "openalex",
+        "semantic_scholar",
+        "grokipedia",
+        "wikipedia"
+      ],
+      "api_errors": [
+        {
+          "source": "openalex",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "source": "semantic_scholar",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "source": "grokipedia",
+          "error": "HTTP Error 404: Not Found"
+        }
+      ]
+    },
+    {
+      "scope": "specified-offline",
+      "raw_sha256": "7e2d86797d01059cf50733880c5de9d0558c43683bdb7a7160b9b5466b16b9d8",
+      "local_index_entries": 0,
+      "status": "informational",
+      "strong_hit_count": 0,
+      "checked_sources": [
+        "catalog_source",
+        "canonical_known"
+      ],
+      "api_errors": []
+    },
+    {
+      "scope": "specified-online",
+      "raw_sha256": "047ca34c155c3a7aa96c47b23cb348fe8bbcb4880c916a03d6b754938ec47a57",
+      "local_index_entries": 0,
+      "status": "informational",
+      "strong_hit_count": 0,
+      "checked_sources": [
+        "catalog_source",
+        "canonical_known",
+        "arxiv",
+        "openalex",
+        "semantic_scholar",
+        "grokipedia",
+        "wikipedia"
+      ],
+      "api_errors": [
+        {
+          "source": "openalex",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "source": "semantic_scholar",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "source": "grokipedia",
+          "error": "HTTP Error 404: Not Found"
+        }
+      ]
+    }
+  ],
+  "novelty_scope": "Scores the published fig exponent against two equally informed baselines for one-reference leaf-area forecasts in Australian and Waikato taxa, including prediction errors of at least an order of magnitude and the cost of applying the exponent within divaricate shrubs.",
+  "upstream_overlap": "PR 3568 compares grass leaf area and width. PR 3857 studies sampling effort and upper geographic leaf sizes using the Wright 2017 climatic archive. PR 3871 measures field thermal load. We read those submissions and found no score of one-reference error using the three named studies.",
+  "primary_literature": [
+    {
+      "source": "https://doi.org/10.3389/fpls.2017.01619",
+      "existing_work": "Fan et al. already measured 28 tropical Ficus species and fitted the 0.939 individual lamina area exponent. The calibration and the within-garden relationship are prior work."
+    },
+    {
+      "source": "https://doi.org/10.1007/s00442-003-1231-6",
+      "existing_work": "Westoby and Wright published the Australian species summaries and a 1.80 common slope across three habitats. This paper already establishes their positive association and compares site slopes and elevations."
+    },
+    {
+      "source": "https://doi.org/10.26021/930",
+      "existing_work": "Maurin and Lusk published the Waikato table, studied within-habit and all-species relationships, identified two unusually stout-twigged divaricate taxa, and reported no significant association in the 11 divaricate taxa."
+    },
+    {
+      "source": "https://doi.org/10.1038/s41597-021-01006-6",
+      "existing_work": "AusTraits compiled the Australian records. The build repository pins the specific Westoby_2003 files."
+    },
+    {
+      "source": "https://doi.org/10.1002/ajb2.1800",
+      "existing_work": "Larios Mendieta and colleagues measured 81 Florida woody species, including internode and pith cross-sections. Their own relationships use a different flora and shoot position."
+    },
+    {
+      "source": "https://doi.org/10.1093/jxb/erab379",
+      "existing_work": "Levionnois and colleagues measured shoot leaf area, anatomy and mechanical traits in 42 French Guiana tree species. They credit both Fan et al. and Westoby and Wright."
+    },
+    {
+      "source": "https://doi.org/10.1093/aob/mcaa124",
+      "existing_work": "Fajardo and colleagues tested seasonal changes in total leaf area versus twig cross-section for Patagonian woody species."
+    },
+    {
+      "source": "https://doi.org/10.1093/aob/mcw231",
+      "existing_work": "Smith and colleagues studied partitioning between mean individual leaf area and total shoot leaf area, including light interception."
+    },
+    {
+      "source": "https://doi.org/10.1002/ece3.6943",
+      "existing_work": "Sun and colleagues studied leaf sizes, masses and leaf number per stem volume or mass in subtropical forests."
+    }
+  ],
+  "direct_searches": {
+    "crossref_query": "Fan Westoby Wright Maurin Lusk Ficus one reference leaf area prediction error twig cross sectional area ratios divaricate",
+    "crossref_results": [
+      {
+        "title": "120 Years of Untangling the Divaricate Habit: A Review",
+        "doi": "10.20944/preprints202004.0245.v1"
+      },
+      {
+        "title": "Figure 2: Relationship between total shoot leaf area and stem cross-sectional area.",
+        "doi": "10.7717/peerj.6835/fig-2"
+      },
+      {
+        "title": "Table S2: Raw dataset used for analyses including morphological traits (e.g. leaf area, stem cross-sectional area, ramification) and hydraulic conductance data",
+        "doi": "10.7717/peerj.6835/supp-3"
+      },
+      {
+        "title": "A brief stocktake of the leaf economics spectrum centred on leaf lifespan and specific leaf area",
+        "doi": "10.1016/j.tree.2026.11.001"
+      },
+      {
+        "title": "Understanding seedling growth relationships through specific leaf area and leaf nitrogen concentration: generalisations across growth forms and growth irradiance",
+        "doi": "10.1007/s004420000554"
+      },
+      {
+        "title": "Nested-error regression models and small area estimation combining cross-sectional and time series data.",
+        "doi": "10.22215/etd/1994-09819"
+      },
+      {
+        "title": "Convergence in leaf size versus twig leaf area scaling: do plants optimize leaf area partitioning?",
+        "doi": "10.1093/aob/mcw231"
+      },
+      {
+        "title": "Ulnar nerve reference values for cross-sectional area, intranerve cross sectional area variability and side to side difference ratio",
+        "doi": "10.1007/s00296-013-2708-1"
+      },
+      {
+        "title": "The leaf size – twig size spectrum and its relationship to other important spectra of variation among species",
+        "doi": "10.1007/s00442-003-1231-6"
+      },
+      {
+        "title": "The Time Value of Leaf Area",
+        "doi": "10.2307/3078987"
+      },
+      {
+        "title": "Broad Anatomical Variation within a Narrow Wood Density Range—A Study of Twig Wood across 69 Australian Angiosperms",
+        "doi": "10.1371/journal.pone.0124892"
+      },
+      {
+        "title": "Understanding ecological variation across species: area‐based vs mass‐based expression of leaf traits",
+        "doi": "10.1111/nph.12345"
+      },
+      {
+        "title": "Correction: Broad Anatomical Variation within a Narrow Wood Density Range—A Study of Twig Wood across 69 Australian Angiosperms",
+        "doi": "10.1371/journal.pone.0139496"
+      },
+      {
+        "title": "Convergence towards higher leaf mass per area in dry and nutrient‐poor habitats has different consequences for leaf life span",
+        "doi": "10.1046/j.1365-2745.2002.00689.x"
+      },
+      {
+        "title": "An evolutionary attractor model for sapwood cross section in relation to leaf area",
+        "doi": "10.1016/j.jtbi.2012.03.008"
+      }
+    ],
+    "citing_works": {
+      "ficus": [
+        {
+          "title": "Trait-based assessment and prediction of growth performance across nine balsa (Ochroma lagopus) cultivars",
+          "doi": "10.1016/j.indcrop.2026.124064"
+        },
+        {
+          "title": "Tree shape and bearing shoot type jointly drive within-canopy differentiation of fruit quality and mineral element allocation in jujube",
+          "doi": "10.3389/fpls.2026.1869677"
+        },
+        {
+          "title": "The ‘Hughes constant’ revisited: the unity and diversity in leaf area : fresh mass ratios within and across woody species",
+          "doi": "10.1111/nph.71406"
+        },
+        {
+          "title": "Stress-resistant response of forest and grassland vegetation to karst desertification in North China Karst based on plant functional trait networks",
+          "doi": "10.1016/j.tfp.2026.101400"
+        },
+        {
+          "title": "Functional trait radial patterns in tropical trees of the Brazilian Amazon with contrasting wood density",
+          "doi": "10.2989/20702620.2025.2592625"
+        },
+        {
+          "title": "CovQTL mapping reveals genetic mechanisms of competitive and cooperative growth between stem and leaf in Catalpa bungei",
+          "doi": "10.1016/j.indcrop.2025.121365"
+        },
+        {
+          "title": "Elevational variation in leaf anatomical and stomatal traits and their allometric relationships of Quercus variabilis from a warm-temperate forest",
+          "doi": "10.1007/s11120-025-01161-6"
+        },
+        {
+          "title": "Not Only Heteromorphic Leaves but Also Heteromorphic Twigs Determine the Growth Adaptation Strategy of Populus euphratica Oliv.",
+          "doi": "10.3390/f16071131"
+        },
+        {
+          "title": "Contrasting Morphological and Anatomical Traits Among Leaves, Stems, and Roots Between Hemiepiphytic (H) Versus Nonhemiepiphytic (NH) Ficus Species",
+          "doi": "10.1111/ppl.70440"
+        },
+        {
+          "title": "Bacillus subtilis can promote cotton phenotype, yield, nutrient uptake and water use efficiency under drought stress by optimizing rhizosphere microbial community in arid area",
+          "doi": "10.1016/j.indcrop.2025.120784"
+        },
+        {
+          "title": "Corner's Rules and Their Linkages With Twig Functions and Tree Productivity in Simple- and Compound-Leaved Tree Species.",
+          "doi": "10.1111/pce.15352"
+        },
+        {
+          "title": "Intraspecific Variability of Xylem Hydraulic Traits of Calligonum mongolicum Growing in the Desert of Northern Xinjiang, China",
+          "doi": "10.3390/plants13213005"
+        },
+        {
+          "title": "Phenotypic, Metabolic and Genetic Adaptations of the Ficus Species to Abiotic Stress Response: A Comprehensive Review",
+          "doi": "10.3390/ijms25179520"
+        },
+        {
+          "title": "The “Leafing Intensity Premium” Hypothesis and the Scaling Relationships of the Functional Traits of Bamboo Species",
+          "doi": "10.3390/plants13162340"
+        },
+        {
+          "title": "Does season regulate heterochronous leaf growth? Mechanisms of petiole-lamina trade-offs in broad-leaved woody plants of the Tianshan Mountains",
+          "doi": "10.1016/j.pld.2024.07.003"
+        },
+        {
+          "title": "Climate of origin shapes variations in wood anatomical properties of 17 Picea species",
+          "doi": "10.1186/s12870-024-05103-7"
+        },
+        {
+          "title": "The scaling relationship between perianth fresh mass and area: proof of concept using Magnolia × soulangeana Soul.-Bod",
+          "doi": "10.1007/s00468-023-02480-8"
+        },
+        {
+          "title": "Dynamic variation of non-structural carbohydrates in branches and leaves of temperate broad-leaved tree species over a complete life history",
+          "doi": "10.3389/ffgc.2023.1130604"
+        },
+        {
+          "title": "Economical energy allocation for the landward invasion of Spartina alterniflora in estuaries in the Yellow River Delta, east China",
+          "doi": "10.1016/j.ecolind.2022.109770"
+        },
+        {
+          "title": "The limiting effect of genome size on xylem vessel diameter is shifted by environmental pressures in seed plants",
+          "doi": "10.1002/pld3.471"
+        },
+        {
+          "title": "Vessel tapering is conserved along a precipitation gradient in tropical trees of the genus Cedrela",
+          "doi": "10.1007/s00468-022-02345-6"
+        },
+        {
+          "title": "Mechanostructures: rational mechanical design, fabrication, performance evaluation, and industrial application of advanced structures",
+          "doi": "10.1016/j.pmatsci.2022.101021"
+        },
+        {
+          "title": "Fresh weight of vegetative organs improves grain yield prediction in upland rice under pre-anthesis water deficit",
+          "doi": "10.1007/s40502-022-00685-6"
+        },
+        {
+          "title": "Tree height effects on vascular anatomy of upper-canopy twigs across a wide range of tropical rainforest species",
+          "doi": "10.1017/s0266467422000335"
+        },
+        {
+          "title": "Scaling the leaf length-times-width equation to predict total leaf area of shoots",
+          "doi": "10.1093/aob/mcac043"
+        },
+        {
+          "title": "Trade-offs between xylem hydraulic efficiency and mechanical strength in Chinese evergreen and deciduous savanna species",
+          "doi": "10.1093/treephys/tpac017"
+        },
+        {
+          "title": "Geographic Variation in the Petiole–Lamina Relationship of 325 Eastern Qinghai–Tibetan Woody Species: Analysis in Three Dimensions",
+          "doi": "10.3389/fpls.2021.748125"
+        },
+        {
+          "title": "Allometry Between Vegetative and Reproductive Traits in Orchids",
+          "doi": "10.3389/fpls.2021.728843"
+        },
+        {
+          "title": "Anatomies, vascular architectures, and mechanics underlying the leaf size-stem size spectrum in 42 Neotropical tree species.",
+          "doi": "10.1093/jxb/erab379"
+        },
+        {
+          "title": "How plants grow under gravity conditions besides 1 g: perspectives from hypergravity and space experiments that employ bryophytes as a model organism",
+          "doi": "10.1007/s11103-021-01146-8"
+        },
+        {
+          "title": "Divergence of stem biomechanics and hydraulics between Bauhinia lianas and trees",
+          "doi": "10.1093/aobpla/plab016"
+        },
+        {
+          "title": "Leafing intensity decreases with increasing water table depth and plant height in Populus euphratica, a desert riparian species",
+          "doi": "10.1016/j.actao.2020.103672"
+        },
+        {
+          "title": "Application of leaf size and leafing intensity scaling across subtropical trees",
+          "doi": "10.1002/ece3.6943"
+        },
+        {
+          "title": "Scaling of petiole anatomies, mechanics, and vasculatures with leaf size in the widespread Neotropical pioneer tree species Cecropia obtusa Trécul (Urticaceae).",
+          "doi": "10.1093/treephys/tpz136"
+        },
+        {
+          "title": "Foliar and Wood Traits Covary along a Vertical Gradient within the Crown of Long-Lived Light-Demanding Species of the Congo Basin Semi-Deciduous Forest",
+          "doi": "10.3390/f11010035"
+        },
+        {
+          "title": "Stem and leaf growth rates define the leaf size vs. number trade-off",
+          "doi": "10.1093/aobpla/plz063"
+        },
+        {
+          "title": "Variation and relationships between twig and leaf traits of species across successional status in temperate forests",
+          "doi": "10.1080/02827581.2019.1674917"
+        },
+        {
+          "title": "Axial anatomy of the leaf midrib provides new insights into the hydraulic architecture and cavitation patterns of Acer pseudoplatanus leaves",
+          "doi": "10.1093/jxb/erz347"
+        },
+        {
+          "title": "Stem Diameter (and Not Length) Limits Twig Leaf Biomass",
+          "doi": "10.3389/fpls.2019.00185"
+        },
+        {
+          "title": "Covariation between leaf hydraulics and biomechanics is driven by leaf density in Mediterranean shrubs",
+          "doi": "10.1007/s00468-018-1796-7"
+        },
+        {
+          "title": "Climatic factors shaping intraspecific leaf trait variation of a neotropical tree along a rainfall gradient",
+          "doi": "10.1371/journal.pone.0208512"
+        },
+        {
+          "title": "Long-Term Hydraulic Adjustment of Three Tropical Moist Forest Tree Species to Changing Climate",
+          "doi": "10.3389/fpls.2018.01761"
+        },
+        {
+          "title": "Generalized biomass equations for Stone pine (Pinus pinea L.) across the Mediterranean basin",
+          "doi": "10.1016/J.FORECO.2018.07.037"
+        },
+        {
+          "title": "A Conceptual Tree Model Explaining Legacy Effects on Stem Growth",
+          "doi": "10.3389/ffgc.2018.00009"
+        },
+        {
+          "title": "Corner's rules as a framework for plant morphology, architecture and functioning - issues and steps forward.",
+          "doi": "10.1111/nph.15503"
+        },
+        {
+          "title": "Carbon limitation, stem growth rate and the biomechanical cause of Corner’s rules",
+          "doi": "10.1093/aob/mcy089"
+        },
+        {
+          "title": "Scaling relationships and vessel packing in petioles.",
+          "doi": "10.1002/ajb2.1054"
+        },
+        {
+          "title": "Sent to the Corner: xylem vessel anatomy not surface area determines megaphyll hydraulics in Cecropia obtusa Trécul (Urticaceae)",
+          "doi": "10.1101/259036"
+        },
+        {
+          "title": "The Leaf Turgor Loss Point and Xylem Embolism Resistance: Key Hydraulic Traits for Predicting Plant and Ecosystem Responses to Drought",
+          "doi": "10.12677/wjf.2026.152049"
+        },
+        {
+          "title": "CORRELATION ANALYSIS OF GROWTH, ECOPHYSIOLOGICAL PARAMETERS AND SELECTED HEAVY METALS IN TOMATO (HEINZ) IRRIGATED WITH SIMULATED ACID RAINWATER",
+          "doi": "10.15666/aeer/2405_93239342"
+        },
+        {
+          "title": "A poplar option: the ‘within-individual approach’ for elucidating xylem structure–function relationships",
+          "doi": null
+        }
+      ],
+      "waikato": [
+        {
+          "title": "120 Years of Untangling the Divaricate Habit: A Review",
+          "doi": "10.20944/preprints202004.0245.v1"
+        },
+        {
+          "title": "The Allometry of Morphology in Flora and Fauna of New Zealand and Offshore Islands",
+          "doi": "10.26686/wgtn.14503446.v1"
+        }
+      ]
+    },
+    "web_combinations": [
+      "Fan and Westoby, calibration, external prediction error and within-site ratios",
+      "Maurin, Lusk, Fan and Westoby, twig and leaf transfer and divaricate taxa",
+      "Related French Guiana, Florida and subtropical trait measurements"
+    ],
+    "coverage": "The direct Semantic Scholar citing-work listings returned 51 records for Fan and two for the Waikato work. The project's general OpenAlex and Semantic Scholar searches were rate-limited. Grokipedia returned 404. No exact prior scoring analysis was identified in the direct literature, registry or PR searches. Coverage is incomplete."
+  }
+}

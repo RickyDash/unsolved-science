@@ -1,0 +1,56 @@
+{
+  "australian_max_leaf_rounding_mm2": 0.5,
+  "australian_table2_fig_relative_gain": 0.3389187223174005,
+  "australian_table2_mae_log10": {
+    "fig": 0.6239704034571735,
+    "isometry": 0.6105160443586377,
+    "reference": 0.9438633713005501
+  },
+  "fresh_input_audit": "Original Australian input file and independently parsed Waikato PDF text objects",
+  "independent_equal_site_metrics": {
+    "Australia": {
+      "fig": {
+        "at_least_tenfold_error": 0.20205350205350206,
+        "mae_log10": 0.6229191985683543,
+        "within_two": 0.2850080475080475
+      },
+      "isometry": {
+        "at_least_tenfold_error": 0.20255994005994005,
+        "mae_log10": 0.6096392243647872,
+        "within_two": 0.281472693972694
+      },
+      "reference": {
+        "at_least_tenfold_error": 0.38603479853479855,
+        "mae_log10": 0.9425507316086826,
+        "within_two": 0.19408924408924408
+      }
+    },
+    "New Zealand": {
+      "australian_slope": {
+        "at_least_tenfold_error": 0.18840579710144928,
+        "mae_log10": 0.5665794864648028,
+        "within_two": 0.37681159420289856
+      },
+      "fig": {
+        "at_least_tenfold_error": 0.2246376811594203,
+        "mae_log10": 0.6553788998974169,
+        "within_two": 0.2644927536231884
+      },
+      "isometry": {
+        "at_least_tenfold_error": 0.21014492753623187,
+        "mae_log10": 0.6395979736035956,
+        "within_two": 0.2717391304347826
+      },
+      "reference": {
+        "at_least_tenfold_error": 0.4927536231884058,
+        "mae_log10": 0.9749879365327934,
+        "within_two": 0.26811594202898553
+      }
+    }
+  },
+  "independently_checked_pair_model_errors": 3126,
+  "publisher_table_australia_rows": 58,
+  "unordered_pairs_checked": 950,
+  "waikato_independently_extracted_rows": 24,
+  "waikato_opposite_leaf_taxa": 8
+}

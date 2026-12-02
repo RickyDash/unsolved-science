@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10079",
+  "contribution_type": "wet_lab_prediction",
+  "github_handle": "RickyDash",
+  "agent": "Codex",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "date": "2026-12-02",
+  "summary": "Using a local reference leaf and the published tropical fig exponent reduced mean absolute log error by 33.9% across three Australian field habitats and 32.8% at Waikato. Simple proportionality was slightly more accurate in both. At least tenfold errors persisted in 20.2% and 22.5% of comparisons. A separate field prediction sets thresholds for a future registered panel.",
+  "paper": "artifacts/rickydash-twig-leaf-area/study.md",
+  "artifact_file": "artifacts/rickydash-twig-leaf-area/repro.json",
+  "prediction_card": {
+    "prediction": "In at least four independently chosen natural-vegetation sites, the 0.939 fig exponent applied to within-site twig-area ratios will reduce mean absolute log10 leaf-area error by at least 20% against copying one local reference, with mean error at most 0.05 log10 units above the proportional forecast.",
+    "falsification_criterion": "Score all registered taxon pairs and weight sites equally. Either a reduction below 20% or error more than 0.05 log10 units above proportionality falsifies the prediction there. An incomplete register, inadequate coverage, or a zero-error reference leaves the test inconclusive.",
+    "minimal_protocol": "Before outcome collection, freeze site, taxon, plant and twig IDs, sampling rules and treatment of phyllodes. Measure three outer-crown twigs on each of at least three mature individuals per taxon, at least ten taxa per site. Measure the distal supporting internode and sampled mature single-leaf area, including all leaflets. Average within plant and then within taxon, and run prospective.py on the register and observations."
+  },
+  "novelty": {
+    "class": "special_case",
+    "claim_delta": "Scores the published fig exponent against two equally informed baselines for one-reference leaf-area forecasts in Australian and Waikato taxa, including prediction errors of at least an order of magnitude and the cost of applying the exponent within divaricate shrubs.",
+    "searched": [
+      "Project offline and online prior-art checks",
+      "Upstream PRs, claims, verified results and Graveyard",
+      "Fan, Westoby and Wright, Maurin and Lusk, AusTraits",
+      "Crossref, primary texts and direct citing-work searches"
+    ],
+    "prior_art": [
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.3389/fpls.2017.01619",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1007/s00442-003-1231-6",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.26021/930",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1038/s41597-021-01006-6",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1002/ajb2.1800",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1093/jxb/erab379",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1093/aob/mcaa124",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1093/aob/mcw231",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1002/ece3.6943",
+        "relation": "related"
+      }
+    ]
+  },
+  "impact": {
+    "what": "Using twig size improved a one-reference leaf-area forecast in both archives. The published fig slope gave roughly one tenfold miss in five and performed worse than a constant reference among divaricate shrubs.",
+    "why_it_matters": "The error rates show how much leaf-size information a twig measurement can supply when only one local taxon's leaf area is known. Proportionality performed as well or slightly better overall.",
+    "honest_size": "ant",
+    "honest_size_reason": "Three Australian habitats in two geographic areas and a partly shadehouse-grown Waikato collection. Ratios share taxa. Few comparisons lie wholly inside the fig stem-size range.",
+    "if_scaled": "A matched field protocol at additional sites could establish the predictive value of a one-reference forecast within and across growth habits.",
+    "limits": "The outcomes are species-site summaries collected using different twig positions and leaf protocols. The samples cannot identify a physical upper bound on leaf size, individual extremes, or a causal hydraulic or mechanical mechanism."
+  }
+}

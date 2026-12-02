@@ -1,0 +1,83 @@
+region,site,taxon,habit,twig_mm2,leaf_mm2,diameter_mm,diameter_sd_mm,individuals
+Australia,Mallee,Acacia colletioides,,3.4,25.0,,,
+Australia,Mallee,Acacia havilandii,,3.5,55.0,,,
+Australia,Mallee,Acacia wilhelmiana,,0.8,18.0,,,
+Australia,Mallee,Bertya cunninghamii,,0.7,15.0,,,
+Australia,Mallee,Beyeria opaca,,0.3,34.0,,,
+Australia,Mallee,Cassinia laevis,,1.0,21.0,,,
+Australia,Mallee,Eremophila deserti,,1.6,114.0,,,
+Australia,Mallee,Eucalyptus dumosa,,4.0,1020.0,,,
+Australia,Mallee,Eucalyptus socialis,,3.3,918.0,,,
+Australia,Mallee,Eutaxia microphylla,,0.2,2.0,,,
+Australia,Mallee,Olearia oswaldii,,0.9,34.0,,,
+Australia,Mallee,Olearia pimelioides,,0.7,7.0,,,
+Australia,Mallee,Philotheca difformis,,0.5,5.0,,,
+Australia,Mallee,Santalum acuminatum,,1.9,299.0,,,
+Australia,Sydney,Acacia myrtifolia,,5.4,582.0,,,
+Australia,Sydney,Acacia suaveolens,,4.2,376.0,,,
+Australia,Sydney,Angophora hispida,,6.7,2048.0,,,
+Australia,Sydney,Baeckea brevifolia,,0.4,3.0,,,
+Australia,Sydney,Banksia oblongifolia,,17.4,1318.0,,,
+Australia,Sydney,Banksia spinulosa,,2.9,106.0,,,
+Australia,Sydney,Boronia pinnata,,2.1,240.0,,,
+Australia,Sydney,Bossiaea obcordata,,0.2,17.0,,,
+Australia,Sydney,Corymbia gummifera,,4.3,2270.0,,,
+Australia,Sydney,Dillwynia retorta,,0.6,6.0,,,
+Australia,Sydney,Epacris microphylla,,0.4,8.0,,,
+Australia,Sydney,Epacris pulchella,,0.6,9.0,,,
+Australia,Sydney,Eucalyptus capitellata,,2.7,989.0,,,
+Australia,Sydney,Eucalyptus haemostoma,,16.4,4520.0,,,
+Australia,Sydney,Gompholobium glabratum,,3.3,82.0,,,
+Australia,Sydney,Grevillea speciosa,,2.7,116.0,,,
+Australia,Sydney,Hakea dactyloides,,5.2,531.0,,,
+Australia,Sydney,Hakea teretifolia,,5.7,67.0,,,
+Australia,Sydney,Hibbertia bracteata,,1.7,69.0,,,
+Australia,Sydney,Isopogon anemonifolius,,5.1,299.0,,,
+Australia,Sydney,Lambertia formosa,,3.3,158.0,,,
+Australia,Sydney,Leptospermum squarrosum,,1.3,38.0,,,
+Australia,Sydney,Leptospermum trinervium,,0.8,43.0,,,
+Australia,Sydney,Leucopogon esquamatus,,1.0,33.0,,,
+Australia,Sydney,Leucopogon microphyllus,,0.3,2.0,,,
+Australia,Sydney,Micrantheum ericoides,,0.2,9.0,,,
+Australia,Sydney,Persoonia levis,,11.4,2553.0,,,
+Australia,Sydney,Persoonia pinifolia,,2.9,38.0,,,
+Australia,Sydney,Petrophile pulchella,,15.0,508.0,,,
+Australia,Sydney,Phyllanthus hirtellus,,0.7,8.0,,,
+Australia,Sydney,Phyllota phylicoides,,1.6,11.0,,,
+Australia,Sydney,Pultenaea elliptica,,0.8,21.0,,,
+Australia,Sydney,Pultenaea stipularis,,3.3,24.0,,,
+Australia,Woodland,Acacia doratoxylon,,2.6,1035.0,,,
+Australia,Woodland,Brachychiton populneus,,6.6,1334.0,,,
+Australia,Woodland,Dodonaea viscosa spathulata,,0.7,266.0,,,
+Australia,Woodland,Eremophila glabra,,2.9,139.0,,,
+Australia,Woodland,Eremophila longifolia,,3.9,261.0,,,
+Australia,Woodland,Eucalyptus intertexta,,3.2,1028.0,,,
+Australia,Woodland,Geijera parviflora,,3.9,672.0,,,
+Australia,Woodland,Melaleuca uncinata,,0.8,36.0,,,
+Australia,Woodland,Philotheca difformis,,0.5,7.0,,,
+Australia,Woodland,Pimelea microcephala,,1.5,45.0,,,
+Australia,Woodland,Senna artemisioides,,2.5,203.0,,,
+New Zealand,Waikato,Coprosma grandifolia,ND,12.316299839133425,3944.5,3.96,0.11,1
+New Zealand,Waikato,Coprosma pedicellata,D,0.5944678698755286,10.5,0.87,0.15,1
+New Zealand,Waikato,Coprosma propinqua,D,0.4778362426110076,20.5,0.78,0.06,1
+New Zealand,Waikato,Coprosma repens,ND,6.650830187465933,1179.5,2.91,0.49,2
+New Zealand,Waikato,Coprosma rhamnoides,D,0.49016699377634754,30.0,0.79,0.12,2
+New Zealand,Waikato,Coprosma rigida,D,0.608212337734984,33.5,0.88,0.12,1
+New Zealand,Waikato,Coprosma robusta,ND,7.992290250548773,1324.0,3.19,0.62,2
+New Zealand,Waikato,Coprosma wallii,D,0.8992023572737385,19.5,1.07,0.21,1
+New Zealand,Waikato,Melicytus crassifolius,D,4.263848089268407,28.0,2.33,0.28,2
+New Zealand,Waikato,Melicytus micranthus,D,0.7542963961269092,28.0,0.98,0.2,3
+New Zealand,Waikato,Melicytus ramiflorus,ND,3.079074959783356,1878.0,1.98,0.35,3
+New Zealand,Waikato,Pittosporum anomalum,D,1.8385385606970868,12.0,1.53,0.35,2
+New Zealand,Waikato,Pittosporum cornifolium,ND,1.6971668912855458,327.0,1.47,0.2,1
+New Zealand,Waikato,Pittosporum crassifolium,ND,6.834927516966294,762.0,2.95,0.46,1
+New Zealand,Waikato,Pittosporum ellipticum,ND,1.9359279329583703,918.0,1.57,0.32,1
+New Zealand,Waikato,Pittosporum kirkii,ND,12.503617301103718,1268.0,3.99,0.59,1
+New Zealand,Waikato,Pittosporum obcordatum,D,0.9331315579325085,24.0,1.09,0.26,3
+New Zealand,Waikato,Pittosporum pimeleoides subsp. majus,ND,1.5836768566746147,75.0,1.42,0.15,1
+New Zealand,Waikato,Pittosporum pimeleoides subsp. pimeleoides,ND,1.0028749148422014,46.0,1.13,0.29,1
+New Zealand,Waikato,Pittosporum tenuifolium,ND,1.4741138128806708,710.0,1.37,0.56,1
+New Zealand,Waikato,Pittosporum turneri,D,0.49016699377634754,22.0,0.79,0.15,3
+New Zealand,Waikato,Sophora chathamica,ND,6.026281567932281,1742.0,2.77,0.6,1
+New Zealand,Waikato,Sophora longicarinata,ND,3.141592653589793,439.0,2.0,0.32,1
+New Zealand,Waikato,Sophora prostrata,D,1.4526724430199207,47.0,1.36,0.18,1

@@ -1,0 +1,7 @@
+# Historical scoring and prospective.py use the Python standard library.
+# extract.py also needs the pdftotext command from Poppler.
+# Independent publisher-table extraction and verification use these versions.
+numpy==2.3.5
+pandas==2.2.3
+lxml==6.1.1
+PyMuPDF==1.26.6
