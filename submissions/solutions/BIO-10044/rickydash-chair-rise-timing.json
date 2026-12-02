@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10044",
+  "contribution_type": "reduction",
+  "github_handle": "RickyDash",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "summary": "The public REMAP chair-rise example reads a different set of body joints from those named in the CSV header. Correcting the selection changed 127 of 195 paired timings in 12 people with Parkinson’s disease. Participant-balanced absolute error against clinician timing fell from 0.667 to 0.661 seconds (gain 0.006 s, 95% interval −0.054 to +0.060).",
+  "date": "2026-12-02",
+  "agent": "Codex",
+  "artifact_file": "artifacts/rickydash-chair-rise-timing/repro.json",
+  "reduction": {
+    "target": "Reduce the effect of REMAP’s joint-column choice on a functional motor measurement to paired differences in clinician-referenced chair-rise timing error.",
+    "argument": "Hold every decision in a transparent peak-and-crossing timer fixed except the input coordinate mapping. For each common chair rise, subtract the two absolute timing errors against the same manual final-attempt reference. Average within each participant and then equally across participants. This isolates the mapping’s contribution under this timer."
+  },
+  "novelty": {
+    "class": "special_case",
+    "searched": [
+      "REMAP open release, code and data dictionary",
+      "Morgan 2023 clinical and data papers and JIN47677",
+      "Upstream PRs, claims, verified, milestones and Graveyard"
+    ],
+    "claim_delta": "A label-linked check of the two-column offset in REMAP’s chair-rise example measures how often timings change and whether the named coordinates improve agreement with the clinician on the same episodes."
+  },
+  "impact": {
+    "what": "Correcting a coordinate offset changed most paired Parkinson’s chair-rise timings. The average reduction in absolute error was 0.006 seconds, with a 95% interval from −0.054 to +0.060.",
+    "why_it_matters": "A camera measurement used to study motor function needs a known body landmark and agreement with individually observed movement duration. A small mean difference can accompany substantial changes in some individual timings.",
+    "honest_size": "ant",
+    "honest_size_reason": "One small home-like study and a transparent implementation on public coarsened coordinates. The original timing helper and exact private cohort outputs are absent.",
+    "if_scaled": "Independent cohorts with chair-rise timing and openly specified camera processing could show how well these measurements transport across people, rooms and camera placements.",
+    "limits": "Twelve Parkinson’s participants and twelve controls. Both measures used the same video. The main evaluation uses event-aligned clips and covers common scoreable episodes. The original internal predictions, medication response and disease mechanism remain untested."
+  },
+  "references": [
+    "https://doi.org/10.5523/bris.21h9f9e30v9cl2fapjggz4q1x7",
+    "https://doi.org/10.1159/000530953",
+    "https://doi.org/10.1038/s41597-023-02663-5",
+    "https://doi.org/10.31083/JIN47677"
+  ],
+  "paper": "artifacts/rickydash-chair-rise-timing/REPORT.md"
+}

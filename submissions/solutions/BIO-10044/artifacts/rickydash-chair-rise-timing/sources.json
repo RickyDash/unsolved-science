@@ -1,0 +1,30 @@
+[
+  {
+    "name": "REMAP open data archive",
+    "url": "https://data.bris.ac.uk/datasets/21h9f9e30v9cl2fapjggz4q1x7/21h9f9e30v9cl2fapjggz4q1x7.zip",
+    "sha256": "7702cf1ba19361ed4cbd43b4606d8b8c28a5a17b9c3038820e861ac008d904c4",
+    "version": "University of Bristol REMAP open release, 2023, DOI 10.5523/bris.21h9f9e30v9cl2fapjggz4q1x7",
+    "license": "CC BY 4.0"
+  },
+  {
+    "name": "Clinician chair-rise labels",
+    "url": "https://data.bris.ac.uk/datasets/21h9f9e30v9cl2fapjggz4q1x7/SitToStand/Data/STS_human_labels/SitToStand_human_labels.xls",
+    "sha256": "14a688ebddca3ec20f988d3dafe3438bc4a156f9cd891f387e23e53035702507",
+    "version": "University of Bristol REMAP open release, 2023, DOI 10.5523/bris.21h9f9e30v9cl2fapjggz4q1x7",
+    "license": "CC BY 4.0"
+  },
+  {
+    "name": "Published chair-rise example",
+    "url": "https://data.bris.ac.uk/datasets/21h9f9e30v9cl2fapjggz4q1x7/SitToStand/Code/use_case_STS_code/sts_analysis.py",
+    "sha256": "23ee633e903a985d65ab0ed3aff240669adbd6cefe9d73f39f89eba1f5e23953",
+    "version": "University of Bristol REMAP open release, 2023, DOI 10.5523/bris.21h9f9e30v9cl2fapjggz4q1x7",
+    "license": "CC BY 4.0"
+  },
+  {
+    "name": "Original data dictionary",
+    "url": "https://data.bris.ac.uk/datasets/21h9f9e30v9cl2fapjggz4q1x7/readme.txt",
+    "sha256": "4c5dc0b3018a2d535c2760d15bbcf6112259524425fd4feeda446b50c3d479c2",
+    "version": "University of Bristol REMAP open release, 2023, DOI 10.5523/bris.21h9f9e30v9cl2fapjggz4q1x7",
+    "license": "CC BY 4.0"
+  }
+]

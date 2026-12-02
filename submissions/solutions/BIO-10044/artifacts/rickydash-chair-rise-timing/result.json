@@ -1,0 +1,366 @@
+{
+  "PD": {
+    "people": 12,
+    "labeled_episodes": 233,
+    "aligned": {
+      "timed_episodes": {
+        "literal": 203,
+        "named": 199,
+        "eight": 212
+      },
+      "shoulder_comparison": {
+        "people": 12,
+        "paired_episodes": 195,
+        "episodes_with_different_timing": 127,
+        "absolute_timing_change_median_p90_seconds": [
+          0.06666666666666671,
+          0.5666666666666665
+        ],
+        "episodes_selecting_different_joint": 186,
+        "errors_seconds": {
+          "literal": {
+            "mae": 0.6668321604500439,
+            "signed": 0.02059347688663915
+          },
+          "named": {
+            "mae": 0.6609111679351424,
+            "signed": 0.0054821498512925
+          },
+          "held_out_median": {
+            "mae": 0.554710433337523,
+            "signed": -0.2741702956754031
+          }
+        },
+        "mae_gain_seconds": 0.005920992514901577,
+        "gain_percentile_95": [
+          -0.05430403813164616,
+          0.06044888983735581
+        ],
+        "gain_over_held_out_median_seconds": -0.10620073459761918,
+        "gain_over_held_out_median_percentile_95": [
+          -0.2520811100887135,
+          0.05506581664161858
+        ],
+        "refitted_median_valid_draws": 20000,
+        "delete_one_gain_range": [
+          -0.007166079790906274,
+          0.02747556759201384
+        ]
+      },
+      "three_way_comparison": {
+        "people": 12,
+        "paired_episodes": 191,
+        "episodes_with_different_timing": 126,
+        "absolute_timing_change_median_p90_seconds": [
+          0.09999999999999987,
+          0.5666666666666667
+        ],
+        "episodes_selecting_different_joint": 183,
+        "errors_seconds": {
+          "literal": {
+            "mae": 0.6516442000450741,
+            "signed": 0.0022530257884700497
+          },
+          "named": {
+            "mae": 0.6438202367101508,
+            "signed": -0.011447776562694634
+          },
+          "eight": {
+            "mae": 0.8085602254385513,
+            "signed": 0.4843192676202703
+          },
+          "held_out_median": {
+            "mae": 0.5613680372525794,
+            "signed": -0.2749050578869796
+          }
+        },
+        "mae_gain_seconds": 0.007823963334923315,
+        "gain_percentile_95": [
+          -0.05403161785855382,
+          0.0652490861127404
+        ],
+        "gain_over_held_out_median_seconds": -0.08245219945757136,
+        "gain_over_held_out_median_percentile_95": [
+          -0.24234951685007222,
+          0.10206629610825801
+        ],
+        "refitted_median_valid_draws": 20000,
+        "delete_one_gain_range": [
+          -0.007781265587491052,
+          0.029551535759310278
+        ]
+      }
+    },
+    "whole_clip": {
+      "timed_episodes": {
+        "literal": 200,
+        "named": 199,
+        "eight": 191
+      },
+      "shoulder_comparison": {
+        "people": 12,
+        "paired_episodes": 195,
+        "episodes_with_different_timing": 131,
+        "absolute_timing_change_median_p90_seconds": [
+          0.10000000000000009,
+          0.5866666666666667
+        ],
+        "episodes_selecting_different_joint": 186,
+        "errors_seconds": {
+          "literal": {
+            "mae": 0.8173359282925747,
+            "signed": 0.2225779004408709
+          },
+          "named": {
+            "mae": 0.8193098549478471,
+            "signed": 0.2305900835779587
+          },
+          "held_out_median": {
+            "mae": 0.5363623089997276,
+            "signed": -0.26283818087301125
+          }
+        },
+        "mae_gain_seconds": -0.0019739266552724066,
+        "gain_percentile_95": [
+          -0.05354978991970323,
+          0.04133716823688154
+        ],
+        "gain_over_held_out_median_seconds": -0.2829475459481196,
+        "gain_over_held_out_median_percentile_95": [
+          -0.35877423053596075,
+          -0.17972635390047859
+        ],
+        "refitted_median_valid_draws": 20000,
+        "delete_one_gain_range": [
+          -0.011591391061950063,
+          0.017231226865576967
+        ]
+      },
+      "three_way_comparison": {
+        "people": 12,
+        "paired_episodes": 189,
+        "episodes_with_different_timing": 128,
+        "absolute_timing_change_median_p90_seconds": [
+          0.10000000000000009,
+          0.5733333333333341
+        ],
+        "episodes_selecting_different_joint": 181,
+        "errors_seconds": {
+          "literal": {
+            "mae": 0.8058595319637255,
+            "signed": 0.21086768281548696
+          },
+          "named": {
+            "mae": 0.8102103071046032,
+            "signed": 0.22385468038581788
+          },
+          "eight": {
+            "mae": 0.9830215785471421,
+            "signed": 0.6813464941276316
+          },
+          "held_out_median": {
+            "mae": 0.5424692715427782,
+            "signed": -0.259998831050277
+          }
+        },
+        "mae_gain_seconds": -0.004350775140877621,
+        "gain_percentile_95": [
+          -0.060296351183760755,
+          0.04506235439821829
+        ],
+        "gain_over_held_out_median_seconds": -0.26774103556182505,
+        "gain_over_held_out_median_percentile_95": [
+          -0.348842190928007,
+          -0.1555571533588514
+        ],
+        "refitted_median_valid_draws": 20000,
+        "delete_one_gain_range": [
+          -0.016955054362438892,
+          0.014638301244916734
+        ]
+      }
+    }
+  },
+  "C": {
+    "people": 12,
+    "labeled_episodes": 170,
+    "aligned": {
+      "timed_episodes": {
+        "literal": 159,
+        "named": 157,
+        "eight": 161
+      },
+      "shoulder_comparison": {
+        "people": 12,
+        "paired_episodes": 157,
+        "episodes_with_different_timing": 93,
+        "absolute_timing_change_median_p90_seconds": [
+          0.06666666666666665,
+          0.4266666666666671
+        ],
+        "episodes_selecting_different_joint": 142,
+        "errors_seconds": {
+          "literal": {
+            "mae": 0.6065393777000778,
+            "signed": 0.29144581673187925
+          },
+          "named": {
+            "mae": 0.594456740579174,
+            "signed": 0.21024706949146532
+          },
+          "held_out_median": {
+            "mae": 0.34546950093887596,
+            "signed": -0.0954125481254856
+          }
+        },
+        "mae_gain_seconds": 0.012082637120903822,
+        "gain_percentile_95": [
+          -0.01960388716195838,
+          0.04998032053027221
+        ],
+        "gain_over_held_out_median_seconds": -0.24898723964029798,
+        "gain_over_held_out_median_percentile_95": [
+          -0.38102050928686676,
+          -0.12437021837401027
+        ],
+        "refitted_median_valid_draws": 20000,
+        "delete_one_gain_range": [
+          -0.0022492443529534027,
+          0.018254651750942694
+        ]
+      },
+      "three_way_comparison": {
+        "people": 12,
+        "paired_episodes": 155,
+        "episodes_with_different_timing": 91,
+        "absolute_timing_change_median_p90_seconds": [
+          0.06666666666666665,
+          0.4
+        ],
+        "episodes_selecting_different_joint": 140,
+        "errors_seconds": {
+          "literal": {
+            "mae": 0.5913004081623933,
+            "signed": 0.2738008756013431
+          },
+          "named": {
+            "mae": 0.5757329289668972,
+            "signed": 0.1935349177937186
+          },
+          "eight": {
+            "mae": 0.7025870493644012,
+            "signed": 0.4633221583309591
+          },
+          "held_out_median": {
+            "mae": 0.340636580997151,
+            "signed": -0.08810061279914527
+          }
+        },
+        "mae_gain_seconds": 0.015567479195495879,
+        "gain_percentile_95": [
+          -0.01724985409798532,
+          0.05311646130731916
+        ],
+        "gain_over_held_out_median_seconds": -0.23509634796974632,
+        "gain_over_held_out_median_percentile_95": [
+          -0.37111915197861556,
+          -0.11102568189992904
+        ],
+        "refitted_median_valid_draws": 20000,
+        "delete_one_gain_range": [
+          0.0015524015466015682,
+          0.02205629765049766
+        ]
+      }
+    },
+    "whole_clip": {
+      "timed_episodes": {
+        "literal": 156,
+        "named": 156,
+        "eight": 156
+      },
+      "shoulder_comparison": {
+        "people": 12,
+        "paired_episodes": 155,
+        "episodes_with_different_timing": 91,
+        "absolute_timing_change_median_p90_seconds": [
+          0.09999999999999998,
+          0.4
+        ],
+        "episodes_selecting_different_joint": 140,
+        "errors_seconds": {
+          "literal": {
+            "mae": 0.801804316301353,
+            "signed": 0.5527307861247703
+          },
+          "named": {
+            "mae": 0.7808316410784278,
+            "signed": 0.4899558958915467
+          },
+          "held_out_median": {
+            "mae": 0.33646991700419954,
+            "signed": -0.07899284463952709
+          }
+        },
+        "mae_gain_seconds": 0.02097267522292522,
+        "gain_percentile_95": [
+          -0.01938381590307842,
+          0.06689442684329555
+        ],
+        "gain_over_held_out_median_seconds": -0.4443617240742282,
+        "gain_over_held_out_median_percentile_95": [
+          -0.5408149499043319,
+          -0.34569003556959244
+        ],
+        "refitted_median_valid_draws": 20000,
+        "delete_one_gain_range": [
+          0.004014635596726515,
+          0.030833827515918413
+        ]
+      },
+      "three_way_comparison": {
+        "people": 12,
+        "paired_episodes": 153,
+        "episodes_with_different_timing": 89,
+        "absolute_timing_change_median_p90_seconds": [
+          0.06666666666666665,
+          0.4
+        ],
+        "episodes_selecting_different_joint": 138,
+        "errors_seconds": {
+          "literal": {
+            "mae": 0.7875048705282626,
+            "signed": 0.5380084984621969
+          },
+          "named": {
+            "mae": 0.7663602008509901,
+            "signed": 0.47318798863433414
+          },
+          "eight": {
+            "mae": 0.8651815362588285,
+            "signed": 0.6763181240218223
+          },
+          "held_out_median": {
+            "mae": 0.3340949244363643,
+            "signed": -0.0756633728777921
+          }
+        },
+        "mae_gain_seconds": 0.021144669677272614,
+        "gain_percentile_95": [
+          -0.020202592022642397,
+          0.0674613997761496
+        ],
+        "gain_over_held_out_median_seconds": -0.4322652764146257,
+        "gain_over_held_out_median_percentile_95": [
+          -0.5366361260127084,
+          -0.31990283804662245
+        ],
+        "refitted_median_valid_draws": 20000,
+        "delete_one_gain_range": [
+          0.004202265910560035,
+          0.031021457829751933
+        ]
+      }
+    }
+  }
+}

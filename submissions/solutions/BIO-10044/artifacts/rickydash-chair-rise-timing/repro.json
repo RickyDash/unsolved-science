@@ -1,0 +1,137 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10044",
+  "title": "Camera coordinate selection against clinician-timed chair rises in Parkinson’s disease",
+  "entrypoint": {
+    "script": "analysis.py",
+    "command": "python analysis.py && python verify.py",
+    "expected_runtime_minutes": 4
+  },
+  "environment": {
+    "python": "3.12.14",
+    "requirements": "requirements.txt",
+    "hardware": "CPU"
+  },
+  "random_seed": 10044,
+  "deterministic_notes": "All nominal 30 Hz chair-rise CSVs and clinician labels come from one content-pinned open archive. The remaining three source URLs are standalone copies of its code, labels and dictionary. PCG64 seed 10044, 20,000 draws of whole participants within each diagnosis. Fixed filter widths and peak windows. A second implementation checks all individual timing or missingness decisions and all aggregate numbers.",
+  "datasets": [
+    {
+      "name": "REMAP open data archive",
+      "url": "https://data.bris.ac.uk/datasets/21h9f9e30v9cl2fapjggz4q1x7/21h9f9e30v9cl2fapjggz4q1x7.zip",
+      "sha256": "7702cf1ba19361ed4cbd43b4606d8b8c28a5a17b9c3038820e861ac008d904c4",
+      "version": "University of Bristol REMAP open release, 2023, DOI 10.5523/bris.21h9f9e30v9cl2fapjggz4q1x7",
+      "license": "CC BY 4.0"
+    },
+    {
+      "name": "Clinician chair-rise labels",
+      "url": "https://data.bris.ac.uk/datasets/21h9f9e30v9cl2fapjggz4q1x7/SitToStand/Data/STS_human_labels/SitToStand_human_labels.xls",
+      "sha256": "14a688ebddca3ec20f988d3dafe3438bc4a156f9cd891f387e23e53035702507",
+      "version": "University of Bristol REMAP open release, 2023, DOI 10.5523/bris.21h9f9e30v9cl2fapjggz4q1x7",
+      "license": "CC BY 4.0"
+    },
+    {
+      "name": "Published chair-rise example",
+      "url": "https://data.bris.ac.uk/datasets/21h9f9e30v9cl2fapjggz4q1x7/SitToStand/Code/use_case_STS_code/sts_analysis.py",
+      "sha256": "23ee633e903a985d65ab0ed3aff240669adbd6cefe9d73f39f89eba1f5e23953",
+      "version": "University of Bristol REMAP open release, 2023, DOI 10.5523/bris.21h9f9e30v9cl2fapjggz4q1x7",
+      "license": "CC BY 4.0"
+    },
+    {
+      "name": "Original data dictionary",
+      "url": "https://data.bris.ac.uk/datasets/21h9f9e30v9cl2fapjggz4q1x7/readme.txt",
+      "sha256": "4c5dc0b3018a2d535c2760d15bbcf6112259524425fd4feeda446b50c3d479c2",
+      "version": "University of Bristol REMAP open release, 2023, DOI 10.5523/bris.21h9f9e30v9cl2fapjggz4q1x7",
+      "license": "CC BY 4.0"
+    }
+  ],
+  "files": [
+    {
+      "path": "REPORT.md",
+      "sha256": "55a458e6d98398afdae45e0ccc8b8bd6ef70528dae7b57d8e0ffcfce52b725a8"
+    },
+    {
+      "path": "plan.txt",
+      "sha256": "3d91c5e71b064565a9696548f603ca0ba513f6798dfad27bac306c77bd4b4245"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "ac5130c433d9aa83b31ed851d18bf1a5f6b4c9cefd9f654f05c33830e8384692"
+    },
+    {
+      "path": "sources.json",
+      "sha256": "d71cf7fb640ccf3ec23997f0b95c1d8d6d198c9283ccce8d66d202187b5b4252"
+    },
+    {
+      "path": "source.py",
+      "sha256": "5035fc8154d1df60829990b7bc127a6f334f80100f8aced1c09fc9c16012b5a0"
+    },
+    {
+      "path": "analysis.py",
+      "sha256": "a6676ac7234d39a48985bd9d2136ab58e2b3fa1a6a20b93c0d6ab439ddce27c9"
+    },
+    {
+      "path": "verify.py",
+      "sha256": "ca109a7b4507f4bc2296c674b0d906222667cebac196526394877171e61c26fa"
+    },
+    {
+      "path": "result.json",
+      "sha256": "df07c988f9beca47665ade179287dd9fc70fa90ae552ec807cfc705996f234a9"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "Public clinician-timed chair rises",
+      "value": 403,
+      "output_file": "result.json",
+      "tolerance": 0
+    },
+    {
+      "metric": "PD common episodes for the aligned window",
+      "value": 195,
+      "output_file": "result.json",
+      "tolerance": 0
+    },
+    {
+      "metric": "PD episodes with changed timing",
+      "value": 127,
+      "output_file": "result.json",
+      "tolerance": 0
+    },
+    {
+      "metric": "PD MAE in seconds using literal columns",
+      "value": 0.6668321604500439,
+      "output_file": "result.json",
+      "tolerance": 1e-08
+    },
+    {
+      "metric": "PD MAE in seconds using named columns",
+      "value": 0.6609111679351424,
+      "output_file": "result.json",
+      "tolerance": 1e-08
+    },
+    {
+      "metric": "PD participant-balanced MAE reduction in seconds",
+      "value": 0.005920992514901577,
+      "output_file": "result.json",
+      "tolerance": 1e-08
+    },
+    {
+      "metric": "Lower 95% bound for MAE reduction",
+      "value": -0.05430403813164616,
+      "output_file": "result.json",
+      "tolerance": 1e-08
+    },
+    {
+      "metric": "Upper 95% bound for MAE reduction",
+      "value": 0.06044888983735581,
+      "output_file": "result.json",
+      "tolerance": 1e-08
+    },
+    {
+      "metric": "Held-out-person median MAE in seconds",
+      "value": 0.554710433337523,
+      "output_file": "result.json",
+      "tolerance": 1e-08
+    }
+  ]
+}
