@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "PHYS-20554",
+  "title": "Reconstruct Scosche vigorous duration and measure timestamp agreement",
+  "entrypoint": {
+    "script": "audit.py",
+    "command": "python audit.py /tmp/Scosche.sav",
+    "expected_runtime_minutes": 0.1
+  },
+  "environment": {
+    "python": "3.12",
+    "requirements": "requirements.txt",
+    "hardware": "CPU"
+  },
+  "random_seed": 20554,
+  "datasets": [
+    {
+      "name": "Scosche.sav, Zenodo 13767292",
+      "url": "https://zenodo.org/api/records/13767292/files/Scosche.sav/content",
+      "sha256": "10139902a56ae6fb0cd932a2db209ac6053faf27a9471e2934f7ea38035ff5ce",
+      "license": "CC BY 4.0"
+    }
+  ],
+  "files": [
+    {
+      "path": "REPORT.md",
+      "sha256": "a0de8b071688a0b4906fc12f25ffa9614fc5307e4b7a2f0a4f6f1ee5acdebc65"
+    },
+    {
+      "path": "audit.py",
+      "sha256": "dce46590fe46d7111532633b0ad54ee1b2cbddec16819944037e6b4be93dc2a0"
+    },
+    {
+      "path": "crosscheck.py",
+      "sha256": "e57b538a07c15bc8f4a6ea24ba8ce22ad0cf4701822c4d3bb527672ec0e9f0fe"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "85d387282cc573dd783082329e9fe9d139b9ccf9246cdeb3096ad55584182fb2"
+    },
+    {
+      "path": "result.json",
+      "sha256": "ce7cd4f4a6d055ed80df724e024b2081ddb570ad96dc795c811425463765a60e"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "net_volume_error_pct",
+      "value": -2.5949022726321513,
+      "tolerance": 1e-10,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "disagreement_per_reference_positive_pct",
+      "value": 17.578370233959735,
+      "tolerance": 1e-10,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "jaccard_pct",
+      "value": 83.64677023712184,
+      "tolerance": 1e-10,
+      "output_file": "result.json"
+    }
+  ]
+}

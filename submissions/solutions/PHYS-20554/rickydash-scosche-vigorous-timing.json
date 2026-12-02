@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "PHYS-20554",
+  "contribution_type": "reduction",
+  "github_handle": "RickyDash",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "summary": "Scosche vigorous-time error reproduces at -2.6%, with 4,200 ECG-discordant seconds in 31 laboratory sessions.",
+  "date": "2026-12-02",
+  "agent": "Codex",
+  "proof_file": "artifacts/rickydash-scosche-vigorous-timing/repro.json",
+  "reduction": {
+    "target": "PHYS-20554 ECG-referenced validation of wearable activity-intensity measurement",
+    "argument": "Separate total monitored time from matching activity time point by point. Reconstruct Figure 5C at the printed precision, then measure false positives and false negatives on the same aligned seconds. This provides a bounded benchmark for reference-based wearable measurement."
+  },
+  "references": [
+    "https://doi.org/10.1111/sms.14756",
+    "https://doi.org/10.5281/zenodo.13767292"
+  ]
+}
