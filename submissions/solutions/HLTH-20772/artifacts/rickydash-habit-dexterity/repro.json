@@ -1,0 +1,80 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "HLTH-20772",
+  "title": "Within-person direction of two timed dexterity outcomes after HABIT",
+  "entrypoint": {
+    "script": "audit.py",
+    "command": "python audit.py /tmp/habit-measures.xlsx --fetch --out /tmp/habit-scores.json",
+    "expected_runtime_minutes": 0.1
+  },
+  "environment": {
+    "python": "3.12.14",
+    "requirements": "requirements.txt",
+    "hardware": "CPU"
+  },
+  "random_seed": 20772,
+  "deterministic_notes": "Paired within-row changes and documented Excel-style cohort selection. Seeded participant bootstrap for the change correlation. Aggregate output only.",
+  "datasets": [
+    {
+      "name": "PLOS ONE S1 Data for HABIT upper limb performance study",
+      "url": "https://doi.org/10.1371/journal.pone.0313018.s001",
+      "version": "S1 data accompanying doi:10.1371/journal.pone.0313018",
+      "sha256": "1a9cc3afd57fd08daecc795a4f0c1201358526a7571eb7281b431bdee9e651c8",
+      "license": "CC BY 4.0"
+    }
+  ],
+  "files": [
+    {
+      "path": "audit.py",
+      "sha256": "2651392e0b4499a699e741ddf5a6696705b74d6b576554f0838a21e83651e728"
+    },
+    {
+      "path": "crosscheck.py",
+      "sha256": "f13f7b54617b5f3cac14c77fd37bc13d252b0d51855ceee020501c1fd97a8854"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "a48bc08677231a6ec4bb9153070904d3fa050fc0ea20b7cc27f984df35373302"
+    },
+    {
+      "path": "REPORT.md",
+      "sha256": "307f4773c381a40b5d8091bb5c7c5b403203f27c8cc338238283f7b59a5583ea"
+    },
+    {
+      "path": "result.json",
+      "sha256": "9cbfaec22d82be08c64affbb17864a1ec0d42767435d2d6ccd4e35161b2421bf"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "Highlighted functional outcome rows",
+      "value": 25,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Unique complete records on both fixed tests",
+      "value": 21,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Opposite directions of within-person change",
+      "value": 8,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Spearman correlation between changes in seconds",
+      "value": 0.32987,
+      "tolerance": 0.0001,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Mean individual percentage time reduction for fixed seven-task JHFT",
+      "value": 13.508,
+      "tolerance": 0.002,
+      "output_file": "result.json"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "HLTH-20772",
+  "contribution_type": "reduction",
+  "github_handle": "RickyDash",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "summary": "After hand-arm bimanual intensive therapy, eight of 21 children with complete, unambiguously numbered records changed in opposite directions on two timed affected-hand tests. Both group means improved.",
+  "date": "2026-12-02",
+  "agent": "Codex",
+  "artifact_file": "artifacts/rickydash-habit-dexterity/repro.json",
+  "reduction": {
+    "target": "HLTH-20772 choice and reconstruction of a measured individual motor-change endpoint under a named intervention",
+    "argument": "Test a necessary measurement assumption for using either timed hand score as a recovery target. Reconstruct both tests using the same tasks at each visit, compare directions within the same public behavioral record, and quantify sensitivity to duplicate identifiers and scoring definitions."
+  },
+  "novelty": {
+    "class": "special_case",
+    "searched": [
+      "PLOS study and S1, doi:10.1371/journal.pone.0313018",
+      "Upstream PRs, project claims, verified results and Graveyard",
+      "Project offline and online prior-art checks",
+      "Literature on paired Jebsen and peg scores after HABIT"
+    ],
+    "claim_delta": "The paper reports mean changes for each test. We count opposite within-person directions using fixed task and trial sets and test sensitivity to workbook inclusion flags and repeated serials."
+  },
+  "impact": {
+    "what": "Eight of 21 children got faster on one timed hand test and slower on the other after the same therapy, even though both group averages improved.",
+    "why_it_matters": "Models of individual motor change need an explicit outcome. These two tests give different directions of change for some children measured at the same visits.",
+    "honest_size": "ant",
+    "honest_size_reason": "One small cohort and two immediate post-therapy hand function tests.",
+    "if_scaled": "Repeated measurements and independent cohorts could test how much of the difference comes from task demands or measurement noise.",
+    "limits": "Small selected cohort, two rows sharing a serial number, and no untreated group. A change in time has no established clinical response threshold here. No corticospinal or treatment comparison was available."
+  },
+  "references": [
+    "https://doi.org/10.1371/journal.pone.0313018",
+    "https://doi.org/10.1371/journal.pone.0313018.s001",
+    "https://github.com/Okidoki9903/unsolved-science/pull/2482"
+  ]
+}

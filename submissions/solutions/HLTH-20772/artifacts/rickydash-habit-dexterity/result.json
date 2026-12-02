@@ -1,0 +1,364 @@
+{
+  "source_sha256": "1a9cc3afd57fd08daecc795a4f0c1201358526a7571eb7281b431bdee9e651c8",
+  "behavioral_rows": 33,
+  "distinct_behavioral_serials": 32,
+  "wrist_rows": 33,
+  "distinct_wrist_serials": 33,
+  "highlighted_behavioral_outcome_rows": 25,
+  "published_faster_pct": {
+    "jebsen": 14.3,
+    "peg": 18.7
+  },
+  "highlighted_unique": {
+    "n_rows": 23,
+    "outcomes": {
+      "seven_tasks": {
+        "n": 22,
+        "pre_mean": 272.21818181818185,
+        "post_mean": 224.84272727272722,
+        "mean_shorter_seconds": 47.37545454545455,
+        "median_shorter_seconds": 39.38500000000002,
+        "reduction_in_mean_time_pct": 17.403486508148568,
+        "mean_individual_reduction_pct": 13.508294148870506,
+        "improved": 16,
+        "tied": 0
+      },
+      "six_without_writing": {
+        "n": 23,
+        "pre_mean": 166.28565217391306,
+        "post_mean": 134.3321739130435,
+        "mean_shorter_seconds": 31.953478260869566,
+        "median_shorter_seconds": 18.289999999999992,
+        "reduction_in_mean_time_pct": 19.216016441063953,
+        "mean_individual_reduction_pct": 12.93886336582972,
+        "improved": 16,
+        "tied": 0
+      },
+      "within_record_common_tasks": {
+        "n": 23,
+        "pre_mean": 273.13043478260863,
+        "post_mean": 220.57043478260866,
+        "mean_shorter_seconds": 52.56000000000002,
+        "median_shorter_seconds": 43.129999999999995,
+        "reduction_in_mean_time_pct": 19.24355300859598,
+        "mean_individual_reduction_pct": 15.391764128636678,
+        "improved": 17,
+        "tied": 0
+      },
+      "two_peg_trials": {
+        "n": 21,
+        "pre_mean": 145.72238095238095,
+        "post_mean": 112.14095238095238,
+        "mean_shorter_seconds": 33.58142857142857,
+        "median_shorter_seconds": 31.939999999999998,
+        "reduction_in_mean_time_pct": 23.044798164807833,
+        "mean_individual_reduction_pct": 18.699746773368737,
+        "improved": 17,
+        "tied": 0
+      },
+      "cached_jebsen": {
+        "n": 23,
+        "pre_mean": 273.13043478260863,
+        "post_mean": 220.57043478260866,
+        "mean_shorter_seconds": 52.560000000000024,
+        "median_shorter_seconds": 43.129999999999995,
+        "reduction_in_mean_time_pct": 19.24355300859598,
+        "mean_individual_reduction_pct": 15.39176412863668,
+        "improved": 17,
+        "tied": 0
+      },
+      "cached_peg": {
+        "n": 22,
+        "pre_mean": 145.72500000000002,
+        "post_mean": 110.5656818181818,
+        "mean_shorter_seconds": 35.159318181818186,
+        "median_shorter_seconds": 34.065,
+        "reduction_in_mean_time_pct": 24.127169793664926,
+        "mean_individual_reduction_pct": 19.979212380129333,
+        "improved": 18,
+        "tied": 0
+      }
+    },
+    "joint": {
+      "n": 21,
+      "counts": {
+        "both_shorter": 12,
+        "jebsen_only": 3,
+        "peg_only": 5,
+        "both_longer": 1,
+        "any_tie": 0
+      },
+      "discordant": 8,
+      "discordant_exact_95pct": [
+        0.18107162554017325,
+        0.6156456096213524
+      ],
+      "rank_correlation_change_seconds": 0.32987012987012987,
+      "paired_bootstrap_rho_95pct": [
+        -0.09517003059850043,
+        0.666884389288047
+      ]
+    }
+  },
+  "retaining_earlier_duplicate": {
+    "n_rows": 24,
+    "outcomes": {
+      "seven_tasks": {
+        "n": 23,
+        "pre_mean": 264.68260869565216,
+        "post_mean": 218.3686956521739,
+        "mean_shorter_seconds": 46.31391304347826,
+        "median_shorter_seconds": 35.64000000000004,
+        "reduction_in_mean_time_pct": 17.497905612957275,
+        "mean_individual_reduction_pct": 13.93034088412206,
+        "improved": 17,
+        "tied": 0
+      },
+      "six_without_writing": {
+        "n": 24,
+        "pre_mean": 161.49750000000003,
+        "post_mean": 130.53208333333336,
+        "mean_shorter_seconds": 30.965416666666666,
+        "median_shorter_seconds": 17.334999999999994,
+        "reduction_in_mean_time_pct": 19.173929420992064,
+        "mean_individual_reduction_pct": 13.068097832198978,
+        "improved": 17,
+        "tied": 0
+      },
+      "within_record_common_tasks": {
+        "n": 24,
+        "pre_mean": 265.87083333333334,
+        "post_mean": 214.54416666666665,
+        "mean_shorter_seconds": 51.326666666666675,
+        "median_shorter_seconds": 39.38500000000002,
+        "reduction_in_mean_time_pct": 19.30511369869454,
+        "mean_individual_reduction_pct": 15.71774766742916,
+        "improved": 18,
+        "tied": 0
+      },
+      "two_peg_trials": {
+        "n": 22,
+        "pre_mean": 141.41477272727272,
+        "post_mean": 109.12704545454545,
+        "mean_shorter_seconds": 32.28772727272727,
+        "median_shorter_seconds": 27.35,
+        "reduction_in_mean_time_pct": 22.831933786009884,
+        "mean_individual_reduction_pct": 18.30648926733667,
+        "improved": 18,
+        "tied": 0
+      },
+      "cached_jebsen": {
+        "n": 24,
+        "pre_mean": 265.87083333333334,
+        "post_mean": 214.54416666666665,
+        "mean_shorter_seconds": 51.326666666666675,
+        "median_shorter_seconds": 39.38500000000002,
+        "reduction_in_mean_time_pct": 19.30511369869454,
+        "mean_individual_reduction_pct": 15.71774766742916,
+        "improved": 18,
+        "tied": 0
+      },
+      "cached_peg": {
+        "n": 23,
+        "pre_mean": 141.60456521739133,
+        "post_mean": 107.75130434782609,
+        "mean_shorter_seconds": 33.85326086956522,
+        "median_shorter_seconds": 31.939999999999998,
+        "reduction_in_mean_time_pct": 23.9068993415528,
+        "mean_individual_reduction_pct": 19.54742408710907,
+        "improved": 19,
+        "tied": 0
+      }
+    },
+    "joint": {
+      "n": 22,
+      "counts": {
+        "both_shorter": 13,
+        "jebsen_only": 3,
+        "peg_only": 5,
+        "both_longer": 1,
+        "any_tie": 0
+      },
+      "discordant": 8,
+      "discordant_exact_95pct": [
+        0.17197943764627893,
+        0.5934233311743534
+      ],
+      "rank_correlation_change_seconds": 0.3280632411067194
+    }
+  },
+  "retaining_later_duplicate": {
+    "n_rows": 24,
+    "outcomes": {
+      "seven_tasks": {
+        "n": 23,
+        "pre_mean": 267.3169565217391,
+        "post_mean": 223.48608695652175,
+        "mean_shorter_seconds": 43.8308695652174,
+        "median_shorter_seconds": 35.64000000000004,
+        "reduction_in_mean_time_pct": 16.396591572616114,
+        "mean_individual_reduction_pct": 11.990020457510992,
+        "improved": 16,
+        "tied": 0
+      },
+      "six_without_writing": {
+        "n": 24,
+        "pre_mean": 163.95166666666668,
+        "post_mean": 134.54416666666665,
+        "mean_shorter_seconds": 29.4075,
+        "median_shorter_seconds": 17.334999999999994,
+        "reduction_in_mean_time_pct": 17.936688658242794,
+        "mean_individual_reduction_pct": 11.298280983438756,
+        "improved": 16,
+        "tied": 0
+      },
+      "within_record_common_tasks": {
+        "n": 24,
+        "pre_mean": 268.3954166666667,
+        "post_mean": 219.44833333333335,
+        "mean_shorter_seconds": 48.94708333333333,
+        "median_shorter_seconds": 39.38500000000002,
+        "reduction_in_mean_time_pct": 18.236929654474356,
+        "mean_individual_reduction_pct": 13.858273925260223,
+        "improved": 17,
+        "tied": 0
+      },
+      "two_peg_trials": {
+        "n": 22,
+        "pre_mean": 145.96227272727273,
+        "post_mean": 114.79363636363634,
+        "mean_shorter_seconds": 31.16863636363636,
+        "median_shorter_seconds": 27.35,
+        "reduction_in_mean_time_pct": 21.35389904614208,
+        "mean_individual_reduction_pct": 17.262762497998875,
+        "improved": 17,
+        "tied": 0
+      },
+      "cached_jebsen": {
+        "n": 24,
+        "pre_mean": 268.3954166666667,
+        "post_mean": 219.44833333333335,
+        "mean_shorter_seconds": 48.947083333333346,
+        "median_shorter_seconds": 39.38500000000002,
+        "reduction_in_mean_time_pct": 18.236929654474356,
+        "mean_individual_reduction_pct": 13.858273925260221,
+        "improved": 17,
+        "tied": 0
+      },
+      "cached_peg": {
+        "n": 23,
+        "pre_mean": 145.954347826087,
+        "post_mean": 113.17152173913043,
+        "mean_shorter_seconds": 32.782826086956526,
+        "median_shorter_seconds": 31.939999999999998,
+        "reduction_in_mean_time_pct": 22.46101371780935,
+        "mean_individual_reduction_pct": 18.549076742525095,
+        "improved": 18,
+        "tied": 0
+      }
+    },
+    "joint": {
+      "n": 22,
+      "counts": {
+        "both_shorter": 12,
+        "jebsen_only": 3,
+        "peg_only": 5,
+        "both_longer": 2,
+        "any_tie": 0
+      },
+      "discordant": 8,
+      "discordant_exact_95pct": [
+        0.17197943764627893,
+        0.5934233311743534
+      ],
+      "rank_correlation_change_seconds": 0.40824392998306047
+    }
+  },
+  "all_highlighted_rows": {
+    "n_rows": 25,
+    "outcomes": {
+      "seven_tasks": {
+        "n": 24,
+        "pre_mean": 260.2995833333334,
+        "post_mean": 217.33833333333334,
+        "mean_shorter_seconds": 42.96125000000001,
+        "median_shorter_seconds": 32.55000000000001,
+        "reduction_in_mean_time_pct": 16.504540441382453,
+        "mean_individual_reduction_pct": 12.457743315933712,
+        "improved": 17,
+        "tied": 0
+      },
+      "six_without_writing": {
+        "n": 25,
+        "pre_mean": 159.4484,
+        "post_mean": 130.8876,
+        "mean_shorter_seconds": 28.5608,
+        "median_shorter_seconds": 16.379999999999995,
+        "reduction_in_mean_time_pct": 17.912252490460865,
+        "mean_individual_reduction_pct": 11.487969366448878,
+        "improved": 17,
+        "tied": 0
+      },
+      "within_record_common_tasks": {
+        "n": 25,
+        "pre_mean": 261.61560000000003,
+        "post_mean": 213.70800000000003,
+        "mean_shorter_seconds": 47.9076,
+        "median_shorter_seconds": 35.64000000000004,
+        "reduction_in_mean_time_pct": 18.31221073972653,
+        "mean_individual_reduction_pct": 14.232557730636065,
+        "improved": 18,
+        "tied": 0
+      },
+      "two_peg_trials": {
+        "n": 23,
+        "pre_mean": 141.83152173913044,
+        "post_mean": 111.79543478260868,
+        "mean_shorter_seconds": 30.03608695652174,
+        "median_shorter_seconds": 22.760000000000005,
+        "reduction_in_mean_time_pct": 21.177300072805316,
+        "mean_individual_reduction_pct": 16.94908072159298,
+        "improved": 18,
+        "tied": 0
+      },
+      "cached_jebsen": {
+        "n": 25,
+        "pre_mean": 261.61560000000003,
+        "post_mean": 213.70800000000003,
+        "mean_shorter_seconds": 47.90760000000001,
+        "median_shorter_seconds": 35.64000000000004,
+        "reduction_in_mean_time_pct": 18.31221073972653,
+        "mean_individual_reduction_pct": 14.232557730636065,
+        "improved": 18,
+        "tied": 0
+      },
+      "cached_peg": {
+        "n": 24,
+        "pre_mean": 141.99604166666666,
+        "post_mean": 110.36583333333334,
+        "mean_shorter_seconds": 31.630208333333332,
+        "median_shorter_seconds": 27.35,
+        "reduction_in_mean_time_pct": 22.27541554121959,
+        "mean_individual_reduction_pct": 18.194868613280857,
+        "improved": 19,
+        "tied": 0
+      }
+    },
+    "joint": {
+      "n": 23,
+      "counts": {
+        "both_shorter": 13,
+        "jebsen_only": 3,
+        "peg_only": 5,
+        "both_longer": 2,
+        "any_tie": 0
+      },
+      "discordant": 8,
+      "discordant_exact_95pct": [
+        0.1637635983746364,
+        0.5726560369635056
+      ],
+      "rank_correlation_change_seconds": 0.4041501976284585
+    }
+  }
+}
