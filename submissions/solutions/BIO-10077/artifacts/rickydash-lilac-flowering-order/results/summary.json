@@ -1,0 +1,161 @@
+{
+  "audit": {
+    "plant_year_reasons": {
+      "bracketed": 736,
+      "conflicting_status": 6,
+      "no_positive": 299,
+      "no_preceding_negative": 68
+    },
+    "plant_years": 1109,
+    "same_plant_day_conflicting_status": 7,
+    "same_plant_day_multiple_rows": 145,
+    "source_counts": {
+      "-9999": 14442,
+      "3": 3103
+    },
+    "status_counts": {
+      "-1": 65,
+      "0": 13811,
+      "1": 3669
+    }
+  },
+  "panels": {
+    "any_schedule_7d": {
+      "conditional_concordance_site_balanced": 0.6,
+      "including_touch_site_balanced": 0.3303005545652604,
+      "largest_min_date_gap": 12,
+      "mean_min_date_gap_site_balanced": 0.7244082986730046,
+      "ordered": 35,
+      "pair_years": 423,
+      "pairs": 76,
+      "plants": 83,
+      "predictable": 27,
+      "predictable_sites": 8,
+      "recurrence_site_balanced_bounds": [
+        0.28125,
+        0.8125
+      ],
+      "resolution_bootstrap_95": [
+        0.05240641711229947,
+        0.25529312735195087
+      ],
+      "resolution_leave_one_site_range": [
+        0.1188603203754719,
+        0.1491633506785022
+      ],
+      "resolution_site_balanced": 0.14477619330560507,
+      "site_years": 150,
+      "sites": 34,
+      "touching_additional": 100,
+      "transition_counts": {
+        "confirm": 3,
+        "reverse": 3,
+        "unresolved_target": 21,
+        "unresolved_training": 281
+      },
+      "transitions": 308
+    },
+    "matched_14d": {
+      "conditional_concordance_site_balanced": 1,
+      "including_touch_site_balanced": 0.3257708665603402,
+      "largest_min_date_gap": 11,
+      "mean_min_date_gap_site_balanced": 0.4614832535885167,
+      "ordered": 31,
+      "pair_years": 452,
+      "pairs": 82,
+      "plants": 92,
+      "predictable": 24,
+      "predictable_sites": 6,
+      "recurrence_site_balanced_bounds": [
+        0.2916666666666667,
+        1
+      ],
+      "resolution_bootstrap_95": [
+        0.034219386850965795,
+        0.18134214956583355
+      ],
+      "resolution_leave_one_site_range": [
+        0.07593047593047593,
+        0.10295750295750294
+      ],
+      "resolution_site_balanced": 0.10024809498493709,
+      "site_years": 166,
+      "sites": 38,
+      "touching_additional": 108,
+      "transition_counts": {
+        "confirm": 3,
+        "unresolved_target": 21,
+        "unresolved_training": 305
+      },
+      "transitions": 329
+    },
+    "matched_3d": {
+      "conditional_concordance_site_balanced": 1,
+      "including_touch_site_balanced": 0.4097502805836139,
+      "largest_min_date_gap": 11,
+      "mean_min_date_gap_site_balanced": 1.4620089786756454,
+      "ordered": 28,
+      "pair_years": 331,
+      "pairs": 66,
+      "plants": 63,
+      "predictable": 20,
+      "predictable_sites": 3,
+      "recurrence_site_balanced_bounds": [
+        0.08333333333333333,
+        1
+      ],
+      "resolution_bootstrap_95": [
+        0.095679012345679,
+        0.42083929573512857
+      ],
+      "resolution_leave_one_site_range": [
+        0.21764016981408285,
+        0.26111843068364804
+      ],
+      "resolution_site_balanced": 0.2502384960718294,
+      "site_years": 95,
+      "sites": 24,
+      "touching_additional": 85,
+      "transition_counts": {
+        "confirm": 1,
+        "unresolved_target": 19,
+        "unresolved_training": 220
+      },
+      "transitions": 240
+    },
+    "matched_7d": {
+      "conditional_concordance_site_balanced": 1,
+      "including_touch_site_balanced": 0.3219672212319271,
+      "largest_min_date_gap": 11,
+      "mean_min_date_gap_site_balanced": 0.6065161418102595,
+      "ordered": 30,
+      "pair_years": 415,
+      "pairs": 76,
+      "plants": 83,
+      "predictable": 22,
+      "predictable_sites": 5,
+      "recurrence_site_balanced_bounds": [
+        0.45,
+        1
+      ],
+      "resolution_bootstrap_95": [
+        0.04259259259259259,
+        0.24286987522281642
+      ],
+      "resolution_leave_one_site_range": [
+        0.10724415875931026,
+        0.13754718906234056
+      ],
+      "resolution_site_balanced": 0.13350168350168348,
+      "site_years": 146,
+      "sites": 34,
+      "touching_additional": 100,
+      "transition_counts": {
+        "confirm": 3,
+        "unresolved_target": 19,
+        "unresolved_training": 276
+      },
+      "transitions": 298
+    }
+  }
+}

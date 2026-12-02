@@ -1,0 +1,246 @@
+{
+  "checked_utc": "2026-12-02T15:36:35.643231+00:00",
+  "question": "Do repeated status observations of individually tagged USA National Phenology Network cloned lilac ramets of the same named cutting-propagated cultivar at the same site resolve a difference in open-flower onset beyond visit timing, and does the earlier individual in a previous spring predict the earlier one in a later spring? Use the last confirmed no and first yes, require documented equal visit schedules in the primary comparison, preserve unresolved intervals and compare site-years. These observational data can address timing differences and repeatability without identifying a genetic, environmental or physiological mechanism.",
+  "card": {
+    "id": "BIO-10077",
+    "statement": "Why does intragenotypic variability persist? Striking phenotypic differences exist even among individuals with identical genotypes, and environments.",
+    "status": "open"
+  },
+  "agent_txt_sha256": "c586870647f3e9f2611f4f534c7187a732d35c26770da6e97b3e465dc9f63b8b",
+  "upstream_main": "54eb6fadbcfe91be45dd7965fd867428c14969ba",
+  "offline": {
+    "online": false,
+    "local_index_entries": 0,
+    "checked_count": 1,
+    "needs_novelty_review": [],
+    "reports": [
+      {
+        "problem_id": "BIO-10077",
+        "declared_class": "special_case",
+        "status": "informational",
+        "action": "informational",
+        "auto_mergeable": true,
+        "points_hold": false,
+        "labels": [],
+        "suggested_class": null,
+        "checked_sources": [
+          "catalog_source",
+          "canonical_known"
+        ],
+        "strong_hit_count": 0,
+        "hits": [],
+        "api_errors": [],
+        "submission_path": "../npn-lilac/question.json"
+      }
+    ]
+  },
+  "online": {
+    "online": true,
+    "local_index_entries": 0,
+    "checked_count": 1,
+    "needs_novelty_review": [],
+    "reports": [
+      {
+        "problem_id": "BIO-10077",
+        "declared_class": "special_case",
+        "status": "informational",
+        "action": "informational",
+        "auto_mergeable": true,
+        "points_hold": false,
+        "labels": [],
+        "suggested_class": null,
+        "checked_sources": [
+          "catalog_source",
+          "canonical_known",
+          "arxiv",
+          "openalex",
+          "semantic_scholar",
+          "grokipedia",
+          "wikipedia"
+        ],
+        "strong_hit_count": 0,
+        "hits": [],
+        "api_errors": [
+          {
+            "source": "openalex",
+            "error": "HTTP Error 429: Too Many Requests"
+          },
+          {
+            "source": "semantic_scholar",
+            "error": "HTTP Error 429: Too Many Requests"
+          },
+          {
+            "source": "grokipedia",
+            "error": "HTTP Error 404: Not Found"
+          }
+        ],
+        "submission_path": "../npn-lilac/question.json"
+      }
+    ]
+  },
+  "queries": {
+    "is:pr \"BIO-10077\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22BIO-10077%22&per_page=100",
+      "count": 5,
+      "incomplete": false,
+      "items": [
+        {
+          "number": 3899,
+          "title": "BIO-10077: Measure wild-type lifespan variance within plates",
+          "state": "open",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3899"
+        },
+        {
+          "number": 3976,
+          "title": "[BIO-10077] Test genotype-based forecasts of willow flowering overlap",
+          "state": "open",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3976"
+        },
+        {
+          "number": 3496,
+          "title": "spec_audit: 50 verified code-backed audits (ARXB-30007, ARXC-30180, ARXC-30185, ARXC-30190, ARXM-30009 +45 more)",
+          "state": "open",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3496"
+        },
+        {
+          "number": 2740,
+          "title": "[BIO-10077] submission: BIO-10077 does not require validation that separates biological fluctuations from assay error. The c",
+          "state": "closed",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/2740"
+        },
+        {
+          "number": 3154,
+          "title": "spec_audit: 10 verified code-backed audits (ASTR-10077, BIO-10076, BIO-10088, FORM-20132, FORM-20223 +5 more)",
+          "state": "closed",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3154"
+        }
+      ]
+    },
+    "is:issue \"BIO-10077\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Aissue+%22BIO-10077%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"lilac\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22lilac%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"Rothomagensis\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22Rothomagensis%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"Nature’s Notebook\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22Nature%E2%80%99s+Notebook%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"USA-NPN\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22USA-NPN%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    }
+  },
+  "claims": {
+    "generated_at": "2026-12-02T15:37:01Z",
+    "problem_ids": [
+      "BIO-10077"
+    ],
+    "items": [
+      {
+        "problem_id": "BIO-10077",
+        "kind": "open_pr",
+        "number": 3976,
+        "url": "https://github.com/Okidoki9903/unsolved-science/pull/3976",
+        "author": "RickyDash",
+        "title": "[BIO-10077] Test genotype-based forecasts of willow flowering overlap",
+        "head_ref": "research/bio-10077-willow-flower-overlap"
+      }
+    ]
+  },
+  "registers": {
+    "shards/life-sciences": {
+      "url": "https://unsolvedscience.org/data/shards/life-sciences.json",
+      "sha256": "d8cfb35cde70073ac88fd6d386a3aa37db1d973848d2bc7511717b527e16888f",
+      "rows": 442,
+      "matches": 1
+    },
+    "verified": {
+      "url": "https://unsolvedscience.org/data/verified.json",
+      "sha256": "b6d69bae99ad59a8e84fdbced24a5a6fb59ff6ae57d46f8faf7777a50224a40e",
+      "rows": 130,
+      "matches": 0
+    },
+    "graveyard": {
+      "url": "https://unsolvedscience.org/data/graveyard.json",
+      "sha256": "9b333fb73e32dc85f14eab81ec65fe8d4b348efc62331858addf72d94c97ecb6",
+      "rows": 102,
+      "matches": 0
+    },
+    "milestones": {
+      "url": "https://unsolvedscience.org/data/milestones.json",
+      "sha256": "e89d06662aeae19a3b7b43b90e3b29a784720e05584530c6b3593d4f45a5649f",
+      "rows": 37,
+      "matches": 0
+    }
+  },
+  "primary_sources": [
+    {
+      "url": "https://doi.org/10.1038/sdata.2015.38",
+      "scope": "Historical 1956–2014 lilac archive, documentation and cross-site validation. Legacy dates can aggregate several plants."
+    },
+    {
+      "url": "https://doi.org/10.1007/s00484-023-02477-5",
+      "scope": "Beiter and Crimmins estimate ordering between pairs of different species. Same-cultivar interval identification and prior-year pair forecasts are different endpoints."
+    },
+    {
+      "url": "https://doi.org/10.1371/journal.pone.0140811",
+      "scope": "Legacy and contemporary lilac data used for spatial and temporal inconsistency checks."
+    },
+    {
+      "url": "https://mynpn.usanpn.org/npnapps/species/Syringa/chinensis",
+      "scope": "Specifies the clonal taxon and the half-of-flower-clusters threshold."
+    },
+    {
+      "url": "https://usanpn.org/nn/campaigns/Lilacs",
+      "scope": "Provenance of the distributed clone line. Archive registrations are not DNA verification."
+    },
+    {
+      "url": "https://www.botanicgardens.org/science-research/citizen-science-programs/lilac-monitoring",
+      "scope": "A garden documents planting two USA-NPN cloned lilacs. The analysis does not infer the identity of a station from this account."
+    },
+    {
+      "url": "https://doi.org/10.5066/F78S4N1V",
+      "scope": "Observation source. Results refer to eleven pinned annual queries."
+    }
+  ],
+  "existing_card_work": [
+    {
+      "number": 3976,
+      "scope": "Willow clone and sex training for flower-window overlap in a coastal common garden."
+    },
+    {
+      "number": 3899,
+      "scope": "Variance in worm lifespans within and among plates."
+    },
+    {
+      "number": 2740,
+      "scope": "Identifiability of biological and assay variance. Relevant measurement limitation."
+    },
+    {
+      "number": 3154,
+      "scope": "Multi-card specification audit including BIO-10077."
+    },
+    {
+      "number": 3496,
+      "scope": "Multi-card specification audit returned by the card search."
+    }
+  ],
+  "assessment": "No exact same-cultivar, matched-visit pair and next-year test was located. The project offline index was empty and some online sources returned HTTP errors. The archive analysis is a field special case; domain review remains necessary."
+}

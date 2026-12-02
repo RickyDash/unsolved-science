@@ -1,0 +1,97 @@
+{
+  "publisher": "USA National Phenology Network",
+  "dataset": "Plant and Animal Phenology Data, Status and Intensity",
+  "doi": "https://doi.org/10.5066/F78S4N1V",
+  "terms": "https://www.usanpn.org/about/terms",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "retrieved_utc": "2026-12-02T15:46:47.744829+00:00",
+  "columns": [
+    "observation_id",
+    "site_id",
+    "individual_id",
+    "observation_date",
+    "phenophase_status",
+    "dataset_id"
+  ],
+  "rows": 17545,
+  "csv_sha256": "62295dc36887cf31b6dafdc0e511cb569d64f2d18a66543b5fbff2b3c6d55d0f",
+  "requests": [
+    {
+      "year": 2015,
+      "url": "https://services.usanpn.org/npn_portal/observations/getObservations.json?start_date=2015-01-01&end_date=2015-07-31&species_id%5B1%5D=35&phenophase_id%5B1%5D=205&additional_field%5B1%5D=Dataset_ID&climate_data=0&request_src=Unsolved+Science+field+ecology",
+      "raw_bytes": 987253,
+      "raw_sha256": "cf04c85cd70ed03f8cf228835c4c720b959031ca825d7ff86fd83a0b17cec6f3",
+      "observations": 1837
+    },
+    {
+      "year": 2016,
+      "url": "https://services.usanpn.org/npn_portal/observations/getObservations.json?start_date=2016-01-01&end_date=2016-07-31&species_id%5B1%5D=35&phenophase_id%5B1%5D=205&additional_field%5B1%5D=Dataset_ID&climate_data=0&request_src=Unsolved+Science+field+ecology",
+      "raw_bytes": 925743,
+      "raw_sha256": "88a1e1f3246ff4f5e66d4d6cc2570e1ed30f44fb90ce5962f1d9f6826d592c2e",
+      "observations": 1728
+    },
+    {
+      "year": 2017,
+      "url": "https://services.usanpn.org/npn_portal/observations/getObservations.json?start_date=2017-01-01&end_date=2017-07-31&species_id%5B1%5D=35&phenophase_id%5B1%5D=205&additional_field%5B1%5D=Dataset_ID&climate_data=0&request_src=Unsolved+Science+field+ecology",
+      "raw_bytes": 1308606,
+      "raw_sha256": "06bf6fe2f5ac99058b8f297745ccf7939748b6dc264a93de81ce573bee434e4b",
+      "observations": 2437
+    },
+    {
+      "year": 2018,
+      "url": "https://services.usanpn.org/npn_portal/observations/getObservations.json?start_date=2018-01-01&end_date=2018-07-31&species_id%5B1%5D=35&phenophase_id%5B1%5D=205&additional_field%5B1%5D=Dataset_ID&climate_data=0&request_src=Unsolved+Science+field+ecology",
+      "raw_bytes": 989675,
+      "raw_sha256": "265ab42778488c7928427469e295b653bd239d19f8a010a6a11820910135f779",
+      "observations": 1844
+    },
+    {
+      "year": 2019,
+      "url": "https://services.usanpn.org/npn_portal/observations/getObservations.json?start_date=2019-01-01&end_date=2019-07-31&species_id%5B1%5D=35&phenophase_id%5B1%5D=205&additional_field%5B1%5D=Dataset_ID&climate_data=0&request_src=Unsolved+Science+field+ecology",
+      "raw_bytes": 898264,
+      "raw_sha256": "3d4994792cade83ca38cebf6129ae709d413e967aabe05aaff9548c77fe28093",
+      "observations": 1668
+    },
+    {
+      "year": 2020,
+      "url": "https://services.usanpn.org/npn_portal/observations/getObservations.json?start_date=2020-01-01&end_date=2020-07-31&species_id%5B1%5D=35&phenophase_id%5B1%5D=205&additional_field%5B1%5D=Dataset_ID&climate_data=0&request_src=Unsolved+Science+field+ecology",
+      "raw_bytes": 693348,
+      "raw_sha256": "ffbb9ff5954ae72849c97449f5bfcbb8e40de0de24ec3ff4f50cd39a5b9f07a6",
+      "observations": 1289
+    },
+    {
+      "year": 2021,
+      "url": "https://services.usanpn.org/npn_portal/observations/getObservations.json?start_date=2021-01-01&end_date=2021-07-31&species_id%5B1%5D=35&phenophase_id%5B1%5D=205&additional_field%5B1%5D=Dataset_ID&climate_data=0&request_src=Unsolved+Science+field+ecology",
+      "raw_bytes": 805848,
+      "raw_sha256": "ca14b82fb16785b26e2b5989ac09fc787d2b677e24025edda860a89eb03887ea",
+      "observations": 1500
+    },
+    {
+      "year": 2022,
+      "url": "https://services.usanpn.org/npn_portal/observations/getObservations.json?start_date=2022-01-01&end_date=2022-07-31&species_id%5B1%5D=35&phenophase_id%5B1%5D=205&additional_field%5B1%5D=Dataset_ID&climate_data=0&request_src=Unsolved+Science+field+ecology",
+      "raw_bytes": 670375,
+      "raw_sha256": "e61467a462464e2297e58d8b78e0bd991e06d7a82293e1a76f71482b512929bf",
+      "observations": 1248
+    },
+    {
+      "year": 2023,
+      "url": "https://services.usanpn.org/npn_portal/observations/getObservations.json?start_date=2023-01-01&end_date=2023-07-31&species_id%5B1%5D=35&phenophase_id%5B1%5D=205&additional_field%5B1%5D=Dataset_ID&climate_data=0&request_src=Unsolved+Science+field+ecology",
+      "raw_bytes": 621713,
+      "raw_sha256": "5ffaf9294c4750d3023bb38a89aa83856f121cdbd8220b69d270bd9783498c8d",
+      "observations": 1162
+    },
+    {
+      "year": 2024,
+      "url": "https://services.usanpn.org/npn_portal/observations/getObservations.json?start_date=2024-01-01&end_date=2024-07-31&species_id%5B1%5D=35&phenophase_id%5B1%5D=205&additional_field%5B1%5D=Dataset_ID&climate_data=0&request_src=Unsolved+Science+field+ecology",
+      "raw_bytes": 817351,
+      "raw_sha256": "6407787e1b81b3ce822ea004e8b8fb17e49e8c48c8e1d823e735a21a27186b32",
+      "observations": 1532
+    },
+    {
+      "year": 2025,
+      "url": "https://services.usanpn.org/npn_portal/observations/getObservations.json?start_date=2025-01-01&end_date=2025-07-31&species_id%5B1%5D=35&phenophase_id%5B1%5D=205&additional_field%5B1%5D=Dataset_ID&climate_data=0&request_src=Unsolved+Science+field+ecology",
+      "raw_bytes": 693246,
+      "raw_sha256": "10711ed3d1636ac9bf595aed199fb92d1cb034397cb44e75f33b6f740c6c3fa7",
+      "observations": 1300
+    }
+  ]
+}

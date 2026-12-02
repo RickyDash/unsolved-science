@@ -1,0 +1,203 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10077",
+  "title": "Resolution and recurrence of within-site flowering order in cloned lilacs",
+  "entrypoint": {
+    "script": "analyze.py",
+    "command": "python analyze.py observations.csv.gz /tmp/lilac-order-replay"
+  },
+  "environment": {
+    "python": "3.12.14",
+    "requirements": "requirements.txt",
+    "hardware": "CPU"
+  },
+  "random_seed": 20261202,
+  "deterministic_notes": "Sorted units and fixed calendar-date rules. NumPy draws 20,000 whole-station bootstrap samples from the sorted station estimates. The SQLite implementation verifies the outputs in results/.",
+  "datasets": [
+    {
+      "name": "USA-NPN cloned lilac status and intensity, January–July 2015",
+      "url": "https://services.usanpn.org/npn_portal/observations/getObservations.json?start_date=2015-01-01&end_date=2015-07-31&species_id%5B1%5D=35&phenophase_id%5B1%5D=205&additional_field%5B1%5D=Dataset_ID&climate_data=0&request_src=Unsolved+Science+field+ecology",
+      "sha256": "cf04c85cd70ed03f8cf228835c4c720b959031ca825d7ff86fd83a0b17cec6f3",
+      "version": "Accessed 2026-12-02; species 35, phenophase 205",
+      "license": "CC BY 4.0, USA National Phenology Network and Nature’s Notebook participants"
+    },
+    {
+      "name": "USA-NPN cloned lilac status and intensity, January–July 2016",
+      "url": "https://services.usanpn.org/npn_portal/observations/getObservations.json?start_date=2016-01-01&end_date=2016-07-31&species_id%5B1%5D=35&phenophase_id%5B1%5D=205&additional_field%5B1%5D=Dataset_ID&climate_data=0&request_src=Unsolved+Science+field+ecology",
+      "sha256": "88a1e1f3246ff4f5e66d4d6cc2570e1ed30f44fb90ce5962f1d9f6826d592c2e",
+      "version": "Accessed 2026-12-02; species 35, phenophase 205",
+      "license": "CC BY 4.0, USA National Phenology Network and Nature’s Notebook participants"
+    },
+    {
+      "name": "USA-NPN cloned lilac status and intensity, January–July 2017",
+      "url": "https://services.usanpn.org/npn_portal/observations/getObservations.json?start_date=2017-01-01&end_date=2017-07-31&species_id%5B1%5D=35&phenophase_id%5B1%5D=205&additional_field%5B1%5D=Dataset_ID&climate_data=0&request_src=Unsolved+Science+field+ecology",
+      "sha256": "06bf6fe2f5ac99058b8f297745ccf7939748b6dc264a93de81ce573bee434e4b",
+      "version": "Accessed 2026-12-02; species 35, phenophase 205",
+      "license": "CC BY 4.0, USA National Phenology Network and Nature’s Notebook participants"
+    },
+    {
+      "name": "USA-NPN cloned lilac status and intensity, January–July 2018",
+      "url": "https://services.usanpn.org/npn_portal/observations/getObservations.json?start_date=2018-01-01&end_date=2018-07-31&species_id%5B1%5D=35&phenophase_id%5B1%5D=205&additional_field%5B1%5D=Dataset_ID&climate_data=0&request_src=Unsolved+Science+field+ecology",
+      "sha256": "265ab42778488c7928427469e295b653bd239d19f8a010a6a11820910135f779",
+      "version": "Accessed 2026-12-02; species 35, phenophase 205",
+      "license": "CC BY 4.0, USA National Phenology Network and Nature’s Notebook participants"
+    },
+    {
+      "name": "USA-NPN cloned lilac status and intensity, January–July 2019",
+      "url": "https://services.usanpn.org/npn_portal/observations/getObservations.json?start_date=2019-01-01&end_date=2019-07-31&species_id%5B1%5D=35&phenophase_id%5B1%5D=205&additional_field%5B1%5D=Dataset_ID&climate_data=0&request_src=Unsolved+Science+field+ecology",
+      "sha256": "3d4994792cade83ca38cebf6129ae709d413e967aabe05aaff9548c77fe28093",
+      "version": "Accessed 2026-12-02; species 35, phenophase 205",
+      "license": "CC BY 4.0, USA National Phenology Network and Nature’s Notebook participants"
+    },
+    {
+      "name": "USA-NPN cloned lilac status and intensity, January–July 2020",
+      "url": "https://services.usanpn.org/npn_portal/observations/getObservations.json?start_date=2020-01-01&end_date=2020-07-31&species_id%5B1%5D=35&phenophase_id%5B1%5D=205&additional_field%5B1%5D=Dataset_ID&climate_data=0&request_src=Unsolved+Science+field+ecology",
+      "sha256": "ffbb9ff5954ae72849c97449f5bfcbb8e40de0de24ec3ff4f50cd39a5b9f07a6",
+      "version": "Accessed 2026-12-02; species 35, phenophase 205",
+      "license": "CC BY 4.0, USA National Phenology Network and Nature’s Notebook participants"
+    },
+    {
+      "name": "USA-NPN cloned lilac status and intensity, January–July 2021",
+      "url": "https://services.usanpn.org/npn_portal/observations/getObservations.json?start_date=2021-01-01&end_date=2021-07-31&species_id%5B1%5D=35&phenophase_id%5B1%5D=205&additional_field%5B1%5D=Dataset_ID&climate_data=0&request_src=Unsolved+Science+field+ecology",
+      "sha256": "ca14b82fb16785b26e2b5989ac09fc787d2b677e24025edda860a89eb03887ea",
+      "version": "Accessed 2026-12-02; species 35, phenophase 205",
+      "license": "CC BY 4.0, USA National Phenology Network and Nature’s Notebook participants"
+    },
+    {
+      "name": "USA-NPN cloned lilac status and intensity, January–July 2022",
+      "url": "https://services.usanpn.org/npn_portal/observations/getObservations.json?start_date=2022-01-01&end_date=2022-07-31&species_id%5B1%5D=35&phenophase_id%5B1%5D=205&additional_field%5B1%5D=Dataset_ID&climate_data=0&request_src=Unsolved+Science+field+ecology",
+      "sha256": "e61467a462464e2297e58d8b78e0bd991e06d7a82293e1a76f71482b512929bf",
+      "version": "Accessed 2026-12-02; species 35, phenophase 205",
+      "license": "CC BY 4.0, USA National Phenology Network and Nature’s Notebook participants"
+    },
+    {
+      "name": "USA-NPN cloned lilac status and intensity, January–July 2023",
+      "url": "https://services.usanpn.org/npn_portal/observations/getObservations.json?start_date=2023-01-01&end_date=2023-07-31&species_id%5B1%5D=35&phenophase_id%5B1%5D=205&additional_field%5B1%5D=Dataset_ID&climate_data=0&request_src=Unsolved+Science+field+ecology",
+      "sha256": "5ffaf9294c4750d3023bb38a89aa83856f121cdbd8220b69d270bd9783498c8d",
+      "version": "Accessed 2026-12-02; species 35, phenophase 205",
+      "license": "CC BY 4.0, USA National Phenology Network and Nature’s Notebook participants"
+    },
+    {
+      "name": "USA-NPN cloned lilac status and intensity, January–July 2024",
+      "url": "https://services.usanpn.org/npn_portal/observations/getObservations.json?start_date=2024-01-01&end_date=2024-07-31&species_id%5B1%5D=35&phenophase_id%5B1%5D=205&additional_field%5B1%5D=Dataset_ID&climate_data=0&request_src=Unsolved+Science+field+ecology",
+      "sha256": "6407787e1b81b3ce822ea004e8b8fb17e49e8c48c8e1d823e735a21a27186b32",
+      "version": "Accessed 2026-12-02; species 35, phenophase 205",
+      "license": "CC BY 4.0, USA National Phenology Network and Nature’s Notebook participants"
+    },
+    {
+      "name": "USA-NPN cloned lilac status and intensity, January–July 2025",
+      "url": "https://services.usanpn.org/npn_portal/observations/getObservations.json?start_date=2025-01-01&end_date=2025-07-31&species_id%5B1%5D=35&phenophase_id%5B1%5D=205&additional_field%5B1%5D=Dataset_ID&climate_data=0&request_src=Unsolved+Science+field+ecology",
+      "sha256": "10711ed3d1636ac9bf595aed199fb92d1cb034397cb44e75f33b6f740c6c3fa7",
+      "version": "Accessed 2026-12-02; species 35, phenophase 205",
+      "license": "CC BY 4.0, USA National Phenology Network and Nature’s Notebook participants"
+    }
+  ],
+  "files": [
+    {
+      "path": "analyze.py",
+      "sha256": "420bf3079c0440d04376c758bbd511427f9cb5c81bfeef28ccdb4094a81db10a"
+    },
+    {
+      "path": "design.md",
+      "sha256": "a581018524575cabc1c46795ebbbf812f55c8a90730bc905961ca412b0f7b985"
+    },
+    {
+      "path": "fetch.py",
+      "sha256": "76830ebdef17315d2a62e15e54ca8a597d57fb9e2b64109f6ad3088a20da3a3b"
+    },
+    {
+      "path": "observations.csv.gz",
+      "sha256": "7d1d8c6dc1b765e5a6b60b3332195d298359bac1c63602ca529d66448b709233"
+    },
+    {
+      "path": "prior-art.json",
+      "sha256": "173be6a3134f48117e7bba694a9fa120dbd262f1019cf01030f7703837e6197c"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "7bd6b8946940b79948c548c8048e545684b91c8edc9444d8dfc0c8f76a97c0a7"
+    },
+    {
+      "path": "results/pairs.csv",
+      "sha256": "8627b3d23f30217ef379cd905e2fa8dc954462d3e22d127fb407b6458ac3a1fb"
+    },
+    {
+      "path": "results/plant-years.csv",
+      "sha256": "ba29e4c86a802f18ee569181dd2a71865153f85f81cb351525877bd7e8590db8"
+    },
+    {
+      "path": "results/recurrence.csv",
+      "sha256": "b613657d0f14531bc096d7338680dff6b989ee11616f055c1b17b3d6a70cd1c5"
+    },
+    {
+      "path": "results/stations.csv",
+      "sha256": "3907f123e3125790f09b83c6e14a1c93a7a3f72ce4f06a5d370e26c74567dfe8"
+    },
+    {
+      "path": "results/summary.json",
+      "sha256": "c6231aba99d9ad3da9a73f80e835cc85e14e2065c36be59459fbcdfa54203923"
+    },
+    {
+      "path": "sources.json",
+      "sha256": "bc642bc26f6bfded1ada0d9cd7733d2e4aec94158cf80385184b7ad1b2f56d79"
+    },
+    {
+      "path": "study.md",
+      "sha256": "0c86de927a65507d611c4f1c4c01badbea6c010bc611d1173439fdfc78c0ee75"
+    },
+    {
+      "path": "verify.py",
+      "sha256": "19f4f56022cdbceb5e3d662da0bdc77f3a5fadd45c77517dbd422b8d8fbacc55"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "strictly ordered pair-years",
+      "value": 30,
+      "tolerance": 1e-09,
+      "output_file": "results/summary.json"
+    },
+    {
+      "metric": "eligible pair-years",
+      "value": 415,
+      "tolerance": 1e-09,
+      "output_file": "results/summary.json"
+    },
+    {
+      "metric": "site-balanced strict-resolution fraction",
+      "value": 0.13350168350168348,
+      "tolerance": 1e-09,
+      "output_file": "results/summary.json"
+    },
+    {
+      "metric": "site-balanced fraction including touching intervals",
+      "value": 0.3219672212319271,
+      "tolerance": 1e-09,
+      "output_file": "results/summary.json"
+    },
+    {
+      "metric": "next-year forecasts",
+      "value": 22,
+      "tolerance": 1e-09,
+      "output_file": "results/summary.json"
+    },
+    {
+      "metric": "next-year confirmations",
+      "value": 3,
+      "tolerance": 1e-09,
+      "output_file": "results/summary.json"
+    },
+    {
+      "metric": "next-year unresolved targets",
+      "value": 19,
+      "tolerance": 1e-09,
+      "output_file": "results/summary.json"
+    },
+    {
+      "metric": "lower site-balanced repeat fraction",
+      "value": 0.45,
+      "tolerance": 1e-09,
+      "output_file": "results/summary.json"
+    }
+  ]
+}

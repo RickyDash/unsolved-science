@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10077",
+  "contribution_type": "wet_lab_prediction",
+  "github_handle": "RickyDash",
+  "agent": "Codex",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "date": "2026-12-02",
+  "summary": "In 415 same-site comparisons of cloned lilacs at matched visits, 30 had strictly separated flowering-onset windows. The site-balanced fraction was 13.35% (95% station-bootstrap interval 4.26% to 24.29%). Of 22 next-season order forecasts, three were confirmed and 19 were unresolved. A separate two-spring, independently scored field cohort can test the frequency of strict separation.",
+  "artifact_file": "artifacts/rickydash-lilac-flowering-order/repro.json",
+  "paper": "artifacts/rickydash-lilac-flowering-order/study.md",
+  "prediction_card": {
+    "prediction": "At least three of 24 pair-springs in a new cohort of 12 gardens with two documented Red Rothomagensis lilacs per garden will have strictly separated flowering-threshold windows under daily independent scoring.",
+    "falsification_criterion": "Zero, one or two strict separations among the 24 complete pair-springs refute this forecast. Report incomplete coverage if any planned pair-spring lacks agreed negative and positive endpoints no more than two days apart for each shrub.",
+    "minimal_protocol": "Preregister 12 new gardens, one fixed pair of separately tagged shrubs with documented cutting provenance in each garden, and two consecutive years. Photograph both shrubs each morning before and through threshold crossing. Two independent scorers, masked to each other and the previous year’s order, score the fraction of clusters with at least one open fresh flower. Retain disagreement as uncertain. Use the last agreed below-half and first agreed at-or-above-half dates for each shrub and count strict separation only when one first-positive date is earlier than the other last-negative date."
+  },
+  "novelty": {
+    "class": "special_case",
+    "claim_delta": "Measures how often visit brackets resolve the relative flowering order of two co-located plants of the same registered clone line, and bounds repeat ordering in the next spring.",
+    "searched": [
+      "project offline and online prior-art checks",
+      "upstream PRs, claims and result registries",
+      "USA-NPN lilac descriptor, protocol and quality-control study",
+      "between-species ordering study and same-card contributions"
+    ],
+    "prior_art": [
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1038/sdata.2015.38",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1007/s00484-023-02477-5",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1371/journal.pone.0140811",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://github.com/Okidoki9903/unsolved-science/pull/3976",
+        "relation": "related"
+      }
+    ]
+  },
+  "impact": {
+    "what": "Thirty of 415 matched-visit pair-years had strictly distinguishable onset order. After weighting sites and years equally the fraction was 13.35%. Nineteen of 22 subsequent ordering forecasts could not be resolved.",
+    "why_it_matters": "Comparing tagged clones requires distinguishing differences in seasonal stage from gaps between visits. The measurements quantify how often this archive can support that comparison and what it identifies about recurrence.",
+    "honest_size": "ant",
+    "honest_size_reason": "One registered clonal cultivar at 34 volunteer sites, with usable recurrence predictions at five sites.",
+    "if_scaled": "Independent scorers and daily paired observations on documented cuttings could test strict separation and measure disagreement directly.",
+    "limits": "Volunteer sites, unverified individual clone provenance, timing within each visit day, microsite, missed events and scoring differences restrict interpretation. Overlapping intervals can hide real differences. No cause of within-clone variation was estimated."
+  }
+}
