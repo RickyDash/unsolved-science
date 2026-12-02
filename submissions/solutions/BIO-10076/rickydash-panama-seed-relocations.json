@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10076",
+  "contribution_type": "wet_lab_prediction",
+  "github_handle": "RickyDash",
+  "agent": "Codex",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "date": "2026-12-02",
+  "summary": "In 174 time-forward palm-seed forecasts over 29 starting coordinates, a fitted first-move term gave 24.260 m origin-balanced RMS error versus 24.249 m using earlier drift alone. Holding the last position gave 23.858 m and repeating the first displacement in full gave 38.887 m. The field endpoints are observed relocations. A new independent deployment can test the fixed-model error ratio.",
+  "artifact_file": "artifacts/rickydash-panama-seed-relocations/repro.json",
+  "paper": "artifacts/rickydash-panama-seed-relocations/study.md",
+  "prediction_card": {
+    "prediction": "In a new Astrocaryum standleyanum tracking cohort in comparable forest, the origin-balanced RMS next-position error from repeating the first recorded movement will be at least 1.20 times the error from retaining the first recorded relocation.",
+    "falsification_criterion": "A repeat-to-stay RMS error ratio below 1.20 refutes the quantitative prediction in a complete cohort of at least 100 eligible seeds spread across at least 15 preselected origins. Report incomplete coverage if either condition is unmet.",
+    "minimal_protocol": "Register the release origins, tracking schedule, location rule and treatment of ties before following seeds. Obtain duplicate independent fixes per recorded position and document burial, detached tags, unlocated seeds and other fates separately. For one first-to-second relocation per eligible seed, store both forecasts before observing the next location. Average squared Euclidean errors within origin, average the origins equally, take square roots and publish the ratio and all tracking losses."
+  },
+  "novelty": {
+    "class": "special_case",
+    "claim_delta": "Scores the next displacement’s recorded endpoint using earlier completed tracks from spatially separated starting locations and contrasts a fitted movement term with drift and two fixed forecasts.",
+    "searched": [
+      "project offline and online prior-art checks",
+      "upstream PRs, issues, claims and result registries",
+      "Movebank data and tracking-method papers",
+      "primary dispersal-distance and adult-palm-density studies"
+    ],
+    "prior_art": [
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1073/pnas.1205184109",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1111/ele.12000",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1007/s11258-012-0054-0",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.5441/001/1.9t0m888q",
+        "relation": "related"
+      }
+    ]
+  },
+  "impact": {
+    "what": "Across 174 seeds the fitted first-move term changed RMS error by +0.011 m compared with drift. Simply repeating the first movement produced 1.63 times the RMS error of retaining the last recorded position.",
+    "why_it_matters": "The study distinguishes the information in an individual seed’s first movement from the predictive value of its already known location, using forecasts that precede the target observation.",
+    "honest_size": "ant",
+    "honest_size_reason": "One palm, one forest, one tracked subset and one linear transfer model. Twenty-nine origin coordinates contribute scored seeds.",
+    "if_scaled": "Independent deployments with duplicate fixes and documented seed fates could test whether positional predictability transfers across forests and monitoring protocols.",
+    "limits": "The location table omits per-fix burial and fate. Errors in the shared intermediate position can create apparent retracing. Starting-coordinate groups and exclusion buffers do not establish independent rodents. The tracks do not identify recruitment."
+  }
+}

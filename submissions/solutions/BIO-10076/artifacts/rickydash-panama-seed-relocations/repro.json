@@ -1,0 +1,155 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10076",
+  "title": "Predicting a radio-tagged palm seed’s next recorded position",
+  "entrypoint": {
+    "script": "analyze.py",
+    "command": "python analyze.py inputs /tmp/palm-seed-replay"
+  },
+  "environment": {
+    "python": "3.12.14",
+    "requirements": "requirements.txt",
+    "hardware": "CPU"
+  },
+  "random_seed": 0,
+  "deterministic_notes": "No randomness. Time-forward training and release-coordinate exclusions are deterministic. Each omission refits the model. NumPy is pinned. The SQLite and stacked least-squares implementation independently verifies the original CSVs.",
+  "datasets": [
+    {
+      "name": "Astrocaryum standleyanum Roland Kays BCI Panama-metadata.csv",
+      "url": "https://datarepository.movebank.org/server/api/core/bitstreams/c7e4b0fa-6c0b-42ee-843f-6a3551d803da/content",
+      "sha256": "03bd79d8b9bf328f94ab6b7176d88a96a198099ea088c1be24b1b560bf6cf09e",
+      "version": "2012 Movebank data package 10.5441/001/1.9t0m888q, bitstream c7e4b0fa-6c0b-42ee-843f-6a3551d803da",
+      "license": "CC0-1.0, Jansen et al. (2012)"
+    },
+    {
+      "name": "README.txt",
+      "url": "https://datarepository.movebank.org/server/api/core/bitstreams/b8790ab3-f443-4a5a-9078-ef99bf151540/content",
+      "sha256": "d6991c869cdbe5802a7313322f1aa3a1aca7e18cf54032c04fcb45ae2c6c2c9b",
+      "version": "2012 Movebank data package 10.5441/001/1.9t0m888q, bitstream b8790ab3-f443-4a5a-9078-ef99bf151540",
+      "license": "CC0-1.0, Jansen et al. (2012)"
+    },
+    {
+      "name": "Astrocaryum standleyanum Roland Kays BCI Panama.csv",
+      "url": "https://datarepository.movebank.org/server/api/core/bitstreams/7ee5e326-944d-45c0-b73a-615376283a19/content",
+      "sha256": "ab4308fb3b2d1e042dc94a5e0508dd5003227124ee7dd9ebc9c691d463b77244",
+      "version": "2012 Movebank data package 10.5441/001/1.9t0m888q, bitstream 7ee5e326-944d-45c0-b73a-615376283a19",
+      "license": "CC0-1.0, Jansen et al. (2012)"
+    }
+  ],
+  "files": [
+    {
+      "path": "analyze.py",
+      "sha256": "e4962515cca880efba2e982d3acb2512931bb8e86e79dc961940dee6d078bd9c"
+    },
+    {
+      "path": "design.md",
+      "sha256": "e173b64dfddb3575a490a0900db6a46e15e7eddad9b9626600f5bd54e06f024a"
+    },
+    {
+      "path": "fetch.py",
+      "sha256": "0d263586b5b65b8a2e4bbc7edab62750f77d7021e54eae62947e858800bea570"
+    },
+    {
+      "path": "inputs/archive-readme.txt",
+      "sha256": "d6991c869cdbe5802a7313322f1aa3a1aca7e18cf54032c04fcb45ae2c6c2c9b"
+    },
+    {
+      "path": "inputs/events.csv.gz",
+      "sha256": "eeb2dc9702ac36cb11bbe6c2fc111a62805e5caeb5dfb3cf72767eba9c824ba5"
+    },
+    {
+      "path": "inputs/reference.csv.gz",
+      "sha256": "08ed308cc075e1388285525b53ae87935d7f8be4ec375c39e1e6b3c618ae0170"
+    },
+    {
+      "path": "prior-art.json",
+      "sha256": "bb3f9eef0d48597d4bb383399b463bf3dc9c6f1b0890b2e08dd3d5d9484c994d"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "7bd6b8946940b79948c548c8048e545684b91c8edc9444d8dfc0c8f76a97c0a7"
+    },
+    {
+      "path": "results/chains.csv",
+      "sha256": "188b47f5f5c6553208314698421d4b8872b79d5727315eb8e9b7c390206da0ac"
+    },
+    {
+      "path": "results/deletions.csv",
+      "sha256": "af1ce0d0acc2c2f0974110b8af44fdf1e5f4833038fefb6a58e0af4c20375d03"
+    },
+    {
+      "path": "results/forecasts.csv",
+      "sha256": "f8f83db7c0fb2698923970cb6e225469ec79379e78a4ed7810c6bccf8fe6a855"
+    },
+    {
+      "path": "results/origins.csv",
+      "sha256": "929e6e236017b1deb7eba997bc7e076138dbe790190236abb37ad0dcaef883be"
+    },
+    {
+      "path": "results/results.json",
+      "sha256": "d83942e6de869e30be2a16f855211aa85496cc7147ffa9b98a6b4f32e021433d"
+    },
+    {
+      "path": "sources.json",
+      "sha256": "0e56bdf9ca3045ef3942aa1f0c8a5db8c8067fdadcc4c9059a75989a8587af60"
+    },
+    {
+      "path": "study.md",
+      "sha256": "f53ac64b4355e0f5ee10a291555007c50fe73f3df30aa464f7b986f890091d93"
+    },
+    {
+      "path": "verify.py",
+      "sha256": "ab2e48818410a97ade035f2e7f45c253c7387624fa4173b46c2f4291ff7fa2a3"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "eligible two-move chains",
+      "value": 210,
+      "tolerance": 1e-07,
+      "output_file": "results/results.json"
+    },
+    {
+      "metric": "time-forward scored seeds",
+      "value": 174,
+      "tolerance": 1e-07,
+      "output_file": "results/results.json"
+    },
+    {
+      "metric": "scored origin coordinates",
+      "value": 29,
+      "tolerance": 1e-07,
+      "output_file": "results/results.json"
+    },
+    {
+      "metric": "vector origin-balanced RMS metres",
+      "value": 24.260047808189057,
+      "tolerance": 1e-07,
+      "output_file": "results/results.json"
+    },
+    {
+      "metric": "drift origin-balanced RMS metres",
+      "value": 24.248817645176178,
+      "tolerance": 1e-07,
+      "output_file": "results/results.json"
+    },
+    {
+      "metric": "stay origin-balanced RMS metres",
+      "value": 23.857596935641954,
+      "tolerance": 1e-07,
+      "output_file": "results/results.json"
+    },
+    {
+      "metric": "repeat origin-balanced RMS metres",
+      "value": 38.88737341694847,
+      "tolerance": 1e-07,
+      "output_file": "results/results.json"
+    },
+    {
+      "metric": "vector minus drift RMS metres",
+      "value": 0.011230163012879046,
+      "tolerance": 1e-07,
+      "output_file": "results/results.json"
+    }
+  ]
+}

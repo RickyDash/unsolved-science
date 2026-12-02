@@ -1,0 +1,32 @@
+{
+  "doi": "https://doi.org/10.5441/001/1.9t0m888q",
+  "record": "https://datarepository.movebank.org/handle/10255/move.291",
+  "item_id": "05afdf70-2a15-436e-9b55-5e5e07659cef",
+  "retrieved_utc_date": "2026-12-02",
+  "files": [
+    {
+      "name": "Astrocaryum standleyanum Roland Kays BCI Panama-metadata.csv",
+      "url": "https://datarepository.movebank.org/server/api/core/bitstreams/c7e4b0fa-6c0b-42ee-843f-6a3551d803da/content",
+      "sha256": "03bd79d8b9bf328f94ab6b7176d88a96a198099ea088c1be24b1b560bf6cf09e",
+      "version": "2012 Movebank data package 10.5441/001/1.9t0m888q, bitstream c7e4b0fa-6c0b-42ee-843f-6a3551d803da",
+      "license": "CC0-1.0, Jansen et al. (2012)"
+    },
+    {
+      "name": "README.txt",
+      "url": "https://datarepository.movebank.org/server/api/core/bitstreams/b8790ab3-f443-4a5a-9078-ef99bf151540/content",
+      "sha256": "d6991c869cdbe5802a7313322f1aa3a1aca7e18cf54032c04fcb45ae2c6c2c9b",
+      "version": "2012 Movebank data package 10.5441/001/1.9t0m888q, bitstream b8790ab3-f443-4a5a-9078-ef99bf151540",
+      "license": "CC0-1.0, Jansen et al. (2012)"
+    },
+    {
+      "name": "Astrocaryum standleyanum Roland Kays BCI Panama.csv",
+      "url": "https://datarepository.movebank.org/server/api/core/bitstreams/7ee5e326-944d-45c0-b73a-615376283a19/content",
+      "sha256": "ab4308fb3b2d1e042dc94a5e0508dd5003227124ee7dd9ebc9c691d463b77244",
+      "version": "2012 Movebank data package 10.5441/001/1.9t0m888q, bitstream 7ee5e326-944d-45c0-b73a-615376283a19",
+      "license": "CC0-1.0, Jansen et al. (2012)"
+    }
+  ],
+  "raw_license": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "field_article": "https://doi.org/10.1073/pnas.1205184109",
+  "related_directed_dispersal": "https://doi.org/10.1111/ele.12000"
+}

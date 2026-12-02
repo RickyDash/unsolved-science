@@ -1,0 +1,217 @@
+{
+  "audit": {
+    "deployment_rows": 224,
+    "distinct_coordinates_at_any_tied_or_untied_first_time": 37,
+    "distinct_origins_on_eligible_chains": 34,
+    "distinct_origins_on_unambiguous_tracks": 34,
+    "events": 1649,
+    "selection": {
+      "ambiguous_timestamp": 5,
+      "eligible_chains": 210,
+      "fewer_than_two_relocations": 9
+    }
+  },
+  "panels": {
+    "buffer_100m": {
+      "candidate_chains": 210,
+      "origins": 29,
+      "origins_with_lower_vector_mse": 16,
+      "scores": {
+        "drift": {
+          "origin_balanced_mean_m": 16.890136592024152,
+          "origin_balanced_rms_m": 24.38682153328964,
+          "seed_pooled_rms_m": 25.36734981465875
+        },
+        "repeat": {
+          "origin_balanced_mean_m": 28.143757970768394,
+          "origin_balanced_rms_m": 38.92681308284088,
+          "seed_pooled_rms_m": 37.96372197304305
+        },
+        "stay": {
+          "origin_balanced_mean_m": 16.022274486315098,
+          "origin_balanced_rms_m": 23.851091939698822,
+          "seed_pooled_rms_m": 25.046236313833106
+        },
+        "vector": {
+          "origin_balanced_mean_m": 16.835299006364185,
+          "origin_balanced_rms_m": 24.485129474337942,
+          "seed_pooled_rms_m": 25.558163646574982
+        }
+      },
+      "slope_range": [
+        -0.12505364100231883,
+        0.05879068279292753
+      ],
+      "targets": 172,
+      "vector_minus_drift_rms_m": 0.09830794104830076
+    },
+    "distinct_origin": {
+      "candidate_chains": 210,
+      "origins": 29,
+      "origins_with_lower_vector_mse": 19,
+      "scores": {
+        "drift": {
+          "origin_balanced_mean_m": 16.595368499245033,
+          "origin_balanced_rms_m": 24.162320856394896,
+          "seed_pooled_rms_m": 25.016062293711098
+        },
+        "repeat": {
+          "origin_balanced_mean_m": 28.059228941284005,
+          "origin_balanced_rms_m": 38.88737341694847,
+          "seed_pooled_rms_m": 37.77276279537151
+        },
+        "stay": {
+          "origin_balanced_mean_m": 16.012119745983195,
+          "origin_balanced_rms_m": 23.857596935641954,
+          "seed_pooled_rms_m": 24.91871844087557
+        },
+        "vector": {
+          "origin_balanced_mean_m": 16.486404267588668,
+          "origin_balanced_rms_m": 24.19114897002495,
+          "seed_pooled_rms_m": 25.114323391616697
+        }
+      },
+      "slope_range": [
+        -0.1430641836076262,
+        -0.0003312328310323189
+      ],
+      "targets": 174,
+      "vector_minus_drift_rms_m": 0.02882811363005544
+    },
+    "initial_10m": {
+      "candidate_chains": 108,
+      "origins": 24,
+      "origins_with_lower_vector_mse": 14,
+      "scores": {
+        "drift": {
+          "origin_balanced_mean_m": 19.548950989715113,
+          "origin_balanced_rms_m": 29.99707544677967,
+          "seed_pooled_rms_m": 27.407225648727962
+        },
+        "repeat": {
+          "origin_balanced_mean_m": 39.145052190115116,
+          "origin_balanced_rms_m": 52.25335700653481,
+          "seed_pooled_rms_m": 47.53151001645587
+        },
+        "stay": {
+          "origin_balanced_mean_m": 17.918861554614235,
+          "origin_balanced_rms_m": 29.277121210748998,
+          "seed_pooled_rms_m": 26.807959017177467
+        },
+        "vector": {
+          "origin_balanced_mean_m": 19.102260372448008,
+          "origin_balanced_rms_m": 29.624121019223022,
+          "seed_pooled_rms_m": 27.518636296679578
+        }
+      },
+      "slope_range": [
+        -0.15358481731680654,
+        -0.00875495585507897
+      ],
+      "targets": 90,
+      "vector_minus_drift_rms_m": -0.37295442755664965
+    },
+    "local_calendar": {
+      "candidate_chains": 202,
+      "origins": 28,
+      "origins_with_lower_vector_mse": 15,
+      "scores": {
+        "drift": {
+          "origin_balanced_mean_m": 17.473499525788792,
+          "origin_balanced_rms_m": 25.29820932451902,
+          "seed_pooled_rms_m": 25.66468572305894
+        },
+        "repeat": {
+          "origin_balanced_mean_m": 26.688608135017297,
+          "origin_balanced_rms_m": 37.18063582537481,
+          "seed_pooled_rms_m": 38.002932670601425
+        },
+        "stay": {
+          "origin_balanced_mean_m": 16.708800832100124,
+          "origin_balanced_rms_m": 24.93646427477742,
+          "seed_pooled_rms_m": 25.41972955407688
+        },
+        "vector": {
+          "origin_balanced_mean_m": 17.430798689257323,
+          "origin_balanced_rms_m": 25.30673475830029,
+          "seed_pooled_rms_m": 25.756190977295496
+        }
+      },
+      "slope_range": [
+        -0.15578439320639348,
+        0.0038275800167140075
+      ],
+      "targets": 166,
+      "vector_minus_drift_rms_m": 0.008525433781269243
+    },
+    "primary": {
+      "candidate_chains": 210,
+      "origins": 29,
+      "origins_with_lower_vector_mse": 18,
+      "scores": {
+        "drift": {
+          "origin_balanced_mean_m": 16.736592087736003,
+          "origin_balanced_rms_m": 24.248817645176178,
+          "seed_pooled_rms_m": 25.085236513022203
+        },
+        "repeat": {
+          "origin_balanced_mean_m": 28.059228941284005,
+          "origin_balanced_rms_m": 38.88737341694847,
+          "seed_pooled_rms_m": 37.77276279537151
+        },
+        "stay": {
+          "origin_balanced_mean_m": 16.012119745983195,
+          "origin_balanced_rms_m": 23.857596935641954,
+          "seed_pooled_rms_m": 24.91871844087557
+        },
+        "vector": {
+          "origin_balanced_mean_m": 16.63911457898054,
+          "origin_balanced_rms_m": 24.260047808189057,
+          "seed_pooled_rms_m": 25.199438817989282
+        }
+      },
+      "slope_range": [
+        -0.15573497095688837,
+        0.0012896263577758488
+      ],
+      "targets": 174,
+      "vector_minus_drift_rms_m": 0.011230163012879046
+    }
+  },
+  "primary_deletion_range_m": [
+    -0.06402827552488333,
+    0.0956884407287788
+  ],
+  "primary_followed_again": {
+    "origins": 27,
+    "origins_with_lower_vector_mse": 16,
+    "scores": {
+      "drift": {
+        "origin_balanced_mean_m": 18.10101159299351,
+        "origin_balanced_rms_m": 25.40095661695166,
+        "seed_pooled_rms_m": 25.059291804889767
+      },
+      "repeat": {
+        "origin_balanced_mean_m": 26.97751479071653,
+        "origin_balanced_rms_m": 38.32141298510713,
+        "seed_pooled_rms_m": 38.737820086266744
+      },
+      "stay": {
+        "origin_balanced_mean_m": 17.19379901978597,
+        "origin_balanced_rms_m": 24.8251553013941,
+        "seed_pooled_rms_m": 24.696721595263547
+      },
+      "vector": {
+        "origin_balanced_mean_m": 18.18943675798812,
+        "origin_balanced_rms_m": 25.433158064529376,
+        "seed_pooled_rms_m": 25.223340988383335
+      }
+    },
+    "slope_range": [
+      -0.15573497095688837,
+      0.0012896263577758488
+    ],
+    "targets": 139,
+    "vector_minus_drift_rms_m": 0.032201447577715925
+  }
+}
