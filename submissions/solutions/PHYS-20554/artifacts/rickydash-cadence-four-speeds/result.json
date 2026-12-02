@@ -1,0 +1,632 @@
+{
+  "criterion_participants": 258,
+  "criterion_bouts_all_walking_speeds": 1812,
+  "criterion_bouts_at_each_normal_mph": {
+    "2.5": 232,
+    "3.0": 223,
+    "3.5": 194,
+    "4.0": 128
+  },
+  "device_configurations": 21,
+  "number_with_pooled_mape_below_5": 15,
+  "published_membership_reproduced": true,
+  "normal_speed_device_results": {
+    "ActiCal": {
+      "paired_bouts": 759,
+      "pooled_bout_mape_percent": 4.12807,
+      "pooled_below_5": true,
+      "equal_speed_mape_percent": 4.1792,
+      "per_speed_mape_percent": {
+        "2.5": 3.67841,
+        "3.0": 4.33992,
+        "3.5": 4.13042,
+        "4.0": 4.56803
+      },
+      "paired_bouts_at_each_speed": {
+        "2.5": 226,
+        "3.0": 218,
+        "3.5": 190,
+        "4.0": 125
+      },
+      "participants_any_pair": 226,
+      "participants_four_criterion_bouts_among_any_pair": 125,
+      "complete_four_pairs": 125,
+      "all_four_strictly_below_5": 119,
+      "all_four_at_or_below_5": 119,
+      "at_least_one_observed_failure": 11,
+      "partial_with_no_observed_failure": 96,
+      "all_four_pass_count_bounds_among_any_pair": [
+        119,
+        215
+      ]
+    },
+    "ActiGraph_Waist": {
+      "paired_bouts": 766,
+      "pooled_bout_mape_percent": 3.75309,
+      "pooled_below_5": true,
+      "equal_speed_mape_percent": 3.8289,
+      "per_speed_mape_percent": {
+        "2.5": 4.08122,
+        "3.0": 3.4878,
+        "3.5": 3.02898,
+        "4.0": 4.71762
+      },
+      "paired_bouts_at_each_speed": {
+        "2.5": 229,
+        "3.0": 220,
+        "3.5": 191,
+        "4.0": 126
+      },
+      "participants_any_pair": 229,
+      "participants_four_criterion_bouts_among_any_pair": 126,
+      "complete_four_pairs": 126,
+      "all_four_strictly_below_5": 104,
+      "all_four_at_or_below_5": 104,
+      "at_least_one_observed_failure": 39,
+      "partial_with_no_observed_failure": 86,
+      "all_four_pass_count_bounds_among_any_pair": [
+        104,
+        190
+      ]
+    },
+    "ActiGraph_Wrist": {
+      "paired_bouts": 767,
+      "pooled_bout_mape_percent": 51.57399,
+      "pooled_below_5": false,
+      "equal_speed_mape_percent": 51.18025,
+      "per_speed_mape_percent": {
+        "2.5": 55.60662,
+        "3.0": 51.25883,
+        "3.5": 48.73625,
+        "4.0": 49.11932
+      },
+      "paired_bouts_at_each_speed": {
+        "2.5": 229,
+        "3.0": 220,
+        "3.5": 192,
+        "4.0": 126
+      },
+      "participants_any_pair": 229,
+      "participants_four_criterion_bouts_among_any_pair": 126,
+      "complete_four_pairs": 126,
+      "all_four_strictly_below_5": 1,
+      "all_four_at_or_below_5": 1,
+      "at_least_one_observed_failure": 227,
+      "partial_with_no_observed_failure": 1,
+      "all_four_pass_count_bounds_among_any_pair": [
+        1,
+        2
+      ]
+    },
+    "ActivPAL": {
+      "paired_bouts": 754,
+      "pooled_bout_mape_percent": 0.86143,
+      "pooled_below_5": true,
+      "equal_speed_mape_percent": 0.8604,
+      "per_speed_mape_percent": {
+        "2.5": 0.76661,
+        "3.0": 1.01846,
+        "3.5": 0.79092,
+        "4.0": 0.86561
+      },
+      "paired_bouts_at_each_speed": {
+        "2.5": 225,
+        "3.0": 217,
+        "3.5": 188,
+        "4.0": 124
+      },
+      "participants_any_pair": 225,
+      "participants_four_criterion_bouts_among_any_pair": 124,
+      "complete_four_pairs": 124,
+      "all_four_strictly_below_5": 122,
+      "all_four_at_or_below_5": 122,
+      "at_least_one_observed_failure": 3,
+      "partial_with_no_observed_failure": 100,
+      "all_four_pass_count_bounds_among_any_pair": [
+        122,
+        222
+      ]
+    },
+    "AppleWatch": {
+      "paired_bouts": 466,
+      "pooled_bout_mape_percent": 3.71604,
+      "pooled_below_5": true,
+      "equal_speed_mape_percent": 3.66887,
+      "per_speed_mape_percent": {
+        "2.5": 4.39851,
+        "3.0": 3.12193,
+        "3.5": 3.68283,
+        "4.0": 3.47222
+      },
+      "paired_bouts_at_each_speed": {
+        "2.5": 149,
+        "3.0": 140,
+        "3.5": 117,
+        "4.0": 60
+      },
+      "participants_any_pair": 149,
+      "participants_four_criterion_bouts_among_any_pair": 61,
+      "complete_four_pairs": 60,
+      "all_four_strictly_below_5": 44,
+      "all_four_at_or_below_5": 44,
+      "at_least_one_observed_failure": 42,
+      "partial_with_no_observed_failure": 63,
+      "all_four_pass_count_bounds_among_any_pair": [
+        44,
+        107
+      ]
+    },
+    "GearFit": {
+      "paired_bouts": 275,
+      "pooled_bout_mape_percent": 2.33235,
+      "pooled_below_5": true,
+      "equal_speed_mape_percent": 2.36547,
+      "per_speed_mape_percent": {
+        "2.5": 2.54229,
+        "3.0": 2.33007,
+        "3.5": 1.85326,
+        "4.0": 2.73628
+      },
+      "paired_bouts_at_each_speed": {
+        "2.5": 77,
+        "3.0": 78,
+        "3.5": 73,
+        "4.0": 47
+      },
+      "participants_any_pair": 78,
+      "participants_four_criterion_bouts_among_any_pair": 47,
+      "complete_four_pairs": 47,
+      "all_four_strictly_below_5": 38,
+      "all_four_at_or_below_5": 38,
+      "at_least_one_observed_failure": 16,
+      "partial_with_no_observed_failure": 24,
+      "all_four_pass_count_bounds_among_any_pair": [
+        38,
+        62
+      ]
+    },
+    "GeneActiv_Waist": {
+      "paired_bouts": 710,
+      "pooled_bout_mape_percent": 0.97261,
+      "pooled_below_5": true,
+      "equal_speed_mape_percent": 1.04193,
+      "per_speed_mape_percent": {
+        "2.5": 0.72351,
+        "3.0": 0.93515,
+        "3.5": 0.80685,
+        "4.0": 1.70219
+      },
+      "paired_bouts_at_each_speed": {
+        "2.5": 208,
+        "3.0": 201,
+        "3.5": 179,
+        "4.0": 122
+      },
+      "participants_any_pair": 208,
+      "participants_four_criterion_bouts_among_any_pair": 122,
+      "complete_four_pairs": 122,
+      "all_four_strictly_below_5": 118,
+      "all_four_at_or_below_5": 118,
+      "at_least_one_observed_failure": 5,
+      "partial_with_no_observed_failure": 85,
+      "all_four_pass_count_bounds_among_any_pair": [
+        118,
+        203
+      ]
+    },
+    "GeneActiv_Wrist": {
+      "paired_bouts": 688,
+      "pooled_bout_mape_percent": 9.17122,
+      "pooled_below_5": false,
+      "equal_speed_mape_percent": 9.78682,
+      "per_speed_mape_percent": {
+        "2.5": 5.31045,
+        "3.0": 7.90684,
+        "3.5": 11.3813,
+        "4.0": 14.54868
+      },
+      "paired_bouts_at_each_speed": {
+        "2.5": 201,
+        "3.0": 194,
+        "3.5": 175,
+        "4.0": 118
+      },
+      "participants_any_pair": 201,
+      "participants_four_criterion_bouts_among_any_pair": 118,
+      "complete_four_pairs": 118,
+      "all_four_strictly_below_5": 41,
+      "all_four_at_or_below_5": 41,
+      "at_least_one_observed_failure": 106,
+      "partial_with_no_observed_failure": 54,
+      "all_four_pass_count_bounds_among_any_pair": [
+        41,
+        95
+      ]
+    },
+    "Ionic": {
+      "paired_bouts": 206,
+      "pooled_bout_mape_percent": 3.91272,
+      "pooled_below_5": true,
+      "equal_speed_mape_percent": 3.89974,
+      "per_speed_mape_percent": {
+        "2.5": 2.96315,
+        "3.0": 4.16087,
+        "3.5": 5.32553,
+        "4.0": 3.14943
+      },
+      "paired_bouts_at_each_speed": {
+        "2.5": 75,
+        "3.0": 66,
+        "3.5": 48,
+        "4.0": 17
+      },
+      "participants_any_pair": 75,
+      "participants_four_criterion_bouts_among_any_pair": 17,
+      "complete_four_pairs": 17,
+      "all_four_strictly_below_5": 10,
+      "all_four_at_or_below_5": 10,
+      "at_least_one_observed_failure": 26,
+      "partial_with_no_observed_failure": 39,
+      "all_four_pass_count_bounds_among_any_pair": [
+        10,
+        49
+      ]
+    },
+    "M600": {
+      "paired_bouts": 203,
+      "pooled_bout_mape_percent": 6.2782,
+      "pooled_below_5": false,
+      "equal_speed_mape_percent": 5.62888,
+      "per_speed_mape_percent": {
+        "2.5": 7.72288,
+        "3.0": 6.00492,
+        "3.5": 5.44236,
+        "4.0": 3.34537
+      },
+      "paired_bouts_at_each_speed": {
+        "2.5": 74,
+        "3.0": 65,
+        "3.5": 47,
+        "4.0": 17
+      },
+      "participants_any_pair": 74,
+      "participants_four_criterion_bouts_among_any_pair": 17,
+      "complete_four_pairs": 17,
+      "all_four_strictly_below_5": 6,
+      "all_four_at_or_below_5": 6,
+      "at_least_one_observed_failure": 41,
+      "partial_with_no_observed_failure": 27,
+      "all_four_pass_count_bounds_among_any_pair": [
+        6,
+        33
+      ]
+    },
+    "NL1000": {
+      "paired_bouts": 774,
+      "pooled_bout_mape_percent": 1.63472,
+      "pooled_below_5": true,
+      "equal_speed_mape_percent": 1.49109,
+      "per_speed_mape_percent": {
+        "2.5": 2.29286,
+        "3.0": 1.83577,
+        "3.5": 1.38956,
+        "4.0": 0.44617
+      },
+      "paired_bouts_at_each_speed": {
+        "2.5": 232,
+        "3.0": 222,
+        "3.5": 194,
+        "4.0": 126
+      },
+      "participants_any_pair": 232,
+      "participants_four_criterion_bouts_among_any_pair": 128,
+      "complete_four_pairs": 126,
+      "all_four_strictly_below_5": 115,
+      "all_four_at_or_below_5": 115,
+      "at_least_one_observed_failure": 24,
+      "partial_with_no_observed_failure": 93,
+      "all_four_pass_count_bounds_among_any_pair": [
+        115,
+        208
+      ]
+    },
+    "One": {
+      "paired_bouts": 569,
+      "pooled_bout_mape_percent": 0.50428,
+      "pooled_below_5": true,
+      "equal_speed_mape_percent": 0.4927,
+      "per_speed_mape_percent": {
+        "2.5": 0.63036,
+        "3.0": 0.52329,
+        "3.5": 0.4569,
+        "4.0": 0.36026
+      },
+      "paired_bouts_at_each_speed": {
+        "2.5": 157,
+        "3.0": 156,
+        "3.5": 146,
+        "4.0": 110
+      },
+      "participants_any_pair": 157,
+      "participants_four_criterion_bouts_among_any_pair": 111,
+      "complete_four_pairs": 110,
+      "all_four_strictly_below_5": 108,
+      "all_four_at_or_below_5": 108,
+      "at_least_one_observed_failure": 2,
+      "partial_with_no_observed_failure": 47,
+      "all_four_pass_count_bounds_among_any_pair": [
+        108,
+        155
+      ]
+    },
+    "PiezoRx": {
+      "paired_bouts": 206,
+      "pooled_bout_mape_percent": 1.49253,
+      "pooled_below_5": true,
+      "equal_speed_mape_percent": 2.28638,
+      "per_speed_mape_percent": {
+        "2.5": 0.64949,
+        "3.0": 0.81369,
+        "3.5": 2.4015,
+        "4.0": 5.28083
+      },
+      "paired_bouts_at_each_speed": {
+        "2.5": 75,
+        "3.0": 66,
+        "3.5": 48,
+        "4.0": 17
+      },
+      "participants_any_pair": 75,
+      "participants_four_criterion_bouts_among_any_pair": 17,
+      "complete_four_pairs": 17,
+      "all_four_strictly_below_5": 14,
+      "all_four_at_or_below_5": 14,
+      "at_least_one_observed_failure": 6,
+      "partial_with_no_observed_failure": 55,
+      "all_four_pass_count_bounds_among_any_pair": [
+        14,
+        69
+      ]
+    },
+    "SW200": {
+      "paired_bouts": 773,
+      "pooled_bout_mape_percent": 8.33122,
+      "pooled_below_5": false,
+      "equal_speed_mape_percent": 7.41192,
+      "per_speed_mape_percent": {
+        "2.5": 15.77114,
+        "3.0": 7.70812,
+        "3.5": 4.50676,
+        "4.0": 1.66166
+      },
+      "paired_bouts_at_each_speed": {
+        "2.5": 232,
+        "3.0": 220,
+        "3.5": 194,
+        "4.0": 127
+      },
+      "participants_any_pair": 232,
+      "participants_four_criterion_bouts_among_any_pair": 128,
+      "complete_four_pairs": 127,
+      "all_four_strictly_below_5": 74,
+      "all_four_at_or_below_5": 74,
+      "at_least_one_observed_failure": 125,
+      "partial_with_no_observed_failure": 33,
+      "all_four_pass_count_bounds_among_any_pair": [
+        74,
+        107
+      ]
+    },
+    "Samsung": {
+      "paired_bouts": 205,
+      "pooled_bout_mape_percent": 3.91271,
+      "pooled_below_5": true,
+      "equal_speed_mape_percent": 4.18538,
+      "per_speed_mape_percent": {
+        "2.5": 4.32151,
+        "3.0": 3.30981,
+        "3.5": 3.51592,
+        "4.0": 5.59426
+      },
+      "paired_bouts_at_each_speed": {
+        "2.5": 74,
+        "3.0": 66,
+        "3.5": 48,
+        "4.0": 17
+      },
+      "participants_any_pair": 75,
+      "participants_four_criterion_bouts_among_any_pair": 17,
+      "complete_four_pairs": 17,
+      "all_four_strictly_below_5": 7,
+      "all_four_at_or_below_5": 7,
+      "at_least_one_observed_failure": 37,
+      "partial_with_no_observed_failure": 31,
+      "all_four_pass_count_bounds_among_any_pair": [
+        7,
+        38
+      ]
+    },
+    "StepWatch": {
+      "paired_bouts": 759,
+      "pooled_bout_mape_percent": 0.95206,
+      "pooled_below_5": true,
+      "equal_speed_mape_percent": 1.00725,
+      "per_speed_mape_percent": {
+        "2.5": 0.75138,
+        "3.0": 0.98809,
+        "3.5": 0.78831,
+        "4.0": 1.50122
+      },
+      "paired_bouts_at_each_speed": {
+        "2.5": 227,
+        "3.0": 218,
+        "3.5": 189,
+        "4.0": 125
+      },
+      "participants_any_pair": 227,
+      "participants_four_criterion_bouts_among_any_pair": 125,
+      "complete_four_pairs": 125,
+      "all_four_strictly_below_5": 116,
+      "all_four_at_or_below_5": 116,
+      "at_least_one_observed_failure": 11,
+      "partial_with_no_observed_failure": 100,
+      "all_four_pass_count_bounds_among_any_pair": [
+        116,
+        216
+      ]
+    },
+    "VivoActive3": {
+      "paired_bouts": 204,
+      "pooled_bout_mape_percent": 1.9983,
+      "pooled_below_5": true,
+      "equal_speed_mape_percent": 1.87429,
+      "per_speed_mape_percent": {
+        "2.5": 2.90662,
+        "3.0": 1.37603,
+        "3.5": 1.61307,
+        "4.0": 1.60145
+      },
+      "paired_bouts_at_each_speed": {
+        "2.5": 73,
+        "3.0": 66,
+        "3.5": 48,
+        "4.0": 17
+      },
+      "participants_any_pair": 75,
+      "participants_four_criterion_bouts_among_any_pair": 17,
+      "complete_four_pairs": 17,
+      "all_four_strictly_below_5": 16,
+      "all_four_at_or_below_5": 16,
+      "at_least_one_observed_failure": 7,
+      "partial_with_no_observed_failure": 52,
+      "all_four_pass_count_bounds_among_any_pair": [
+        16,
+        68
+      ]
+    },
+    "VivoActiveHR": {
+      "paired_bouts": 263,
+      "pooled_bout_mape_percent": 6.76037,
+      "pooled_below_5": false,
+      "equal_speed_mape_percent": 7.92501,
+      "per_speed_mape_percent": {
+        "2.5": 1.7608,
+        "3.0": 3.79709,
+        "3.5": 8.43528,
+        "4.0": 17.70688
+      },
+      "paired_bouts_at_each_speed": {
+        "2.5": 75,
+        "3.0": 75,
+        "3.5": 69,
+        "4.0": 44
+      },
+      "participants_any_pair": 75,
+      "participants_four_criterion_bouts_among_any_pair": 45,
+      "complete_four_pairs": 44,
+      "all_four_strictly_below_5": 12,
+      "all_four_at_or_below_5": 12,
+      "at_least_one_observed_failure": 44,
+      "partial_with_no_observed_failure": 19,
+      "all_four_pass_count_bounds_among_any_pair": [
+        12,
+        31
+      ]
+    },
+    "VivoFit2": {
+      "paired_bouts": 294,
+      "pooled_bout_mape_percent": 7.05574,
+      "pooled_below_5": false,
+      "equal_speed_mape_percent": 7.55831,
+      "per_speed_mape_percent": {
+        "2.5": 1.37153,
+        "3.0": 2.54614,
+        "3.5": 9.24915,
+        "4.0": 17.06641
+      },
+      "paired_bouts_at_each_speed": {
+        "2.5": 79,
+        "3.0": 78,
+        "3.5": 73,
+        "4.0": 64
+      },
+      "participants_any_pair": 79,
+      "participants_four_criterion_bouts_among_any_pair": 64,
+      "complete_four_pairs": 64,
+      "all_four_strictly_below_5": 18,
+      "all_four_at_or_below_5": 18,
+      "at_least_one_observed_failure": 48,
+      "partial_with_no_observed_failure": 13,
+      "all_four_pass_count_bounds_among_any_pair": [
+        18,
+        31
+      ]
+    },
+    "Vivofit3": {
+      "paired_bouts": 262,
+      "pooled_bout_mape_percent": 1.61677,
+      "pooled_below_5": true,
+      "equal_speed_mape_percent": 1.60641,
+      "per_speed_mape_percent": {
+        "2.5": 1.34931,
+        "3.0": 1.84461,
+        "3.5": 1.76623,
+        "4.0": 1.46548
+      },
+      "paired_bouts_at_each_speed": {
+        "2.5": 75,
+        "3.0": 72,
+        "3.5": 70,
+        "4.0": 45
+      },
+      "participants_any_pair": 75,
+      "participants_four_criterion_bouts_among_any_pair": 45,
+      "complete_four_pairs": 43,
+      "all_four_strictly_below_5": 40,
+      "all_four_at_or_below_5": 40,
+      "at_least_one_observed_failure": 5,
+      "partial_with_no_observed_failure": 30,
+      "all_four_pass_count_bounds_among_any_pair": [
+        40,
+        70
+      ]
+    },
+    "Zip": {
+      "paired_bouts": 206,
+      "pooled_bout_mape_percent": 1.26273,
+      "pooled_below_5": true,
+      "equal_speed_mape_percent": 1.03497,
+      "per_speed_mape_percent": {
+        "2.5": 1.94486,
+        "3.0": 1.14725,
+        "3.5": 0.66863,
+        "4.0": 0.37912
+      },
+      "paired_bouts_at_each_speed": {
+        "2.5": 75,
+        "3.0": 66,
+        "3.5": 48,
+        "4.0": 17
+      },
+      "participants_any_pair": 75,
+      "participants_four_criterion_bouts_among_any_pair": 17,
+      "complete_four_pairs": 17,
+      "all_four_strictly_below_5": 16,
+      "all_four_at_or_below_5": 16,
+      "at_least_one_observed_failure": 6,
+      "partial_with_no_observed_failure": 53,
+      "all_four_pass_count_bounds_among_any_pair": [
+        16,
+        69
+      ]
+    }
+  },
+  "samsung_fit2_pro_vs_garmin_vivoactive3_complete_paired": {
+    "same_participants": true,
+    "n_shared": 17,
+    "both_pass": 7,
+    "samsung_only": 0,
+    "garmin_only": 9,
+    "neither_pass": 1
+  }
+}

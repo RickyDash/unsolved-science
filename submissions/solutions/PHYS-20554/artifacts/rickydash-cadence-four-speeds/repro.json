@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "PHYS-20554",
+  "title": "Steps within 5% of direct counts for one participant at four walking speeds",
+  "entrypoint": {
+    "script": "audit.py",
+    "command": "python audit.py /tmp/cadence.xlsx",
+    "expected_runtime_minutes": 0.1
+  },
+  "environment": {
+    "python": "3.12.14",
+    "requirements": "requirements.txt",
+    "hardware": "CPU"
+  },
+  "random_seed": 0,
+  "deterministic_notes": "No random steps. crosscheck.py independently recomputes primary outcomes using SQL.",
+  "datasets": [
+    {
+      "name": "CADENCE-adults, Additional file 4, analytical data and dictionary",
+      "url": "https://doi.org/10.6084/m9.figshare.21067825.v1",
+      "sha256": "816038aa223629c73a2028a046cdf57786f8c97aedc3fb0e2235cb46511f0a96",
+      "license": "CC BY + CC0, as listed by Springer Nature Figshare",
+      "version": "v1"
+    }
+  ],
+  "files": [
+    {
+      "path": "audit.py",
+      "sha256": "88ca2d37be0d996af25cd1ce2d3fc696fa40918e200019566e274855375a426c"
+    },
+    {
+      "path": "crosscheck.py",
+      "sha256": "33255c25f20f0ab2e49a3c87f364ad768a414ef1e28a16d5a9dbe01e800a2bb6"
+    },
+    {
+      "path": "result.json",
+      "sha256": "1004e89ffb2d6184378262f2038a43472fbc6dbaca177ac1e89687a2a8567207"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "5ab8a239c1418483ead11ccd73008173fdd3af6ae97f912357ede24da823b30a"
+    },
+    {
+      "path": "REPORT.md",
+      "sha256": "f7b0fe842e9d3994c895b4f310c1067d89cbdc0f83f33f5f25f851b2fbb27ee9"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "Configurations with pooled MAPE <5%",
+      "value": 15,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Shared complete participants, Samsung Gear Fit2 Pro and Garmin vivoactive 3",
+      "value": 17,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Participants passing all four speeds, Samsung Gear Fit2 Pro",
+      "value": 7,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Participants passing all four speeds, Garmin vivoactive 3",
+      "value": 16,
+      "tolerance": 0,
+      "output_file": "result.json"
+    }
+  ]
+}
