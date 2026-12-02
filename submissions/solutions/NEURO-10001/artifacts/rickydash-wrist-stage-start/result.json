@@ -1,0 +1,225 @@
+{
+  "archive": {
+    "dreem_label": {
+      "first_known_by_code": {
+        "0": 253
+      },
+      "known_epochs": 213387,
+      "known_epochs_on_changed_token_nights": 0,
+      "nights": 253,
+      "nights_matching_fixed_wake_token": 253,
+      "nights_over_1200": 8,
+      "people_with_changed_token": 0,
+      "starts_by_original_code": {
+        "0": 244,
+        "5": 9
+      }
+    },
+    "expert_label": {
+      "first_known_by_code": {
+        "0": 250,
+        "1": 3
+      },
+      "known_epochs": 215914,
+      "known_epochs_on_changed_token_nights": 2326,
+      "nights": 253,
+      "nights_matching_fixed_wake_token": 250,
+      "nights_over_1200": 8,
+      "people_with_changed_token": 3,
+      "starts_by_original_code": {
+        "0": 248,
+        "1": 3,
+        "5": 2
+      }
+    }
+  },
+  "cohort_checks": {
+    "dreem_label": {
+      "all_nights_fit": {
+        "article": {
+          "exact_groups": 0
+        },
+        "eligible_people": 41,
+        "notebook": {
+          "exact_groups": 0
+        },
+        "possible_size_only_groups": 130711344,
+        "size_only_exposed_epoch_range": [
+          0,
+          0
+        ]
+      },
+      "first_1200": {
+        "article": {
+          "exact_groups": 0
+        },
+        "eligible_people": 47,
+        "notebook": {
+          "exact_groups": 0
+        },
+        "possible_size_only_groups": 839741936,
+        "size_only_exposed_epoch_range": [
+          0,
+          0
+        ]
+      },
+      "full_counts": {
+        "article": {
+          "exact_groups": 0
+        },
+        "eligible_people": 47,
+        "notebook": {
+          "exact_groups": 0
+        },
+        "possible_size_only_groups": 839741936,
+        "size_only_exposed_epoch_range": [
+          0,
+          0
+        ]
+      }
+    },
+    "expert_label": {
+      "all_nights_fit": {
+        "article": {
+          "exact_groups": 0
+        },
+        "eligible_people": 41,
+        "notebook": {
+          "exact_groups": 0
+        },
+        "possible_size_only_groups": 130711344,
+        "size_only_exposed_epoch_range": [
+          0,
+          2326
+        ]
+      },
+      "first_1200": {
+        "article": {
+          "exact_groups": 0
+        },
+        "eligible_people": 47,
+        "notebook": {
+          "exact_groups": 0
+        },
+        "possible_size_only_groups": 839741936,
+        "size_only_exposed_epoch_range": [
+          0,
+          2326
+        ]
+      },
+      "full_counts": {
+        "article": {
+          "exact_groups": 0
+        },
+        "eligible_people": 47,
+        "notebook": {
+          "exact_groups": 0
+        },
+        "possible_size_only_groups": 839741936,
+        "size_only_exposed_epoch_range": [
+          0,
+          2326
+        ]
+      }
+    }
+  },
+  "michigan_PSG_starts": {
+    "first_original_pipeline_epoch": {
+      "0": 31
+    },
+    "first_scored": {
+      "0": 31
+    },
+    "release_grid": {
+      "-1": 20,
+      "0": 11
+    }
+  },
+  "people": 47,
+  "published": {
+    "article_accuracy_percent": 71.04243625551851,
+    "article_correct": 39425,
+    "article_figure_predicted_rows": [
+      [
+        2876,
+        1146,
+        146,
+        437
+      ],
+      [
+        1124,
+        17741,
+        2194,
+        3690
+      ],
+      [
+        159,
+        2172,
+        8434,
+        245
+      ],
+      [
+        442,
+        4052,
+        263,
+        10374
+      ]
+    ],
+    "article_reference": [
+      4601,
+      25111,
+      11037,
+      14746
+    ],
+    "article_total": 55495,
+    "minimum_changes_allowing_relabel": 1030,
+    "minimum_insertions_deletions_only": 1761,
+    "notebook_accuracy_percent": 71.42908906442496,
+    "notebook_correct": 39426,
+    "notebook_reference": [
+      4845,
+      25598,
+      10756,
+      13997
+    ],
+    "notebook_reference_rows": [
+      [
+        2950,
+        1118,
+        155,
+        622
+      ],
+      [
+        1406,
+        18388,
+        2166,
+        3638
+      ],
+      [
+        194,
+        2329,
+        8057,
+        176
+      ],
+      [
+        707,
+        3046,
+        213,
+        10031
+      ]
+    ],
+    "notebook_total": 55196,
+    "reference_delta_article_minus_notebook": [
+      -244,
+      -487,
+      281,
+      749
+    ],
+    "stage_order": [
+      "wake",
+      "light",
+      "deep",
+      "REM"
+    ]
+  }
+}

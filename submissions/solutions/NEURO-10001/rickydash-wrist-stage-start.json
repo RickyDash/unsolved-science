@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "NEURO-10001",
+  "contribution_type": "reduction",
+  "github_handle": "RickyDash",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "summary": "The SLAMSS-IFS paper and saved notebook count 39,425/55,495 and 39,426/55,196 correct Apple Watch sleep stages. Their reference class totals require at least 1,030 multiset changes. On raw BIDSleep expert stages, a fixed wake decoder start matches 250/253 nights. The fitted score effect remains unknown.",
+  "date": "2026-12-02",
+  "agent": "Codex",
+  "artifact_file": "artifacts/rickydash-wrist-stage-start/repro.json",
+  "reduction": {
+    "target": "Validation of wrist-only wake and sleep staging on an independently identified scoring grid and a reference-free initial decoder input",
+    "argument": "Changing predictions on fixed examples preserves reference-stage margins, yet the article and saved notebook require different margins. Exact complete-participant searches rule out simple selection under six raw-label conventions. Conditional on unchanged sensor inputs and weights, equal initial tokens give identical recurrent predictions by induction, reducing the missing evaluation to the scored grid, a blind-start rerun on differing starts and independent validation."
+  },
+  "novelty": {
+    "class": "special_case",
+    "searched": [
+      "SLAMSS-IFS Fig 4, Table V, test notebook and weights issue",
+      "BIDSleep, Michigan PSG, prior SLAMSS and Encore reproduction",
+      "Site feeds, all-state PRs, offline and online prior art"
+    ],
+    "claim_delta": "This reconciles two reported score denominators, bounds start-token exposure using measured stages, and excludes complete-participant explanations under specified release conventions."
+  },
+  "impact": {
+    "what": "The Figure 4 denominator exceeds the saved notebook denominator by 299 epochs. At least 1,030 reference entries differ in aggregate. Three of 253 raw expert nights start differently from a fixed wake input.",
+    "why_it_matters": "Independent reviewers can target the missing scored masks, split, and pretrained checkpoints before treating the notebook as a replay of the Apple Watch accuracy calculation.",
+    "honest_size": "brick",
+    "honest_size_reason": "The two primary matrices, 253 raw headband label files and 31 independent laboratory PSG recordings were checked, with two exhaustive group-search implementations.",
+    "if_scaled": "Publishing scored masks and fixed-weight, reference-free predictions could make independent comparisons across wearable studies possible.",
+    "limits": "The original transformed test files and trained checkpoints are unavailable. The search assumes all nights per chosen person and specific duration conventions. One expert reviewed BIDSleep headband labels. Actual blind-start accuracy and neural mechanisms are unmeasured."
+  },
+  "references": [
+    "https://doi.org/10.1109/TBME.2025.3612158",
+    "https://doi.org/10.13026/rees-1092",
+    "https://doi.org/10.13026/hmhs-py35",
+    "https://github.com/BIDSLabUMass/SLAMSS-IFS/blob/088e363873b4ac5b27bc23fb038abc052889698c/SLAMSS_IFS_Testing.ipynb",
+    "https://github.com/BIDSLabUMass/SLAMSS-IFS/issues/1"
+  ]
+}

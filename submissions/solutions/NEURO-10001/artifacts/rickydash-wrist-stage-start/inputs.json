@@ -1,0 +1,54 @@
+{
+  "testing.ipynb": {
+    "url": "https://raw.githubusercontent.com/BIDSLabUMass/SLAMSS-IFS/088e363873b4ac5b27bc23fb038abc052889698c/SLAMSS_IFS_Testing.ipynb",
+    "sha256": "65eb9473f18b5bb3f88d6e5650bffb5adf4fbddfa6d80611cef4dac3cf4a6a64"
+  },
+  "model.py": {
+    "url": "https://raw.githubusercontent.com/BIDSLabUMass/SLAMSS-IFS/088e363873b4ac5b27bc23fb038abc052889698c/model/SLAMSS_IFS_Model.py",
+    "sha256": "528582591d9b4b31ae56a109394dce3d927d07ed77a7edb2e2087a280423561e"
+  },
+  "article.xml": {
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12931632.1/PMC12931632.1.xml",
+    "sha256": "6466f4bfc46cf5f723a23d9737179eac4a5786e32ab7d7539d68453665a984f3"
+  },
+  "figure4.jpg": {
+    "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/1afa/12931632/1d9af7e4b41c/nihms-2149179-f0004.jpg",
+    "sha256": "06981a34dd9dbfdc3aa6ef17f64416ed0b09a477a39cbcef22a5eb0153467ac8"
+  },
+  "bid_inputs.py": {
+    "url": "https://raw.githubusercontent.com/RickyDash/unsolved-science/ed09657c4b40258f839be8d8989b519da266c69b/submissions/solutions/NEURO-10001/artifacts/rickydash-dreem-wake-change/sources.py",
+    "sha256": "8241d925f77441f4faa1c77038816adfaeffbafaaf6c8f5c7835a30856a14934"
+  },
+  "bid_decoder.py": {
+    "url": "https://raw.githubusercontent.com/RickyDash/unsolved-science/ed09657c4b40258f839be8d8989b519da266c69b/submissions/solutions/NEURO-10001/artifacts/rickydash-dreem-wake-change/independent.py",
+    "sha256": "0434e27af5ba4c8754abef2fc51664de8e2f2476d933a1cf62a44f9a6fcaa692"
+  },
+  "michigan_code/sources.json": {
+    "url": "https://raw.githubusercontent.com/RickyDash/unsolved-science/03092357f49f8a9cf9a988012357b646d8348ef4/submissions/solutions/NEURO-10001/artifacts/rickydash-watch-psg-coverage/sources.json",
+    "sha256": "a83c05bec40207da0a72dee7b86777d4fb3e7d191ccfac9fe91d721c20eefe74"
+  },
+  "michigan_code/coverage.py": {
+    "url": "https://raw.githubusercontent.com/RickyDash/unsolved-science/03092357f49f8a9cf9a988012357b646d8348ef4/submissions/solutions/NEURO-10001/artifacts/rickydash-watch-psg-coverage/coverage.py",
+    "sha256": "3f9c43f407c0e822fb2ff95884f0f96988613b299b51492f85a91012e323482a"
+  },
+  "michigan_code/sources.py": {
+    "url": "https://raw.githubusercontent.com/RickyDash/unsolved-science/03092357f49f8a9cf9a988012357b646d8348ef4/submissions/solutions/NEURO-10001/artifacts/rickydash-watch-psg-coverage/sources.py",
+    "sha256": "90341282dd90ec5c32d46e0ee16b25ebb04439c744fb41d56af5af7ff770a5fd"
+  },
+  "michigan_code/independent.py": {
+    "url": "https://raw.githubusercontent.com/RickyDash/unsolved-science/03092357f49f8a9cf9a988012357b646d8348ef4/submissions/solutions/NEURO-10001/artifacts/rickydash-watch-psg-coverage/independent.py",
+    "sha256": "b94c2789c3c5e491b948795bd3970fd22e477227996daa7774fc7d69ddfb6ed9"
+  },
+  "michigan/checksums.txt": {
+    "url": "https://physionet.org/files/sleep-accel/1.0.0/SHA256SUMS.txt",
+    "sha256": "a227a4b611b044fe1d2a3498fdff560f4071ce5895d744d5b1f60a3ad784fa71"
+  },
+  "michigan/sleep-accel.zip": {
+    "url": "https://physionet-open.s3.amazonaws.com/sleep-accel/sleep-accel-1.0.0.zip",
+    "sha256": "f0c1345070823a21e2bcc23a0a2f0cd82b85add5fc7797713dd7ab64a224ff8a"
+  },
+  "michigan/2019-raw_data_processor.py": {
+    "url": "https://raw.githubusercontent.com/ojwalch/sleep_classifiers/375f50e8fc378dc5b32ca67489c7125625da3566/source/preprocessing/raw_data_processor.py",
+    "sha256": "a90d112b1944d0db3120f9990c2bfd27cfced6aacc857306751b0684e9c7ca45"
+  }
+}

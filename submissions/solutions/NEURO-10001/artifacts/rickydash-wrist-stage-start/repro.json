@@ -1,0 +1,136 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "NEURO-10001",
+  "title": "Reference-stage accounting and evaluation start for SLAMSS-IFS Apple Watch sleep staging",
+  "entrypoint": {
+    "script": "stage_start.py",
+    "command": "python stage_start.py /tmp/wrist-stage-start --fetch --out /tmp/stage-result.json",
+    "expected_runtime_minutes": 5
+  },
+  "environment": {
+    "python": "3.12",
+    "requirements": "requirements.txt",
+    "hardware": "CPU, C++17 compiler. Independent figure extraction uses Tesseract 5.5.0. Approximately 580 MB of versioned inputs."
+  },
+  "random_seed": 0,
+  "deterministic_notes": "Exact integer group search over all eligible complete-subject assignments. No stochastic fit. Figure OCR, raw MAT decoding, a second partition/signature algorithm and Michigan epoch reconstruction independently verify the aggregate result.",
+  "datasets": [
+    {
+      "name": "BIDSleep complete file checksum manifest, including all 253 released MATLAB label files",
+      "url": "https://physionet.org/files/bidsleep-dataset/1.0.1/SHA256SUMS.txt",
+      "sha256": "13333dff4d4640167435188bc6019c1782684b96d09838cb7e7b3ad005a51460",
+      "version": "BIDSleep 1.0.1, DOI 10.13026/rees-1092",
+      "license": "Open Data Commons Attribution License v1.0"
+    },
+    {
+      "name": "sleep-accel.zip",
+      "url": "https://physionet-open.s3.amazonaws.com/sleep-accel/sleep-accel-1.0.0.zip",
+      "sha256": "f0c1345070823a21e2bcc23a0a2f0cd82b85add5fc7797713dd7ab64a224ff8a",
+      "version": "Michigan sleep-accel 1.0.0, DOI 10.13026/hmhs-py35",
+      "license": "Open Data Commons Attribution License v1.0"
+    },
+    {
+      "name": "SLAMSS_IFS_Testing.ipynb",
+      "url": "https://raw.githubusercontent.com/BIDSLabUMass/SLAMSS-IFS/088e363873b4ac5b27bc23fb038abc052889698c/SLAMSS_IFS_Testing.ipynb",
+      "sha256": "65eb9473f18b5bb3f88d6e5650bffb5adf4fbddfa6d80611cef4dac3cf4a6a64",
+      "version": "BIDSLabUMass/SLAMSS-IFS commit 088e363873b4ac5b27bc23fb038abc052889698c",
+      "license": "BSD 3-Clause License, original authors"
+    }
+  ],
+  "files": [
+    {
+      "path": "REPORT.md",
+      "sha256": "106fa721f07e81a16f0855a8bc94f9462fe32274be12741b53e6d9557c0a846a"
+    },
+    {
+      "path": "stage_start.py",
+      "sha256": "5f8066a81a534a4b890a3f331500b45b88844f5f5bcf2a0a7244780619b606e2"
+    },
+    {
+      "path": "verify.py",
+      "sha256": "b87d8384632637cee13d0c41065ba1de63d05146515bf92cd2c26462d473cb83"
+    },
+    {
+      "path": "cohort_search.cpp",
+      "sha256": "36320cf828f9d1d2333a61e54f1eca5e4b798b36c613708854963679a5912f28"
+    },
+    {
+      "path": "inputs.json",
+      "sha256": "ee238fa7f1924b09a245261a409b076d32dbd6494a9b392187be2171e84f1966"
+    },
+    {
+      "path": "inputs.py",
+      "sha256": "0bb25526b905a0d3ee252cc82c528c9b85044ec145a98e454a36792366cb3f92"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "65b97f7db87e4cdcb0f4157240cfece5b48363b3e6a18fdccf72d6528ebcbf85"
+    },
+    {
+      "path": "result.json",
+      "sha256": "2e7be5395723de8d2b0099486ce00ce140a9adcc85a3017d221d909e98d2d667"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "Article Figure 4 reference denominator",
+      "value": 55495,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Saved test notebook reference denominator",
+      "value": 55196,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Article Figure 4 correct predictions",
+      "value": 39425,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Saved notebook correct predictions",
+      "value": 39426,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Minimum reference multiset edits allowing arbitrary relabeling",
+      "value": 1030,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Expert-corrected nights sharing fixed-wake start token",
+      "value": 250,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Scored expert epochs within three differing-start nights",
+      "value": 2326,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Size-only candidate 11-person, 64-night groups among 47 people",
+      "value": 839741936,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Exact complete-group matches to either four-class margin under each tested release convention",
+      "value": 0,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Independent Michigan PSG nights starting in wake on the original joint sensor grid",
+      "value": 31,
+      "tolerance": 0,
+      "output_file": "result.json"
+    }
+  ]
+}
