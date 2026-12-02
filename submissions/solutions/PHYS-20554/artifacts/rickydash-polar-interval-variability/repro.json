@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "PHYS-20554",
+  "title": "Native five-minute Polar RS800 interval variability against expert ECG in 13 adults",
+  "entrypoint": {
+    "script": "audit.py",
+    "command": "python audit.py /tmp/polar-ecg-data --fetch --out /tmp/polar-rmssd.json",
+    "expected_runtime_minutes": 5
+  },
+  "environment": {
+    "python": "3.12.14",
+    "requirements": "requirements.txt",
+    "hardware": "CPU"
+  },
+  "random_seed": 0,
+  "deterministic_notes": "Pinned file checksums, deterministic matching and unedited interval sequences. Independent correlation and bipartite implementations check all windows.",
+  "datasets": [
+    {
+      "name": "PhysioNet simultaneous-measurements v1.0.2, digested SHA256SUMS.txt for source files",
+      "url": "https://physionet.org/files/simultaneous-measurements/1.0.2/SHA256SUMS.txt",
+      "sha256": "a7c582a35f2bed3564dd6baa6611fdecb3d9ecae719d29945570754a2ccddc37",
+      "license": "CC BY 4.0",
+      "version": "1.0.2"
+    }
+  ],
+  "files": [
+    {
+      "path": "audit.py",
+      "sha256": "5733ea7b76f4039dd8f6eb839a8028e90de7ccff2d841a06f0fcdd981e3796d0"
+    },
+    {
+      "path": "crosscheck.py",
+      "sha256": "e87a0321ae3bc68580d07beb632c0b951879efc1a4c25bdf7bce237e4093b722"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "68ec30d5c7cee76b266c72d08f3909d99741cef406a7e132ab4f390a800b16b5"
+    },
+    {
+      "path": "result.json",
+      "sha256": "d4c8e4e6a130c2eb826aba212ca25e92832672b3efcd00def1f1bc73cb2b3136"
+    },
+    {
+      "path": "REPORT.md",
+      "sha256": "d130d07de933879f643427725f950b223c35e6c4f1da675754f7ac600b3a65e5"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "Reference beats in 52 five-minute windows",
+      "value": 27186,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Five-minute windows with F1 at least 0.99",
+      "value": 44,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Of high-F1 windows, absolute raw RMSSD error over 10 ms",
+      "value": 2,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Maximum five-minute absolute raw RMSSD error at F1 at least 0.99, ms",
+      "value": 23.95515,
+      "tolerance": 0.0001,
+      "output_file": "result.json"
+    }
+  ]
+}

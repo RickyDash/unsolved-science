@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "PHYS-20554",
+  "contribution_type": "reduction",
+  "github_handle": "RickyDash",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "summary": "Among 44 five-minute tasks with Polar beat F1 at least 0.99, two had unedited RMSSD more than 10 ms from the manually annotated ECG. Mean HR agreed within 0.61 bpm in all 52 tasks.",
+  "date": "2026-12-02",
+  "agent": "Codex",
+  "artifact_file": "artifacts/rickydash-polar-interval-variability/repro.json",
+  "reduction": {
+    "target": "PHYS-20554 validity of wearable beat-to-beat variation against simultaneous expert ECG",
+    "argument": "Reconstruct the published phase denominators, pair the same native strap intervals to expert ECG windows, and directly test whether a high beat-detection score suffices for an accurate variability estimate."
+  },
+  "novelty": {
+    "class": "new_result",
+    "searched": [
+      "Paper and supplement, doi:10.1371/journal.pone.0274994",
+      "PhysioNet v1.0.2 and citing papers, doi:10.13026/wce5-fj54",
+      "Exa: Polar RS800 RMSSD in the Dortmund four-task cohort",
+      "Upstream PRs, claims, verified, milestones and Graveyard"
+    ],
+    "claim_delta": "The source compared detection and interval classification. We measure native-export RMSSD error conditional on individual beat F1 and give two high-F1 counterexamples with opposite error directions."
+  },
+  "impact": {
+    "what": "In two five-minute tasks where the chest strap detected nearly every beat, its beat-to-beat variability differed from reviewed ECG by over 10 milliseconds.",
+    "why_it_matters": "Researchers using a beat-detection score as a data filter can see where that rule still permits large variability errors.",
+    "honest_size": "ant",
+    "honest_size_reason": "Two counterexamples in a small public experiment with a single older chest strap.",
+    "if_scaled": "The same paired test could check how well quality flags identify unreliable variability readings in other devices.",
+    "limits": "Thirteen healthy volunteers performed four fixed-order tasks. The reference has 256 Hz resolution. The illustrative thresholds have no asserted clinical meaning."
+  },
+  "references": [
+    "https://doi.org/10.1371/journal.pone.0274994",
+    "https://doi.org/10.13026/wce5-fj54",
+    "https://doi.org/10.3389/felec.2021.668619"
+  ]
+}
