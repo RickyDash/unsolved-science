@@ -1,0 +1,136 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10043",
+  "title": "Frontal EEG and observed bedside responsiveness during procedural sedation",
+  "entrypoint": {
+    "script": "grades.py",
+    "command": "python grades.py /tmp/dose-ordinal --fetch --out /tmp/dose-grade-result.json",
+    "expected_runtime_minutes": 4
+  },
+  "environment": {
+    "python": "3.12.14",
+    "requirements": "requirements.txt",
+    "hardware": "CPU. Allow 1.5 GB RAM and 1 GB local dataset cache. Download time depends on the source."
+  },
+  "random_seed": 10043,
+  "deterministic_notes": "Fixed recording-ID hash split. Fit downward, stationary and upward counts within the training records. Resample complete records independently within the two sides. The independent checker uses separate master-event parsing, a time join, and direct squared errors. waveform.py is a raw EEG sensitivity analysis. See REPORT.md for all commands.",
+  "datasets": [
+    {
+      "name": "data.zip",
+      "url": "https://zenodo.org/records/18483292/files/data.zip",
+      "sha256": "98949157baf43d9bc3362c2840f99a8687f28e2b5acfb6fed90c90a62c230b41",
+      "license": "CC BY 4.0 and accompanying DOSE-I data use agreement",
+      "version": "Zenodo record 18483292, DOI 10.5281/zenodo.18483292, published 2026-07-07"
+    },
+    {
+      "name": "pEEG.zip",
+      "url": "https://zenodo.org/records/18483292/files/pEEG.zip",
+      "sha256": "97dc0ce59788cb304ad06cecba559ba586ea49cf66fb7afdad9772d63ed563fc",
+      "license": "CC BY 4.0 and accompanying DOSE-I data use agreement",
+      "version": "Zenodo record 18483292, DOI 10.5281/zenodo.18483292, published 2026-07-07"
+    },
+    {
+      "name": "metadata.zip",
+      "url": "https://zenodo.org/records/18483292/files/metadata.zip",
+      "sha256": "1cf8bd75b641f73949cf8c0d811c9e40de52722dbb2c95c7f64f0a50e2db352e",
+      "license": "CC BY 4.0 and accompanying DOSE-I data use agreement",
+      "version": "Zenodo record 18483292, DOI 10.5281/zenodo.18483292, published 2026-07-07"
+    }
+  ],
+  "files": [
+    {
+      "path": "REPORT.md",
+      "sha256": "048e997ca7c407baae4adb4d720f25195ef43c13d1f50c99213c0cb8b461dd77"
+    },
+    {
+      "path": "grades.py",
+      "sha256": "14b700e7c91cce0c4f207c18b17cf3a0c31cf9757844091866c4e4a7b90a5b54"
+    },
+    {
+      "path": "verify.py",
+      "sha256": "a59fca64508973e1dc156f9d1f78aebb7bcbc85474537a2ff17109bda153c005"
+    },
+    {
+      "path": "waveform.py",
+      "sha256": "db8e3c307eb084b5d07ce71095d93e99cae724bf1a0e6cb79570f337e0981dd4"
+    },
+    {
+      "path": "check_waveform.py",
+      "sha256": "eb722ae1db40523a39aff4284ece3f97e4556e786927c1e89615df4972a27084"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "6979eeaed30ec7f45ff725f33240136e49c396fdf8a5ef12964fb2960c8a5d1e"
+    },
+    {
+      "path": "result.json",
+      "sha256": "e6eedda09b4b59bcbd337d84a14d6d139075ffd0bf466d37dd778b00dc39f6f8"
+    },
+    {
+      "path": "waveform-result.json",
+      "sha256": "f5f4d2dcd0905a35480b837319dbb37ab55b66815452eb5dfca2d31864890093"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "Raw clinical assessment markers",
+      "value": 7328,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Held-out patients",
+      "value": 57,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Held-out assessment pairs",
+      "value": 1727,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Brier score using previous grade",
+      "value": 0.41294081191969867,
+      "tolerance": 1e-10,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Brier score adding EEG direction",
+      "value": 0.4008771413609668,
+      "tolerance": 1e-10,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Held-out Brier improvement",
+      "value": 0.012063670558731865,
+      "tolerance": 1e-10,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Refitted 95% lower Brier improvement",
+      "value": 0.0010505943733606334,
+      "tolerance": 1e-10,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Refitted 95% upper Brier improvement",
+      "value": 0.0190313931796741,
+      "tolerance": 1e-10,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Mean patient concordance on one-grade changes",
+      "value": 0.6882712966046299,
+      "tolerance": 1e-10,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Raw waveform sensitivity Brier improvement",
+      "value": 0.014417943377758258,
+      "tolerance": 1e-10,
+      "output_file": "waveform-result.json"
+    }
+  ]
+}

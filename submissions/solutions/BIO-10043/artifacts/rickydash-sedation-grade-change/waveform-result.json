@@ -1,0 +1,181 @@
+{
+  "assessment_availability_rows_release_cols_raw_absent_present": [
+    [
+      717,
+      422
+    ],
+    [
+      17,
+      6172
+    ]
+  ],
+  "common_readings": 6172,
+  "duplicate_adjacent_raw_timestamps": 65537,
+  "records_with_duplicate_adjacent_raw_timestamps": 3,
+  "mean_abs_difference_hz": 0.08748703823720025,
+  "median_abs_difference_hz": 0.06099999999999994,
+  "within_one_fft_bin_plus_rounding": 5236,
+  "raw_sensitivity": {
+    "records_train_test": [
+      114,
+      57
+    ],
+    "pairs_train_test": [
+      3484,
+      1727
+    ],
+    "test_direction_counts_down_stable_up": [
+      268,
+      1196,
+      263
+    ],
+    "test_signal_pairs": 1480,
+    "test_readable_assessments": 2254,
+    "brier_baseline": 0.41294081191969867,
+    "brier_with_eeg": 0.3985228685419404,
+    "brier_gain": 0.014417943377758258,
+    "modal_pair_accuracy": [
+      0.7203242617255357,
+      0.7180081065431384
+    ],
+    "one_grade": {
+      "patients_with_pair": 56,
+      "patients_with_readout": 56,
+      "reversed_tied_concordant_missing": [
+        103,
+        13,
+        194,
+        51
+      ],
+      "mean_person_concordance": 0.6921927993225261,
+      "all_pair_bounds": [
+        0.5920454807797244,
+        0.7492009711810133
+      ],
+      "concordance_95": [
+        0.6237712762383815,
+        0.7608771991037857
+      ]
+    },
+    "one_grade_by_direction": {
+      "down": {
+        "patients_with_pair": 52,
+        "patients_with_readout": 49,
+        "reversed_tied_concordant_missing": [
+          55,
+          8,
+          86,
+          32
+        ],
+        "mean_person_concordance": 0.6429624230644639,
+        "all_pair_bounds": [
+          0.5141369047619048,
+          0.7264461233211232
+        ]
+      },
+      "up": {
+        "patients_with_pair": 50,
+        "patients_with_readout": 50,
+        "reversed_tied_concordant_missing": [
+          48,
+          5,
+          108,
+          19
+        ],
+        "mean_person_concordance": 0.7107142857142857,
+        "all_pair_bounds": [
+          0.6286190476190476,
+          0.7465555555555555
+        ]
+      }
+    },
+    "one_grade_by_boundary": [
+      {
+        "patients_with_pair": 50,
+        "patients_with_readout": 48,
+        "reversed_tied_concordant_missing": [
+          43,
+          7,
+          67,
+          13
+        ],
+        "mean_person_concordance": 0.6440972222222222,
+        "all_pair_bounds": [
+          0.595,
+          0.6836666666666668
+        ]
+      },
+      {
+        "patients_with_pair": 33,
+        "patients_with_readout": 32,
+        "reversed_tied_concordant_missing": [
+          21,
+          0,
+          31,
+          7
+        ],
+        "mean_person_concordance": 0.5963541666666667,
+        "all_pair_bounds": [
+          0.5303030303030303,
+          0.6237373737373737
+        ]
+      },
+      {
+        "patients_with_pair": 40,
+        "patients_with_readout": 36,
+        "reversed_tied_concordant_missing": [
+          21,
+          4,
+          54,
+          10
+        ],
+        "mean_person_concordance": 0.7699239417989419,
+        "all_pair_bounds": [
+          0.6408482142857143,
+          0.7991815476190476
+        ]
+      },
+      {
+        "patients_with_pair": 50,
+        "patients_with_readout": 40,
+        "reversed_tied_concordant_missing": [
+          18,
+          2,
+          42,
+          21
+        ],
+        "mean_person_concordance": 0.6804166666666667,
+        "all_pair_bounds": [
+          0.47700000000000004,
+          0.7743333333333332
+        ]
+      }
+    ],
+    "grade_mean_order": [
+      {
+        "graded_patients": 54,
+        "higher": 42,
+        "tied": 0
+      },
+      {
+        "graded_patients": 54,
+        "higher": 41,
+        "tied": 1
+      },
+      {
+        "graded_patients": 55,
+        "higher": 43,
+        "tied": 0
+      },
+      {
+        "graded_patients": 54,
+        "higher": 42,
+        "tied": 0
+      }
+    ],
+    "brier_gain_refit_95": [
+      0.004633681515511817,
+      0.02152359604156774
+    ]
+  }
+}

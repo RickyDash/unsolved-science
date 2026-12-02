@@ -1,0 +1,661 @@
+{
+  "source_sha256": {
+    "data.zip": "98949157baf43d9bc3362c2840f99a8687f28e2b5acfb6fed90c90a62c230b41",
+    "pEEG.zip": "97dc0ce59788cb304ad06cecba559ba586ea49cf66fb7afdad9772d63ed563fc",
+    "metadata.zip": "1cf8bd75b641f73949cf8c0d811c9e40de52722dbb2c95c7f64f0a50e2db352e"
+  },
+  "assessment_audit": {
+    "raw_by_grade": [
+      3791,
+      732,
+      967,
+      826,
+      1012
+    ],
+    "metadata_by_grade": [
+      3791,
+      732,
+      967,
+      826,
+      1012
+    ],
+    "records_matching_all_metadata_grade_counts": 171,
+    "aligned_grade_available_matches_on_next_grid_row": [
+      7003,
+      6758
+    ],
+    "raw_markers": 7328,
+    "heldout_raw_markers": 2489,
+    "recording_ids_hash_order_sha256": "7fef67f30cc7ca6108b3fc43f377b2a8476413bd6f47c1318e202d8b146a7ae5"
+  },
+  "results": {
+    "WSMF30_minus_10s": {
+      "records_train_test": [
+        114,
+        57
+      ],
+      "pairs_train_test": [
+        3484,
+        1727
+      ],
+      "test_direction_counts_down_stable_up": [
+        268,
+        1196,
+        263
+      ],
+      "test_signal_pairs": 1362,
+      "test_readable_assessments": 2118,
+      "brier_baseline": 0.41294081191969867,
+      "brier_with_eeg": 0.4008771413609668,
+      "brier_gain": 0.012063670558731865,
+      "modal_pair_accuracy": [
+        0.7203242617255357,
+        0.7174290677475391
+      ],
+      "one_grade": {
+        "patients_with_pair": 56,
+        "patients_with_readout": 54,
+        "reversed_tied_concordant_missing": [
+          91,
+          6,
+          180,
+          84
+        ],
+        "mean_person_concordance": 0.6882712966046299,
+        "all_pair_bounds": [
+          0.5216976155263969,
+          0.7847727814902186
+        ],
+        "concordance_95": [
+          0.6125683617411748,
+          0.7616304413179412
+        ]
+      },
+      "one_grade_by_direction": {
+        "down": {
+          "patients_with_pair": 52,
+          "patients_with_readout": 42,
+          "reversed_tied_concordant_missing": [
+            47,
+            5,
+            78,
+            51
+          ],
+          "mean_person_concordance": 0.6398809523809523,
+          "all_pair_bounds": [
+            0.41652167277167274,
+            0.7824252136752137
+          ]
+        },
+        "up": {
+          "patients_with_pair": 50,
+          "patients_with_readout": 49,
+          "reversed_tied_concordant_missing": [
+            44,
+            1,
+            102,
+            33
+          ],
+          "mean_person_concordance": 0.6892938127632006,
+          "all_pair_bounds": [
+            0.5619841269841269,
+            0.7537777777777778
+          ]
+        }
+      },
+      "one_grade_by_boundary": [
+        {
+          "patients_with_pair": 50,
+          "patients_with_readout": 46,
+          "reversed_tied_concordant_missing": [
+            44,
+            1,
+            62,
+            23
+          ],
+          "mean_person_concordance": 0.640096618357488,
+          "all_pair_bounds": [
+            0.5413333333333333,
+            0.6990000000000001
+          ]
+        },
+        {
+          "patients_with_pair": 33,
+          "patients_with_readout": 29,
+          "reversed_tied_concordant_missing": [
+            18,
+            2,
+            29,
+            10
+          ],
+          "mean_person_concordance": 0.6063218390804599,
+          "all_pair_bounds": [
+            0.49242424242424243,
+            0.6767676767676767
+          ]
+        },
+        {
+          "patients_with_pair": 40,
+          "patients_with_readout": 35,
+          "reversed_tied_concordant_missing": [
+            16,
+            2,
+            54,
+            17
+          ],
+          "mean_person_concordance": 0.7915646258503403,
+          "all_pair_bounds": [
+            0.6017857142857143,
+            0.8194940476190476
+          ]
+        },
+        {
+          "patients_with_pair": 50,
+          "patients_with_readout": 35,
+          "reversed_tied_concordant_missing": [
+            13,
+            1,
+            35,
+            34
+          ],
+          "mean_person_concordance": 0.6928571428571428,
+          "all_pair_bounds": [
+            0.39899999999999997,
+            0.8426666666666666
+          ]
+        }
+      ],
+      "grade_mean_order": [
+        {
+          "graded_patients": 53,
+          "higher": 42,
+          "tied": 0
+        },
+        {
+          "graded_patients": 53,
+          "higher": 37,
+          "tied": 2
+        },
+        {
+          "graded_patients": 54,
+          "higher": 42,
+          "tied": 0
+        },
+        {
+          "graded_patients": 52,
+          "higher": 37,
+          "tied": 0
+        }
+      ],
+      "brier_gain_refit_95": [
+        0.0010505943733606334,
+        0.0190313931796741
+      ]
+    },
+    "WSMF30_minus_0s": {
+      "records_train_test": [
+        114,
+        57
+      ],
+      "pairs_train_test": [
+        3484,
+        1727
+      ],
+      "test_direction_counts_down_stable_up": [
+        268,
+        1196,
+        263
+      ],
+      "test_signal_pairs": 1345,
+      "test_readable_assessments": 2109,
+      "brier_baseline": 0.4129408119196986,
+      "brier_with_eeg": 0.3990750216335143,
+      "brier_gain": 0.013865790286184287,
+      "modal_pair_accuracy": [
+        0.7203242617255357,
+        0.7203242617255357
+      ],
+      "one_grade": {
+        "patients_with_pair": 56,
+        "patients_with_readout": 52,
+        "reversed_tied_concordant_missing": [
+          73,
+          17,
+          176,
+          95
+        ],
+        "mean_person_concordance": 0.6990645038721962,
+        "all_pair_bounds": [
+          0.5273230883262395,
+          0.7884075016953168
+        ]
+      },
+      "one_grade_by_direction": {
+        "down": {
+          "patients_with_pair": 52,
+          "patients_with_readout": 45,
+          "reversed_tied_concordant_missing": [
+            38,
+            11,
+            88,
+            44
+          ],
+          "mean_person_concordance": 0.7037301587301587,
+          "all_pair_bounds": [
+            0.5397550366300367,
+            0.800248015873016
+          ]
+        },
+        "up": {
+          "patients_with_pair": 50,
+          "patients_with_readout": 46,
+          "reversed_tied_concordant_missing": [
+            35,
+            6,
+            88,
+            51
+          ],
+          "mean_person_concordance": 0.6856625258799172,
+          "all_pair_bounds": [
+            0.5039920634920635,
+            0.7692301587301585
+          ]
+        }
+      },
+      "one_grade_by_boundary": [
+        {
+          "patients_with_pair": 50,
+          "patients_with_readout": 43,
+          "reversed_tied_concordant_missing": [
+            31,
+            7,
+            63,
+            29
+          ],
+          "mean_person_concordance": 0.6653100775193799,
+          "all_pair_bounds": [
+            0.5332222222222223,
+            0.7651111111111111
+          ]
+        },
+        {
+          "patients_with_pair": 33,
+          "patients_with_readout": 32,
+          "reversed_tied_concordant_missing": [
+            9,
+            5,
+            35,
+            10
+          ],
+          "mean_person_concordance": 0.75390625,
+          "all_pair_bounds": [
+            0.6414141414141413,
+            0.7676767676767677
+          ]
+        },
+        {
+          "patients_with_pair": 40,
+          "patients_with_readout": 36,
+          "reversed_tied_concordant_missing": [
+            17,
+            3,
+            51,
+            18
+          ],
+          "mean_person_concordance": 0.7417989417989418,
+          "all_pair_bounds": [
+            0.5799107142857143,
+            0.7778273809523808
+          ]
+        },
+        {
+          "patients_with_pair": 50,
+          "patients_with_readout": 34,
+          "reversed_tied_concordant_missing": [
+            16,
+            2,
+            27,
+            38
+          ],
+          "mean_person_concordance": 0.6397058823529411,
+          "all_pair_bounds": [
+            0.35166666666666674,
+            0.8
+          ]
+        }
+      ],
+      "grade_mean_order": [
+        {
+          "graded_patients": 52,
+          "higher": 40,
+          "tied": 0
+        },
+        {
+          "graded_patients": 52,
+          "higher": 46,
+          "tied": 1
+        },
+        {
+          "graded_patients": 56,
+          "higher": 45,
+          "tied": 0
+        },
+        {
+          "graded_patients": 47,
+          "higher": 29,
+          "tied": 0
+        }
+      ]
+    },
+    "WSMF30_minus_20s": {
+      "records_train_test": [
+        114,
+        57
+      ],
+      "pairs_train_test": [
+        3484,
+        1727
+      ],
+      "test_direction_counts_down_stable_up": [
+        268,
+        1196,
+        263
+      ],
+      "test_signal_pairs": 1344,
+      "test_readable_assessments": 2109,
+      "brier_baseline": 0.4129408119196987,
+      "brier_with_eeg": 0.4014651715495701,
+      "brier_gain": 0.011475640370128604,
+      "modal_pair_accuracy": [
+        0.7203242617255357,
+        0.7232194557035322
+      ],
+      "one_grade": {
+        "patients_with_pair": 56,
+        "patients_with_readout": 54,
+        "reversed_tied_concordant_missing": [
+          94,
+          6,
+          181,
+          80
+        ],
+        "mean_person_concordance": 0.7065559168500345,
+        "all_pair_bounds": [
+          0.5357315711832519,
+          0.7787607438080127
+        ]
+      },
+      "one_grade_by_direction": {
+        "down": {
+          "patients_with_pair": 52,
+          "patients_with_readout": 44,
+          "reversed_tied_concordant_missing": [
+            46,
+            3,
+            74,
+            58
+          ],
+          "mean_person_concordance": 0.6326298701298702,
+          "all_pair_bounds": [
+            0.4117445054945055,
+            0.7956043956043956
+          ]
+        },
+        "up": {
+          "patients_with_pair": 50,
+          "patients_with_readout": 48,
+          "reversed_tied_concordant_missing": [
+            48,
+            3,
+            107,
+            22
+          ],
+          "mean_person_concordance": 0.7243964947089947,
+          "all_pair_bounds": [
+            0.6315277777777778,
+            0.7530119047619047
+          ]
+        }
+      },
+      "one_grade_by_boundary": [
+        {
+          "patients_with_pair": 50,
+          "patients_with_readout": 48,
+          "reversed_tied_concordant_missing": [
+            41,
+            1,
+            67,
+            21
+          ],
+          "mean_person_concordance": 0.6791666666666666,
+          "all_pair_bounds": [
+            0.5876666666666667,
+            0.7245555555555555
+          ]
+        },
+        {
+          "patients_with_pair": 33,
+          "patients_with_readout": 28,
+          "reversed_tied_concordant_missing": [
+            17,
+            2,
+            30,
+            10
+          ],
+          "mean_person_concordance": 0.6309523809523808,
+          "all_pair_bounds": [
+            0.5126262626262625,
+            0.7095959595959596
+          ]
+        },
+        {
+          "patients_with_pair": 40,
+          "patients_with_readout": 36,
+          "reversed_tied_concordant_missing": [
+            24,
+            1,
+            47,
+            17
+          ],
+          "mean_person_concordance": 0.7253637566137567,
+          "all_pair_bounds": [
+            0.5674107142857142,
+            0.7882440476190476
+          ]
+        },
+        {
+          "patients_with_pair": 50,
+          "patients_with_readout": 33,
+          "reversed_tied_concordant_missing": [
+            12,
+            2,
+            37,
+            32
+          ],
+          "mean_person_concordance": 0.7095959595959596,
+          "all_pair_bounds": [
+            0.4116666666666666,
+            0.8646666666666667
+          ]
+        }
+      ],
+      "grade_mean_order": [
+        {
+          "graded_patients": 54,
+          "higher": 41,
+          "tied": 0
+        },
+        {
+          "graded_patients": 54,
+          "higher": 35,
+          "tied": 2
+        },
+        {
+          "graded_patients": 52,
+          "higher": 38,
+          "tied": 2
+        },
+        {
+          "graded_patients": 49,
+          "higher": 40,
+          "tied": 0
+        }
+      ]
+    },
+    "WSMF_Klimpel_minus_10s": {
+      "records_train_test": [
+        114,
+        57
+      ],
+      "pairs_train_test": [
+        3484,
+        1727
+      ],
+      "test_direction_counts_down_stable_up": [
+        268,
+        1196,
+        263
+      ],
+      "test_signal_pairs": 1362,
+      "test_readable_assessments": 2118,
+      "brier_baseline": 0.41294081191969867,
+      "brier_with_eeg": 0.40070764938104503,
+      "brier_gain": 0.012233162538653641,
+      "modal_pair_accuracy": [
+        0.7203242617255357,
+        0.7168500289519398
+      ],
+      "one_grade": {
+        "patients_with_pair": 56,
+        "patients_with_readout": 54,
+        "reversed_tied_concordant_missing": [
+          90,
+          6,
+          181,
+          84
+        ],
+        "mean_person_concordance": 0.6697868489535156,
+        "all_pair_bounds": [
+          0.503002834292225,
+          0.7660780002560464
+        ]
+      },
+      "one_grade_by_direction": {
+        "down": {
+          "patients_with_pair": 52,
+          "patients_with_readout": 42,
+          "reversed_tied_concordant_missing": [
+            53,
+            3,
+            74,
+            51
+          ],
+          "mean_person_concordance": 0.5752645502645503,
+          "all_pair_bounds": [
+            0.3701770451770452,
+            0.736080586080586
+          ]
+        },
+        "up": {
+          "patients_with_pair": 50,
+          "patients_with_readout": 49,
+          "reversed_tied_concordant_missing": [
+            37,
+            3,
+            107,
+            33
+          ],
+          "mean_person_concordance": 0.750206511175899,
+          "all_pair_bounds": [
+            0.6193690476190475,
+            0.8111626984126984
+          ]
+        }
+      },
+      "one_grade_by_boundary": [
+        {
+          "patients_with_pair": 50,
+          "patients_with_readout": 46,
+          "reversed_tied_concordant_missing": [
+            37,
+            4,
+            66,
+            23
+          ],
+          "mean_person_concordance": 0.6614734299516908,
+          "all_pair_bounds": [
+            0.5598888888888888,
+            0.7175555555555556
+          ]
+        },
+        {
+          "patients_with_pair": 33,
+          "patients_with_readout": 29,
+          "reversed_tied_concordant_missing": [
+            19,
+            0,
+            30,
+            10
+          ],
+          "mean_person_concordance": 0.6350574712643677,
+          "all_pair_bounds": [
+            0.5126262626262625,
+            0.696969696969697
+          ]
+        },
+        {
+          "patients_with_pair": 40,
+          "patients_with_readout": 35,
+          "reversed_tied_concordant_missing": [
+            19,
+            1,
+            52,
+            17
+          ],
+          "mean_person_concordance": 0.7677551020408164,
+          "all_pair_bounds": [
+            0.580952380952381,
+            0.7986607142857143
+          ]
+        },
+        {
+          "patients_with_pair": 50,
+          "patients_with_readout": 35,
+          "reversed_tied_concordant_missing": [
+            15,
+            1,
+            33,
+            34
+          ],
+          "mean_person_concordance": 0.6428571428571429,
+          "all_pair_bounds": [
+            0.354,
+            0.7976666666666665
+          ]
+        }
+      ],
+      "grade_mean_order": [
+        {
+          "graded_patients": 53,
+          "higher": 42,
+          "tied": 0
+        },
+        {
+          "graded_patients": 53,
+          "higher": 40,
+          "tied": 3
+        },
+        {
+          "graded_patients": 54,
+          "higher": 42,
+          "tied": 0
+        },
+        {
+          "graded_patients": 52,
+          "higher": 32,
+          "tied": 2
+        }
+      ]
+    }
+  }
+}

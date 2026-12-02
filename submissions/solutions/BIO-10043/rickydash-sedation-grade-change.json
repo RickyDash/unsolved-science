@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10043",
+  "contribution_type": "reduction",
+  "github_handle": "RickyDash",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "summary": "In 57 held-out patients, adding the sign of change in frontal EEG frequency to the previous bedside grade reduced Brier loss from 0.41294 to 0.40088 (gain 0.01206, refitted 95% interval 0.00105 to 0.01903). The most probable direction was correct for 1239 versus 1244 of 1727 pairs. Of 361 one-grade changes, 84 lacked a paired readout.",
+  "date": "2026-12-02",
+  "agent": "Codex",
+  "artifact_file": "artifacts/rickydash-sedation-grade-change/repro.json",
+  "reduction": {
+    "target": "Testing whether frontal EEG contributes information about changes in observed responsiveness beyond the preceding bedside grade.",
+    "argument": "Under the three-class Brier loss, the population gain from conditioning on EEG and the previous grade equals the expected sum of squared differences between the two conditional direction-probability vectors. Held-out loss tests the achievable gain. Consecutive directly recorded grades expose the transitions and allow bounds when either EEG reading is missing."
+  },
+  "novelty": {
+    "class": "special_case",
+    "searched": [
+      "Garbe, Jordan, Klimpel section 4.4 and DOSE-I report",
+      "DOSE-I AIME code and future responsiveness challenge",
+      "Project prior-art tools, PRs, claims, results and Graveyard"
+    ],
+    "claim_delta": "The patient-held-out gain and one-grade change agreement use actual consecutive bedside examinations, extending the published binary hand-response AUC and prior stage-average comparisons."
+  },
+  "impact": {
+    "what": "A fixed EEG measure improved held-out direction probabilities slightly across 1,727 paired assessments. It yielded 180 correct, 91 opposite, 6 tied and 84 unavailable readings at one-grade changes.",
+    "why_it_matters": "This quantifies how much the monitor adds to a clinical observation already available and how frequently it misses a one-grade change during endoscopy.",
+    "honest_size": "brick",
+    "honest_size_reason": "A held-out test in 57 of 171 patients uses the full raw event stream, independent calculation of probabilities and an additional raw-waveform check.",
+    "if_scaled": "Testing the same changes at other centers with event timing and independent raters could establish where a monitor tracks changing responsiveness.",
+    "limits": "One endoscopy cohort, a proxy for responsiveness, intermittent observer markings and missing EEG. Clinical benefit, external validity, subjective experience and molecular mechanism remain open."
+  },
+  "references": [
+    "https://doi.org/10.1177/2050640620959153",
+    "https://doi.org/10.5281/zenodo.18483292",
+    "https://doi.org/10.48550/arXiv.2607.02570",
+    "https://websrv.physik.uni-halle.de/Fachgruppen/kantel/Bachelorarbeit_Klimpel.pdf",
+    "https://doi.org/10.1097/01.anes.0000278904.63884.4c",
+    "https://doi.org/10.1007/978-3-032-30813-9_58",
+    "https://safe-ai-research.github.io/DOSE-I-Challenge/"
+  ],
+  "paper": "artifacts/rickydash-sedation-grade-change/REPORT.md"
+}
