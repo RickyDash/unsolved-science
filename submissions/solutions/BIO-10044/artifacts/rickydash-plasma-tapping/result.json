@@ -1,0 +1,65 @@
+{
+  "source_commit": "1ee59e380cd4605b0224619f940f44c26f41e8ec",
+  "archive_sha256": "3e0a9192d12ae4f1fbbd43387df42e8949a5651dd1759d3b61b0359d1b07b33f",
+  "seed": 250619,
+  "refitted_participant_bootstrap_replicates": 1999,
+  "primary": {
+    "plasma_lag_minutes": 0,
+    "participants": 26,
+    "observations": 230,
+    "by_time_minutes": {
+      "15": 24,
+      "30": 26,
+      "45": 26,
+      "60": 26,
+      "75": 26,
+      "90": 25,
+      "120": 26,
+      "150": 26,
+      "180": 25
+    },
+    "paired_observations_per_participant_range": [
+      8,
+      9
+    ],
+    "rmse_clock_and_baseline": 26.9472037,
+    "rmse_adding_plasma": 27.09626647,
+    "rmse_reduction": -0.14906277,
+    "rmse_reduction_percentile_95": [
+      -0.80532355,
+      0.28105528
+    ],
+    "mae_clock_and_baseline": 19.6172503,
+    "mae_adding_plasma": 19.70659058,
+    "participants_with_lower_mse_adding_plasma": 16
+  },
+  "earlier_plasma_sensitivity": {
+    "plasma_lag_minutes": 30,
+    "participants": 26,
+    "observations": 203,
+    "by_time_minutes": {
+      "30": 26,
+      "45": 24,
+      "60": 26,
+      "75": 26,
+      "90": 25,
+      "120": 25,
+      "150": 26,
+      "180": 25
+    },
+    "paired_observations_per_participant_range": [
+      6,
+      8
+    ],
+    "rmse_clock_and_baseline": 28.40785511,
+    "rmse_adding_plasma": 28.63919542,
+    "rmse_reduction": -0.23134031,
+    "rmse_reduction_percentile_95": [
+      -1.07827224,
+      0.18346596
+    ],
+    "mae_clock_and_baseline": 20.97883542,
+    "mae_adding_plasma": 21.26108842,
+    "participants_with_lower_mse_adding_plasma": 9
+  }
+}

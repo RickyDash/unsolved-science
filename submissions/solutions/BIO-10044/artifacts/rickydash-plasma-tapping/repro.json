@@ -1,0 +1,86 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10044",
+  "title": "Held-out validation of plasma levodopa against observed alternate finger tapping",
+  "entrypoint": {
+    "script": "analysis.py",
+    "command": "python analysis.py /tmp/ursino-tapping-pinned.zip --fetch --out /tmp/ursino-tapping-result.json",
+    "expected_runtime_minutes": 0.1
+  },
+  "environment": {
+    "python": "3.12.14",
+    "requirements": "requirements.txt",
+    "hardware": "CPU"
+  },
+  "random_seed": 250619,
+  "deterministic_notes": "Fixed sample clock and baseline models, equal participant weighting, subject-disjoint refits and 1,999 seeded participant-bootstrap draws. Independent direct SVD fits on the original deposit check the aggregate results.",
+  "datasets": [
+    {
+      "name": "Ursino et al. motor response study, ModelDB 261624, coded patient data",
+      "url": "https://codeload.github.com/ModelDBRepository/261624/zip/1ee59e380cd4605b0224619f940f44c26f41e8ec",
+      "version": "1ee59e380cd4605b0224619f940f44c26f41e8ec",
+      "sha256": "3e0a9192d12ae4f1fbbd43387df42e8949a5651dd1759d3b61b0359d1b07b33f",
+      "license": "Public ModelDB deposit 261624. The associated PLOS ONE article is CC BY 4.0."
+    }
+  ],
+  "files": [
+    {
+      "path": "analysis.py",
+      "sha256": "6e4312cb7f55930f52ec3bbe7e49f68732701c3c4514e0d9a42d4679080688a7"
+    },
+    {
+      "path": "crosscheck.py",
+      "sha256": "f870c19755f020d6688e154179f9b049c67f998f6868d306edff6449e308842e"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "1668a3152e33680d94637b13421c15e68bd97cd8701f7f555c691f5bc5c0b9f3"
+    },
+    {
+      "path": "REPORT.md",
+      "sha256": "d5fbc8b9f79abfab2b3e0727e8d05bd4db90038a5a30fe8441c90ac857f6df34"
+    },
+    {
+      "path": "result.json",
+      "sha256": "55217ff5c21cc61884f205554ae56ccf85ca22ae13027d5fb97f2c15ae17ba88"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "Participants",
+      "value": 26,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Complete concurrent post-dose pairs",
+      "value": 230,
+      "tolerance": 0,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "RMSE for pre-dose tapping and clock",
+      "value": 26.9472037,
+      "tolerance": 1e-08,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "RMSE with concurrent plasma",
+      "value": 27.09626647,
+      "tolerance": 1e-08,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Reduction in RMSE, taps per minute",
+      "value": -0.14906277,
+      "tolerance": 1e-08,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Reduction in RMSE using plasma from 30 minutes earlier",
+      "value": -0.23134031,
+      "tolerance": 1e-08,
+      "output_file": "result.json"
+    }
+  ]
+}

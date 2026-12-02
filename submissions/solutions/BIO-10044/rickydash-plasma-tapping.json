@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10044",
+  "contribution_type": "reduction",
+  "github_handle": "RickyDash",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "summary": "Across 26 people with Parkinson’s and 230 measured touchscreen observations, adding concurrent plasma levodopa to pre-dose tapping and time increased patient-held-out RMSE from 26.95 to 27.10 taps/min.",
+  "date": "2026-12-02",
+  "agent": "Codex",
+  "artifact_file": "artifacts/rickydash-plasma-tapping/repro.json",
+  "reduction": {
+    "target": "BIO-10044 short-term human motor-function response in Parkinson’s disease",
+    "argument": "Reduce the use of a shared plasma measurement as a proxy for hand motor response to a comparison against the same measured tapping outcome in entirely held-out individuals. Equal participant weighting and a timing and pre-dose tapping baseline isolate the predictive contribution of the concentration term."
+  },
+  "novelty": {
+    "class": "special_case",
+    "searched": [
+      "Ursino et al. 2020, doi:10.1371/journal.pone.0229729",
+      "ModelDB 261624, protocol and related kinetic studies",
+      "Upstream PRs, claims, verified results and Graveyard",
+      "Official offline and online prior-art checks"
+    ],
+    "claim_delta": "The primary paper fits each participant separately. This check estimates the incremental accuracy of a shared plasma concentration term on touchscreen motor outcomes in held-out participants."
+  },
+  "impact": {
+    "what": "Concurrent plasma changed patient-held-out RMSE from 26.95 to 27.10 taps/min. The estimated reduction was −0.15 taps/min (95% participant-bootstrap interval −0.81 to +0.28).",
+    "why_it_matters": "Researchers using blood concentration as a shared proxy for motor response can compare it against an inexpensive pre-dose hand test and a recorded clock time using directly measured tapping outcomes.",
+    "honest_size": "ant",
+    "honest_size_reason": "One internally validated prediction comparison in a selected 26-person cohort.",
+    "if_scaled": "An independent cohort with repeat visits could test whether a person-specific response curve adds useful accuracy over the common baseline.",
+    "limits": "This is one session per person and one shared linear concentration term. Sampling uncertainty permits small gains. The test cannot establish a neural mechanism, longer-term recovery, a clinically useful dosing rule or performance of the original personalized model."
+  },
+  "references": [
+    "https://doi.org/10.1371/journal.pone.0229729",
+    "https://modeldb.science/261624",
+    "https://doi.org/10.17504/protocols.io.bbq8imzw",
+    "https://github.com/Okidoki9903/unsolved-science/pull/195"
+  ]
+}
