@@ -1,0 +1,326 @@
+{
+  "bootstrap": {
+    "draws": 10000,
+    "seed": 10044,
+    "unit": "participant"
+  },
+  "flow": {
+    "distinct_bilateral_hours_read": 86,
+    "eligible_positive_participant": 20,
+    "equal_off_arm_grades": 36,
+    "matched_after_qc": 14,
+    "matched_before_waveform_qc": 14,
+    "no_eligible_diary_tremor_hour": 8,
+    "no_valid_off_arm_pair": 2,
+    "participants_in_archive": 66,
+    "primary_after_qc": 20,
+    "selected_primary_hours": 60,
+    "unequal_off_arm_grades": 28,
+    "valid_primary_hours": 57
+  },
+  "matched": {
+    "change_in_log_ratio": {
+      "bootstrap95_median_fold": [
+        0.8038985202949581,
+        1.7428083239222008
+      ],
+      "bootstrap95_median_log2": [
+        -0.31491469983571896,
+        0.8014139089169012
+      ],
+      "exact95_fraction": [
+        0.4189647428163384,
+        0.9161106816933545
+      ],
+      "median_fold": 1.3321995121713317,
+      "median_log2": 0.41381015873484084,
+      "participants": 14,
+      "positive": 10,
+      "positive_fraction": 0.7142857142857143,
+      "ties": 0
+    },
+    "concordance_change": {
+      "bootstrap95_difference": [
+        -0.14285714285714285,
+        0.2857142857142857
+      ],
+      "both_negative": 3,
+      "both_positive": 8,
+      "difference_fraction": 0.07142857142857142,
+      "first_only": 2,
+      "participants": 14,
+      "second_only": 1
+    },
+    "general_movement_change": {
+      "bootstrap95_median_fold": [
+        0.8270666391993527,
+        1.7551987082595544
+      ],
+      "bootstrap95_median_log2": [
+        -0.2739245186115046,
+        0.811634369101111
+      ],
+      "exact95_fraction": [
+        0.4189647428163384,
+        0.9161106816933545
+      ],
+      "median_fold": 1.2228280572006138,
+      "median_log2": 0.29022155965990315,
+      "participants": 14,
+      "positive": 10,
+      "positive_fraction": 0.7142857142857143,
+      "ties": 0
+    },
+    "no_tremor_hour": {
+      "bootstrap95_median_fold": [
+        0.8253103927345581,
+        1.4487308766179825
+      ],
+      "bootstrap95_median_log2": [
+        -0.2769912872369044,
+        0.5347896176490096
+      ],
+      "exact95_fraction": [
+        0.3513801106159915,
+        0.8724015701408406
+      ],
+      "median_fold": 1.0722058847073115,
+      "median_log2": 0.10058195833925357,
+      "participants": 14,
+      "positive": 9,
+      "positive_fraction": 0.6428571428571429,
+      "ties": 0
+    },
+    "tremor_hour": {
+      "bootstrap95_median_fold": [
+        0.9444379132739975,
+        1.9805566457313224
+      ],
+      "bootstrap95_median_log2": [
+        -0.08247213697763833,
+        0.9859059642301549
+      ],
+      "exact95_fraction": [
+        0.4189647428163384,
+        0.9161106816933545
+      ],
+      "median_fold": 1.355867288965861,
+      "median_log2": 0.4392159757304828,
+      "participants": 14,
+      "positive": 10,
+      "positive_fraction": 0.7142857142857143,
+      "ties": 0
+    }
+  },
+  "primary": {
+    "by_clinical_side": {
+      "left": {
+        "bootstrap95_median_fold": [
+          0.6787473303993187,
+          1.4833689666385035
+        ],
+        "bootstrap95_median_log2": [
+          -0.5590534762646366,
+          0.568877492015315
+        ],
+        "exact95_fraction": [
+          0.11811724875702524,
+          0.8818827512429748
+        ],
+        "median_fold": 1.0170406221997172,
+        "median_log2": 0.024377303851922074,
+        "participants": 6,
+        "positive": 3,
+        "positive_fraction": 0.5,
+        "ties": 0
+      },
+      "right": {
+        "bootstrap95_median_fold": [
+          1.0641164718383944,
+          1.2811101315324487
+        ],
+        "bootstrap95_median_log2": [
+          0.08965606827082796,
+          0.3573945033033932
+        ],
+        "exact95_fraction": [
+          0.4920243229515283,
+          0.9534207121102133
+        ],
+        "median_fold": 1.2284071980132283,
+        "median_log2": 0.2967888711121658,
+        "participants": 14,
+        "positive": 11,
+        "positive_fraction": 0.7857142857142857,
+        "ties": 0
+      }
+    },
+    "general_movement": {
+      "bootstrap95_median_fold": [
+        0.7848400624403417,
+        1.117296903734252
+      ],
+      "bootstrap95_median_log2": [
+        -0.34952940856871095,
+        0.16001260983871815
+      ],
+      "exact95_fraction": [
+        0.1539092047845412,
+        0.5921885345328283
+      ],
+      "median_fold": 0.8840600562816223,
+      "median_log2": -0.17778371626989084,
+      "participants": 20,
+      "positive": 7,
+      "positive_fraction": 0.35,
+      "ties": 0
+    },
+    "tremor_band": {
+      "bootstrap95_median_fold": [
+        1.0212548120308993,
+        1.266445157272843
+      ],
+      "bootstrap95_median_log2": [
+        0.030342876193978963,
+        0.3407846032694216
+      ],
+      "exact95_fraction": [
+        0.4572108177235281,
+        0.8810684095942724
+      ],
+      "median_fold": 1.1914693018004539,
+      "median_log2": 0.2527417809777966,
+      "participants": 20,
+      "positive": 14,
+      "positive_fraction": 0.7,
+      "ties": 0
+    },
+    "tremor_minus_movement_accuracy": {
+      "bootstrap95_difference": [
+        0.1,
+        0.6
+      ],
+      "both_negative": 5,
+      "both_positive": 6,
+      "difference_fraction": 0.35,
+      "first_only": 8,
+      "participants": 20,
+      "second_only": 1
+    }
+  },
+  "quality": {
+    "aligned_windows_histogram": {
+      "48": 1,
+      "49": 2,
+      "53": 1,
+      "56": 82
+    },
+    "feature_sha256_micro_log2": "126d493158c4fc72bc6472aafabc108433120fe7974f9861d217a21af94bc794",
+    "usable_primary_hours_per_participant": {
+      "2": 3,
+      "3": 17
+    },
+    "valid_primary_hours_by_setting": {
+      "inpatient": 23,
+      "mixed": 6,
+      "outpatient": 28
+    }
+  },
+  "reference": {
+    "absolute_exam_days": {
+      "known": 20,
+      "max": 1785.0,
+      "median": 217.5,
+      "min": 0.0
+    },
+    "left_worse": 6,
+    "majority_side_correct": 14,
+    "right_worse": 14,
+    "separate_on_exam": {
+      "same_side": 10,
+      "tied": 10
+    }
+  },
+  "sensitivities": {
+    "activity_normalized": {
+      "bootstrap95_median_fold": [
+        1.0103872319626503,
+        1.4123718109974854
+      ],
+      "bootstrap95_median_log2": [
+        0.01490831333890165,
+        0.4981199322849367
+      ],
+      "exact95_fraction": [
+        0.5089541282920425,
+        0.9134285308985655
+      ],
+      "median_fold": 1.157526616410385,
+      "median_log2": 0.2110453675000118,
+      "participants": 20,
+      "positive": 15,
+      "positive_fraction": 0.75,
+      "ties": 0
+    },
+    "explicit_med_off_and_dbs_off": {
+      "bootstrap95_median_fold": [
+        1.0212548120308993,
+        1.266445157272843
+      ],
+      "bootstrap95_median_log2": [
+        0.030342876193978963,
+        0.3407846032694216
+      ],
+      "exact95_fraction": [
+        0.465198034416938,
+        0.9030507874744693
+      ],
+      "median_fold": 1.1914693018004539,
+      "median_log2": 0.2527417809777966,
+      "participants": 18,
+      "positive": 13,
+      "positive_fraction": 0.7222222222222222,
+      "ties": 0
+    },
+    "middle_hour_only": {
+      "bootstrap95_median_fold": [
+        1.0199628914184509,
+        1.3628922579767049
+      ],
+      "bootstrap95_median_log2": [
+        0.028516664608093354,
+        0.4466715159020583
+      ],
+      "exact95_fraction": [
+        0.4572108177235281,
+        0.8810684095942724
+      ],
+      "median_fold": 1.2111530369069863,
+      "median_log2": 0.2763811702654056,
+      "participants": 20,
+      "positive": 14,
+      "positive_fraction": 0.7,
+      "ties": 0
+    },
+    "within_180_days": {
+      "bootstrap95_median_fold": [
+        0.8521963730877581,
+        1.5847329220407163
+      ],
+      "bootstrap95_median_log2": [
+        -0.23074218340812266,
+        0.6642397207973386
+      ],
+      "exact95_fraction": [
+        0.2448632163664999,
+        0.9147665858624069
+      ],
+      "median_fold": 1.1917303517460587,
+      "median_log2": 0.25305783965369855,
+      "participants": 8,
+      "positive": 5,
+      "positive_fraction": 0.625,
+      "ties": 0
+    }
+  }
+}

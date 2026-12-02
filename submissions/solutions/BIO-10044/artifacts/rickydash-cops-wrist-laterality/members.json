@@ -1,0 +1,500 @@
+{
+  "COPS-1": {
+    "COPS-1_Day0_15h-16h_leftWrist.zip": "5859ae728b3f304657f3e7be3d9cb06a45e2dfe1c5134894c274c66231318ee5",
+    "COPS-1_Day0_15h-16h_rightWrist.zip": "953617569dd343867d8cd1b04f744329ab0655087a22e845680c469aac145e24",
+    "COPS-1_Day0_20h-21h_leftWrist.zip": "ac95ef3c2d2e3f2277a4936ae4729f7e0bb5d19565738f0d0a0ca143da36c959",
+    "COPS-1_Day0_20h-21h_rightWrist.zip": "fd4e4856ce153ddb864f68e33f651ba16487cfc094a44132ba775ee78e08b9be",
+    "COPS-1_Day1_20h-21h_leftWrist.zip": "9321266ed52a6880cfb2b447322a88a8fc92130fce5237e8b79643b876f44027",
+    "COPS-1_Day1_20h-21h_rightWrist.zip": "4489ae767a62df1709d0a448c3606bcfda6db2f7bb0becbfce63203ff0cb5f63",
+    "COPS-1_Day4_08h-09h_leftWrist.zip": "946d1a4233f06a98153bb2ddcf584958ccccbd5f644ccace25b58b69f7a46843",
+    "COPS-1_Day4_08h-09h_rightWrist.zip": "f777dce03bf608c3e3e4f9315dff5654ed6ad367acfe0d61aecdf2fdab5d428d",
+    "COPS-1_Day7_13h-14h_leftWrist.zip": "17f419d9b9c1c61d0b387784e590b3f63719d097d53848a5464af2467e6f61b1",
+    "COPS-1_Day7_13h-14h_rightWrist.zip": "3b0124df6a95c5db545881741c591e57e4a72a6028732a7e1cbc1f33fc7513f0",
+    "COPS-1_UPDRS_OFF.csv": "c7c6dfcb5ee5756179f0fa129a70e85362bafc7e1e3d9107cbfa310c4d2ac68c",
+    "COPS-1_UPDRS_ON.csv": "4ae970539a1363e1e98304b993ccd31295f176f1403bb5037b89c06b7eb56c2e",
+    "COPS-1_symptomdiary.csv": "97bfadafd5b2349e90fd28c04cd1ee124a016e18ec87d8598a0d85ba408edaca"
+  },
+  "COPS-10": {
+    "COPS-10_symptomdiary.csv": "23be25c939860872fab843f9a38c370340e56f97bd0153aeb9950bf35f0d3ab9"
+  },
+  "COPS-11": {
+    "COPS-11_UPDRS_OFF.csv": "c314057fcd99ea62d3ec9fb4de29cc6dfff182bd97fe84b9f7b26afc07bcee0a",
+    "COPS-11_UPDRS_ON.csv": "e723d94703df6b031050a5c3f1c3961153046e0eeb61bfd58fb9f185884ad03f",
+    "COPS-11_symptomdiary.csv": "c3ca529bba513138e17dcc59b271bbf4b436893f5312cc1052079c7c3229cba7"
+  },
+  "COPS-12": {
+    "COPS-12_UPDRS_OFF.csv": "884ef276a340a7c413aff374051a618996a8853deff4616fcb2774f5cec5959e",
+    "COPS-12_UPDRS_ON.csv": "f5e47f714d0a605a82eeabcab7ccd584b9c446998646249000643233f88a67a2",
+    "COPS-12_symptomdiary.csv": "b5b28dc558c467944b1a5ab40b0dd55b296cef8f32643856d2a8fc1ab6f89992"
+  },
+  "COPS-13": {
+    "COPS-13_Day0_16h-17h_leftWrist.zip": "499e04eaa8aeeb5e2a110256d65c3d281a8b1ee8632d39c635b94eed921aca2a",
+    "COPS-13_Day0_16h-17h_rightWrist.zip": "944c47199cc648a4ec0b4a33a643f4aae72e7e41cfdc0eff70dc76b5ec3938c7",
+    "COPS-13_Day1_10h-11h_leftWrist.zip": "6e452e2de47c22d63261a2aec947de8bc91fe2c689d36f3cdb9ee49a63bf6081",
+    "COPS-13_Day1_10h-11h_rightWrist.zip": "d586d26ba4903759c858041299c4ed4afb77546abd0b28e42558fc221d8feaf0",
+    "COPS-13_Day2_10h-11h_leftWrist.zip": "0c25c196c6d72a694405b408012c22c6ad825526417b2f92f664a0e0779b8d7d",
+    "COPS-13_Day2_10h-11h_rightWrist.zip": "09637f51ef1a2916f6997bd1ab6a5c19fb158959b2eafc73a3a88edd9629e01d",
+    "COPS-13_Day3_16h-17h_leftWrist.zip": "cb4a8a6391a881bd5d6e77e3a81b330065065b032d72d30f504be192c082d3d2",
+    "COPS-13_Day3_16h-17h_rightWrist.zip": "2eced89e014ee423961456f07f822a7a552be4040dcc2232920779e29dc2eec1",
+    "COPS-13_Day6_15h-16h_leftWrist.zip": "655b9fce3e3f3f2ee9985ee8f2c87f0cf46b21a1518f31c27fed77eb1ada0040",
+    "COPS-13_Day6_15h-16h_rightWrist.zip": "23bfcd7b29a2cbe5a0a899d82ea7d550bdd43288cbeee521a8b3642ab3160af0",
+    "COPS-13_UPDRS_OFF.csv": "4772c178ec7e8bfe59baf3a20089b25482ce1eaf47587e1ede117387dae11511",
+    "COPS-13_UPDRS_ON.csv": "422e75f9f72419994ef022dddcb6417d4fcfc32cee39a8ca6b5fc4a45d6665f8",
+    "COPS-13_symptomdiary.csv": "6b66673d9272487f761c1a3673eb7cb63e3f6c4a38686d9f559bfed078a78995"
+  },
+  "COPS-14": {
+    "COPS-14_Day0_15h-16h_leftWrist.zip": "17b8d885467fc704bd4dc2df17f43bb5ead4888ac3201aed943fd46d43d160f4",
+    "COPS-14_Day0_15h-16h_rightWrist.zip": "700a6dc02ad64f3888e70d39f9bc6cda21830d695a612b81227a013ea9844c44",
+    "COPS-14_Day0_18h-19h_leftWrist.zip": "fdca713779090243b95fc6c0f57575e4d2d68e88c5b3cdf5c5e09e47368de14d",
+    "COPS-14_Day0_18h-19h_rightWrist.zip": "b997cdd06629de6ae56be75c9b92775baafffa64b771a87b52cb8d244084b578",
+    "COPS-14_Day1_15h-16h_leftWrist.zip": "b8e974c2a3cc4ad41faf7268162e50bdd171cea6de4d22a59be911562b0d2cfe",
+    "COPS-14_Day1_15h-16h_rightWrist.zip": "22062d19d93edd8a620742a4600411b820868ed29a144f29edbba596017cd884",
+    "COPS-14_Day3_13h-14h_leftWrist.zip": "b913bc884ce18a4be6f9a0e23d634e819f0185101ffb7fd33afd845d92a998cf",
+    "COPS-14_Day3_13h-14h_rightWrist.zip": "f1c25dcdccd0894254c231629b8e483a7d3b7b49d69830ba39713843d8924ae8",
+    "COPS-14_Day7_09h-10h_leftWrist.zip": "9c23bd2a931af997ea8d8851a8cfac408b7fc2d99460c6cd3bd7d0b420907e4d",
+    "COPS-14_Day7_09h-10h_rightWrist.zip": "cf61df70513a0fe1190dd6b193bf915e7509e36d3695ce2143ce1ddc3ac6775a",
+    "COPS-14_UPDRS_OFF.csv": "23fc3c00a323df2f41b06eb76320b9efde8ddb3435154ea5de6a541b0ca75c7c",
+    "COPS-14_UPDRS_ON.csv": "1e007cfe0dea70837ddcbe9b1f5a8646a926f49d8f27aa7794807747a7cb3058",
+    "COPS-14_symptomdiary.csv": "948a6f2991558fb02323a1edc53e7164d985ee582632dcc717e18c703a462b55"
+  },
+  "COPS-15": {
+    "COPS-15_Day0_10h-11h_leftWrist.zip": "532edee8fb1f190e66adc92701dd7241a7287a6023fa7307bc4a03ef407ea158",
+    "COPS-15_Day0_10h-11h_rightWrist.zip": "f69005535f7234e305db48a3d0faad02e61403602e5c8540deca0285b12bd407",
+    "COPS-15_Day3_18h-19h_leftWrist.zip": "1c1808e02b1798ddffccfbd0327fd029738d47010ad0bc15761a638d0583ad7a",
+    "COPS-15_Day3_18h-19h_rightWrist.zip": "501e71bbd1e3fbfab87303763ecf40fa93d8ab96b02b6a789baa28b56f8d47ca",
+    "COPS-15_Day7_08h-09h_leftWrist.zip": "e49fa13c0d3de6a49254518c0947ca35b24c74ae4dc58d91cdfcbebc86ad07bb",
+    "COPS-15_Day7_08h-09h_rightWrist.zip": "7419f3f1f55c459a7c2af98af432d93ce36838332f9e8a1a5316d272707b52a6",
+    "COPS-15_UPDRS_OFF.csv": "2b4e5f82f8c357a715578e6d5079236f2f12bb2e23e1867ce84866a70435d04f",
+    "COPS-15_UPDRS_ON.csv": "177a76882af20695826e394c362fc4b61101bf62e1dfc2864dfd799bb80686b1",
+    "COPS-15_symptomdiary.csv": "aa4ebb1adffd47d880f6e9237ed4357104ef732f85e13d92f611eb6d072fbb7a"
+  },
+  "COPS-16": {
+    "COPS-16_UPDRS_OFF.csv": "be9762359be3a2060db5ac57cc7b3d41e76c7cff481839ea4b7db4ad68d01949",
+    "COPS-16_UPDRS_ON.csv": "f8cbb3eb26d2409e395d28b62405605424d0323c8d50983c53fba52008379504",
+    "COPS-16_symptomdiary.csv": "5fb834950f5387921df52a36ad6cc80da18f41c36fd865abb7b2328c1b1fba61"
+  },
+  "COPS-17": {
+    "COPS-17_UPDRS_OFF.csv": "9f18d2773cafa8bef473e2830e31570af1705ae5c5ed883ced4640d2e8c7f8ae",
+    "COPS-17_UPDRS_ON.csv": "c1dfe28f24672bb26aed0f83369ccd0b5c00ee6622f411a550e937f736c69497",
+    "COPS-17_symptomdiary.csv": "bf5a9fb1d9416aff5ac8c21d73bc42dcf298bd9f14313c2ea02221929f5f1b3e"
+  },
+  "COPS-18": {
+    "COPS-18_UPDRS_OFF.csv": "37375585d67c5eb87b8e5ce15b8d5a85a59129c2abbdfaea92f907f2b3fc95a2",
+    "COPS-18_UPDRS_ON.csv": "92f3c8e06c8bf59fa10d684026841e6d030f971a2be4788fd93b7f2b82dcc05b",
+    "COPS-18_symptomdiary.csv": "c6461a4100daa26e5999bcd42d06b9232055219993f4c5efb91c69bcf1c3d0c0"
+  },
+  "COPS-19": {
+    "COPS-19_Day0_20h-21h_leftWrist.zip": "71495f9ffd01e3c04f47e2c11ae345f6db765ef1d18653f74972e0f175b9faea",
+    "COPS-19_Day0_20h-21h_rightWrist.zip": "6e3075f62ae450496b68ec8220e8a70165997950d82b8bdb5e1d29b1c6ccd286",
+    "COPS-19_Day0_21h-22h_leftWrist.zip": "54e0d45c1efe0886edcd3fdb9ffc1582459342b4c52e07a0fee3ef15093b594b",
+    "COPS-19_Day0_21h-22h_rightWrist.zip": "3e6e08c1c0c2a4a9682e0d216a0a56c0ab990489f89fb9e1105ab94b9ea91790",
+    "COPS-19_Day1_21h-22h_leftWrist.zip": "09cb61ca97db9a3e548f49d1cec58a239e9a58037077891a918ecfdc4b0de04f",
+    "COPS-19_Day1_21h-22h_rightWrist.zip": "107c78a54d145c442b09728c2fe498c25b12bbae142a55d1e435cfbbecb1636b",
+    "COPS-19_Day4_05h-06h_leftWrist.zip": "1391d874ee0085eeca5be41d45290a438697c9375d019873a7d4f46cd7e3359f",
+    "COPS-19_Day4_05h-06h_rightWrist.zip": "6a92a9e8d2434af2ab643bb976537fed0828fda8c9858ab372fe1bd87f12f21f",
+    "COPS-19_Day7_10h-11h_leftWrist.zip": "03665a49cd189b265ad708f8aaee19336be661018d8230b82f3ad1410c5c7d03",
+    "COPS-19_Day7_10h-11h_rightWrist.zip": "27a40b1dc7bb4eb6b1de79d7660dae006bed72d941523e75eab690908a8109b9",
+    "COPS-19_UPDRS_OFF.csv": "85793e63b00fb35acb5881a9bd55abd8e368452bee83b6be1c6d4c862394003c",
+    "COPS-19_UPDRS_ON.csv": "17254efa48df67ea48f41497a99b663565b46ea347fd836644a40772d6150cdd",
+    "COPS-19_symptomdiary.csv": "7c9f2efdf8c2b6e51eb0a8558173a842934fab652275d34591d8048f4716e4d5"
+  },
+  "COPS-2": {
+    "COPS-2_Day0_19h-20h_leftWrist.zip": "acc20966e6006f7369a2fe181cfd23f125c0d84c259b9fdba0ed9ede3893efe8",
+    "COPS-2_Day0_19h-20h_rightWrist.zip": "4373b2aad04b38454dc1d0b4c6508a7a2e8d06c4ba662c1541e3ffc30917cd16",
+    "COPS-2_Day1_19h-20h_leftWrist.zip": "762d1317af951326c4dd036d4822fa19a5bee864b27a16bfb461334fd187ef8b",
+    "COPS-2_Day1_19h-20h_rightWrist.zip": "16012fb52662c81af3face92a7a36e7b56d256cebfef6d37f2ab77c052f84172",
+    "COPS-2_Day3_16h-17h_leftWrist.zip": "0f77620bd3c1068d64476a64d0b4dd9a9326b026a0226a5abf3b0922d568e108",
+    "COPS-2_Day3_16h-17h_rightWrist.zip": "931e803e51fb2b669daeb594f3cdfcb494ccd4647fc6cad0da7910177c08ca1f",
+    "COPS-2_Day7_08h-09h_leftWrist.zip": "bc77f8ebf71a48e4f156ca5d6f25c897c5c68e62dd70cfdcfba2ac5f417bfa47",
+    "COPS-2_Day7_08h-09h_rightWrist.zip": "cb2b8997f708b7cad359f58d1d7b8ba811454a4943d47d3a466f3304143f248a",
+    "COPS-2_UPDRS_OFF.csv": "6a32e633b62da9d87141c8a5cd4dfc1224296f2de201563a806df6c6686fb184",
+    "COPS-2_UPDRS_ON.csv": "c02cc9c407eb442d692d800b08ab74986a8d305736ae49d7802a8812df74b795",
+    "COPS-2_symptomdiary.csv": "1545d624cef451d4e1417559334d63e8fb4737f01c0b7ce83ca0c6c5435e75c4"
+  },
+  "COPS-20": {
+    "COPS-20_UPDRS_OFF.csv": "b59b566c34debf5ecea21cea247a6001a322a30b2b1303f2d754c3da49187cc1",
+    "COPS-20_UPDRS_ON.csv": "e418c7dabc1d4844bf3fc4c7fea00bb940fe083b46b288ae49e8aec34f0923cf",
+    "COPS-20_symptomdiary.csv": "20bcaa531f81faf2165f76bc6bb1f11d42818775a2ffb09d73e03c0d6ce20e77"
+  },
+  "COPS-21": {
+    "COPS-21_UPDRS_OFF.csv": "fefd30f6db8e57c44d65a83ab952e2184b3d84315acb02e6c013f0746b4c392c",
+    "COPS-21_UPDRS_ON.csv": "d562ca206f4455fa43068e67e723edc055641efa93a49361a4ef08e04c17f6f1",
+    "COPS-21_symptomdiary.csv": "66e813741023297096991f243fe7c1c82fe806d176bc88a13b18a14469d3b508"
+  },
+  "COPS-22": {
+    "COPS-22_UPDRS_OFF.csv": "6592228d7a7544c68746891a809ab225708697f5b1679fa01703e6a2b811e581",
+    "COPS-22_UPDRS_ON.csv": "d81e0914e7b4912488f78263a2186367694ee2830f2ae813da035889aba8e666",
+    "COPS-22_symptomdiary.csv": "5934832077ee8e082f1358cba3b82565caaadace187e31d2c191e57a5b1addae"
+  },
+  "COPS-23": {
+    "COPS-23_UPDRS_OFF.csv": "672d1dd31cdf3fa1f684e03f049807b44c2852bcf9cae7baf32dabcbb4a2d58f",
+    "COPS-23_UPDRS_ON.csv": "7ed524f769aa953e8b227be51fe807b8f5fab1a507e10206712db108bdf1ef5d",
+    "COPS-23_symptomdiary.csv": "8d0e59ceed85edbf8c03b84095066804943110da434d285f32aee96619741e4b"
+  },
+  "COPS-24": {
+    "COPS-24_UPDRS_OFF.csv": "4b8fc2e4f18db45ed37711c10ebb6d54cda45fda5a612782dde690b5c77d10bd",
+    "COPS-24_UPDRS_ON.csv": "872c977daacea1400b02f7758dd6e972218b73e7c7428ea312a8a2653c5da70c",
+    "COPS-24_symptomdiary.csv": "e3c5507779fd2e4e1e4ee9ecf704fb2af4d2f53d56ea3920704dbd7efdc9bf75"
+  },
+  "COPS-25": {
+    "COPS-25_UPDRS_OFF.csv": "aa1cda3918d4ea2ef164cc33595dab57668d69d732990c8b0b521d745beb6fab",
+    "COPS-25_UPDRS_ON.csv": "149a323851c769a61b54b17d52740536228d07b8eead452e454dbc2c80efb467",
+    "COPS-25_symptomdiary.csv": "f510df29c75caae9494381b55ba1ae9dd9cc5224848442735b70ef86e11ce5f9"
+  },
+  "COPS-26": {
+    "COPS-26_UPDRS_OFF.csv": "a0f7b1f51575386db4f521ba086b5083e4adee19c80d314fc2bf94399053d720",
+    "COPS-26_UPDRS_ON.csv": "ba653e6b251c71e58229a9f11bb48a243d0179217b1275338259d49f37808278",
+    "COPS-26_symptomdiary.csv": "db2a25f971cb4cd37aaf585a2f63d5379c2760e6dd0f3dcfe9d0d7fb6f159ece"
+  },
+  "COPS-27": {
+    "COPS-27_Day0_18h-19h_leftWrist.zip": "97f15cb0d9cff3afe80d1c1dd13a1ca1481359d7aa7a79b71d19de96211efce2",
+    "COPS-27_Day0_18h-19h_rightWrist.zip": "609ae7d23f9c91c140cc6440d230a4b406640bcd791197cc962a85e4d65dca09",
+    "COPS-27_Day4_08h-09h_leftWrist.zip": "21f828b718ee3918d9464318099a623f7396f4b05e6a1e00a42ef4bbcd5ef652",
+    "COPS-27_Day4_08h-09h_rightWrist.zip": "ae51775e8ac245e4fc98c89d9ba1a21886e2b14fa99de18f9a296c81c93b1304",
+    "COPS-27_Day7_17h-18h_leftWrist.zip": "fc149c608840ce1c15a6b0d82097236eb493903465dcf62ef1c9934f25754f8b",
+    "COPS-27_Day7_17h-18h_rightWrist.zip": "5ccecac9c0d7450bdaf0cf7da7bca13d87c104e164f7e969855449a01c1e7dfe",
+    "COPS-27_UPDRS_OFF.csv": "0825304410121f701fdd2afec29cc1d71a4f99401a2c6cbabab8dba8d5bb080d",
+    "COPS-27_UPDRS_ON.csv": "74515c59f0266094daae312a0e2b302647162b9b043affff4b0ae846cd8c81da",
+    "COPS-27_symptomdiary.csv": "f4a32e7d242b6fb3dfde2d94b4ed7854882972e7e8efdb500b80a07f8628c1da"
+  },
+  "COPS-28": {
+    "COPS-28_UPDRS_OFF.csv": "828fd7d0fd8fc540cbda5c755170fdaffceea2229428117c094f6cdf507ea313",
+    "COPS-28_UPDRS_ON.csv": "85ea8b1c783c924a9f710aee75dc7d39b22555e4167699d7dabb2e6ff665d375",
+    "COPS-28_symptomdiary.csv": "5e1beaaab852263644a0d74df47f131e9a58414b18e0685ae37c9b074f492bc4"
+  },
+  "COPS-29": {
+    "COPS-29_UPDRS_OFF.csv": "ade0f556841c4d1d4138798fc8a51d26b7d5c1ae4bf96f63fda49c2d29d73850",
+    "COPS-29_UPDRS_ON.csv": "b193c208241daff3429d77d4332b6ea72a41490e480b65632cd5ef3d609eba0f",
+    "COPS-29_symptomdiary.csv": "13f5e63925c00c7ba73d40ccff3f8b11646bff0c2915ec0dd33b8adc2a2f91fd"
+  },
+  "COPS-3": {
+    "COPS-3_UPDRS_OFF.csv": "bcb7210deb77c5139664d3c85e681d3eb90efe4b0059cc687c6ed74f061337a8",
+    "COPS-3_UPDRS_ON.csv": "a3bfa51cd21f565ad6f8cdfcfe686cd13ef24c49169b312e16b0d5329ff12a41",
+    "COPS-3_symptomdiary.csv": "fd2f6b5df4e03996052b2c18013e466bb6a53a212375eec51eccf9706f212766"
+  },
+  "COPS-30": {
+    "COPS-30_UPDRS_OFF.csv": "fc4ff461984ed4060f6384af397a338d3b652f865e39b75931b724fcdd20c21b",
+    "COPS-30_UPDRS_ON.csv": "73c5c3acb015778cd5580e1aaa24e5c29cbcd26b7eb6f2cf168144fe063c5211",
+    "COPS-30_symptomdiary.csv": "4a93e51c1756faa24b818ba42c5ccc25cd153a765130295847ebc57cf75b726b"
+  },
+  "COPS-31": {
+    "COPS-31_UPDRS_OFF.csv": "55ce938be150b005c9f066db208e6e4671d567256d29db7f27ae2d0397abf2e3",
+    "COPS-31_UPDRS_ON.csv": "a4e111dec3563f8465c045a3004cba0903f9766805f367ab8a3bd1ad005bf641",
+    "COPS-31_symptomdiary.csv": "4402911589fdc3783906f90bb1bc11a2170cecd609f79f79123b2ec005e9a83d"
+  },
+  "COPS-32": {
+    "COPS-32_UPDRS_OFF.csv": "c55ba2d49c902f7a79f66487d5c25c112a01115fa13826a809f26cb917911734",
+    "COPS-32_UPDRS_ON.csv": "d381b10ae07295a3553b264b4635f1935d48cf604e7c53494f43e95ee5e07faa",
+    "COPS-32_symptomdiary.csv": "561b0e97bcb0d2f147b61d336137834493e4e16be8a7c5a258a9d30780adcd05"
+  },
+  "COPS-33": {
+    "COPS-33_Day0_13h-14h_leftWrist.zip": "a9c0353f7570f6f5fca6f5836a4e66996a30edadeb53ea75fbfb4e758244bd13",
+    "COPS-33_Day0_13h-14h_rightWrist.zip": "d7a8207c9d4587919ca94e12c157c69d351e6228dfa78c824a0f412ceb43f98f",
+    "COPS-33_Day1_22h-23h_leftWrist.zip": "98ed88cb3ebdbf4b5b28108f73f2a28ba0d49624c60b45a4d49e4cf710338c66",
+    "COPS-33_Day1_22h-23h_rightWrist.zip": "ddd302621a89aa1802fc4d74bc3d7d924de5786e7cc9a533e9096aba4d5abc3e",
+    "COPS-33_Day2_22h-23h_leftWrist.zip": "54b148d25f9cfe1cc0ce8f7257e7327defc861891f7c3a0918860d5860f4068f",
+    "COPS-33_Day2_22h-23h_rightWrist.zip": "e01d60f82f400c1d9632a1ba892ab673e699df6e35aac06a3c4393ba7d964a0e",
+    "COPS-33_Day4_09h-10h_leftWrist.zip": "fcf1f1689b0607a10e5288440106d7523702b410ae5614d91faaf14f56d97d3d",
+    "COPS-33_Day4_09h-10h_rightWrist.zip": "d30b4fff9fe077d60f4c0f316b1e9ae1b3c15a514338e3fa748adde7f961c3d2",
+    "COPS-33_Day7_12h-13h_leftWrist.zip": "32575b93b8689b20c683f08a156601c8da10d5eec5320396d1f0a002f9cc6ac4",
+    "COPS-33_Day7_12h-13h_rightWrist.zip": "a1e7a493e70f0d3707d573a04f306671f287f98f47cb690c03d9d74961ff0f87",
+    "COPS-33_UPDRS_OFF.csv": "be481e26d92083ba61653f40aaab98ca0c1a800cb1cac2c8f804a3882963a2d6",
+    "COPS-33_UPDRS_ON.csv": "d6247070de21cf504a3359fe1107006b7cc852cc01cbc112ccc206bd25cd88ee",
+    "COPS-33_symptomdiary.csv": "d040244e8c35b2114e957bd7e82974a5ec49066da8387d0748887c61c0c30eb3"
+  },
+  "COPS-34": {
+    "COPS-34_UPDRS_OFF.csv": "6835b380348cd2901ad15434a9589c2f20387a207a6dd6ecb2779a1d1e3f6b59",
+    "COPS-34_UPDRS_ON.csv": "2c06d8e225cbfddbad031aa03500341cf66ae56acbec06c0a844aee07046aceb",
+    "COPS-34_symptomdiary.csv": "d4cdd1f2f3c0ab983bdb26dfed66541c3a8a2818c1ac73a5e664b03726661f07"
+  },
+  "COPS-35": {
+    "COPS-35_UPDRS_OFF.csv": "39952734365b191e93ec30c379d7c09050a05d4c35d4224efe24ff20dbf43c8c",
+    "COPS-35_UPDRS_ON.csv": "6173aac6855972a1a1de23c25016951e4252a9ad7c48d129080321fd0b578401",
+    "COPS-35_symptomdiary.csv": "721f972104eb6a241ec6d450fe85dcfd9a7c86c34d2fbbe1a06719a10d9f1870"
+  },
+  "COPS-36": {
+    "COPS-36_Day0_17h-18h_leftWrist.zip": "5e291f60ed626674dc9174fe2d271b8e7de3cd538e4eb59ac3e48f27b34b8be7",
+    "COPS-36_Day0_17h-18h_rightWrist.zip": "de737e29302cbe5d60ecfca935064f9c22bf3f1472a9011301a4d231a0f9b991",
+    "COPS-36_Day3_19h-20h_leftWrist.zip": "81d64053248cbce2d71c9e086c6b896fb90346fbb69e340123301d09af725241",
+    "COPS-36_Day3_19h-20h_rightWrist.zip": "1d24a0bb4f14937a3f26962f3d41324a613d99a33c0ec99d8ae144ace19a4fcf",
+    "COPS-36_Day7_16h-17h_leftWrist.zip": "bc55251294b1d044d2c9f37e9903d760123663d25f0e2082536b39d6f361b433",
+    "COPS-36_Day7_16h-17h_rightWrist.zip": "c4f1a6785d49a9ab11335713848c0d4f9eca348e183f7e0374634cfa155a95bf",
+    "COPS-36_UPDRS_OFF.csv": "974f8a6e92c5c51b1eed9521e58473fe288b2efa2f9071a7fd9c2223e215ff17",
+    "COPS-36_UPDRS_ON.csv": "2b2b46c1a90845cb67a71f266a3cce5c7c58c78e24e6f9da4d405557d8e2df21",
+    "COPS-36_symptomdiary.csv": "a93f5072b81087302da1dd938d642301d8d117b04003e18e458f153873750f91"
+  },
+  "COPS-37": {
+    "COPS-37_UPDRS_OFF.csv": "6e1123daf6c314d5f93213bb340878038033d5b483174a9013505989a2a21349",
+    "COPS-37_UPDRS_ON.csv": "243bbdefea2b7180b9b9d4fb34ac5167059a67cc9e1ed54441e06fd5e7922cc1",
+    "COPS-37_symptomdiary.csv": "03dd87593b2c6afeb133838ca0d643bd472bd3baccce899bf1ee57133153fc98"
+  },
+  "COPS-38": {
+    "COPS-38_UPDRS_OFF.csv": "17c6092e310b367d5fa70e6b5c2785a4213cf33affcb509a6ff3cab45b9c451f",
+    "COPS-38_UPDRS_ON.csv": "a73f7b30386d869ecb247822619ba6eec2060ed0d885f05e42a5cbdcf4ceb9ac",
+    "COPS-38_symptomdiary.csv": "5a1896853a6d75e638e5d91667e5f68fbf711ac5d3b42b7dba6cedd8875be0b3"
+  },
+  "COPS-39": {
+    "COPS-39_UPDRS_OFF.csv": "8a7b7769488263af8b42a4e40584deafd647b5e41ba0cdbf25c2259b00fbcf0c",
+    "COPS-39_UPDRS_ON.csv": "8825a87de53ff89a7648bcc1cec0cc83a44c1809db2d395e1455582b87e5c23d",
+    "COPS-39_symptomdiary.csv": "f2f156886d88374234365da94d4e5b4d38c7fbb4ac4e0b49c55da8f037bbb2e3"
+  },
+  "COPS-4": {
+    "COPS-4_Day0_14h-15h_leftWrist.zip": "e95e5dc1b879e38dc1c50667e9020f6608c19b32275a0ffa1f542f8a84e96c26",
+    "COPS-4_Day0_14h-15h_rightWrist.zip": "30b7816f04ed00d57fb6a618887b614a97f0dcecd376e48936b08d0d866ba1d1",
+    "COPS-4_Day3_18h-19h_leftWrist.zip": "af4036aca5ac740f060f434b2f46c6a4576a6d377329d53358ff9ac99b491bfe",
+    "COPS-4_Day3_18h-19h_rightWrist.zip": "8b5212ae3d217ce04abe9440359211bf0efffb14932eaa58c8d0c3f2061fab4b",
+    "COPS-4_Day7_09h-10h_leftWrist.zip": "dafd1b330ed250cb0e0bdc4cb49945dc9251dec4325fd5b5ab92ef17a77a253b",
+    "COPS-4_Day7_09h-10h_rightWrist.zip": "df63e30f82a4af29b24db586e9dd52b89fb1607eacb921e62a063f31b242ea33",
+    "COPS-4_UPDRS_OFF.csv": "d4a47a0a0136a471f765b300bedff7986547e99509b4ecb3a45f9d5a65c4113e",
+    "COPS-4_UPDRS_ON.csv": "6cab4682bd6eb66092d4e8ec63c97462d8ef21e3d15d5ddfd6244a33252e88ea",
+    "COPS-4_symptomdiary.csv": "a5f7b2fd70dd71a34ef515507809dd5d08c7eb6d306307022cb06b81e843fab5"
+  },
+  "COPS-40": {
+    "COPS-40_Day0_18h-19h_leftWrist.zip": "80f992705faeb9253f8349a3467e72a7fed0ce785d17e254702c2d15623e792f",
+    "COPS-40_Day0_18h-19h_rightWrist.zip": "07f53fd785a91ebf9be0d71374c72e53da57dac39f835395c95a467bde98ee32",
+    "COPS-40_Day1_05h-06h_leftWrist.zip": "4f18ca467678678620bfb06f2e261071746aea450f59fd225a6e985dc127ced6",
+    "COPS-40_Day1_05h-06h_rightWrist.zip": "69990cbee5d7837d27c9c630300d199d92bd58714efd61b60268ae5a8a557f9f",
+    "COPS-40_Day1_18h-19h_leftWrist.zip": "3e1b9c15da748b717fa9d232a2b2d63bb1cccd90cda828260ddf53c20e57c8ae",
+    "COPS-40_Day1_18h-19h_rightWrist.zip": "3bc804bff3b21786e03bc124bdc5aeb76f09e50d9b12dd24a11a6ffad92c8ad4",
+    "COPS-40_Day3_12h-13h_leftWrist.zip": "9b3c00cee05c5bca5ce713d8acd266d3828122b55396f18060cb09c9c406fe91",
+    "COPS-40_Day3_12h-13h_rightWrist.zip": "0a316e5e9f0773c4970580a9d95caa54de8295e324f8e92d2eb71466c96e2cb7",
+    "COPS-40_Day6_16h-17h_leftWrist.zip": "6bfcaf9334699dd80d405a6fb9452ffd97333e207c79dc944fe7f4ecc4266d18",
+    "COPS-40_Day6_16h-17h_rightWrist.zip": "5340cf5091214f1959ef65ecf7b2a33a6a1a6100f8c7bc6d5b5018e05264a8c9",
+    "COPS-40_UPDRS_OFF.csv": "3c8fc3b3250fa577f157aaa8d1dde4b70005ae017032559b5c35db781101d772",
+    "COPS-40_UPDRS_ON.csv": "940fc681cc142fef5a66600dcce9a39c114a909661ae23829ffefb98d8216ccf",
+    "COPS-40_symptomdiary.csv": "4f5ef0d7785c6b25b12611e1b8d8f1eb3a1179c9ba9d93c383d0ba2e3022767b"
+  },
+  "COPS-41": {
+    "COPS-41_Day0_15h-16h_leftWrist.zip": "f9d8b5678e21d17110d876a2a766f05f3795e1aef2c24706f7907572e8f2ea51",
+    "COPS-41_Day0_15h-16h_rightWrist.zip": "f43f8c9a6d075155c95826c0e9ed3304d523444d8080021b9db704aeb9eca1db",
+    "COPS-41_Day3_14h-15h_leftWrist.zip": "be6dffc9a171cd9e98032fc144242b6f1407c8530eaaed6fcd405ec751dedc99",
+    "COPS-41_Day3_14h-15h_rightWrist.zip": "b8a1fed6b4b9821bb9c913957bd4d118a89aae0a0e6acc73f078d5447bbd7bb2",
+    "COPS-41_Day5_10h-11h_leftWrist.zip": "e1e0d69d36ef028e2eb0c680d63709f0dad0ef4a9ecb1037bd0b9bf3111fe7b3",
+    "COPS-41_Day5_10h-11h_rightWrist.zip": "ecc4ad1dd2da4448f298d3e3cc85d0709da7cd45996fd9803ec5ba65e878de6c",
+    "COPS-41_Day6_10h-11h_leftWrist.zip": "72bc6ecfd7665f0be0329a26b925055420d8b24201e5edfc25a92f71f8d3b182",
+    "COPS-41_Day6_10h-11h_rightWrist.zip": "33fb44f93099df765e7e6499f0121b0b5c833142a516fe0c618884a2ec46c434",
+    "COPS-41_Day7_13h-14h_leftWrist.zip": "0bba30c5e4031682decf231b0bb25d7161aaa35ff61871df2291d8c4f8beab50",
+    "COPS-41_Day7_13h-14h_rightWrist.zip": "3e9dc09f25eb9937f7da8ee0644d887f25fc192a72d55d9897f5ba885c8749c0",
+    "COPS-41_UPDRS_OFF.csv": "7cdda0ee8ba724b9d0aeff3527921f6acd09a641f1b114addafd7c938a9e5ee6",
+    "COPS-41_UPDRS_ON.csv": "4eba7cbe2335efc71adda21c7767a1c2664cb0430e8615bdb954c1fb57c30288",
+    "COPS-41_symptomdiary.csv": "8479b298b3a11da24fc423afd002a417375e0cbf2569763785054a9ff6400a6b"
+  },
+  "COPS-42": {
+    "COPS-42_UPDRS_OFF.csv": "5ea4166c99bff9d509ad5aad147968c34b69678e3443e5944320165d4377e10a",
+    "COPS-42_UPDRS_ON.csv": "db124af3c2909a4683951fcb0c283d37d092867f748f74c53e4476b375365d30",
+    "COPS-42_symptomdiary.csv": "ebc4eb598c8e0517e9cf389c96907ab10d63581dac5211ac0eda51590302f52e"
+  },
+  "COPS-43": {
+    "COPS-43_UPDRS_OFF.csv": "b2db2c5e7ee32caefbc37797572887ead296deb765d71bd25792d8547616673f",
+    "COPS-43_UPDRS_ON.csv": "042147f127d9014db46ef54a22ff0da69f6648419b265cdcad282c56e0aab997",
+    "COPS-43_symptomdiary.csv": "74582df26e3474b101106c6d894858dd93c569804b627444011a608b7ef3d506"
+  },
+  "COPS-44": {
+    "COPS-44_UPDRS_OFF.csv": "028c3682535faf819de2a624174e3923502f36ffc11af74c7ef8fa607475bbc5",
+    "COPS-44_UPDRS_ON.csv": "76acb7422106bb5d196f2e305c219db3179ae84fec19908ff5bdf11d35bdf9fa",
+    "COPS-44_symptomdiary.csv": "7cf7570bacf21520728e0ebe713ae8fd4576fe6ba32695e93e8b811104b71557"
+  },
+  "COPS-45": {
+    "COPS-45_Day1_05h-06h_leftWrist.zip": "beaadf0877c702ba1903e313604e86d0c87af6d04e1515fd93839674ff410628",
+    "COPS-45_Day1_05h-06h_rightWrist.zip": "7d599689ebe4b41abb3a670916b485dd144dbe73bcffa7b2a8205e11bdfe2647",
+    "COPS-45_Day5_10h-11h_leftWrist.zip": "01dabef0468fb333cf9ead17fa375d1195105bcd29d2df7608fad054c42ab58b",
+    "COPS-45_Day5_10h-11h_rightWrist.zip": "af02cdaff8d651429512330ed766529ce4afc3c29a9d51cd85a0108fa8aa0af8",
+    "COPS-45_Day7_16h-17h_leftWrist.zip": "0bce802217b3070e43fd6e40a43b29aae6bdefef8229070bf9b420e407445e4e",
+    "COPS-45_Day7_16h-17h_rightWrist.zip": "2dc27b018420e3b6f150a6f1927484a29858950dd6af9bbd72881e55e99f46bf",
+    "COPS-45_UPDRS_OFF.csv": "27ac06a4e1aab5e61cfb2c3b71e1848455e473d4e39b800c83a8ce60fcceef47",
+    "COPS-45_UPDRS_ON.csv": "51fe49776786ced9898520846aa3475b8ee030ebeb174aa710359ff8ed2c7df3",
+    "COPS-45_symptomdiary.csv": "88376ca81478c41c72747dca709759c4a36a570fd2c3072d4a1255b6d8e36130"
+  },
+  "COPS-46": {
+    "COPS-46_Day0_18h-19h_leftWrist.zip": "f52dbdcf8fd0981d223d6e6304729e10f914f471d13e6fb04be0d4d84ca5b4c1",
+    "COPS-46_Day0_18h-19h_rightWrist.zip": "1bf6c505523a6c309f9b8cc766d4834929834a5bf505089bbe56389429f9295a",
+    "COPS-46_Day1_09h-10h_leftWrist.zip": "d3cade1dd6932f588847eae281fa4b9f8754c5cb2e98760a5990f2e4fc0012ae",
+    "COPS-46_Day1_09h-10h_rightWrist.zip": "6173f373e6c31c8bb4b7d5033b9a690de93f3b5e43a1fa4339c363d601ae94b1",
+    "COPS-46_Day2_07h-08h_leftWrist.zip": "1c263d0aa61ec9ffedb79716cf5be7feaddd37fc405c36c7cb87e46f29cf574b",
+    "COPS-46_Day2_07h-08h_rightWrist.zip": "6fe86064fa37eaa3cfd766ec91774881424b2c80242df0284655c48fc294218d",
+    "COPS-46_UPDRS_OFF.csv": "a039a90675735c540e09ba132fc5dc915adfedae68ca0997cc3aa48be2b05e50",
+    "COPS-46_UPDRS_ON.csv": "7737984b87d0a1b9d2eb5e4dad1d0f05233c2369eb681ede20bb62a61bcbe39a",
+    "COPS-46_symptomdiary.csv": "14db462f4cfcb8231c6efa4163213cc248916f00f0a6a58d7fafe8c987cb38e7"
+  },
+  "COPS-47": {
+    "COPS-47_UPDRS_OFF.csv": "794af90b9e5b2ec23face2285a40a602dfb7a7f409a4b498ad14cafe1c03d4fe",
+    "COPS-47_UPDRS_ON.csv": "06b95a8b3c92ea34014f5ba5eaf93894d1fd5c52f6414689dd94ba0030296f89",
+    "COPS-47_symptomdiary.csv": "9f3897eebd963454972525c87a91719575b79a165164562a79d2b76d5e2ef4de"
+  },
+  "COPS-48": {
+    "COPS-48_Day0_18h-19h_leftWrist.zip": "fc860f737587c82758d2573f511afa721fcfad6350b471a67e2369e6352155c5",
+    "COPS-48_Day0_18h-19h_rightWrist.zip": "da4227ebdfaff960db36dbb7297dd10bb2f57b87a8f10489377bb8f6cbe97538",
+    "COPS-48_Day1_18h-19h_leftWrist.zip": "d0897f3b805d2bf740fccb80f7cb426c7077c5924a46726b8c24c7ffb4da1ed6",
+    "COPS-48_Day1_18h-19h_rightWrist.zip": "70745a72ec9a22efce70216671289697b558d4c6b8c6ee32be5e2490f07d7167",
+    "COPS-48_Day3_08h-09h_leftWrist.zip": "a072b43c1f16c6da327a5fd9f2db0c1d73740b2ecda9e557c89b016b8f634e12",
+    "COPS-48_Day3_08h-09h_rightWrist.zip": "93d03e00c1591b58692c3e29cf2674bc4fe0922060ee46188d43bafae4ece2c5",
+    "COPS-48_Day6_10h-11h_leftWrist.zip": "1dfb3663867b56a826bcbd7c20b97c0b71fe0a9e0e717a9abbcaac3e4e9a2d2e",
+    "COPS-48_Day6_10h-11h_rightWrist.zip": "bf4d9f4ea0c79dada245539b9094b493f4c3831f38791b5bffebc284f9e21fa9",
+    "COPS-48_UPDRS_OFF.csv": "69f2911c00ce4e626a0ac6c3f62a9ee2a88827d937db8795f378d9aa87c41e73",
+    "COPS-48_UPDRS_ON.csv": "d9903aa1363038f2b60c27bea4077564d643dacbbf7f71e8f8d3411240b9b0f6",
+    "COPS-48_symptomdiary.csv": "103943af0a215b0947b92e15023882c3dfb8e152041002176afbdb034ac6dc40"
+  },
+  "COPS-49": {
+    "COPS-49_UPDRS_OFF.csv": "ddd56120f17b0fa79c6a0b602064ec2d36c696b9c063b59ad28e906a1d923eaf",
+    "COPS-49_UPDRS_ON.csv": "72984280cff7ee9315b978f42af34f32b641153073ac0f4eb23c20d4586bd3f8",
+    "COPS-49_symptomdiary.csv": "f6d5336b544f151e4820b0dcdcb636d01e098790fed632585e373f39250afccf"
+  },
+  "COPS-5": {
+    "COPS-5_Day0_20h-21h_leftWrist.zip": "885b47e29f5c42ee7b8ff55e725571e337b55504cb0864d87fea36eda1f3f472",
+    "COPS-5_Day0_20h-21h_rightWrist.zip": "cdcd1cc6fc4b8f0d6c4f4367be1619162a7219bb7b195be9c1b54997df142dbe",
+    "COPS-5_Day1_17h-18h_leftWrist.zip": "d736b27c4a84c4d926e89a89d5d40f844a732444f460a124c53fbd3a78d724f0",
+    "COPS-5_Day1_17h-18h_rightWrist.zip": "ca2cf17a5e664b42cb90f7767c386ac2d44d50ae06f643518ff2d9852b5d26b9",
+    "COPS-5_Day2_17h-18h_leftWrist.zip": "4efc59464385b3fa7e2355fead706197c24b272ea09215e39b68c2eb095096f8",
+    "COPS-5_Day2_17h-18h_rightWrist.zip": "604e643df15d54000e2f4f49bc262d789f54ba4e676a861465780f74d2cc697b",
+    "COPS-5_Day4_08h-09h_leftWrist.zip": "0c0006292c3a516f5103ed57ff3a0259229449e7e10c0527c682d2bc064ab7e0",
+    "COPS-5_Day4_08h-09h_rightWrist.zip": "97b26906620f625c3e4acb1994fe58f4a534006e2b498dd08e1635f010a65fdb",
+    "COPS-5_Day7_07h-08h_leftWrist.zip": "1e1df2012673222a2108b1cfb9619084a76858a918ebaa5f50a340712b4c8856",
+    "COPS-5_Day7_07h-08h_rightWrist.zip": "e55216893510ada81e9864ef02778d92121e6561b067ec8e73409011da9bb274",
+    "COPS-5_UPDRS_OFF.csv": "fe621c8f33e35cf6dab65fb6e340ae60b9e3a19dd6c4375b04e35d5ad0b48ac1",
+    "COPS-5_UPDRS_ON.csv": "655634a96495c931fa6a9f036ab91247f7ed673eccb2293348c486767264bba0",
+    "COPS-5_symptomdiary.csv": "1d0e97fd77bd22d08e878c581f1e4b6e0c752b685b6b37c60f047f1d47901534"
+  },
+  "COPS-50": {
+    "COPS-50_UPDRS_OFF.csv": "71d8ce7e6b6fbb01a43ffd6a4a17230953069cd2c707750cd46e3e9736aee014",
+    "COPS-50_UPDRS_ON.csv": "4103ab9407244fee356123ebd11e24dd0112c90101082a26ec9e06135865033c",
+    "COPS-50_symptomdiary.csv": "b4bcc62000f9f1277ce0bcae871d591d9d6ea28afacbed2e6d0c6c0b0f6ea12a"
+  },
+  "COPS-51": {
+    "COPS-51_symptomdiary.csv": "1c4035b2a9d60ef9272ff2099dd1f36e93f4d451eee0729dbf5854b0b070436a"
+  },
+  "COPS-52": {
+    "COPS-52_UPDRS_OFF.csv": "388bacd18e77f3a5f4a7badfbfb0ae6a422afd3d669a8ba5434b1542e3ece12b",
+    "COPS-52_UPDRS_ON.csv": "9cc262b715709dcaf25391919d9557a25d1e3b35bc1a84d3e3639945671e486b",
+    "COPS-52_symptomdiary.csv": "d74c2e65cbf5383767c98995186869f7be3435a5bbb811951a3a06bd8eca9749"
+  },
+  "COPS-53": {
+    "COPS-53_UPDRS_OFF.csv": "da7fb5b9829c6c3cbd06bb111427be582baceda589b0395d76502590d511b497",
+    "COPS-53_UPDRS_ON.csv": "4548eebc6b8d7e4d672dd3141756e5d604afa8de5381fb1076afc40fa4ee736f",
+    "COPS-53_symptomdiary.csv": "1ea5b5d21d569395eec3b1fca069a31cacc00f925af23b545c2546a775a21dd2"
+  },
+  "COPS-54": {
+    "COPS-54_UPDRS_OFF.csv": "028c950f0b1255c0ecccd278c09e5e20fe4b995082c978a7c8bfe85dbe794a16",
+    "COPS-54_UPDRS_ON.csv": "ca421fe513b587fecf2cef6b8c805732b2372ac3486aea4a691f4011f658f9fb",
+    "COPS-54_symptomdiary.csv": "e777344ee588cb6fadccb0aa220dd29e1a034880151d45d294567b86c8c990c0"
+  },
+  "COPS-55": {
+    "COPS-55_UPDRS_OFF.csv": "0baa03315eb5ec7a904d465ebd3c08260ec6d70ccee9ca9131e602b52a7a66de",
+    "COPS-55_UPDRS_ON.csv": "a6c7242aea551211a0047bee0899cd2c3bbccc2f02d03e7d771588b9324dc183",
+    "COPS-55_symptomdiary.csv": "8349f2c3edf84b235a6434261b04f56609e981d8c6974a741b3b3ade9429b874"
+  },
+  "COPS-56": {
+    "COPS-56_UPDRS_OFF.csv": "ada801d63e7a77738c5180dae6f9093ce3e6520d71533b047d24729ea61b74be",
+    "COPS-56_UPDRS_ON.csv": "b94a4af04289e61fd0801b29bdddaa912af2e70842558402e4b5b7961e75b345",
+    "COPS-56_symptomdiary.csv": "5744768b87b94404c9ab1617bc5f01ed87296c634b71574304a957a8c1c206dc"
+  },
+  "COPS-57": {
+    "COPS-57_Day1_08h-09h_leftWrist.zip": "b65cdd7ed84a9ce5b23e5e438bdc2e0f85e3090febdfad3b14f3d48ef10b0fe8",
+    "COPS-57_Day1_08h-09h_rightWrist.zip": "626e88eb57ed08a580e56b68e28f96c6d9cf5d3919750f11085635ce5654f806",
+    "COPS-57_Day1_11h-12h_leftWrist.zip": "6f5c301a9336b26ea2ac9cbccffc7d0200187955a99b5b39dcba3d3162a22a14",
+    "COPS-57_Day1_11h-12h_rightWrist.zip": "e1a8c8fc10d9806ecd7d76ccc8b1233fa0ecd5c2c7de442aa9285ba056ab21e5",
+    "COPS-57_Day2_11h-12h_leftWrist.zip": "214399002d8ceb5cf54a07a4362e4d15980e07097b817c5c032c9cc9a8203d61",
+    "COPS-57_Day2_11h-12h_rightWrist.zip": "fb88deb2acff18117608967b97b2bb61081747b13bf4371e6c9a2c9227fa981e",
+    "COPS-57_Day3_17h-18h_leftWrist.zip": "04254a5c720d766a436cd170862c526ace811ddc48cd7e5383034e07d0add7d8",
+    "COPS-57_Day3_17h-18h_rightWrist.zip": "6ee029a4288fb2fefe8aae976112bd62ea19b13d6e902c670d915a8e90c0aa4d",
+    "COPS-57_Day4_07h-08h_leftWrist.zip": "67f94cc689760f796b0cd56f9b8ed012570c2c331310d2d2762ec6d143d553f0",
+    "COPS-57_Day4_07h-08h_rightWrist.zip": "f9e28ea57480f7465a5952924b6e375e8e18290ad700118fef293f6f81fc9cea",
+    "COPS-57_UPDRS_OFF.csv": "40b5744f9a40c63111398b28cde11f574ba717fff256d182b06bfc65d5b89204",
+    "COPS-57_UPDRS_ON.csv": "a7d1e7df4b44ce1deb4a6900d9471f92e85ae543d823a7f7532131376beb070c",
+    "COPS-57_symptomdiary.csv": "e9df747a75d2a1b1630ff8040a7dbe3d6583e1638d07ebd7e934e7f6577a2add"
+  },
+  "COPS-58": {
+    "COPS-58_UPDRS_OFF.csv": "db44eac237b0c7f094672a07f789712ab5e72e044536db0bd45c77042f555cff",
+    "COPS-58_UPDRS_ON.csv": "5a97ba93259c0b7e8f13860aab745154e92b9afc88f1f2f20f80da4237c406c6",
+    "COPS-58_symptomdiary.csv": "ba0993129967213a593ff04e2bd23c5bf854b18b80966ef1b3a08c4100e2f84c"
+  },
+  "COPS-59": {
+    "COPS-59_Day0_18h-19h_leftWrist.zip": "c725a48146126f9f44d8b7fed699b0f37944c6b2a2912d6fe00bae55d16dc613",
+    "COPS-59_Day0_18h-19h_rightWrist.zip": "83cf72a6e3f680fb004769f3cd212575fe1759829ceb7fefa5fb99320b0bd2e3",
+    "COPS-59_Day0_19h-20h_leftWrist.zip": "94031b56b23ca177a0acd3c1ea4ee4b21bfa0a47e907931e0a95d032834608fd",
+    "COPS-59_Day0_19h-20h_rightWrist.zip": "bb4ccde113ee1cfc0fb5634118aa40545c72d5c08edbbc52de1bd108a5b94012",
+    "COPS-59_Day1_19h-20h_leftWrist.zip": "857bc773779955c3b125b44d2b4a07479c5c7359d4b748f7c404779c3410bc4b",
+    "COPS-59_Day1_19h-20h_rightWrist.zip": "820487009e34f80b2113d195017b3a032220c6c2f0fb49fd26703667fae34e71",
+    "COPS-59_Day4_10h-11h_leftWrist.zip": "b7fce2566082cab343444e1f6d94a9f6e820a61a153ef078845348a4cec73a6e",
+    "COPS-59_Day4_10h-11h_rightWrist.zip": "2eb3e140649fcbcc5b276b386cb92c0e58afc4948eede9d9086e6bf1d846db51",
+    "COPS-59_Day7_16h-17h_leftWrist.zip": "1358753c4b010daf88da73fab85d2885a7e279e90b18312badedb8061f19d124",
+    "COPS-59_Day7_16h-17h_rightWrist.zip": "b9b4a1852428e474ad66ced4f86bd062a2aea1a1e998ad81597e3caa0c30fc6d",
+    "COPS-59_UPDRS_OFF.csv": "008baa0a1ab3dd547120039c65330659f3589392edffb70890b3cbc97bf3be38",
+    "COPS-59_UPDRS_ON.csv": "af069d20c220aa3c49e0df9be6af7ab7d9337cded1fcc889a3d33f37d91eae2e",
+    "COPS-59_symptomdiary.csv": "a0ec4c3b7a0b677a4947898f7bdf6f1d6d3664d356d262852481406f5b0d5c27"
+  },
+  "COPS-6": {
+    "COPS-6_UPDRS_OFF.csv": "504d708225fdeefe4fc31f021f2caef42144459e90e75a07d706e89bbb2afb34",
+    "COPS-6_UPDRS_ON.csv": "d75263fb3b8b046579c0564f26d7dec058baee1c0f770e3422853fb667fdc53b",
+    "COPS-6_symptomdiary.csv": "5099619aa4bfc20f6094e778711fb63e1c690dc61e4dd6c7b6c2556e3510a2d7"
+  },
+  "COPS-60": {
+    "COPS-60_UPDRS_OFF.csv": "15f7780409f8cd8979429ef21d089c6ef057189cd14583f707dacbe5df155d8a",
+    "COPS-60_UPDRS_ON.csv": "81c18e56fcddda4040f75fb2d652375404c72f338ec188a3c43df48ecfa66306",
+    "COPS-60_symptomdiary.csv": "bdc12a6b50a7d7432e90a240b6a6fbc149b217157349e297d6ca3f8436102d37"
+  },
+  "COPS-61": {
+    "COPS-61_Day1_05h-06h_leftWrist.zip": "4c71e00ef801634740b36124a5d34030f779fc9e5cd827727328d2d947d10c43",
+    "COPS-61_Day1_05h-06h_rightWrist.zip": "d7dd1b990b549d0bc4fa93033a126db99e2679f605c9bb4a741065338bf8e512",
+    "COPS-61_Day2_17h-18h_leftWrist.zip": "de6754f717ee8211634e022eb9cfdb657b1eedfd0aa7d5ebeb2d0e9379e19320",
+    "COPS-61_Day2_17h-18h_rightWrist.zip": "2a6f7dff0ad71189d660af077fa3ff5d0863cbf5b0beb77801e8ebd6c650dd23",
+    "COPS-61_Day5_08h-09h_leftWrist.zip": "85e4ccc78407885a604c08f194fb67fe7b409c31131f65b452923a4bc57eb817",
+    "COPS-61_Day5_08h-09h_rightWrist.zip": "0be182433ee2d85a87f773bae40545850d579d101e5618019ccede9b13f09396",
+    "COPS-61_Day7_08h-09h_leftWrist.zip": "ddc576f091f6f1f4f71826c0d01d45e9a0460af43bb28582ae84cde3f67c4d9d",
+    "COPS-61_Day7_08h-09h_rightWrist.zip": "0584218a77d31ee2eeb180da5f4d869b5fe74e218167863aa6bd7c1bfea44b1d",
+    "COPS-61_Day7_11h-12h_leftWrist.zip": "73bf78c655116370bc304606cbce1adc28499d50439846aea5d9d2c03c26b437",
+    "COPS-61_Day7_11h-12h_rightWrist.zip": "0b21b850ae0dcd706fc91bcd050254f3b222b552a8b4907491f60ad0df01f39f",
+    "COPS-61_UPDRS_OFF.csv": "d47c0c4098d99d1c247aac2c881ff110905926475b0cd1cc92f7e6dd49d2f02f",
+    "COPS-61_UPDRS_ON.csv": "9fd0050f3133a8bc07eb609576767d857bf948d96c08d5ad0ed8d81f04f7ddb1",
+    "COPS-61_symptomdiary.csv": "75b4fc4b8b9de15ecf39dec10e8ec0534a342cd6c9726c342294d9e402ab11f5"
+  },
+  "COPS-62": {
+    "COPS-62_UPDRS_OFF.csv": "c8c231ec112912a43ee682031ef93911ee4d5b44b06dfc3bc332f46492da73d6",
+    "COPS-62_UPDRS_ON.csv": "df371bc58d40c822fafee2001e3ddfa25a0360412aa0927b74d4a0fc6918b1b9",
+    "COPS-62_symptomdiary.csv": "362695112ce7b39181006fabffadd1ae334c0555819193c5bbd4e6e54efba1eb"
+  },
+  "COPS-63": {
+    "COPS-63_UPDRS_OFF.csv": "7c4991dace2cc1ee49ba4f458a9f5ed8694e7e23f2446d75b373f4cc6b2bcaf3",
+    "COPS-63_UPDRS_ON.csv": "14d3f647b7d9a88618fafdf6b87576009aa9760eeb97281a62d09bb00cb867f7",
+    "COPS-63_symptomdiary.csv": "304df86d80896463b8561607b9a8d78647e47131070c2f2add1c809d4b0e699e"
+  },
+  "COPS-64": {
+    "COPS-64_UPDRS_OFF.csv": "da816a5998d6773ee9f3ed8a646a0120eb993457f9645cbfdbd8bebf55185651",
+    "COPS-64_UPDRS_ON.csv": "f63b7f66fa6bdfa78d874df7078534f106a402140c68ff533e81e7b14287a498",
+    "COPS-64_symptomdiary.csv": "1169ea5ce42eda925a04391794e8f4429a0f56c70023747541519d2f3fec8797"
+  },
+  "COPS-65": {
+    "COPS-65_UPDRS_OFF.csv": "05f9f3d2c9ae064dfec2b3635701df32709b5e1af52e9a14ba7ed06c65a8238b",
+    "COPS-65_UPDRS_ON.csv": "57fb34ed5c0a9492bb6df82e6a7de172af0e14f90cba22ab6670c241a64dc26b",
+    "COPS-65_symptomdiary.csv": "fa6c63788efbc8d1ca6824e3efc06bc3cb9231fa7350976c9566ab70100a5dde"
+  },
+  "COPS-66": {
+    "COPS-66_Day0_15h-16h_leftWrist.zip": "977ebd4b82fda6b87c7641a3df191a8b7f698e13ee264cdaeba3276cda8a8fcf",
+    "COPS-66_Day0_15h-16h_rightWrist.zip": "34a208a54a059b7c9f943be9c579b73cbf94c28e17675d5048d6aee2788eb5bb",
+    "COPS-66_Day2_07h-08h_leftWrist.zip": "7f8eb52a82ae3f7710abfe4bc712813374bc641db89e68fce774c8f56e64d7c1",
+    "COPS-66_Day2_07h-08h_rightWrist.zip": "efdeb221cb1b746dc36ac9bd47d0780947bb818dcbffe1be34b46d3641d7a2f8",
+    "COPS-66_Day2_20h-21h_leftWrist.zip": "a29316bef1bfb0dd94ed1129eec8026cd3da6fbf08a8833d918fcdf15fe2d889",
+    "COPS-66_Day2_20h-21h_rightWrist.zip": "149352952697e6c0feaf9c71f48b97b31957d05d94f74babd10e91d11a2a8170",
+    "COPS-66_Day3_07h-08h_leftWrist.zip": "11320a3266bb08d7316c6358b890735418a166d8b75b18eb2595a7751208db98",
+    "COPS-66_Day3_07h-08h_rightWrist.zip": "e561f4850be5286b2b28b979a2040ffd6f701a5e4632221f49e62c43a8f3f4d5",
+    "COPS-66_Day7_14h-15h_leftWrist.zip": "286c0e1d345aebbffd66503fa793daf00db88ad85da0327750e4b71cf7eca194",
+    "COPS-66_Day7_14h-15h_rightWrist.zip": "420fbd722e5478951fae567296e136772d7e6df2d5359598d7723868b9ead6f3",
+    "COPS-66_UPDRS_OFF.csv": "631ea9ad7b7a7ffdb2a53f4db584856429504334d5e9050fb5fb831ac3c57857",
+    "COPS-66_UPDRS_ON.csv": "c28febdca70ab56a46a7c216331bfcc1b556b3fa467bebcfede8ee5a480a3cdd",
+    "COPS-66_symptomdiary.csv": "2ae27ea7deb01a91ec2d0529bf18d6f801c3c51f307e671b173e6b8ab01a2d78"
+  },
+  "COPS-7": {
+    "COPS-7_UPDRS_OFF.csv": "670302fdefdb1c404182f455084a0e62fede1e640e2d47a2d61e71533c5fafff",
+    "COPS-7_UPDRS_ON.csv": "5aa51bd980e9510177a28dab3c77b0458f2419407b4fefeb6e1c92220f766abf",
+    "COPS-7_symptomdiary.csv": "eda8097f027aec000b07132eb808dd6ef09b4da750afdf40fd565848d386262b"
+  },
+  "COPS-8": {
+    "COPS-8_UPDRS_OFF.csv": "5ebba64ca24af0af94f8e809ac03966eb2bef9b2dbfa1a96e0cfac502dcdb9ed",
+    "COPS-8_UPDRS_ON.csv": "48d2165dba222b6bdfe9d210f38d6580245a7f71559f8713bb49368e67cb6bbc",
+    "COPS-8_symptomdiary.csv": "38429d821a67e4910c8679a01c1621bd1e1fc6c3051624f8f75fb69fdc07c0d6"
+  },
+  "COPS-9": {
+    "COPS-9_UPDRS_OFF.csv": "fa504dc61ad61df950ffc1dc35079aae6f3e541ad5bf47f632132dc5d76f7da1",
+    "COPS-9_UPDRS_ON.csv": "24cf62f93c30b37e734a819e09238e2af67f6fc6c4f3ff04e357182eb91e02d6",
+    "COPS-9_symptomdiary.csv": "e5a867fcbae0148b092694650d170267bdf0782594314bc271e3729f5f8b2495"
+  }
+}

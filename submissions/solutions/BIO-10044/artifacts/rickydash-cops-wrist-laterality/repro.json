@@ -1,0 +1,586 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10044",
+  "title": "Clinical side agreement of bilateral wrist tremor during everyday monitoring in the COPS cohort",
+  "entrypoint": {
+    "script": "analysis.py",
+    "command": "OPENBLAS_NUM_THREADS=1 python analysis.py --cache /tmp/cops-laterality-cache --output replay.json && OPENBLAS_NUM_THREADS=1 python verify.py --cache /tmp/cops-laterality-cache --result replay.json && cmp result.json replay.json"
+  },
+  "environment": {
+    "python": "3.12.14",
+    "requirements": "requirements.txt",
+    "hardware": "CPU"
+  },
+  "random_seed": 10044,
+  "deterministic_notes": "Clinical and diary selection precedes wrist processing. Versioned byte ranges, 366 member hashes, complete aligned 5-minute windows, 10,000 whole-participant resamples and a micro-log2 bilateral signal digest. A separate SQL selection and analog filter implementation reproduce selection, signal and inference. The catalog records the OSF SHA-256 of the complete ZIPs and members.json records local hashes of every file used.",
+  "datasets": [
+    {
+      "name": "COPS participant archive COPS-1.zip",
+      "url": "https://osf.io/download/np9yt/?version=1",
+      "sha256": "272284a09b58e51b7c8957ab7b727ddc45d45c208f6cc52e486a977f35c0ef3f",
+      "license": "CC BY 4.0",
+      "version": "OSF 5xvwn, individual ZIP version 1"
+    },
+    {
+      "name": "COPS participant archive COPS-2.zip",
+      "url": "https://osf.io/download/fj6u7/?version=1",
+      "sha256": "6b2656521eec838e335405243a2bb442b0e65f77dda87184769a75beb02daddc",
+      "license": "CC BY 4.0",
+      "version": "OSF 5xvwn, individual ZIP version 1"
+    },
+    {
+      "name": "COPS participant archive COPS-3.zip",
+      "url": "https://osf.io/download/7nrbt/?version=1",
+      "sha256": "ff52f0b5cd5dea3debcecf6204b8ce7ba825fece101c9a1c1714a8f24345998b",
+      "license": "CC BY 4.0",
+      "version": "OSF 5xvwn, individual ZIP version 1"
+    },
+    {
+      "name": "COPS participant archive COPS-4.zip",
+      "url": "https://osf.io/download/97hkb/?version=1",
+      "sha256": "404f382a14b99fe5a23b98169346585750a98109533a4cbb842983f2a90da70a",
+      "license": "CC BY 4.0",
+      "version": "OSF 5xvwn, individual ZIP version 1"
+    },
+    {
+      "name": "COPS participant archive COPS-5.zip",
+      "url": "https://osf.io/download/erx5y/?version=1",
+      "sha256": "e49bbdc9e6ca9fbb18142e88b5b245aa45c95f58abeb52d3bc5d99aa77a90ace",
+      "license": "CC BY 4.0",
+      "version": "OSF 5xvwn, individual ZIP version 1"
+    },
+    {
+      "name": "COPS participant archive COPS-6.zip",
+      "url": "https://osf.io/download/3rbpv/?version=1",
+      "sha256": "697f558e1981a382fe2b84041476b9219db8ed6410c3dcfe161b1088120ee835",
+      "license": "CC BY 4.0",
+      "version": "OSF 5xvwn, individual ZIP version 1"
+    },
+    {
+      "name": "COPS participant archive COPS-7.zip",
+      "url": "https://osf.io/download/zpwna/?version=1",
+      "sha256": "ff35248942e954f2957e143493230116ea25b4d976e4ea31f9a67d4384d605f4",
+      "license": "CC BY 4.0",
+      "version": "OSF 5xvwn, individual ZIP version 1"
+    },
+    {
+      "name": "COPS participant archive COPS-8.zip",
+      "url": "https://osf.io/download/thzkb/?version=1",
+      "sha256": "692ebad22e0442f08697cb5f721985739c23d20958bbe073eecf4f8372c2972a",
+      "license": "CC BY 4.0",
+      "version": "OSF 5xvwn, individual ZIP version 1"
+    },
+    {
+      "name": "COPS participant archive COPS-9.zip",
+      "url": "https://osf.io/download/68b15c3e07110bdae3f99083/?version=1",
+      "sha256": "ee948cfb438b077c8401a31206e413b6d1995eee4471275bce77f2c4e7e8d2f7",
+      "license": "CC BY 4.0",
+      "version": "OSF 5xvwn, individual ZIP version 1"
+    },
+    {
+      "name": "COPS participant archive COPS-10.zip",
+      "url": "https://osf.io/download/936nf/?version=1",
+      "sha256": "88e0ced372c5d4039c4e1322f9d8c81bf49f8a6091b1722bbfe0dbd5ab09c214",
+      "license": "CC BY 4.0",
+      "version": "OSF 5xvwn, individual ZIP version 1"
+    },
+    {
+      "name": "COPS participant archive COPS-11.zip",
+      "url": "https://osf.io/download/an4dy/?version=1",
+      "sha256": "dfd7e21fcd26ce262e413074daf94d1039a30e950582b5eadfb595abddce14b7",
+      "license": "CC BY 4.0",
+      "version": "OSF 5xvwn, individual ZIP version 1"
+    },
+    {
+      "name": "COPS participant archive COPS-12.zip",
+      "url": "https://osf.io/download/d74us/?version=1",
+      "sha256": "cc33c1566a7cdb3d3bedbe11a15e5e0c6b421edce3d2589384063da354d21ad1",
+      "license": "CC BY 4.0",
+      "version": "OSF 5xvwn, individual ZIP version 1"
+    },
+    {
+      "name": "COPS participant archive COPS-13.zip",
+      "url": "https://osf.io/download/krpqm/?version=1",
+      "sha256": "dced6534e7ff52f752606d18fff06ac2c7576d64549a4da778af0f6f70acb19e",
+      "license": "CC BY 4.0",
+      "version": "OSF 5xvwn, individual ZIP version 1"
+    },
+    {
+      "name": "COPS participant archive COPS-14.zip",
+      "url": "https://osf.io/download/kxftv/?version=1",
+      "sha256": "39ec40b2755b7c1b77905fcd4dbb22f59ba8bef2c739eec1c926a0db0f6fef2c",
+      "license": "CC BY 4.0",
+      "version": "OSF 5xvwn, individual ZIP version 1"
+    },
+    {
+      "name": "COPS participant archive COPS-15.zip",
+      "url": "https://osf.io/download/5wteg/?version=1",
+      "sha256": "95489ad63d3d7c0b473876c1f46a6440deddeb99c16aae7d7d96b9dd0389d951",
+      "license": "CC BY 4.0",
+      "version": "OSF 5xvwn, individual ZIP version 1"
+    },
+    {
+      "name": "COPS participant archive COPS-16.zip",
+      "url": "https://osf.io/download/df2gu/?version=1",
+      "sha256": "7eb893fbae4345366b17c3eb5f78dc18bd0bcde2d6c04dff47f41e7292f92cdc",
+      "license": "CC BY 4.0",
+      "version": "OSF 5xvwn, individual ZIP version 1"
+    },
+    {
+      "name": "COPS participant archive COPS-17.zip",
+      "url": "https://osf.io/download/tqjum/?version=1",
+      "sha256": "bc7b797754c6415228af9967501354674239b2f6f19cf1828a169e7f6e2e9068",
+      "license": "CC BY 4.0",
+      "version": "OSF 5xvwn, individual ZIP version 1"
+    },
+    {
+      "name": "COPS participant archive COPS-18.zip",
+      "url": "https://osf.io/download/2jtcs/?version=1",
+      "sha256": "58f994ecdea07b83f4e0475ee35b486a3563bcfbe375d539c2db4480a741637b",
+      "license": "CC BY 4.0",
+      "version": "OSF 5xvwn, individual ZIP version 1"
+    },
+    {
+      "name": "COPS participant archive COPS-19.zip",
+      "url": "https://osf.io/download/68b1606da7ace416aa05e344/?version=1",
+      "sha256": "b05fb41f938b47158abcd71d0eefced9f4fd4011bd051104f98b726077c91443",
+      "license": "CC BY 4.0",
+      "version": "OSF 5xvwn, individual ZIP version 1"
+    },
+    {
+      "name": "COPS participant archive COPS-20.zip",
+      "url": "https://osf.io/download/68b160dfa7ace416aa05e36e/?version=1",
+      "sha256": "ec4e5e049e63d6a835bde29fc5ebb34c677a939a81b9c7b797c06520f1e8eff6",
+      "license": "CC BY 4.0",
+      "version": "OSF 5xvwn, individual ZIP version 1"
+    },
+    {
+      "name": "COPS participant archive COPS-21.zip",
+      "url": "https://osf.io/download/3xjpm/?version=1",
+      "sha256": "0debb04d787d72febe9228076015262470a0316a1b8930b55de47d5e1be2c70b",
+      "license": "CC BY 4.0",
+      "version": "OSF 5xvwn, individual ZIP version 1"
+    },
+    {
+      "name": "COPS participant archive COPS-22.zip",
+      "url": "https://osf.io/download/68b161dbee0bc64e7b3220ea/?version=1",
+      "sha256": "fd0f0f0ee8b2822f8506c211ead4d09c481930f7f976e9813fda3d67f914bdfa",
+      "license": "CC BY 4.0",
+      "version": "OSF 5xvwn, individual ZIP version 1"
+    },
+    {
+      "name": "COPS participant archive COPS-23.zip",
+      "url": "https://osf.io/download/ak5du/?version=1",
+      "sha256": "8d6e5e00db4452f5bc13bd8e6042eac8a551a4145e27c053c132465d755dcc47",
+      "license": "CC BY 4.0",
+      "version": "OSF 5xvwn, individual ZIP version 1"
+    },
+    {
+      "name": "COPS participant archive COPS-24.zip",
+      "url": "https://osf.io/download/xvmc9/?version=1",
+      "sha256": "c5b4e5966775e9aedfd4c2dc1a7929d0f19538290d33145565d2b366dc66c21f",
+      "license": "CC BY 4.0",
+      "version": "OSF 5xvwn, individual ZIP version 1"
+    },
+    {
+      "name": "COPS participant archive COPS-25.zip",
+      "url": "https://osf.io/download/53jwy/?version=1",
+      "sha256": "b043f2c079a1cd264c086cdcccea11564b60b44f35cf40c2494c58a07d35c7a2",
+      "license": "CC BY 4.0",
+      "version": "OSF 5xvwn, individual ZIP version 1"
+    },
+    {
+      "name": "COPS participant archive COPS-26.zip",
+      "url": "https://osf.io/download/68b1632c42a4b3059df98eeb/?version=1",
+      "sha256": "09fd11d58d7d6e95d29c9bbc747acc2da62a85e2fb2f59e7adab961394b58f6e",
+      "license": "CC BY 4.0",
+      "version": "OSF 5xvwn, individual ZIP version 1"
+    },
+    {
+      "name": "COPS participant archive COPS-27.zip",
+      "url": "https://osf.io/download/68b1639ba7ace416aa05e466/?version=1",
+      "sha256": "2c5b2a76538f0ccbb5e87c001d2ae43696b1e3f8da5d46514158e4d8c5c627a0",
+      "license": "CC BY 4.0",
+      "version": "OSF 5xvwn, individual ZIP version 1"
+    },
+    {
+      "name": "COPS participant archive COPS-28.zip",
+      "url": "https://osf.io/download/fm2uj/?version=1",
+      "sha256": "1f7e4bd1405fbf8a56b7130f69e172064bb6dbc68715028f20e02815f9cfbc93",
+      "license": "CC BY 4.0",
+      "version": "OSF 5xvwn, individual ZIP version 1"
+    },
+    {
+      "name": "COPS participant archive COPS-29.zip",
+      "url": "https://osf.io/download/9frv4/?version=1",
+      "sha256": "d21f0eaee02a9ca3135e6a0697fbee0b1bfd72045869b2927d38d9b332562326",
+      "license": "CC BY 4.0",
+      "version": "OSF 5xvwn, individual ZIP version 1"
+    },
+    {
+      "name": "COPS participant archive COPS-30.zip",
+      "url": "https://osf.io/download/68b164f22a0f6d34cb780a8d/?version=1",
+      "sha256": "eafd6032dd6b5220063bc4f978d5aa812a78173e363fe9571de44f6c4543ddbf",
+      "license": "CC BY 4.0",
+      "version": "OSF 5xvwn, individual ZIP version 1"
+    },
+    {
+      "name": "COPS participant archive COPS-31.zip",
+      "url": "https://osf.io/download/65r4m/?version=1",
+      "sha256": "a04464db1328c93303f200492678be8b6d49a37e98c226695b9ba74994d812eb",
+      "license": "CC BY 4.0",
+      "version": "OSF 5xvwn, individual ZIP version 1"
+    },
+    {
+      "name": "COPS participant archive COPS-32.zip",
+      "url": "https://osf.io/download/x953s/?version=1",
+      "sha256": "970f5ca52eb133da9b5b78f3f6a62b5aa8c74b038d45278b9562f8d6e3a3a786",
+      "license": "CC BY 4.0",
+      "version": "OSF 5xvwn, individual ZIP version 1"
+    },
+    {
+      "name": "COPS participant archive COPS-33.zip",
+      "url": "https://osf.io/download/bp7jk/?version=1",
+      "sha256": "8696cf2c5001963201872f283c03006e1276ef4686be4366ac019404e1ef915d",
+      "license": "CC BY 4.0",
+      "version": "OSF 5xvwn, individual ZIP version 1"
+    },
+    {
+      "name": "COPS participant archive COPS-34.zip",
+      "url": "https://osf.io/download/rxva8/?version=1",
+      "sha256": "e08efb39ca46c6e0b7520dc92b2b8b5d38099150a6f9c6d0e117ff9abc94aa5f",
+      "license": "CC BY 4.0",
+      "version": "OSF 5xvwn, individual ZIP version 1"
+    },
+    {
+      "name": "COPS participant archive COPS-35.zip",
+      "url": "https://osf.io/download/fekz8/?version=1",
+      "sha256": "d00ab7496ff4f2c4ad538b10c882f7a4b8ae62b97c6756d242c7f0f45e4026e5",
+      "license": "CC BY 4.0",
+      "version": "OSF 5xvwn, individual ZIP version 1"
+    },
+    {
+      "name": "COPS participant archive COPS-36.zip",
+      "url": "https://osf.io/download/jyav5/?version=1",
+      "sha256": "a1ebd2cc6528e34aa1f61386860328929809ef0832198b138e113d9442d23edc",
+      "license": "CC BY 4.0",
+      "version": "OSF 5xvwn, individual ZIP version 1"
+    },
+    {
+      "name": "COPS participant archive COPS-37.zip",
+      "url": "https://osf.io/download/jxuqz/?version=1",
+      "sha256": "c19785abea697217188a9f970da71a65cc0f153ed1999a653a3658370954ef93",
+      "license": "CC BY 4.0",
+      "version": "OSF 5xvwn, individual ZIP version 1"
+    },
+    {
+      "name": "COPS participant archive COPS-38.zip",
+      "url": "https://osf.io/download/d4gxq/?version=1",
+      "sha256": "69009fbf7e56c96143ba6fc9c740d5ba3f2ecef2f6b19302877031cfe0c55edc",
+      "license": "CC BY 4.0",
+      "version": "OSF 5xvwn, individual ZIP version 1"
+    },
+    {
+      "name": "COPS participant archive COPS-39.zip",
+      "url": "https://osf.io/download/56p3f/?version=1",
+      "sha256": "d43c86ad6e2dce6cbb8c5aeb0a8f66fd789f9c3e764de34ccd80ddec17f0c103",
+      "license": "CC BY 4.0",
+      "version": "OSF 5xvwn, individual ZIP version 1"
+    },
+    {
+      "name": "COPS participant archive COPS-40.zip",
+      "url": "https://osf.io/download/ftk2b/?version=1",
+      "sha256": "84b871f6e98f0d2136abffb7b40f61c3c44c3023636ae632fa88923955573be9",
+      "license": "CC BY 4.0",
+      "version": "OSF 5xvwn, individual ZIP version 1"
+    },
+    {
+      "name": "COPS participant archive COPS-41.zip",
+      "url": "https://osf.io/download/gsyu2/?version=1",
+      "sha256": "a65b1d0296485f8424a219e2bb39ab67533a25eb9bd7a6031f6a3bdc111d498b",
+      "license": "CC BY 4.0",
+      "version": "OSF 5xvwn, individual ZIP version 1"
+    },
+    {
+      "name": "COPS participant archive COPS-42.zip",
+      "url": "https://osf.io/download/bpkcs/?version=1",
+      "sha256": "d09a8b89c3fae25d4825d87bebf3bb89981f3caf2864b0415a9c0bec0cf64d92",
+      "license": "CC BY 4.0",
+      "version": "OSF 5xvwn, individual ZIP version 1"
+    },
+    {
+      "name": "COPS participant archive COPS-43.zip",
+      "url": "https://osf.io/download/ncpfe/?version=1",
+      "sha256": "18b5be50ab967b7bfc7c51c305e3d7a0ea2bc5b764788457c97cf0f5c9482b55",
+      "license": "CC BY 4.0",
+      "version": "OSF 5xvwn, individual ZIP version 1"
+    },
+    {
+      "name": "COPS participant archive COPS-44.zip",
+      "url": "https://osf.io/download/y7sv3/?version=1",
+      "sha256": "2a48f202f905d0e928c3c02b032c8bd917c7dc8b892f2b8ad445c44927fd2d91",
+      "license": "CC BY 4.0",
+      "version": "OSF 5xvwn, individual ZIP version 1"
+    },
+    {
+      "name": "COPS participant archive COPS-45.zip",
+      "url": "https://osf.io/download/742ek/?version=1",
+      "sha256": "6d3838e263d9a3f1724aafe519290055794d1c73bcb38c37d56697bc9f2e906e",
+      "license": "CC BY 4.0",
+      "version": "OSF 5xvwn, individual ZIP version 1"
+    },
+    {
+      "name": "COPS participant archive COPS-46.zip",
+      "url": "https://osf.io/download/68b1a2a4d3038b299d3221ac/?version=1",
+      "sha256": "990ade061ed175825f44479a348d8083d807b62b45328b737c4607341e497e8c",
+      "license": "CC BY 4.0",
+      "version": "OSF 5xvwn, individual ZIP version 1"
+    },
+    {
+      "name": "COPS participant archive COPS-47.zip",
+      "url": "https://osf.io/download/z23py/?version=1",
+      "sha256": "5c60ebb6d9f14847b33360002b8672798abf2249a73c4c756f642a1eac0edc68",
+      "license": "CC BY 4.0",
+      "version": "OSF 5xvwn, individual ZIP version 1"
+    },
+    {
+      "name": "COPS participant archive COPS-48.zip",
+      "url": "https://osf.io/download/68b1a37112d52d1d19ab128b/?version=1",
+      "sha256": "29fc7c45fc4439396989d5cba632d471f90f0c6e12f6e6a7641f965c7436bf04",
+      "license": "CC BY 4.0",
+      "version": "OSF 5xvwn, individual ZIP version 1"
+    },
+    {
+      "name": "COPS participant archive COPS-49.zip",
+      "url": "https://osf.io/download/68b1a3d5e9f0bf4f73f99204/?version=1",
+      "sha256": "577bb2c68d3bfda32777184a0ee1a8cf716a1d1047f504c3742a6c3d6bdec8fd",
+      "license": "CC BY 4.0",
+      "version": "OSF 5xvwn, individual ZIP version 1"
+    },
+    {
+      "name": "COPS participant archive COPS-50.zip",
+      "url": "https://osf.io/download/68b1a435a15597f1be321d95/?version=1",
+      "sha256": "ad9eb1527b9ae4c1d213ead495e52690ca420c6168895701ef070c52ecf5d8b9",
+      "license": "CC BY 4.0",
+      "version": "OSF 5xvwn, individual ZIP version 1"
+    },
+    {
+      "name": "COPS participant archive COPS-51.zip",
+      "url": "https://osf.io/download/68b1a498df0475d740f98e47/?version=1",
+      "sha256": "9b6a288e1ddffbce013853372af435c8d7bd2dd12e7ae2818cf08dc357caf0ab",
+      "license": "CC BY 4.0",
+      "version": "OSF 5xvwn, individual ZIP version 1"
+    },
+    {
+      "name": "COPS participant archive COPS-52.zip",
+      "url": "https://osf.io/download/j9ebs/?version=1",
+      "sha256": "1a8e3e81668e80a2616cbf3cb672e488ca38c3e402e52248a06513ec0063d6e4",
+      "license": "CC BY 4.0",
+      "version": "OSF 5xvwn, individual ZIP version 1"
+    },
+    {
+      "name": "COPS participant archive COPS-53.zip",
+      "url": "https://osf.io/download/68b1a57076f52a004505e6b6/?version=1",
+      "sha256": "2ae70f5b0dd29191b51cb92ef5933361dae0242f72da951ca63de8698d514ca5",
+      "license": "CC BY 4.0",
+      "version": "OSF 5xvwn, individual ZIP version 1"
+    },
+    {
+      "name": "COPS participant archive COPS-54.zip",
+      "url": "https://osf.io/download/68b1a5d316ce0623c8780a87/?version=1",
+      "sha256": "d527786b12cda42cac9d876412379c411ea83a5aa58b5b58437a2fc0a9ba0c44",
+      "license": "CC BY 4.0",
+      "version": "OSF 5xvwn, individual ZIP version 1"
+    },
+    {
+      "name": "COPS participant archive COPS-55.zip",
+      "url": "https://osf.io/download/34pu7/?version=1",
+      "sha256": "bcab1dfb4a8b0e083d924b5ae807052a15d5a85b50e3f1d2930d0e4662f7f92b",
+      "license": "CC BY 4.0",
+      "version": "OSF 5xvwn, individual ZIP version 1"
+    },
+    {
+      "name": "COPS participant archive COPS-56.zip",
+      "url": "https://osf.io/download/a698w/?version=1",
+      "sha256": "f4cd4f83a22c9de1f64fb75cd72bfa9e1e4ec083c439f99546ae8b7af3ec9d88",
+      "license": "CC BY 4.0",
+      "version": "OSF 5xvwn, individual ZIP version 1"
+    },
+    {
+      "name": "COPS participant archive COPS-57.zip",
+      "url": "https://osf.io/download/rd7gt/?version=1",
+      "sha256": "73e333c2002729ea0d730d7815d7bab6fe3bbf888dcff84e1c5a49885a3bec03",
+      "license": "CC BY 4.0",
+      "version": "OSF 5xvwn, individual ZIP version 1"
+    },
+    {
+      "name": "COPS participant archive COPS-58.zip",
+      "url": "https://osf.io/download/vpcdx/?version=1",
+      "sha256": "ca629d13719837996aa302a96858b3a484f71d30685a409acf03524f0921996b",
+      "license": "CC BY 4.0",
+      "version": "OSF 5xvwn, individual ZIP version 1"
+    },
+    {
+      "name": "COPS participant archive COPS-59.zip",
+      "url": "https://osf.io/download/68b1a81909cc4ac528f98e64/?version=1",
+      "sha256": "0d2b402b7a16dcfb2fae54739fd83741c3d8c9bf32d3a4a223b411c8b925c0d7",
+      "license": "CC BY 4.0",
+      "version": "OSF 5xvwn, individual ZIP version 1"
+    },
+    {
+      "name": "COPS participant archive COPS-60.zip",
+      "url": "https://osf.io/download/fjnsx/?version=1",
+      "sha256": "47f54b0933efb187d6afced25516b94b6ac4d850d775e2bf766e44d40f987c54",
+      "license": "CC BY 4.0",
+      "version": "OSF 5xvwn, individual ZIP version 1"
+    },
+    {
+      "name": "COPS participant archive COPS-61.zip",
+      "url": "https://osf.io/download/yh8jr/?version=1",
+      "sha256": "f29737139c1054e680a74989c8a5fc7cd1c5f616db504d6b1b458d86ddc84198",
+      "license": "CC BY 4.0",
+      "version": "OSF 5xvwn, individual ZIP version 1"
+    },
+    {
+      "name": "COPS participant archive COPS-62.zip",
+      "url": "https://osf.io/download/gmd28/?version=1",
+      "sha256": "8a035a2672b4609d4c9d3e4717cd38726c2a1f921f7be72e58d035d529640266",
+      "license": "CC BY 4.0",
+      "version": "OSF 5xvwn, individual ZIP version 1"
+    },
+    {
+      "name": "COPS participant archive COPS-63.zip",
+      "url": "https://osf.io/download/68b1a8e325b56848feab1423/?version=1",
+      "sha256": "521d48d933d6d6ea92994548b086a6f2bb1c057ae6add4ecf769d0a5c77074c7",
+      "license": "CC BY 4.0",
+      "version": "OSF 5xvwn, individual ZIP version 1"
+    },
+    {
+      "name": "COPS participant archive COPS-64.zip",
+      "url": "https://osf.io/download/usk3q/?version=1",
+      "sha256": "86060bb6be37be7940421648c7046a3996c1e400e8db67e3a9d7bb553edb397f",
+      "license": "CC BY 4.0",
+      "version": "OSF 5xvwn, individual ZIP version 1"
+    },
+    {
+      "name": "COPS participant archive COPS-65.zip",
+      "url": "https://osf.io/download/gjmtd/?version=1",
+      "sha256": "8e86f150b946789b64c68681811f2ce1a39e177a5da3bfb773855f2129d3a7f4",
+      "license": "CC BY 4.0",
+      "version": "OSF 5xvwn, individual ZIP version 1"
+    },
+    {
+      "name": "COPS participant archive COPS-66.zip",
+      "url": "https://osf.io/download/68b1a9c7822aaa926905e51e/?version=1",
+      "sha256": "d147a25343253dd2ba76e5c6791b294e768880079fa41841c35f9e2b6833ffc1",
+      "license": "CC BY 4.0",
+      "version": "OSF 5xvwn, individual ZIP version 1"
+    }
+  ],
+  "files": [
+    {
+      "path": "REPORT.md",
+      "sha256": "65d905304023e0eece691c78da843e0c4fc80b4f0feaecaf040b099f2aa21588"
+    },
+    {
+      "path": "plan.txt",
+      "sha256": "6ce30af4be6367e54c0ab6dd30c1b58acc24f980ceb80deb88ae80889bbce9fd"
+    },
+    {
+      "path": "fetch.py",
+      "sha256": "42a9635ca0caa8e5e862257e739b6f118216ddd19e1359f2e8687365043cfeda"
+    },
+    {
+      "path": "cohort.py",
+      "sha256": "637bd697391ccfc21994c4004c334780d57f131735ac3870dc1d2d4d7e51d13f"
+    },
+    {
+      "path": "signals.py",
+      "sha256": "e9be06c76301612c2b754f97417cdaf93d294b8976f48e2008b91164273be8fa"
+    },
+    {
+      "path": "analysis.py",
+      "sha256": "e99ccd5ca58a8c161216bc575f17aacaee10da74c3e783251cf766a7dd102445"
+    },
+    {
+      "path": "verify.py",
+      "sha256": "fc60f2b08574e70cbf394ad352a87715624848cdbc369f335ec9372b10fc367b"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "65b97f7db87e4cdcb0f4157240cfece5b48363b3e6a18fdccf72d6528ebcbf85"
+    },
+    {
+      "path": "catalog.csv",
+      "sha256": "7756e7b493de6eb61292e334200fe6a13f02d6064ebe44dfb82c4f3b8d5a5304"
+    },
+    {
+      "path": "members.json",
+      "sha256": "d00c6b07a5d876e4feabb99a266d073ba2990ce7c53737355d4c55163646463c"
+    },
+    {
+      "path": "sources.json",
+      "sha256": "25947cfb8cfa679d4b692a9f6f5a00dc5b4eb25b94a2388858ce649cf4dfa2fc"
+    },
+    {
+      "path": "result.json",
+      "sha256": "58c39f624335e33b01318d3bdd1a16e4f2b9bd923389b80a46d45cb57a54694d"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "Participants with unequal OFF grades and bilateral diary-tremor signals",
+      "value": 20,
+      "output_file": "result.json",
+      "tolerance": 0
+    },
+    {
+      "metric": "Correct clinical sides from 4–8 Hz wrist activity",
+      "value": 14,
+      "output_file": "result.json",
+      "tolerance": 0
+    },
+    {
+      "metric": "Correct clinical sides from 0.1–3 Hz wrist activity",
+      "value": 7,
+      "output_file": "result.json",
+      "tolerance": 0
+    },
+    {
+      "metric": "Correct clinical sides from always choosing right",
+      "value": 14,
+      "output_file": "result.json",
+      "tolerance": 0
+    },
+    {
+      "metric": "Median 4–8 Hz amplitude ratio on clinically worse versus opposite wrist",
+      "value": 1.1914693018004539,
+      "output_file": "result.json",
+      "tolerance": 1e-07
+    },
+    {
+      "metric": "Paired agreement gain for 4–8 Hz versus 0.1–3 Hz (fraction)",
+      "value": 0.35,
+      "output_file": "result.json",
+      "tolerance": 1e-08
+    },
+    {
+      "metric": "Matched tremor and no-tremor pairs",
+      "value": 14,
+      "output_file": "result.json",
+      "tolerance": 0
+    },
+    {
+      "metric": "Median fold change in clinically oriented ratio for the matched pair",
+      "value": 1.3321995121713317,
+      "output_file": "result.json",
+      "tolerance": 1e-07
+    },
+    {
+      "metric": "Median absolute gap between clinic examination and study entry (days)",
+      "value": 217.5,
+      "output_file": "result.json",
+      "tolerance": 0
+    }
+  ]
+}

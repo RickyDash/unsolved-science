@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10044",
+  "contribution_type": "reduction",
+  "github_handle": "RickyDash",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "summary": "Independent clinical side agreement of bilateral COPS wrist accelerometry in Parkinson’s disease. During diary tremor, 4–8 Hz activity identified the worse OFF-exam arm in 14/20 people, equal to always choosing right. General movement identified 7/20. In 14 matched pairs the clinically worse side agreed in 10 tremor hours and 9 no-tremor hours.",
+  "date": "2026-12-02",
+  "agent": "Codex",
+  "artifact_file": "artifacts/rickydash-cops-wrist-laterality/repro.json",
+  "reduction": {
+    "target": "Can the wrist with more 4–8 Hz activity during everyday monitoring identify the arm with the higher upper-limb resting-tremor grade on a separate clinical examination?",
+    "argument": "Use clinical UPDRS III items 3b/3c to define the worse arm without wrist data. Select awake bilateral diary hours without viewing signals. Rank the wrists by 4–8 Hz and 0.1–3 Hz activity and compare the two rules within each person against the exam and a majority-side benchmark. Pair tremor and no-tremor hours by participant, clock hour, care setting and reported movement state."
+  },
+  "novelty": {
+    "class": "special_case",
+    "searched": [
+      "Upstream all-state PRs, claims, verified results, Graveyard",
+      "OSF COPS v1 data, clinical items, two MATLAB scripts",
+      "COPS study, Europe PMC citations and daily tremor literature",
+      "Astrolabe diary AUC and prior clinical wrist validations",
+      "Project offline and online prior-art checks"
+    ],
+    "claim_delta": "The COPS paper illustrates both wrist bands and Astrolabe predicts diary tremor. This study checks agreement with a separate clinical side ranking and its change across matched symptom states."
+  },
+  "impact": {
+    "what": "The clinical side matched 4–8 Hz wrist activity in 14/20 people, equal to always choosing right. General movement matched 7/20. Matched diary tremor and no-tremor hours agreed in 10/14 and 9/14.",
+    "why_it_matters": "Clinicians and device researchers can compare frequency bands against a separate side-specific examination and see how much apparent agreement can arise from a predominantly right-worse sample.",
+    "honest_size": "ant",
+    "honest_size_reason": "A small, single-cohort comparison with 20 eligible people and a clinical examination often months from monitoring.",
+    "if_scaled": "Additional cohorts with contemporaneous bilateral observer ratings could show whether side concordance generalizes and changes with symptom state.",
+    "limits": "Only six included people had worse left-arm grades. The median absolute examination gap was 217.5 days. The diary has no side-specific observations. Severity, medication effects and recovery require other reference measurements."
+  },
+  "references": [
+    "https://doi.org/10.17605/OSF.IO/5XVWN",
+    "https://doi.org/10.1038/s41597-026-06999-6",
+    "https://github.com/MohammadSadeghSalehi/astrolabe/blob/40e97ac431569e6937d8186c3faa24cb1a2b130e/docs/FINDINGS.md"
+  ],
+  "paper": "artifacts/rickydash-cops-wrist-laterality/REPORT.md"
+}

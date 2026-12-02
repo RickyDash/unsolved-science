@@ -1,0 +1,36 @@
+{
+  "study": {
+    "authors": ["T. P. R. Nesser", "C. van der Linden", "C. Schedlich-Teufer", "G. Brandt", "M. T. Barbe", "T. A. Dembek"],
+    "title": "Continuous observation of Parkinsonian symptoms using symptom diaries & wearable accelerometry",
+    "doi": "https://doi.org/10.1038/s41597-026-06999-6",
+    "full_text": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13066633/"
+  },
+  "dataset": {
+    "doi": "https://doi.org/10.17605/OSF.IO/5XVWN",
+    "project": "https://osf.io/5xvwn/",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "version": "OSF version 1 of each of 66 participant archives",
+    "catalog": "catalog.csv",
+    "catalog_hashes": "OSF-published SHA-256 values for complete participant ZIPs",
+    "member_hashes": "members.json",
+    "verification_scope": "Two downloads of 194 clinical examination or symptom diary CSV files and 172 single-wrist signal ZIP members. The complete outer ZIPs total 47,868,203,591 bytes. Local SHA-256 validation covers every selected member."
+  },
+  "authors_matlab_sources": [
+    {
+      "name": "COPS_03_CreateSummaryFigure.m",
+      "url": "https://osf.io/download/6w5rz/?version=1",
+      "sha256": "e4aeac54212ccf11eb198488ce21e5d2ae36f3f7ad92244238dc43815491c54f"
+    },
+    {
+      "name": "COPS_helper_butterfilter.m",
+      "url": "https://osf.io/download/6998315d646ca625b65058d4/?version=1",
+      "sha256": "0d3c34a706954d53b44fbc28b047a5a0fa2cb7860bc1241400a6e2dcacb4f6c1"
+    }
+  ],
+  "related_analysis": {
+    "title": "Astrolabe findings on the COPS cohort",
+    "url": "https://github.com/MohammadSadeghSalehi/astrolabe/blob/40e97ac431569e6937d8186c3faa24cb1a2b130e/docs/FINDINGS.md",
+    "endpoint": "Participant-reported tremor hours, including median within-participant AUC of 0.550"
+  }
+}
