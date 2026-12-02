@@ -1,0 +1,650 @@
+{
+  "dataset_sha256": "31493aca6b754038fb6681515107cc13646090b8c77e636e97fa73e1fdef56af",
+  "forward_2019_to_2020": {
+    "folds": [
+      {
+        "calendar": {
+          "all_cultivars": {
+            "bias_days_predicted_minus_observed": -26.732881,
+            "fraction_within_7_days": 0.09375,
+            "mae_days": 32.342256,
+            "n": 32
+          },
+          "cultivar": {
+            "bias_days_predicted_minus_observed": -14.286785,
+            "fraction_within_7_days": 0.21875,
+            "mae_days": 18.627052,
+            "n": 32
+          },
+          "growth_habit": {
+            "bias_days_predicted_minus_observed": -16.471105,
+            "fraction_within_7_days": 0.15625,
+            "mae_days": 22.297693,
+            "n": 32
+          }
+        },
+        "calendar_all_curves_in_range": {
+          "all_cultivars": {
+            "bias_days_predicted_minus_observed": -26.557247,
+            "fraction_within_7_days": 0,
+            "mae_days": 26.557247,
+            "n": 21
+          },
+          "cultivar": {
+            "bias_days_predicted_minus_observed": -18.841768,
+            "fraction_within_7_days": 0.190476,
+            "mae_days": 19.645984,
+            "n": 21
+          },
+          "growth_habit": {
+            "bias_days_predicted_minus_observed": -21.027399,
+            "fraction_within_7_days": 0.095238,
+            "mae_days": 21.953628,
+            "n": 21
+          }
+        },
+        "direct_anthesis_cells": 35,
+        "heading_conversion": {
+          "heading_date": {
+            "bias_days_predicted_minus_observed": -1.602941,
+            "fraction_within_7_days": 0.794118,
+            "mae_days": 5.191176,
+            "n": 34
+          },
+          "heading_plus_training_lag": {
+            "bias_days_predicted_minus_observed": 2.397059,
+            "fraction_within_7_days": 0.764706,
+            "mae_days": 5.279412,
+            "n": 34
+          }
+        },
+        "paired_cells_anthesis_before_heading": 10,
+        "test_state": "new_south_wales",
+        "test_year": 2020,
+        "training_lag_days": 4,
+        "training_states": [
+          "south_australia",
+          "victoria",
+          "western_australia"
+        ],
+        "training_year": 2019
+      },
+      {
+        "calendar": {
+          "all_cultivars": {
+            "bias_days_predicted_minus_observed": 5.582023,
+            "fraction_within_7_days": 0.1,
+            "mae_days": 25.619147,
+            "n": 30
+          },
+          "cultivar": {
+            "bias_days_predicted_minus_observed": 13.913568,
+            "fraction_within_7_days": 0.233333,
+            "mae_days": 13.913568,
+            "n": 30
+          },
+          "growth_habit": {
+            "bias_days_predicted_minus_observed": 9.627373,
+            "fraction_within_7_days": 0.233333,
+            "mae_days": 15.082321,
+            "n": 30
+          }
+        },
+        "calendar_all_curves_in_range": {
+          "all_cultivars": {
+            "bias_days_predicted_minus_observed": 7.01369,
+            "fraction_within_7_days": 0.1,
+            "mae_days": 19.089818,
+            "n": 10
+          },
+          "cultivar": {
+            "bias_days_predicted_minus_observed": 10.049311,
+            "fraction_within_7_days": 0.3,
+            "mae_days": 10.049311,
+            "n": 10
+          },
+          "growth_habit": {
+            "bias_days_predicted_minus_observed": 7.29339,
+            "fraction_within_7_days": 0.4,
+            "mae_days": 10.234054,
+            "n": 10
+          }
+        },
+        "direct_anthesis_cells": 33,
+        "heading_conversion": {
+          "heading_date": {
+            "bias_days_predicted_minus_observed": -4.742424,
+            "fraction_within_7_days": 0.757576,
+            "mae_days": 5.136364,
+            "n": 33
+          },
+          "heading_plus_training_lag": {
+            "bias_days_predicted_minus_observed": -0.742424,
+            "fraction_within_7_days": 0.878788,
+            "mae_days": 3.318182,
+            "n": 33
+          }
+        },
+        "paired_cells_anthesis_before_heading": 2,
+        "test_state": "south_australia",
+        "test_year": 2020,
+        "training_lag_days": 4,
+        "training_states": [
+          "new_south_wales",
+          "victoria",
+          "western_australia"
+        ],
+        "training_year": 2019
+      },
+      {
+        "calendar": {
+          "all_cultivars": {
+            "bias_days_predicted_minus_observed": -36.035395,
+            "fraction_within_7_days": 0.030303,
+            "mae_days": 37.292971,
+            "n": 33
+          },
+          "cultivar": {
+            "bias_days_predicted_minus_observed": -25.310211,
+            "fraction_within_7_days": 0.060606,
+            "mae_days": 25.552635,
+            "n": 33
+          },
+          "growth_habit": {
+            "bias_days_predicted_minus_observed": -27.184286,
+            "fraction_within_7_days": 0.060606,
+            "mae_days": 28.305498,
+            "n": 33
+          }
+        },
+        "calendar_all_curves_in_range": {
+          "all_cultivars": {
+            "bias_days_predicted_minus_observed": -46.297132,
+            "fraction_within_7_days": 0,
+            "mae_days": 46.297132,
+            "n": 11
+          },
+          "cultivar": {
+            "bias_days_predicted_minus_observed": -36.564015,
+            "fraction_within_7_days": 0,
+            "mae_days": 36.564015,
+            "n": 11
+          },
+          "growth_habit": {
+            "bias_days_predicted_minus_observed": -39.912581,
+            "fraction_within_7_days": 0,
+            "mae_days": 39.912581,
+            "n": 11
+          }
+        },
+        "direct_anthesis_cells": 36,
+        "heading_conversion": {
+          "heading_date": {
+            "bias_days_predicted_minus_observed": -5.513889,
+            "fraction_within_7_days": 0.722222,
+            "mae_days": 5.569444,
+            "n": 36
+          },
+          "heading_plus_training_lag": {
+            "bias_days_predicted_minus_observed": -3.513889,
+            "fraction_within_7_days": 0.833333,
+            "mae_days": 4.180556,
+            "n": 36
+          }
+        },
+        "paired_cells_anthesis_before_heading": 1,
+        "test_state": "victoria",
+        "test_year": 2020,
+        "training_lag_days": 2,
+        "training_states": [
+          "new_south_wales",
+          "south_australia",
+          "western_australia"
+        ],
+        "training_year": 2019
+      },
+      {
+        "calendar": {
+          "all_cultivars": {
+            "bias_days_predicted_minus_observed": 9.844593,
+            "fraction_within_7_days": 0.09375,
+            "mae_days": 29.974486,
+            "n": 32
+          },
+          "cultivar": {
+            "bias_days_predicted_minus_observed": 17.792962,
+            "fraction_within_7_days": 0.1875,
+            "mae_days": 17.808587,
+            "n": 32
+          },
+          "growth_habit": {
+            "bias_days_predicted_minus_observed": 13.684646,
+            "fraction_within_7_days": 0.125,
+            "mae_days": 18.719411,
+            "n": 32
+          }
+        },
+        "calendar_all_curves_in_range": {
+          "all_cultivars": {
+            "bias_days_predicted_minus_observed": 18.172907,
+            "fraction_within_7_days": 0.090909,
+            "mae_days": 29.664414,
+            "n": 11
+          },
+          "cultivar": {
+            "bias_days_predicted_minus_observed": 19.897707,
+            "fraction_within_7_days": 0.090909,
+            "mae_days": 19.897707,
+            "n": 11
+          },
+          "growth_habit": {
+            "bias_days_predicted_minus_observed": 16.50306,
+            "fraction_within_7_days": 0.090909,
+            "mae_days": 19.126924,
+            "n": 11
+          }
+        },
+        "direct_anthesis_cells": 35,
+        "heading_conversion": {
+          "heading_date": {
+            "bias_days_predicted_minus_observed": -5.185714,
+            "fraction_within_7_days": 0.685714,
+            "mae_days": 5.357143,
+            "n": 35
+          },
+          "heading_plus_training_lag": {
+            "bias_days_predicted_minus_observed": -3.185714,
+            "fraction_within_7_days": 0.8,
+            "mae_days": 3.814286,
+            "n": 35
+          }
+        },
+        "paired_cells_anthesis_before_heading": 1,
+        "test_state": "western_australia",
+        "test_year": 2020,
+        "training_lag_days": 2,
+        "training_states": [
+          "new_south_wales",
+          "south_australia",
+          "victoria"
+        ],
+        "training_year": 2019
+      }
+    ],
+    "summary": {
+      "calendar": {
+        "all_cultivars": {
+          "cells": 127,
+          "equal_state_bias_days": -11.835415,
+          "equal_state_mae_days": 31.307215
+        },
+        "cultivar": {
+          "cells": 127,
+          "equal_state_bias_days": -1.972616,
+          "equal_state_mae_days": 18.97546
+        },
+        "growth_habit": {
+          "cells": 127,
+          "equal_state_bias_days": -5.085843,
+          "equal_state_mae_days": 21.101231
+        }
+      },
+      "calendar_all_curves_in_range": {
+        "all_cultivars": {
+          "cells": 53,
+          "equal_state_bias_days": -11.916945,
+          "equal_state_mae_days": 30.402153
+        },
+        "cultivar": {
+          "cells": 53,
+          "equal_state_bias_days": -6.364691,
+          "equal_state_mae_days": 21.539254
+        },
+        "growth_habit": {
+          "cells": 53,
+          "equal_state_bias_days": -9.285882,
+          "equal_state_mae_days": 22.806797
+        }
+      },
+      "heading_conversion": {
+        "heading_date": {
+          "cells": 138,
+          "equal_state_bias_days": -4.261242,
+          "equal_state_mae_days": 5.313532
+        },
+        "heading_plus_training_lag": {
+          "cells": 138,
+          "equal_state_bias_days": -1.261242,
+          "equal_state_mae_days": 4.148109
+        }
+      }
+    }
+  },
+  "plots": {
+    "anthesis_before_heading": 55,
+    "direct_anthesis": 351,
+    "paired_heading_anthesis": 343,
+    "wheat": 5104
+  },
+  "reverse_sensitivity": {
+    "folds": [
+      {
+        "calendar": {
+          "all_cultivars": {
+            "bias_days_predicted_minus_observed": -19.299866,
+            "fraction_within_7_days": 0.178571,
+            "mae_days": 23.107941,
+            "n": 28
+          },
+          "cultivar": {
+            "bias_days_predicted_minus_observed": -12.974937,
+            "fraction_within_7_days": 0.25,
+            "mae_days": 14.082079,
+            "n": 28
+          },
+          "growth_habit": {
+            "bias_days_predicted_minus_observed": -14.879303,
+            "fraction_within_7_days": 0.142857,
+            "mae_days": 19.176467,
+            "n": 28
+          }
+        },
+        "calendar_all_curves_in_range": {
+          "all_cultivars": {
+            "bias_days_predicted_minus_observed": -21.241308,
+            "fraction_within_7_days": 0.130435,
+            "mae_days": 25.877226,
+            "n": 23
+          },
+          "cultivar": {
+            "bias_days_predicted_minus_observed": -14.795575,
+            "fraction_within_7_days": 0.217391,
+            "mae_days": 14.795575,
+            "n": 23
+          },
+          "growth_habit": {
+            "bias_days_predicted_minus_observed": -15.335171,
+            "fraction_within_7_days": 0.173913,
+            "mae_days": 20.566501,
+            "n": 23
+          }
+        },
+        "direct_anthesis_cells": 28,
+        "heading_conversion": {
+          "heading_date": {
+            "bias_days_predicted_minus_observed": 0.833333,
+            "fraction_within_7_days": 0.740741,
+            "mae_days": 5.685185,
+            "n": 27
+          },
+          "heading_plus_training_lag": {
+            "bias_days_predicted_minus_observed": 4.833333,
+            "fraction_within_7_days": 0.666667,
+            "mae_days": 6.203704,
+            "n": 27
+          }
+        },
+        "paired_cells_anthesis_before_heading": 11,
+        "test_state": "new_south_wales",
+        "test_year": 2019,
+        "training_lag_days": 4,
+        "training_states": [
+          "south_australia",
+          "victoria",
+          "western_australia"
+        ],
+        "training_year": 2020
+      },
+      {
+        "calendar": {
+          "all_cultivars": {
+            "bias_days_predicted_minus_observed": 14.102381,
+            "fraction_within_7_days": 0.133333,
+            "mae_days": 24.300794,
+            "n": 30
+          },
+          "cultivar": {
+            "bias_days_predicted_minus_observed": 18.349114,
+            "fraction_within_7_days": 0.133333,
+            "mae_days": 18.526387,
+            "n": 30
+          },
+          "growth_habit": {
+            "bias_days_predicted_minus_observed": 17.877395,
+            "fraction_within_7_days": 0.133333,
+            "mae_days": 19.860841,
+            "n": 30
+          }
+        },
+        "calendar_all_curves_in_range": {
+          "all_cultivars": {
+            "bias_days_predicted_minus_observed": 16.766917,
+            "fraction_within_7_days": 0.157895,
+            "mae_days": 30.606516,
+            "n": 19
+          },
+          "cultivar": {
+            "bias_days_predicted_minus_observed": 21.720588,
+            "fraction_within_7_days": 0.157895,
+            "mae_days": 22.000492,
+            "n": 19
+          },
+          "growth_habit": {
+            "bias_days_predicted_minus_observed": 22.187144,
+            "fraction_within_7_days": 0.157895,
+            "mae_days": 24.30659,
+            "n": 19
+          }
+        },
+        "direct_anthesis_cells": 30,
+        "heading_conversion": {
+          "heading_date": {
+            "bias_days_predicted_minus_observed": 1.740741,
+            "fraction_within_7_days": 0.888889,
+            "mae_days": 4.148148,
+            "n": 27
+          },
+          "heading_plus_training_lag": {
+            "bias_days_predicted_minus_observed": 5.740741,
+            "fraction_within_7_days": 0.666667,
+            "mae_days": 6.333333,
+            "n": 27
+          }
+        },
+        "paired_cells_anthesis_before_heading": 14,
+        "test_state": "south_australia",
+        "test_year": 2019,
+        "training_lag_days": 4,
+        "training_states": [
+          "new_south_wales",
+          "victoria",
+          "western_australia"
+        ],
+        "training_year": 2020
+      },
+      {
+        "calendar": {
+          "all_cultivars": {
+            "bias_days_predicted_minus_observed": -31.31043,
+            "fraction_within_7_days": 0.030303,
+            "mae_days": 32.343552,
+            "n": 33
+          },
+          "cultivar": {
+            "bias_days_predicted_minus_observed": -19.880103,
+            "fraction_within_7_days": 0.060606,
+            "mae_days": 19.880103,
+            "n": 33
+          },
+          "growth_habit": {
+            "bias_days_predicted_minus_observed": -22.735243,
+            "fraction_within_7_days": 0.121212,
+            "mae_days": 23.937985,
+            "n": 33
+          }
+        },
+        "calendar_all_curves_in_range": {
+          "all_cultivars": {
+            "bias_days_predicted_minus_observed": -38.476415,
+            "fraction_within_7_days": 0.052632,
+            "mae_days": 40.270784,
+            "n": 19
+          },
+          "cultivar": {
+            "bias_days_predicted_minus_observed": -22.377078,
+            "fraction_within_7_days": 0,
+            "mae_days": 22.377078,
+            "n": 19
+          },
+          "growth_habit": {
+            "bias_days_predicted_minus_observed": -24.598798,
+            "fraction_within_7_days": 0.157895,
+            "mae_days": 26.68777,
+            "n": 19
+          }
+        },
+        "direct_anthesis_cells": 33,
+        "heading_conversion": {
+          "heading_date": {
+            "bias_days_predicted_minus_observed": -4.121212,
+            "fraction_within_7_days": 0.818182,
+            "mae_days": 5.393939,
+            "n": 33
+          },
+          "heading_plus_training_lag": {
+            "bias_days_predicted_minus_observed": -0.121212,
+            "fraction_within_7_days": 0.909091,
+            "mae_days": 2.666667,
+            "n": 33
+          }
+        },
+        "paired_cells_anthesis_before_heading": 3,
+        "test_state": "victoria",
+        "test_year": 2019,
+        "training_lag_days": 4,
+        "training_states": [
+          "new_south_wales",
+          "south_australia",
+          "western_australia"
+        ],
+        "training_year": 2020
+      },
+      {
+        "calendar": {
+          "all_cultivars": {
+            "bias_days_predicted_minus_observed": 11.190837,
+            "fraction_within_7_days": 0.090909,
+            "mae_days": 25.77381,
+            "n": 33
+          },
+          "cultivar": {
+            "bias_days_predicted_minus_observed": 17.150276,
+            "fraction_within_7_days": 0.212121,
+            "mae_days": 18.102118,
+            "n": 33
+          },
+          "growth_habit": {
+            "bias_days_predicted_minus_observed": 16.186787,
+            "fraction_within_7_days": 0.151515,
+            "mae_days": 20.770292,
+            "n": 33
+          }
+        },
+        "calendar_all_curves_in_range": {
+          "all_cultivars": {
+            "bias_days_predicted_minus_observed": 7.689881,
+            "fraction_within_7_days": 0.1,
+            "mae_days": 30.201786,
+            "n": 20
+          },
+          "cultivar": {
+            "bias_days_predicted_minus_observed": 15.839473,
+            "fraction_within_7_days": 0.25,
+            "mae_days": 17.410013,
+            "n": 20
+          },
+          "growth_habit": {
+            "bias_days_predicted_minus_observed": 15.643019,
+            "fraction_within_7_days": 0.15,
+            "mae_days": 22.655804,
+            "n": 20
+          }
+        },
+        "direct_anthesis_cells": 33,
+        "heading_conversion": {
+          "heading_date": {
+            "bias_days_predicted_minus_observed": -4.0,
+            "fraction_within_7_days": 0.848485,
+            "mae_days": 4.030303,
+            "n": 33
+          },
+          "heading_plus_training_lag": {
+            "bias_days_predicted_minus_observed": 0.0,
+            "fraction_within_7_days": 1,
+            "mae_days": 2.606061,
+            "n": 33
+          }
+        },
+        "paired_cells_anthesis_before_heading": 1,
+        "test_state": "western_australia",
+        "test_year": 2019,
+        "training_lag_days": 4,
+        "training_states": [
+          "new_south_wales",
+          "south_australia",
+          "victoria"
+        ],
+        "training_year": 2020
+      }
+    ],
+    "summary": {
+      "calendar": {
+        "all_cultivars": {
+          "cells": 124,
+          "equal_state_bias_days": -6.329269,
+          "equal_state_mae_days": 26.381524
+        },
+        "cultivar": {
+          "cells": 124,
+          "equal_state_bias_days": 0.661088,
+          "equal_state_mae_days": 17.647672
+        },
+        "growth_habit": {
+          "cells": 124,
+          "equal_state_bias_days": -0.887591,
+          "equal_state_mae_days": 20.936396
+        }
+      },
+      "calendar_all_curves_in_range": {
+        "all_cultivars": {
+          "cells": 81,
+          "equal_state_bias_days": -8.815231,
+          "equal_state_mae_days": 31.739078
+        },
+        "cultivar": {
+          "cells": 81,
+          "equal_state_bias_days": 0.096852,
+          "equal_state_mae_days": 19.14579
+        },
+        "growth_habit": {
+          "cells": 81,
+          "equal_state_bias_days": -0.525951,
+          "equal_state_mae_days": 23.554166
+        }
+      },
+      "heading_conversion": {
+        "heading_date": {
+          "cells": 120,
+          "equal_state_bias_days": -1.386785,
+          "equal_state_mae_days": 4.814394
+        },
+        "heading_plus_training_lag": {
+          "cells": 120,
+          "equal_state_bias_days": 2.613215,
+          "equal_state_mae_days": 4.452441
+        }
+      }
+    }
+  },
+  "unit": "one median per trial-state, year, cultivar and actual sowing date"
+}

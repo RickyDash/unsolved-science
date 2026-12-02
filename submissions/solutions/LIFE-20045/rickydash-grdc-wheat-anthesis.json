@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "LIFE-20045",
+  "contribution_type": "reduction",
+  "github_handle": "RickyDash",
+  "models_or_engines": [
+    "Python 3.12, openpyxl 3.1.5"
+  ],
+  "summary": "Across four held-out Australian states in 2020, a cultivar-specific sowing calendar had 18.98 days mean absolute error for direct wheat anthesis, compared with 21.10 days by growth habit and 31.31 days without cultivar information. After heading, a transferred offset had 4.15 days error versus 5.31 using heading alone. Each comparison uses state-balanced error on its own common observations.",
+  "date": "2026-12-02",
+  "agent": "Codex",
+  "artifact_file": "artifacts/rickydash-grdc-wheat-anthesis/repro.json",
+  "reduction": {
+    "target": "Wheat anthesis timing with all data from the test state and the test year excluded from training",
+    "argument": "Reduce the phenology-transfer question in LIFE-20045 to absolute error in days on directly observed flowering. For each 2020 state, train only on the three other states in 2019. Collapse partial plot replicates within cultivar and actual sowing date. Compare cultivar-blind, spring/winter and cultivar-specific calendars at sowing on the same 127 eligible cells. Separately score heading and heading plus a transported median lag on all 138 paired cells. Average errors equally over the four held-out states. Repeat with years reversed and restrict calendars to the common date range as sensitivity analyses. The work supplies a geographic and temporal field check alongside the simulated yield example in PR #3526. Direct flowering was sampled in only 12 cultivars in two seasons. This bounded comparison leaves general crop-model validation and additional independent trials open."
+  },
+  "references": [
+    "https://doi.org/10.26181/21894084.v1",
+    "https://doi.org/10.1016/j.eja.2022.126732",
+    "https://doi.org/10.1111/nph.70651",
+    "https://doi.org/10.1017/S0021859621000150",
+    "https://github.com/Okidoki9903/unsolved-science/pull/3526"
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "LIFE-20045",
+  "title": "Transfer of wheat anthesis calendars and heading-date estimates across states and seasons",
+  "entrypoint": {
+    "script": "analyze.py",
+    "command": "python analyze.py field.xlsx",
+    "expected_runtime_minutes": 0.1
+  },
+  "environment": {
+    "python": "3.12.14",
+    "requirements": "requirements.txt",
+    "hardware": "CPU"
+  },
+  "random_seed": 0,
+  "deterministic_notes": "Deterministic medians and linear interpolation; no sampling or fitting randomness. See README.md for the download and byte-for-byte rerun.",
+  "datasets": [
+    {
+      "name": "GRDC National Phenology Initiative field experiment data",
+      "url": "https://ndownloader.figshare.com/files/38833413",
+      "sha256": "31493aca6b754038fb6681515107cc13646090b8c77e636e97fa73e1fdef56af",
+      "version": "10.26181/21894084.v1",
+      "license": "CC BY-NC 4.0"
+    }
+  ],
+  "files": [
+    {
+      "path": "analyze.py",
+      "sha256": "7c52edc3d1ea6b960b359c8c0540a111b6315de34da401c1cda137b7c300c5d6"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "5ab8a239c1418483ead11ccd73008173fdd3af6ae97f912357ede24da823b30a"
+    },
+    {
+      "path": "results.json",
+      "sha256": "004b86d0a6106461f8241390b6cc8980c47c922d9fd09b56e7869b8ccd058c79"
+    },
+    {
+      "path": "README.md",
+      "sha256": "ead1811dac69999d634e499b528f2af05b3789d06876c84fdfd08921f75ccc23"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "2019-2020 all_cultivars equal-state MAE (days)",
+      "value": 31.307215,
+      "tolerance": 1e-06,
+      "output_file": "results.json"
+    },
+    {
+      "metric": "2019-2020 cultivar equal-state MAE (days)",
+      "value": 18.97546,
+      "tolerance": 1e-06,
+      "output_file": "results.json"
+    },
+    {
+      "metric": "2019-2020 growth_habit equal-state MAE (days)",
+      "value": 21.101231,
+      "tolerance": 1e-06,
+      "output_file": "results.json"
+    },
+    {
+      "metric": "2019-2020 heading_date equal-state MAE (days)",
+      "value": 5.313532,
+      "tolerance": 1e-06,
+      "output_file": "results.json"
+    },
+    {
+      "metric": "2019-2020 heading_plus_training_lag equal-state MAE (days)",
+      "value": 4.148109,
+      "tolerance": 1e-06,
+      "output_file": "results.json"
+    }
+  ]
+}
