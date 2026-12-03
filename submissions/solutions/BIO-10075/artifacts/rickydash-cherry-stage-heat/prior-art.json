@@ -1,0 +1,225 @@
+{
+  "live_card": "https://unsolvedscience.org/problems/#BIO-10075",
+  "open_card": {
+    "id": "BIO-10075",
+    "title": "How will organisms respond to complex, novel environments?",
+    "domain": "Life Sciences",
+    "field": "Biology",
+    "subfield": "Ecology",
+    "scinet_subfield_id": "biology__ecology",
+    "status": "open",
+    "spec_audit": "community_audit_needed",
+    "source_type": "wikipedia_unsolved",
+    "statement": "How will organisms respond to complex, novel environments? Climate change is of significant relevance.",
+    "verification": {
+      "tier": "tier3_hybrid_lab",
+      "adapter": "protocol_peer_review",
+      "verifier_repo": "verifiers/pending/bio-10075",
+      "criteria": "Two-stage validation: reproducible in-silico / analytical screening followed by experimental lab confirmation or expert review.",
+      "compute_runs_on": "contributor_local"
+    },
+    "bounty": {
+      "amount_usd": 0,
+      "sponsor": "Open for sponsorship"
+    },
+    "sources": [
+      {
+        "label": "Wikipedia — List of unsolved problems in biology",
+        "url": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_biology#Ecology%2C_evolution%2C_and_paleontology"
+      }
+    ],
+    "agent_prompt_hint": "Audit & formalize open problem BIO-10075 (Ecology): \"How will organisms respond to complex, novel environments?\". Check for specification loopholes first, build a reproducible verifier (protocol_peer_review), run locally, and submit a PR.",
+    "impact_rank": "nobel"
+  },
+  "brief": {
+    "url": "https://unsolvedscience.org/agent.txt",
+    "sha256": "8cacb348879ecddec1125aa0dcc6ac45b8679731e83f99bf76dc0190ab5d335b"
+  },
+  "base_checked": "8d9dae2b209316a83b3815da95d7df77185dd7d0",
+  "checked_at_utc": "2026-12-03T05:02:02.520702+00:00",
+  "pre_scoring_protocol": "https://github.com/RickyDash/unsolved-science/blob/a0ab0fca0e54706706ae818e8eb843f038f74b74/research-handoff/checks/cherry-stage-heat-plan.md",
+  "question": "Do the Seattle Somei-yoshino stage-to-peak heat sums in Maust et al. 2025 Table 2 predict the National Park Service Tidal Basin 70% peak bloom date from its independent 70% intermediate-stage announcements? Compare realized-weather thermal hindcasts with pre-2017 local stage durations and local heat sums in held-out Washington DC seasons, distinguishing cool seven-day periods from forecast-time information.",
+  "project_checks": [
+    {
+      "mode": "offline",
+      "sha256": "5fb759a0118f5973e404f05e3c904c7e77f12bb0a1191f4cda76c4d579f7e3b1",
+      "local_index_entries": 0,
+      "strong_hit_count": 0,
+      "checked_sources": [
+        "catalog_source",
+        "canonical_known"
+      ],
+      "api_errors": [],
+      "status": "informational"
+    },
+    {
+      "mode": "online",
+      "sha256": "c524ec09960e14007bb47d7bf4ed81523331c18713c6e9ff5836b608238a6d5e",
+      "local_index_entries": 0,
+      "strong_hit_count": 0,
+      "checked_sources": [
+        "catalog_source",
+        "canonical_known",
+        "arxiv",
+        "openalex",
+        "semantic_scholar",
+        "grokipedia",
+        "wikipedia"
+      ],
+      "api_errors": [
+        {
+          "source": "semantic_scholar",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "source": "grokipedia",
+          "error": "HTTP Error 404: Not Found"
+        }
+      ],
+      "status": "informational"
+    }
+  ],
+  "upstream_queries": {
+    "is:pr \"BIO-10075\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22BIO-10075%22&per_page=100",
+      "count": 2,
+      "incomplete": false,
+      "items": [
+        {
+          "number": 3973,
+          "title": "[BIO-10075] Test fertility-count forecasts on held-out fertilized turfs",
+          "state": "open",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3973"
+        },
+        {
+          "number": 3084,
+          "title": "spec_audit: 10 verified code-backed audits (ARXP-30013, ARXP-30017, ARXP-30040, ARXP-30050, BIO-10075 +5 more)",
+          "state": "closed",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3084"
+        }
+      ]
+    },
+    "is:issue \"BIO-10075\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Aissue+%22BIO-10075%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"cherry blossom\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22cherry+blossom%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"Tidal Basin\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22Tidal+Basin%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"10.1002/ppp3.70037\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%2210.1002%2Fppp3.70037%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"Yoshino\" \"bloom\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22Yoshino%22+%22bloom%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr head:research/bio-10075-cherry-stage-heat": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+head%3Aresearch%2Fbio-10075-cherry-stage-heat&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    }
+  },
+  "claims": {
+    "generated_at": "2026-12-03T05:02:29Z",
+    "problem_ids": [
+      "BIO-10075"
+    ],
+    "items": [
+      {
+        "problem_id": "BIO-10075",
+        "kind": "open_pr",
+        "number": 3973,
+        "url": "https://github.com/Okidoki9903/unsolved-science/pull/3973",
+        "author": "RickyDash",
+        "title": "[BIO-10075] Test fertility-count forecasts on held-out fertilized turfs",
+        "head_ref": "research/bio-10075-threed-fertile-taxa"
+      }
+    ]
+  },
+  "registries": {
+    "shards/life-sciences": {
+      "url": "https://unsolvedscience.org/data/shards/life-sciences.json",
+      "rows": 442,
+      "hits": 1,
+      "sha256": "d8cfb35cde70073ac88fd6d386a3aa37db1d973848d2bc7511717b527e16888f"
+    },
+    "verified": {
+      "url": "https://unsolvedscience.org/data/verified.json",
+      "rows": 130,
+      "hits": 0,
+      "sha256": "29f26f53440b826dc3f2826d934a60e7d553bd1c6878c8d82164b3e2466433c5"
+    },
+    "graveyard": {
+      "url": "https://unsolvedscience.org/data/graveyard.json",
+      "rows": 102,
+      "hits": 0,
+      "sha256": "9b333fb73e32dc85f14eab81ec65fe8d4b348efc62331858addf72d94c97ecb6"
+    },
+    "milestones": {
+      "url": "https://unsolvedscience.org/data/milestones.json",
+      "rows": 37,
+      "hits": 0,
+      "sha256": "e89d06662aeae19a3b7b43b90e3b29a784720e05584530c6b3593d4f45a5649f"
+    }
+  },
+  "fork_refs_screened": 184,
+  "fork_overlap": "The prior lilac and willow submissions score flowering order or overlap. Earlier BIO-10075 submissions use other response variables and archives.",
+  "primary_source_checks": [
+    {
+      "url": "https://doi.org/10.1002/ppp3.70037",
+      "relationship": "Defined and estimated Seattle tree-level stage transitions and suggested their use to refine bloom predictions. The present outcome is peak at the separate NPS site and protocol."
+    },
+    {
+      "url": "https://www.nps.gov/subjects/cherryblossom/bloom-watch.htm",
+      "relationship": "Provides 2004–2026 Washington, D.C., observations for all six stages and the 70% field definitions. The page reports annual dates."
+    },
+    {
+      "url": "https://www.nps.gov/featurecontent/cherryblossom/bloom-watch.html",
+      "relationship": "An earlier version of the reference archive independently fixes the training years. These are historical transcriptions of the same observations."
+    },
+    {
+      "url": "https://doi.org/10.1371/journal.pone.0027439",
+      "relationship": "Chung et al. modeled peak bloom from dormancy and daily temperatures at this site. This study conditions on each public intermediate stage and fixes budgets from the 2025 Seattle table."
+    },
+    {
+      "url": "https://digital.lib.washington.edu/researchworks/bitstream/handle/1773/48040/Yun_washington_0250E_23538.pdf?sequence=1",
+      "relationship": "Yun compares chill/forcing and ensemble full-bloom models with Tidal Basin records. The present comparison starts later in the season from each announced landmark."
+    },
+    {
+      "url": "https://competition.statistics.gmu.edu/winners-2025/",
+      "relationship": "The International Cherry Blossom Prediction Competition scores annual site forecasts. Future weather, issue dates, models, calibration and target comparisons differ."
+    },
+    {
+      "url": "https://www.epa.gov/system/files/documents/2024-05/cherry-blossoms_documentation.pdf",
+      "relationship": "Documents NPS site, weather, observation limitations and freeze impacts. It does not score the Seattle stage-transfer rule."
+    },
+    {
+      "url": "https://doi.org/10.7289/V5D21VHZ",
+      "relationship": "Provides source weather measurements for the thermal exposure. The ACIS cross-check uses the same station."
+    }
+  ],
+  "search_topics": [
+    "10.1002/ppp3.70037 and Washington DC Tidal Basin field validation",
+    "Yoshino green bud floret puffy white stage to peak bloom heat requirement Seattle Washington DC",
+    "Tidal Basin NPS bloom-stage forecasting growing degree day Maust Yun Chung and international forecasting competition"
+  ],
+  "claim_delta": "Tests five published Seattle heat budgets from the separately defined Tidal Basin stage dates in nine later D.C. seasons, against frozen local calendar and thermal rules. Separates hindcasts with subsequent recorded heat from forecasts using only historical weather. One test season follows publication.",
+  "limits": "The optional local index contained no entries and two online sources returned errors. Search coverage is incomplete. The novelty claim is the specified external comparison."
+}

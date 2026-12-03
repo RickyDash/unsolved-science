@@ -1,0 +1,79 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10075",
+  "contribution_type": "wet_lab_prediction",
+  "github_handle": "RickyDash",
+  "agent": "Codex",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "date": "2026-12-03",
+  "summary": "In nine Washington, D.C., seasons the published Seattle green-bud heat rule gave 1.67 days mean absolute peak-bloom error using the temperatures that followed. Using only historical weather at the announcement gave 6.78 days, versus 8.00 days for the fixed local calendar. The two sites use different stage definitions. A separate paired-garden field prediction awaits observations.",
+  "paper": "artifacts/rickydash-cherry-stage-heat/study.md",
+  "artifact_file": "artifacts/rickydash-cherry-stage-heat/repro.json",
+  "prediction_card": {
+    "prediction": "In at least four independent gardens, beginning Seattle’s 10.8 degree-day rule at first puffy white will reduce mean absolute peak-bloom date error by at least one day relative to beginning at 70% puffy white on the same Yoshino trees, with positive improvement in at least 75% of gardens.",
+    "falsification_criterion": "A complete registered field trial falsifies the prediction if mean reduction in absolute error is below one day or fewer than 75% of gardens have positive reductions. Incomplete registration, missing paired observations, missing temperature coverage or insufficient replication yield an inconclusive result.",
+    "minimal_protocol": "Register at least four gardens outside the two archive studies and two or more complete seasons per garden, with at least ten of the same identified Yoshino trees observed across seasons. Record the same marked buds daily for first puffy white, 70% puffy white and 70% open flowers. Record garden Tmin/Tmax through both predicted crossings. Accumulate daily mean temperature above 2.8 °C from the next full day until 10.8 degree-days. Compare paired absolute errors against the same per-tree peak, weighting trees, then seasons, then gardens equally. Run prospective.py on the pre-bloom roster, landmarks and local weather."
+  },
+  "novelty": {
+    "class": "special_case",
+    "claim_delta": "Tests five published Seattle heat budgets from the separately defined Tidal Basin stage dates in nine later D.C. seasons, against frozen local calendar and thermal rules. Separates hindcasts with subsequent recorded heat from forecasts using only historical weather. One test season follows publication.",
+    "searched": [
+      "Project prior_art.py offline and online",
+      "Upstream PRs, claims, verified, milestones, Graveyard, fork",
+      "Maust Table 2, Chung, Yun, NPS, EPA, bloom competition",
+      "Seattle to D.C. stage thresholds, source DOI and dataset"
+    ],
+    "prior_art": [
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1002/ppp3.70037",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://www.nps.gov/subjects/cherryblossom/bloom-watch.htm",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://www.nps.gov/featurecontent/cherryblossom/bloom-watch.html",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1371/journal.pone.0027439",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://digital.lib.washington.edu/researchworks/bitstream/handle/1773/48040/Yun_washington_0250E_23538.pdf?sequence=1",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://competition.statistics.gmu.edu/winners-2025/",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://www.epa.gov/system/files/documents/2024-05/cherry-blossoms_documentation.pdf",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.7289/V5D21VHZ",
+        "relation": "related"
+      }
+    ]
+  },
+  "impact": {
+    "what": "Starting at the D.C. green-bud announcement, the Seattle rule averaged 1.67 days of error with recorded weather and 6.78 days with historical weather. Waiting the local median of 27 days gave 8.00 days of error.",
+    "why_it_matters": "Garden monitoring programs can compare the predictive value of accumulated heat with an inexpensive calendar rule. The gap between historical-weather and recorded-weather errors shows how much forecast performance depends on knowing the temperatures that follow a stage announcement.",
+    "honest_size": "ant",
+    "honest_size_reason": "One D.C. population and nine ordinary seasons, only one entirely after the June 2025 source publication.",
+    "if_scaled": "Paired observations at additional gardens could test how announcing first appearance versus 70% at a stage changes tree-level peak-date error.",
+    "limits": "Seattle recorded first appearance on individual trees. D.C. used 70% of a population and airport weather. Stages share annual endpoints. Only two cool weeks met the registered criterion. Causes, national transfer and actual NPS forecast performance remain unresolved."
+  }
+}

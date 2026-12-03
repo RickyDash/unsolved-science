@@ -1,0 +1,298 @@
+[
+  {
+    "name": "station.csv",
+    "role": "station",
+    "url": "https://noaa-ghcn-pds.s3.amazonaws.com/csv/by_station/USW00013743.csv",
+    "sha256": "6b3a66da12156a127073aaf6567a81944fe574ef8d8b1bbfcfd6009961062e59",
+    "bytes": 15493176,
+    "last_modified": "2025-02-09T07:52:46Z"
+  },
+  {
+    "url": "https://noaa-ghcn-pds.s3.amazonaws.com/parquet/by_year/YEAR=2025/ELEMENT=TMAX/5d473adcbbc1422cb2197694dff9eb50_0.snappy.parquet",
+    "bytes": 1752617,
+    "etag": "f276a65f1c24a60e5d43750b003bcb03",
+    "modified": "2026-12-01T09:16:04.000Z",
+    "name": "2025-TMAX-00.parquet",
+    "role": "2025-TMAX",
+    "sha256": "5a4c7dc7823ebf66652913fe5526bfba1792b6d5388867261c4f302f88c105fe"
+  },
+  {
+    "url": "https://noaa-ghcn-pds.s3.amazonaws.com/parquet/by_year/YEAR=2025/ELEMENT=TMAX/5d473adcbbc1422cb2197694dff9eb50_1.snappy.parquet",
+    "bytes": 1747866,
+    "etag": "bf2516126c11883dd7ffc7da62dca0f2",
+    "modified": "2026-12-01T09:16:05.000Z",
+    "name": "2025-TMAX-01.parquet",
+    "role": "2025-TMAX",
+    "sha256": "a8cfca190d5a37bc3aa88123ba4368d4b3ab351738bb11dd11a671d77adefc4c"
+  },
+  {
+    "url": "https://noaa-ghcn-pds.s3.amazonaws.com/parquet/by_year/YEAR=2025/ELEMENT=TMAX/5d473adcbbc1422cb2197694dff9eb50_2.snappy.parquet",
+    "bytes": 1747771,
+    "etag": "809f4d8e76a08c54c0a9872b47e0fe1f",
+    "modified": "2026-12-01T09:16:04.000Z",
+    "name": "2025-TMAX-02.parquet",
+    "role": "2025-TMAX",
+    "sha256": "c7cb90f50e1f40198ab68cbfd7697a23d822dbd2e02e765ceefb3c64ac093b43"
+  },
+  {
+    "url": "https://noaa-ghcn-pds.s3.amazonaws.com/parquet/by_year/YEAR=2025/ELEMENT=TMAX/5d473adcbbc1422cb2197694dff9eb50_3.snappy.parquet",
+    "bytes": 1749508,
+    "etag": "6374551dfa0428a63955636f032d13f3",
+    "modified": "2026-12-01T09:16:04.000Z",
+    "name": "2025-TMAX-03.parquet",
+    "role": "2025-TMAX",
+    "sha256": "30d04eaa94c10e53464b6051acd64f0542cb5d4d35cdce9f7dd3eacb81dcae07"
+  },
+  {
+    "url": "https://noaa-ghcn-pds.s3.amazonaws.com/parquet/by_year/YEAR=2025/ELEMENT=TMAX/5d473adcbbc1422cb2197694dff9eb50_4.snappy.parquet",
+    "bytes": 1742211,
+    "etag": "1e501030466ec28b58b0ce7fe63a0057",
+    "modified": "2026-12-01T09:16:04.000Z",
+    "name": "2025-TMAX-04.parquet",
+    "role": "2025-TMAX",
+    "sha256": "5391eb380057b6ee324c5411d462a7a9ea420d4ff4d44856012e5b3debc2831f"
+  },
+  {
+    "url": "https://noaa-ghcn-pds.s3.amazonaws.com/parquet/by_year/YEAR=2025/ELEMENT=TMAX/5d473adcbbc1422cb2197694dff9eb50_5.snappy.parquet",
+    "bytes": 1739184,
+    "etag": "7933ff54c1209802ecefedfedd817617",
+    "modified": "2026-12-01T09:16:04.000Z",
+    "name": "2025-TMAX-05.parquet",
+    "role": "2025-TMAX",
+    "sha256": "0ff00eb9c5df14c220cf06ee3034d3d7cf332353b61cb354a39df0127d31784a"
+  },
+  {
+    "url": "https://noaa-ghcn-pds.s3.amazonaws.com/parquet/by_year/YEAR=2025/ELEMENT=TMAX/5d473adcbbc1422cb2197694dff9eb50_6.snappy.parquet",
+    "bytes": 1706896,
+    "etag": "91f2e715601ba606e09e9308172fe580",
+    "modified": "2026-12-01T09:16:08.000Z",
+    "name": "2025-TMAX-06.parquet",
+    "role": "2025-TMAX",
+    "sha256": "a7de89fd3c6b7e080a105508c98e8bdf03e1d7e93e116e21442625e6a723bb2f"
+  },
+  {
+    "url": "https://noaa-ghcn-pds.s3.amazonaws.com/parquet/by_year/YEAR=2025/ELEMENT=TMAX/5d473adcbbc1422cb2197694dff9eb50_7.snappy.parquet",
+    "bytes": 1709392,
+    "etag": "2889944ca40d8375e92f875c3f812028",
+    "modified": "2026-12-01T09:16:08.000Z",
+    "name": "2025-TMAX-07.parquet",
+    "role": "2025-TMAX",
+    "sha256": "eae31d45877042120c9de120fcd0291443e9ea5812d52b4d776fbd54ce9409d6"
+  },
+  {
+    "url": "https://noaa-ghcn-pds.s3.amazonaws.com/parquet/by_year/YEAR=2025/ELEMENT=TMAX/5d473adcbbc1422cb2197694dff9eb50_8.snappy.parquet",
+    "bytes": 1083817,
+    "etag": "85b3939a2c1535bb3cf1e10fbccd24e9",
+    "modified": "2026-12-01T09:16:08.000Z",
+    "name": "2025-TMAX-08.parquet",
+    "role": "2025-TMAX",
+    "sha256": "0bc55b7c4e61fa1f34d729a5fa58c9f058115c3139f5ec5646bce17713bbb0ff"
+  },
+  {
+    "url": "https://noaa-ghcn-pds.s3.amazonaws.com/parquet/by_year/YEAR=2025/ELEMENT=TMIN/5d473adcbbc1422cb2197694dff9eb50_0.snappy.parquet",
+    "bytes": 1756401,
+    "etag": "11fa34ae17546d20b72d80b56755d365",
+    "modified": "2026-12-01T09:16:06.000Z",
+    "name": "2025-TMIN-00.parquet",
+    "role": "2025-TMIN",
+    "sha256": "41847e87f412adc421e08bc6c69661ed5097be2c9c9b0c95074a6f119c3b846d"
+  },
+  {
+    "url": "https://noaa-ghcn-pds.s3.amazonaws.com/parquet/by_year/YEAR=2025/ELEMENT=TMIN/5d473adcbbc1422cb2197694dff9eb50_1.snappy.parquet",
+    "bytes": 1754159,
+    "etag": "f27570f65153bb634b110efde1f0a33f",
+    "modified": "2026-12-01T09:16:05.000Z",
+    "name": "2025-TMIN-01.parquet",
+    "role": "2025-TMIN",
+    "sha256": "30e1e92fbe14bf12ec21d4b7b6fc44c5afd8f5130c2fd0dd652b4a827ac62cdc"
+  },
+  {
+    "url": "https://noaa-ghcn-pds.s3.amazonaws.com/parquet/by_year/YEAR=2025/ELEMENT=TMIN/5d473adcbbc1422cb2197694dff9eb50_2.snappy.parquet",
+    "bytes": 1755948,
+    "etag": "9cbb5bb34c40cf4a6275093599ef895d",
+    "modified": "2026-12-01T09:16:06.000Z",
+    "name": "2025-TMIN-02.parquet",
+    "role": "2025-TMIN",
+    "sha256": "19574924bddecf187f07ab9da1d6cf205d164cfc09b69eded326a419c4c43eb1"
+  },
+  {
+    "url": "https://noaa-ghcn-pds.s3.amazonaws.com/parquet/by_year/YEAR=2025/ELEMENT=TMIN/5d473adcbbc1422cb2197694dff9eb50_3.snappy.parquet",
+    "bytes": 1756227,
+    "etag": "a742e58ca3f7f721303b428ac045ffab",
+    "modified": "2026-12-01T09:16:06.000Z",
+    "name": "2025-TMIN-03.parquet",
+    "role": "2025-TMIN",
+    "sha256": "6c545faecbf6906cbb7211fef8875ae5745b546603a7003add01c25ef61fd733"
+  },
+  {
+    "url": "https://noaa-ghcn-pds.s3.amazonaws.com/parquet/by_year/YEAR=2025/ELEMENT=TMIN/5d473adcbbc1422cb2197694dff9eb50_4.snappy.parquet",
+    "bytes": 1751083,
+    "etag": "6be1f79436ed1003a7692e45ac01455a",
+    "modified": "2026-12-01T09:16:05.000Z",
+    "name": "2025-TMIN-04.parquet",
+    "role": "2025-TMIN",
+    "sha256": "d8871afac7f1099299625c1ea11dbf16b389fa745fd8e72d935a48b1c1ba883a"
+  },
+  {
+    "url": "https://noaa-ghcn-pds.s3.amazonaws.com/parquet/by_year/YEAR=2025/ELEMENT=TMIN/5d473adcbbc1422cb2197694dff9eb50_5.snappy.parquet",
+    "bytes": 1749525,
+    "etag": "fc00546e666d7550ca36bc9c3a81d4c6",
+    "modified": "2026-12-01T09:16:05.000Z",
+    "name": "2025-TMIN-05.parquet",
+    "role": "2025-TMIN",
+    "sha256": "1e7a193ab7dfbdcca75bc775a37e85ac13dc21082f510f9e4cceb5f23259e83d"
+  },
+  {
+    "url": "https://noaa-ghcn-pds.s3.amazonaws.com/parquet/by_year/YEAR=2025/ELEMENT=TMIN/5d473adcbbc1422cb2197694dff9eb50_6.snappy.parquet",
+    "bytes": 1708282,
+    "etag": "5d0be13e0d72c6c3e0880916d7a8b3b1",
+    "modified": "2026-12-01T09:16:09.000Z",
+    "name": "2025-TMIN-06.parquet",
+    "role": "2025-TMIN",
+    "sha256": "21bd265d27041dab08181fc93efa58c0fd06514e5b519384068d9687f79fc04a"
+  },
+  {
+    "url": "https://noaa-ghcn-pds.s3.amazonaws.com/parquet/by_year/YEAR=2025/ELEMENT=TMIN/5d473adcbbc1422cb2197694dff9eb50_7.snappy.parquet",
+    "bytes": 1709285,
+    "etag": "940c51c4b080e231cafad2f16f0c1c04",
+    "modified": "2026-12-01T09:16:09.000Z",
+    "name": "2025-TMIN-07.parquet",
+    "role": "2025-TMIN",
+    "sha256": "037eb8f9e02769e4583d90015a608eb2a1141a1cebf083c8a3aa90d3baf7b922"
+  },
+  {
+    "url": "https://noaa-ghcn-pds.s3.amazonaws.com/parquet/by_year/YEAR=2025/ELEMENT=TMIN/5d473adcbbc1422cb2197694dff9eb50_8.snappy.parquet",
+    "bytes": 1087059,
+    "etag": "2a9f02385852753d3553442990e00f6f",
+    "modified": "2026-12-01T09:16:09.000Z",
+    "name": "2025-TMIN-08.parquet",
+    "role": "2025-TMIN",
+    "sha256": "861115394d921dd1169d66504559cc2ef1b690457781d6acdbaff0108b1c369a"
+  },
+  {
+    "url": "https://noaa-ghcn-pds.s3.amazonaws.com/parquet/by_year/YEAR=2026/ELEMENT=TMAX/5186086261734c7d99490e9e54f9577e_0.snappy.parquet",
+    "bytes": 1707605,
+    "etag": "3e33f8d585387ad75c8f798870b3e013",
+    "modified": "2026-12-01T09:15:06.000Z",
+    "name": "2026-TMAX-00.parquet",
+    "role": "2026-TMAX",
+    "sha256": "7fe4dff3a0d8fdbeb6ae4e18f9029c4255b408f93ff1c06b478c54bf3de2ad36"
+  },
+  {
+    "url": "https://noaa-ghcn-pds.s3.amazonaws.com/parquet/by_year/YEAR=2026/ELEMENT=TMAX/5186086261734c7d99490e9e54f9577e_1.snappy.parquet",
+    "bytes": 1711098,
+    "etag": "7fa81d8e502accdfd897c920fdf345a5",
+    "modified": "2026-12-01T09:15:06.000Z",
+    "name": "2026-TMAX-01.parquet",
+    "role": "2026-TMAX",
+    "sha256": "52280363eb16c974ecc9603a532a33ac5dd025da5b502cb41032a5e443c46716"
+  },
+  {
+    "url": "https://noaa-ghcn-pds.s3.amazonaws.com/parquet/by_year/YEAR=2026/ELEMENT=TMAX/5186086261734c7d99490e9e54f9577e_2.snappy.parquet",
+    "bytes": 1701707,
+    "etag": "8789dcb570b493740fb07deca219dab1",
+    "modified": "2026-12-01T09:15:06.000Z",
+    "name": "2026-TMAX-02.parquet",
+    "role": "2026-TMAX",
+    "sha256": "661c1650bed70cef76365b276b5c4151052e6583ce92425e99156252a4050d7b"
+  },
+  {
+    "url": "https://noaa-ghcn-pds.s3.amazonaws.com/parquet/by_year/YEAR=2026/ELEMENT=TMAX/5186086261734c7d99490e9e54f9577e_3.snappy.parquet",
+    "bytes": 1708089,
+    "etag": "4fcff7cd0de655f0247b965564ed8224",
+    "modified": "2026-12-01T09:15:06.000Z",
+    "name": "2026-TMAX-03.parquet",
+    "role": "2026-TMAX",
+    "sha256": "961c0022caf9d45a6b806f859336313d96d7d57e8d3f402a971a3c17d23d1950"
+  },
+  {
+    "url": "https://noaa-ghcn-pds.s3.amazonaws.com/parquet/by_year/YEAR=2026/ELEMENT=TMAX/5186086261734c7d99490e9e54f9577e_4.snappy.parquet",
+    "bytes": 1705454,
+    "etag": "b9f8ce510589c6a7cb4dfce49eca7d11",
+    "modified": "2026-12-01T09:15:06.000Z",
+    "name": "2026-TMAX-04.parquet",
+    "role": "2026-TMAX",
+    "sha256": "011549265f9ad239d9b4e04d9e60ed36cb7c111a3d8c5cbfcf5cda849fc74762"
+  },
+  {
+    "url": "https://noaa-ghcn-pds.s3.amazonaws.com/parquet/by_year/YEAR=2026/ELEMENT=TMAX/5186086261734c7d99490e9e54f9577e_5.snappy.parquet",
+    "bytes": 1715318,
+    "etag": "51127722ad894140ba8f400fbab5ec5c",
+    "modified": "2026-12-01T09:15:06.000Z",
+    "name": "2026-TMAX-05.parquet",
+    "role": "2026-TMAX",
+    "sha256": "fd2f8ca79fe48fcc141430f177c5ead43bfe6063ef2408a523d332cd244cac1d"
+  },
+  {
+    "url": "https://noaa-ghcn-pds.s3.amazonaws.com/parquet/by_year/YEAR=2026/ELEMENT=TMAX/5186086261734c7d99490e9e54f9577e_6.snappy.parquet",
+    "bytes": 1492418,
+    "etag": "ef286b5c02acd398210ec816a9f62eb4",
+    "modified": "2026-12-01T09:15:08.000Z",
+    "name": "2026-TMAX-06.parquet",
+    "role": "2026-TMAX",
+    "sha256": "7b50da1125bf1ed9cbfa7ff4c15a6d991e977f8e7a057f2fb6ab8a7e71a0e318"
+  },
+  {
+    "url": "https://noaa-ghcn-pds.s3.amazonaws.com/parquet/by_year/YEAR=2026/ELEMENT=TMIN/5186086261734c7d99490e9e54f9577e_0.snappy.parquet",
+    "bytes": 1706131,
+    "etag": "dbe8dc5b441b55f47c7ba90d17715b94",
+    "modified": "2026-12-01T09:15:07.000Z",
+    "name": "2026-TMIN-00.parquet",
+    "role": "2026-TMIN",
+    "sha256": "b4bbab18ea1cc77ddd31dc139b114f6d824faa0b675ab96b24cde2f4339db85f"
+  },
+  {
+    "url": "https://noaa-ghcn-pds.s3.amazonaws.com/parquet/by_year/YEAR=2026/ELEMENT=TMIN/5186086261734c7d99490e9e54f9577e_1.snappy.parquet",
+    "bytes": 1709487,
+    "etag": "54c773c7cd2411dcefff5ea69944e022",
+    "modified": "2026-12-01T09:15:07.000Z",
+    "name": "2026-TMIN-01.parquet",
+    "role": "2026-TMIN",
+    "sha256": "c716e88d23f921135ffdd6c717829902b920f7f4a0ea730d85056def929797c1"
+  },
+  {
+    "url": "https://noaa-ghcn-pds.s3.amazonaws.com/parquet/by_year/YEAR=2026/ELEMENT=TMIN/5186086261734c7d99490e9e54f9577e_2.snappy.parquet",
+    "bytes": 1702793,
+    "etag": "8343218fe144ba56f12375b6190116aa",
+    "modified": "2026-12-01T09:15:07.000Z",
+    "name": "2026-TMIN-02.parquet",
+    "role": "2026-TMIN",
+    "sha256": "f1ef2521d026785d90870dfe7c87b5ede6f766b209282db4b4c598840e7e8cf5"
+  },
+  {
+    "url": "https://noaa-ghcn-pds.s3.amazonaws.com/parquet/by_year/YEAR=2026/ELEMENT=TMIN/5186086261734c7d99490e9e54f9577e_3.snappy.parquet",
+    "bytes": 1707128,
+    "etag": "aa2795f98134cb39f6a1f295c17ca6ce",
+    "modified": "2026-12-01T09:15:07.000Z",
+    "name": "2026-TMIN-03.parquet",
+    "role": "2026-TMIN",
+    "sha256": "182d312e077d74db6da3ca2587b86cd01a7d848c0a14fb312db834d679e4505f"
+  },
+  {
+    "url": "https://noaa-ghcn-pds.s3.amazonaws.com/parquet/by_year/YEAR=2026/ELEMENT=TMIN/5186086261734c7d99490e9e54f9577e_4.snappy.parquet",
+    "bytes": 1704572,
+    "etag": "d05fd2a16f056a96d039a89924cb7667",
+    "modified": "2026-12-01T09:15:07.000Z",
+    "name": "2026-TMIN-04.parquet",
+    "role": "2026-TMIN",
+    "sha256": "9b2c5092ff1a93a7ac90577523a4bc5d203d96646fdbb7ff049755a8f4caef3c"
+  },
+  {
+    "url": "https://noaa-ghcn-pds.s3.amazonaws.com/parquet/by_year/YEAR=2026/ELEMENT=TMIN/5186086261734c7d99490e9e54f9577e_5.snappy.parquet",
+    "bytes": 1715246,
+    "etag": "26c0bd5b297964181717744ce6c1c5da",
+    "modified": "2026-12-01T09:15:07.000Z",
+    "name": "2026-TMIN-05.parquet",
+    "role": "2026-TMIN",
+    "sha256": "b079eb37cd41296acccf7eb89bb1cb99dba92caca82e7803714b0abe92af9890"
+  },
+  {
+    "url": "https://noaa-ghcn-pds.s3.amazonaws.com/parquet/by_year/YEAR=2026/ELEMENT=TMIN/5186086261734c7d99490e9e54f9577e_6.snappy.parquet",
+    "bytes": 1486824,
+    "etag": "0be4f86ad8d5e694cbceede0d70cb351",
+    "modified": "2026-12-01T09:15:09.000Z",
+    "name": "2026-TMIN-06.parquet",
+    "role": "2026-TMIN",
+    "sha256": "664c70a465cb9d9a113c3314da004e382756fcd97d6e43cd7cf96510a6b57607"
+  }
+]

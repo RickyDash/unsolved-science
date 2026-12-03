@@ -1,0 +1,1106 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10075",
+  "title": "External transfer of Seattle cherry-stage heat budgets to Washington, D.C.",
+  "entrypoint": {
+    "script": "analyze.py",
+    "command": "python analyze.py input /tmp/cherry-stage-replay"
+  },
+  "environment": {
+    "python": "3.12.14",
+    "requirements": "requirements.txt",
+    "hardware": "CPU. Standard library primary calculation. pandas, NumPy and lxml for the second implementation. DuckDB for optional source rebuilding."
+  },
+  "random_seed": 0,
+  "deterministic_notes": "Registered split and models. Integer-twentieth degree days for the primary analysis. The independent method uses cumulative heat and binary search. No fitted test-season parameters.",
+  "datasets": [
+    {
+      "name": "NPS Tidal Basin Yoshino stages, current table",
+      "url": "https://www.nps.gov/subjects/cherryblossom/bloom-watch.htm",
+      "sha256": "9e3ab6145bb399ddeb1616ab1116fb8759ce72b707404e50ac8ea3fcbe2180e0",
+      "version": "2004–2026 table, retrieved 2026-12-03, last updated 2026-03-26",
+      "license": "U.S. National Park Service public observations"
+    },
+    {
+      "name": "NPS Tidal Basin stages, legacy table",
+      "url": "https://www.nps.gov/featurecontent/cherryblossom/bloom-watch.html",
+      "sha256": "4d73f67e0bdcb82296d4a84ed0612585a54ea87fb98fd618514817608a1534d0",
+      "version": "2004–2016 legacy table, captured 2026-12-03",
+      "license": "U.S. National Park Service public observations"
+    },
+    {
+      "name": "NOAA station cross-check retrieved through RCC ACIS",
+      "url": "https://data.rcc-acis.org/StnData?sid=USW00013743&sdate=2004-02-01&edate=2026-05-31&elems=maxt%2Cmint&output=json",
+      "sha256": "9cdeb5f5d0d3a63cfc5fa8f656b61ad92727235ebe666973e5a1b44640aa2295",
+      "version": "ACIS daily whole-Fahrenheit series, USW00013743, retrieved 2026-12-03",
+      "license": "Public NOAA station observations via Regional Climate Centers ACIS"
+    },
+    {
+      "name": "Maust et al., Seattle Table 2 numerical transcription",
+      "url": "https://doi.org/10.1002/ppp3.70037",
+      "sha256": "826d11b022e6200850801e02032357e97090bea50705d48ce21cc53f95eef955",
+      "version": "Maust et al. 2025 Table 2, checksum of numerical transcription",
+      "license": "Paper CC BY-NC-ND 4.0, numerical facts transcribed with attribution"
+    },
+    {
+      "name": "Reagan National GHCN-Daily temperature excerpt",
+      "url": "https://doi.org/10.7289/V5D21VHZ",
+      "sha256": "e8b0743c045a70f952afde4112c05af94c4525e9642b7d51f47264e1d16da976",
+      "version": "2004–2026 February–May selection, checksum of uncompressed CSV",
+      "license": "Public NOAA/NCEI GHCN-Daily observations"
+    },
+    {
+      "name": "NOAA GHCN-Daily station.csv",
+      "url": "https://noaa-ghcn-pds.s3.amazonaws.com/csv/by_station/USW00013743.csv",
+      "sha256": "6b3a66da12156a127073aaf6567a81944fe574ef8d8b1bbfcfd6009961062e59",
+      "version": "2025-02-09T07:52:46Z",
+      "license": "Public NOAA/NCEI GHCN-Daily observations"
+    },
+    {
+      "name": "NOAA GHCN-Daily 2025-TMAX-00.parquet",
+      "url": "https://noaa-ghcn-pds.s3.amazonaws.com/parquet/by_year/YEAR=2025/ELEMENT=TMAX/5d473adcbbc1422cb2197694dff9eb50_0.snappy.parquet",
+      "sha256": "5a4c7dc7823ebf66652913fe5526bfba1792b6d5388867261c4f302f88c105fe",
+      "version": "2026-12-01T09:16:04.000Z",
+      "license": "Public NOAA/NCEI GHCN-Daily observations"
+    },
+    {
+      "name": "NOAA GHCN-Daily 2025-TMAX-01.parquet",
+      "url": "https://noaa-ghcn-pds.s3.amazonaws.com/parquet/by_year/YEAR=2025/ELEMENT=TMAX/5d473adcbbc1422cb2197694dff9eb50_1.snappy.parquet",
+      "sha256": "a8cfca190d5a37bc3aa88123ba4368d4b3ab351738bb11dd11a671d77adefc4c",
+      "version": "2026-12-01T09:16:05.000Z",
+      "license": "Public NOAA/NCEI GHCN-Daily observations"
+    },
+    {
+      "name": "NOAA GHCN-Daily 2025-TMAX-02.parquet",
+      "url": "https://noaa-ghcn-pds.s3.amazonaws.com/parquet/by_year/YEAR=2025/ELEMENT=TMAX/5d473adcbbc1422cb2197694dff9eb50_2.snappy.parquet",
+      "sha256": "c7cb90f50e1f40198ab68cbfd7697a23d822dbd2e02e765ceefb3c64ac093b43",
+      "version": "2026-12-01T09:16:04.000Z",
+      "license": "Public NOAA/NCEI GHCN-Daily observations"
+    },
+    {
+      "name": "NOAA GHCN-Daily 2025-TMAX-03.parquet",
+      "url": "https://noaa-ghcn-pds.s3.amazonaws.com/parquet/by_year/YEAR=2025/ELEMENT=TMAX/5d473adcbbc1422cb2197694dff9eb50_3.snappy.parquet",
+      "sha256": "30d04eaa94c10e53464b6051acd64f0542cb5d4d35cdce9f7dd3eacb81dcae07",
+      "version": "2026-12-01T09:16:04.000Z",
+      "license": "Public NOAA/NCEI GHCN-Daily observations"
+    },
+    {
+      "name": "NOAA GHCN-Daily 2025-TMAX-04.parquet",
+      "url": "https://noaa-ghcn-pds.s3.amazonaws.com/parquet/by_year/YEAR=2025/ELEMENT=TMAX/5d473adcbbc1422cb2197694dff9eb50_4.snappy.parquet",
+      "sha256": "5391eb380057b6ee324c5411d462a7a9ea420d4ff4d44856012e5b3debc2831f",
+      "version": "2026-12-01T09:16:04.000Z",
+      "license": "Public NOAA/NCEI GHCN-Daily observations"
+    },
+    {
+      "name": "NOAA GHCN-Daily 2025-TMAX-05.parquet",
+      "url": "https://noaa-ghcn-pds.s3.amazonaws.com/parquet/by_year/YEAR=2025/ELEMENT=TMAX/5d473adcbbc1422cb2197694dff9eb50_5.snappy.parquet",
+      "sha256": "0ff00eb9c5df14c220cf06ee3034d3d7cf332353b61cb354a39df0127d31784a",
+      "version": "2026-12-01T09:16:04.000Z",
+      "license": "Public NOAA/NCEI GHCN-Daily observations"
+    },
+    {
+      "name": "NOAA GHCN-Daily 2025-TMAX-06.parquet",
+      "url": "https://noaa-ghcn-pds.s3.amazonaws.com/parquet/by_year/YEAR=2025/ELEMENT=TMAX/5d473adcbbc1422cb2197694dff9eb50_6.snappy.parquet",
+      "sha256": "a7de89fd3c6b7e080a105508c98e8bdf03e1d7e93e116e21442625e6a723bb2f",
+      "version": "2026-12-01T09:16:08.000Z",
+      "license": "Public NOAA/NCEI GHCN-Daily observations"
+    },
+    {
+      "name": "NOAA GHCN-Daily 2025-TMAX-07.parquet",
+      "url": "https://noaa-ghcn-pds.s3.amazonaws.com/parquet/by_year/YEAR=2025/ELEMENT=TMAX/5d473adcbbc1422cb2197694dff9eb50_7.snappy.parquet",
+      "sha256": "eae31d45877042120c9de120fcd0291443e9ea5812d52b4d776fbd54ce9409d6",
+      "version": "2026-12-01T09:16:08.000Z",
+      "license": "Public NOAA/NCEI GHCN-Daily observations"
+    },
+    {
+      "name": "NOAA GHCN-Daily 2025-TMAX-08.parquet",
+      "url": "https://noaa-ghcn-pds.s3.amazonaws.com/parquet/by_year/YEAR=2025/ELEMENT=TMAX/5d473adcbbc1422cb2197694dff9eb50_8.snappy.parquet",
+      "sha256": "0bc55b7c4e61fa1f34d729a5fa58c9f058115c3139f5ec5646bce17713bbb0ff",
+      "version": "2026-12-01T09:16:08.000Z",
+      "license": "Public NOAA/NCEI GHCN-Daily observations"
+    },
+    {
+      "name": "NOAA GHCN-Daily 2025-TMIN-00.parquet",
+      "url": "https://noaa-ghcn-pds.s3.amazonaws.com/parquet/by_year/YEAR=2025/ELEMENT=TMIN/5d473adcbbc1422cb2197694dff9eb50_0.snappy.parquet",
+      "sha256": "41847e87f412adc421e08bc6c69661ed5097be2c9c9b0c95074a6f119c3b846d",
+      "version": "2026-12-01T09:16:06.000Z",
+      "license": "Public NOAA/NCEI GHCN-Daily observations"
+    },
+    {
+      "name": "NOAA GHCN-Daily 2025-TMIN-01.parquet",
+      "url": "https://noaa-ghcn-pds.s3.amazonaws.com/parquet/by_year/YEAR=2025/ELEMENT=TMIN/5d473adcbbc1422cb2197694dff9eb50_1.snappy.parquet",
+      "sha256": "30e1e92fbe14bf12ec21d4b7b6fc44c5afd8f5130c2fd0dd652b4a827ac62cdc",
+      "version": "2026-12-01T09:16:05.000Z",
+      "license": "Public NOAA/NCEI GHCN-Daily observations"
+    },
+    {
+      "name": "NOAA GHCN-Daily 2025-TMIN-02.parquet",
+      "url": "https://noaa-ghcn-pds.s3.amazonaws.com/parquet/by_year/YEAR=2025/ELEMENT=TMIN/5d473adcbbc1422cb2197694dff9eb50_2.snappy.parquet",
+      "sha256": "19574924bddecf187f07ab9da1d6cf205d164cfc09b69eded326a419c4c43eb1",
+      "version": "2026-12-01T09:16:06.000Z",
+      "license": "Public NOAA/NCEI GHCN-Daily observations"
+    },
+    {
+      "name": "NOAA GHCN-Daily 2025-TMIN-03.parquet",
+      "url": "https://noaa-ghcn-pds.s3.amazonaws.com/parquet/by_year/YEAR=2025/ELEMENT=TMIN/5d473adcbbc1422cb2197694dff9eb50_3.snappy.parquet",
+      "sha256": "6c545faecbf6906cbb7211fef8875ae5745b546603a7003add01c25ef61fd733",
+      "version": "2026-12-01T09:16:06.000Z",
+      "license": "Public NOAA/NCEI GHCN-Daily observations"
+    },
+    {
+      "name": "NOAA GHCN-Daily 2025-TMIN-04.parquet",
+      "url": "https://noaa-ghcn-pds.s3.amazonaws.com/parquet/by_year/YEAR=2025/ELEMENT=TMIN/5d473adcbbc1422cb2197694dff9eb50_4.snappy.parquet",
+      "sha256": "d8871afac7f1099299625c1ea11dbf16b389fa745fd8e72d935a48b1c1ba883a",
+      "version": "2026-12-01T09:16:05.000Z",
+      "license": "Public NOAA/NCEI GHCN-Daily observations"
+    },
+    {
+      "name": "NOAA GHCN-Daily 2025-TMIN-05.parquet",
+      "url": "https://noaa-ghcn-pds.s3.amazonaws.com/parquet/by_year/YEAR=2025/ELEMENT=TMIN/5d473adcbbc1422cb2197694dff9eb50_5.snappy.parquet",
+      "sha256": "1e7a193ab7dfbdcca75bc775a37e85ac13dc21082f510f9e4cceb5f23259e83d",
+      "version": "2026-12-01T09:16:05.000Z",
+      "license": "Public NOAA/NCEI GHCN-Daily observations"
+    },
+    {
+      "name": "NOAA GHCN-Daily 2025-TMIN-06.parquet",
+      "url": "https://noaa-ghcn-pds.s3.amazonaws.com/parquet/by_year/YEAR=2025/ELEMENT=TMIN/5d473adcbbc1422cb2197694dff9eb50_6.snappy.parquet",
+      "sha256": "21bd265d27041dab08181fc93efa58c0fd06514e5b519384068d9687f79fc04a",
+      "version": "2026-12-01T09:16:09.000Z",
+      "license": "Public NOAA/NCEI GHCN-Daily observations"
+    },
+    {
+      "name": "NOAA GHCN-Daily 2025-TMIN-07.parquet",
+      "url": "https://noaa-ghcn-pds.s3.amazonaws.com/parquet/by_year/YEAR=2025/ELEMENT=TMIN/5d473adcbbc1422cb2197694dff9eb50_7.snappy.parquet",
+      "sha256": "037eb8f9e02769e4583d90015a608eb2a1141a1cebf083c8a3aa90d3baf7b922",
+      "version": "2026-12-01T09:16:09.000Z",
+      "license": "Public NOAA/NCEI GHCN-Daily observations"
+    },
+    {
+      "name": "NOAA GHCN-Daily 2025-TMIN-08.parquet",
+      "url": "https://noaa-ghcn-pds.s3.amazonaws.com/parquet/by_year/YEAR=2025/ELEMENT=TMIN/5d473adcbbc1422cb2197694dff9eb50_8.snappy.parquet",
+      "sha256": "861115394d921dd1169d66504559cc2ef1b690457781d6acdbaff0108b1c369a",
+      "version": "2026-12-01T09:16:09.000Z",
+      "license": "Public NOAA/NCEI GHCN-Daily observations"
+    },
+    {
+      "name": "NOAA GHCN-Daily 2026-TMAX-00.parquet",
+      "url": "https://noaa-ghcn-pds.s3.amazonaws.com/parquet/by_year/YEAR=2026/ELEMENT=TMAX/5186086261734c7d99490e9e54f9577e_0.snappy.parquet",
+      "sha256": "7fe4dff3a0d8fdbeb6ae4e18f9029c4255b408f93ff1c06b478c54bf3de2ad36",
+      "version": "2026-12-01T09:15:06.000Z",
+      "license": "Public NOAA/NCEI GHCN-Daily observations"
+    },
+    {
+      "name": "NOAA GHCN-Daily 2026-TMAX-01.parquet",
+      "url": "https://noaa-ghcn-pds.s3.amazonaws.com/parquet/by_year/YEAR=2026/ELEMENT=TMAX/5186086261734c7d99490e9e54f9577e_1.snappy.parquet",
+      "sha256": "52280363eb16c974ecc9603a532a33ac5dd025da5b502cb41032a5e443c46716",
+      "version": "2026-12-01T09:15:06.000Z",
+      "license": "Public NOAA/NCEI GHCN-Daily observations"
+    },
+    {
+      "name": "NOAA GHCN-Daily 2026-TMAX-02.parquet",
+      "url": "https://noaa-ghcn-pds.s3.amazonaws.com/parquet/by_year/YEAR=2026/ELEMENT=TMAX/5186086261734c7d99490e9e54f9577e_2.snappy.parquet",
+      "sha256": "661c1650bed70cef76365b276b5c4151052e6583ce92425e99156252a4050d7b",
+      "version": "2026-12-01T09:15:06.000Z",
+      "license": "Public NOAA/NCEI GHCN-Daily observations"
+    },
+    {
+      "name": "NOAA GHCN-Daily 2026-TMAX-03.parquet",
+      "url": "https://noaa-ghcn-pds.s3.amazonaws.com/parquet/by_year/YEAR=2026/ELEMENT=TMAX/5186086261734c7d99490e9e54f9577e_3.snappy.parquet",
+      "sha256": "961c0022caf9d45a6b806f859336313d96d7d57e8d3f402a971a3c17d23d1950",
+      "version": "2026-12-01T09:15:06.000Z",
+      "license": "Public NOAA/NCEI GHCN-Daily observations"
+    },
+    {
+      "name": "NOAA GHCN-Daily 2026-TMAX-04.parquet",
+      "url": "https://noaa-ghcn-pds.s3.amazonaws.com/parquet/by_year/YEAR=2026/ELEMENT=TMAX/5186086261734c7d99490e9e54f9577e_4.snappy.parquet",
+      "sha256": "011549265f9ad239d9b4e04d9e60ed36cb7c111a3d8c5cbfcf5cda849fc74762",
+      "version": "2026-12-01T09:15:06.000Z",
+      "license": "Public NOAA/NCEI GHCN-Daily observations"
+    },
+    {
+      "name": "NOAA GHCN-Daily 2026-TMAX-05.parquet",
+      "url": "https://noaa-ghcn-pds.s3.amazonaws.com/parquet/by_year/YEAR=2026/ELEMENT=TMAX/5186086261734c7d99490e9e54f9577e_5.snappy.parquet",
+      "sha256": "fd2f8ca79fe48fcc141430f177c5ead43bfe6063ef2408a523d332cd244cac1d",
+      "version": "2026-12-01T09:15:06.000Z",
+      "license": "Public NOAA/NCEI GHCN-Daily observations"
+    },
+    {
+      "name": "NOAA GHCN-Daily 2026-TMAX-06.parquet",
+      "url": "https://noaa-ghcn-pds.s3.amazonaws.com/parquet/by_year/YEAR=2026/ELEMENT=TMAX/5186086261734c7d99490e9e54f9577e_6.snappy.parquet",
+      "sha256": "7b50da1125bf1ed9cbfa7ff4c15a6d991e977f8e7a057f2fb6ab8a7e71a0e318",
+      "version": "2026-12-01T09:15:08.000Z",
+      "license": "Public NOAA/NCEI GHCN-Daily observations"
+    },
+    {
+      "name": "NOAA GHCN-Daily 2026-TMIN-00.parquet",
+      "url": "https://noaa-ghcn-pds.s3.amazonaws.com/parquet/by_year/YEAR=2026/ELEMENT=TMIN/5186086261734c7d99490e9e54f9577e_0.snappy.parquet",
+      "sha256": "b4bbab18ea1cc77ddd31dc139b114f6d824faa0b675ab96b24cde2f4339db85f",
+      "version": "2026-12-01T09:15:07.000Z",
+      "license": "Public NOAA/NCEI GHCN-Daily observations"
+    },
+    {
+      "name": "NOAA GHCN-Daily 2026-TMIN-01.parquet",
+      "url": "https://noaa-ghcn-pds.s3.amazonaws.com/parquet/by_year/YEAR=2026/ELEMENT=TMIN/5186086261734c7d99490e9e54f9577e_1.snappy.parquet",
+      "sha256": "c716e88d23f921135ffdd6c717829902b920f7f4a0ea730d85056def929797c1",
+      "version": "2026-12-01T09:15:07.000Z",
+      "license": "Public NOAA/NCEI GHCN-Daily observations"
+    },
+    {
+      "name": "NOAA GHCN-Daily 2026-TMIN-02.parquet",
+      "url": "https://noaa-ghcn-pds.s3.amazonaws.com/parquet/by_year/YEAR=2026/ELEMENT=TMIN/5186086261734c7d99490e9e54f9577e_2.snappy.parquet",
+      "sha256": "f1ef2521d026785d90870dfe7c87b5ede6f766b209282db4b4c598840e7e8cf5",
+      "version": "2026-12-01T09:15:07.000Z",
+      "license": "Public NOAA/NCEI GHCN-Daily observations"
+    },
+    {
+      "name": "NOAA GHCN-Daily 2026-TMIN-03.parquet",
+      "url": "https://noaa-ghcn-pds.s3.amazonaws.com/parquet/by_year/YEAR=2026/ELEMENT=TMIN/5186086261734c7d99490e9e54f9577e_3.snappy.parquet",
+      "sha256": "182d312e077d74db6da3ca2587b86cd01a7d848c0a14fb312db834d679e4505f",
+      "version": "2026-12-01T09:15:07.000Z",
+      "license": "Public NOAA/NCEI GHCN-Daily observations"
+    },
+    {
+      "name": "NOAA GHCN-Daily 2026-TMIN-04.parquet",
+      "url": "https://noaa-ghcn-pds.s3.amazonaws.com/parquet/by_year/YEAR=2026/ELEMENT=TMIN/5186086261734c7d99490e9e54f9577e_4.snappy.parquet",
+      "sha256": "9b2c5092ff1a93a7ac90577523a4bc5d203d96646fdbb7ff049755a8f4caef3c",
+      "version": "2026-12-01T09:15:07.000Z",
+      "license": "Public NOAA/NCEI GHCN-Daily observations"
+    },
+    {
+      "name": "NOAA GHCN-Daily 2026-TMIN-05.parquet",
+      "url": "https://noaa-ghcn-pds.s3.amazonaws.com/parquet/by_year/YEAR=2026/ELEMENT=TMIN/5186086261734c7d99490e9e54f9577e_5.snappy.parquet",
+      "sha256": "b079eb37cd41296acccf7eb89bb1cb99dba92caca82e7803714b0abe92af9890",
+      "version": "2026-12-01T09:15:07.000Z",
+      "license": "Public NOAA/NCEI GHCN-Daily observations"
+    },
+    {
+      "name": "NOAA GHCN-Daily 2026-TMIN-06.parquet",
+      "url": "https://noaa-ghcn-pds.s3.amazonaws.com/parquet/by_year/YEAR=2026/ELEMENT=TMIN/5186086261734c7d99490e9e54f9577e_6.snappy.parquet",
+      "sha256": "664c70a465cb9d9a113c3314da004e382756fcd97d6e43cd7cf96510a6b57607",
+      "version": "2026-12-01T09:15:09.000Z",
+      "license": "Public NOAA/NCEI GHCN-Daily observations"
+    }
+  ],
+  "files": [
+    {
+      "path": "analyze.py",
+      "sha256": "8d001361e72971067e32d0d80355d7a10b62ee1a25819ca239db244725392d70"
+    },
+    {
+      "path": "check_prospective.py",
+      "sha256": "def5f4cdf3c31e8ffa77ad56bdc26b692f8e7cac0b438ad335db2d94a54578b4"
+    },
+    {
+      "path": "independent.py",
+      "sha256": "aaf122cc79b3adac5d5c9e07f8ef7e2ba21059d65dc60e87f04c86a4b6eb8bdb"
+    },
+    {
+      "path": "input/acis.json.gz",
+      "sha256": "99ee52198ee383debe735f6292f2b623f8e743f436839c37356abd713d8a920e"
+    },
+    {
+      "path": "input/ghcn-daily.csv.gz",
+      "sha256": "e378f5ccc97dca06b6565746987ce21469c41b7ae3ce914135a912aa3abb64e6"
+    },
+    {
+      "path": "input/nps-current.html.gz",
+      "sha256": "a8c78a255a371c388f6ed8a5c0d30b90c4d761ce6f51daa175036ca2031c0dfe"
+    },
+    {
+      "path": "input/nps-legacy.html.gz",
+      "sha256": "d285061fca462b271559faa63c8eb11aa03240cd272bc3b4efcc01a5e1a4e73e"
+    },
+    {
+      "path": "input/seattle-table2.csv",
+      "sha256": "826d11b022e6200850801e02032357e97090bea50705d48ce21cc53f95eef955"
+    },
+    {
+      "path": "input/weather-objects.json",
+      "sha256": "33fbc61abc7fa8ca751987bfa9f05636220d35e3d09f0374f65977c7b335d407"
+    },
+    {
+      "path": "prepare_weather.py",
+      "sha256": "2868691f0018f2bd364e0ca45f57ea890d7eee0e79d1796fc7c683000294cd78"
+    },
+    {
+      "path": "prior-art.json",
+      "sha256": "883d7d37c682af8a77573f4f2ba868ede06c0f078766ac54845202111c4802a0"
+    },
+    {
+      "path": "prospective.py",
+      "sha256": "1ba4a39acb29aec15b9501cfa8ffd7f9e8736afc9a17c7361d8b3745babbf429"
+    },
+    {
+      "path": "protocol.md",
+      "sha256": "4dc4ea9d04f8ed5acd4c67809c5fafbad50cf605c22e86114756987a1d989ea7"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "1c90e53523f2fdc62a578f8f2d0ee6039c6f9e4a4a0fdb03e294e904713bbd9d"
+    },
+    {
+      "path": "results/field-hindcasts.csv",
+      "sha256": "dbfc0039fc7d66aa52a06ce11bfbc3a820aa196aff4015efafe9703a8d76b3c4"
+    },
+    {
+      "path": "results/independent.json",
+      "sha256": "6cb87ac9df46284c0cb92817592c45e9bfd80f3fc5a2144c78eed205cdeddbd6"
+    },
+    {
+      "path": "results/scores.json",
+      "sha256": "29954a9f1a9d954cbbd24f29533f85439af1f9f9b558cdbf27033b138d2f90ea"
+    },
+    {
+      "path": "sources.json",
+      "sha256": "b3c893a049200ca872e8b5e353a7cdedabf71176b6dc55a5071881a38532a504"
+    },
+    {
+      "path": "study.md",
+      "sha256": "f9543621d7b30d99e7462baa97451e1f2c3584152486cfc417f64d840627211a"
+    },
+    {
+      "path": "verify_sources.py",
+      "sha256": "14942758d7a95320cca8008a185e8918f7171e571559466c8e4fbf86a7447bde"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "complete station days",
+      "value": 2766,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "matched historical stage dates",
+      "value": 78,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "green training seattle_threshold",
+      "value": 145.7,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "green training local_threshold",
+      "value": 174.45,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "green training local_days",
+      "value": 27,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2018–2026 green calendar mae",
+      "value": 8,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2018–2026 green calendar bias",
+      "value": 5.111111111111111,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2018–2026 green seattle_weather mae",
+      "value": 1.6666666666666667,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2018–2026 green seattle_weather bias",
+      "value": -0.7777777777777778,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2018–2026 green local_weather mae",
+      "value": 1.7777777777777777,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2018–2026 green local_weather bias",
+      "value": 1.7777777777777777,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2018–2026 green seattle_analog mae",
+      "value": 6.777777777777778,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2018–2026 green seattle_analog bias",
+      "value": 3.888888888888889,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2018–2026 green local_analog mae",
+      "value": 8.11111111111111,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2018–2026 green local_analog bias",
+      "value": 7,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2018–2026 green seattle_include_start mae",
+      "value": 1.8888888888888888,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2018–2026 green seattle_include_start bias",
+      "value": -1.6666666666666667,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2018–2026 green local_include_start mae",
+      "value": 1.5555555555555556,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2018–2026 green local_include_start bias",
+      "value": 1.3333333333333333,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "visible training seattle_threshold",
+      "value": 106.3,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "visible training local_threshold",
+      "value": 115.35,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "visible training local_days",
+      "value": 17,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2018–2026 visible calendar mae",
+      "value": 3.6666666666666665,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2018–2026 visible calendar bias",
+      "value": 1.6666666666666667,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2018–2026 visible seattle_weather mae",
+      "value": 1,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2018–2026 visible seattle_weather bias",
+      "value": -0.5555555555555556,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2018–2026 visible local_weather mae",
+      "value": 0.8888888888888888,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2018–2026 visible local_weather bias",
+      "value": 0.2222222222222222,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2018–2026 visible seattle_analog mae",
+      "value": 3.7777777777777777,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2018–2026 visible seattle_analog bias",
+      "value": 2.6666666666666665,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2018–2026 visible local_analog mae",
+      "value": 4.777777777777778,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2018–2026 visible local_analog bias",
+      "value": 3.888888888888889,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2018–2026 visible seattle_include_start mae",
+      "value": 1.8888888888888888,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2018–2026 visible seattle_include_start bias",
+      "value": -1.8888888888888888,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2018–2026 visible local_include_start mae",
+      "value": 1.2222222222222223,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2018–2026 visible local_include_start bias",
+      "value": 0.5555555555555556,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "extension training seattle_threshold",
+      "value": 84.1,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "extension training local_threshold",
+      "value": 88.05,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "extension training local_days",
+      "value": 10,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2018–2026 extension calendar mae",
+      "value": 1.8888888888888888,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2018–2026 extension calendar bias",
+      "value": 0.3333333333333333,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2018–2026 extension seattle_weather mae",
+      "value": 0.6666666666666666,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2018–2026 extension seattle_weather bias",
+      "value": 0.2222222222222222,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2018–2026 extension local_weather mae",
+      "value": 1,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2018–2026 extension local_weather bias",
+      "value": 0.7777777777777778,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2018–2026 extension seattle_analog mae",
+      "value": 3.5555555555555554,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2018–2026 extension seattle_analog bias",
+      "value": 3.111111111111111,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2018–2026 extension local_analog mae",
+      "value": 4.222222222222222,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2018–2026 extension local_analog bias",
+      "value": 3.7777777777777777,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2018–2026 extension seattle_include_start mae",
+      "value": 0.7777777777777778,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2018–2026 extension seattle_include_start bias",
+      "value": -0.3333333333333333,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2018–2026 extension local_include_start mae",
+      "value": 1.4444444444444444,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2018–2026 extension local_include_start bias",
+      "value": 1.2222222222222223,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "peduncle training seattle_threshold",
+      "value": 50.4,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "peduncle training local_threshold",
+      "value": 63.1,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "peduncle training local_days",
+      "value": 8,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2018–2026 peduncle calendar mae",
+      "value": 2.2222222222222223,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2018–2026 peduncle calendar bias",
+      "value": 1.3333333333333333,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2018–2026 peduncle seattle_weather mae",
+      "value": 0.8888888888888888,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2018–2026 peduncle seattle_weather bias",
+      "value": -0.6666666666666666,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2018–2026 peduncle local_weather mae",
+      "value": 0.8888888888888888,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2018–2026 peduncle local_weather bias",
+      "value": 0.6666666666666666,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2018–2026 peduncle seattle_analog mae",
+      "value": 2.4444444444444446,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2018–2026 peduncle seattle_analog bias",
+      "value": 1.3333333333333333,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2018–2026 peduncle local_analog mae",
+      "value": 3.2222222222222223,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2018–2026 peduncle local_analog bias",
+      "value": 2.7777777777777777,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2018–2026 peduncle seattle_include_start mae",
+      "value": 1.7777777777777777,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2018–2026 peduncle seattle_include_start bias",
+      "value": -1.7777777777777777,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2018–2026 peduncle local_include_start mae",
+      "value": 0.7777777777777778,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2018–2026 peduncle local_include_start bias",
+      "value": -0.1111111111111111,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "puffy training seattle_threshold",
+      "value": 10.8,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "puffy training local_threshold",
+      "value": 39.35,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "puffy training local_days",
+      "value": 5,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2018–2026 puffy calendar mae",
+      "value": 1.5555555555555556,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2018–2026 puffy calendar bias",
+      "value": 1.5555555555555556,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2018–2026 puffy seattle_weather mae",
+      "value": 1.5555555555555556,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2018–2026 puffy seattle_weather bias",
+      "value": -1.5555555555555556,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2018–2026 puffy local_weather mae",
+      "value": 1.3333333333333333,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2018–2026 puffy local_weather bias",
+      "value": 1.3333333333333333,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2018–2026 puffy seattle_analog mae",
+      "value": 1.3333333333333333,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2018–2026 puffy seattle_analog bias",
+      "value": -1.1111111111111112,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2018–2026 puffy local_analog mae",
+      "value": 3.2222222222222223,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2018–2026 puffy local_analog bias",
+      "value": 3.2222222222222223,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2018–2026 puffy seattle_include_start mae",
+      "value": 2.888888888888889,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2018–2026 puffy seattle_include_start bias",
+      "value": -2.888888888888889,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2018–2026 puffy local_include_start mae",
+      "value": 0.8888888888888888,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2018–2026 puffy local_include_start bias",
+      "value": 0.8888888888888888,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2018_2026 green seasons",
+      "value": 9,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2017_freeze green seasons",
+      "value": 1,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2017_freeze green seattle_weather MAE",
+      "value": 0,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2017_freeze green seattle_analog MAE",
+      "value": 1,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2017_freeze green calendar MAE",
+      "value": 2,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "including_2017 green seasons",
+      "value": 10,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "including_2017 green seattle_weather MAE",
+      "value": 1.5,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "including_2017 green seattle_analog MAE",
+      "value": 6.2,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "including_2017 green calendar MAE",
+      "value": 7.4,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2026_postpublication green seasons",
+      "value": 1,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2026_postpublication green seattle_weather MAE",
+      "value": 4,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2026_postpublication green seattle_analog MAE",
+      "value": 8,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "2026_postpublication green calendar MAE",
+      "value": 12,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "cool_after_green green seasons",
+      "value": 2,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "cool_after_green green seattle_weather MAE",
+      "value": 3.5,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "cool_after_green green seattle_analog MAE",
+      "value": 5.5,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "cool_after_green green calendar MAE",
+      "value": 6,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "other_after_green green seasons",
+      "value": 7,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "other_after_green green seattle_weather MAE",
+      "value": 1.1428571428571428,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "other_after_green green seattle_analog MAE",
+      "value": 7.142857142857143,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "other_after_green green calendar MAE",
+      "value": 8.571428571428571,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "mean paired calendar minus realized-weather error",
+      "value": 6.333333333333333,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "green_annual_gain_range lower",
+      "value": -3,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "green_annual_gain_range upper",
+      "value": 12,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "green_delete_one_gain_range lower",
+      "value": 5.625,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "green_delete_one_gain_range upper",
+      "value": 7.5,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "historical_stage_cells_matched",
+      "value": 78,
+      "tolerance": 0,
+      "output_file": "results/independent.json"
+    },
+    {
+      "metric": "field_comparisons_verified",
+      "value": 50,
+      "tolerance": 0,
+      "output_file": "results/independent.json"
+    },
+    {
+      "metric": "method_durations_verified",
+      "value": 350,
+      "tolerance": 0,
+      "output_file": "results/independent.json"
+    },
+    {
+      "metric": "stage_summary_metrics_verified",
+      "value": 420,
+      "tolerance": 0,
+      "output_file": "results/independent.json"
+    },
+    {
+      "metric": "alternate_station_extremes_compared",
+      "value": 5532,
+      "tolerance": 0,
+      "output_file": "results/independent.json"
+    },
+    {
+      "metric": "max_acis_difference_fahrenheit",
+      "value": 0.26,
+      "tolerance": 1e-08,
+      "output_file": "results/independent.json"
+    },
+    {
+      "metric": "primary_green_mae",
+      "value": 1.6666666666666667,
+      "tolerance": 1e-08,
+      "output_file": "results/independent.json"
+    },
+    {
+      "metric": "issue_time_green_mae",
+      "value": 6.777777777777778,
+      "tolerance": 1e-08,
+      "output_file": "results/independent.json"
+    },
+    {
+      "metric": "acis_green_mae",
+      "value": 1.6666666666666667,
+      "tolerance": 1e-08,
+      "output_file": "results/independent.json"
+    },
+    {
+      "metric": "acis_changed_seattle_dates_all_stages",
+      "value": 0,
+      "tolerance": 0,
+      "output_file": "results/independent.json"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+from_stage,to_stage,mean_degree_days,se_degree_days,cumulative_from_red
+red,green,24.7,3.2,24.7
+green,visible,39.4,2.8,64.1
+visible,extension,22.2,1.3,86.3
+extension,peduncle,33.7,3.7,120.0
+peduncle,puffy,39.6,6.6,159.6
+puffy,peak,10.8,0.9,170.4

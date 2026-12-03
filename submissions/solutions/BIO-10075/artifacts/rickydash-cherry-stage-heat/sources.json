@@ -1,0 +1,94 @@
+{
+  "retrieved": "2026-12-03",
+  "inputs": [
+    {
+      "name": "NPS Tidal Basin Yoshino stages, current table",
+      "local": "input/nps-current.html.gz",
+      "url": "https://www.nps.gov/subjects/cherryblossom/bloom-watch.htm",
+      "version": "Snapshot retrieved 2026-12-03, 2004–2026 table. Page footer dated March 26, 2026.",
+      "license": "U.S. National Park Service public phenology records. Credit NPS National Mall and Memorial Parks.",
+      "bytes": 69075,
+      "sha256": "9e3ab6145bb399ddeb1616ab1116fb8759ce72b707404e50ac8ea3fcbe2180e0"
+    },
+    {
+      "name": "NPS Tidal Basin stages, legacy table",
+      "local": "input/nps-legacy.html.gz",
+      "url": "https://www.nps.gov/featurecontent/cherryblossom/bloom-watch.html",
+      "version": "Separate legacy page with 2004–2016 stage dates. Its footer displays 03/17/2016. Exact archived bytes determine the version.",
+      "license": "U.S. National Park Service public phenology records. Credit NPS National Mall and Memorial Parks.",
+      "bytes": 73094,
+      "sha256": "4d73f67e0bdcb82296d4a84ed0612585a54ea87fb98fd618514817608a1534d0"
+    },
+    {
+      "name": "NOAA station cross-check retrieved through RCC ACIS",
+      "local": "input/acis.json.gz",
+      "url": "https://data.rcc-acis.org/StnData?sid=USW00013743&sdate=2004-02-01&edate=2026-05-31&elems=maxt%2Cmint&output=json",
+      "version": "Downloaded 2026-12-03. USW00013743, daily maxt and mint in whole Fahrenheit, 2004-02-01 through 2026-05-31.",
+      "license": "Public station observations via the NOAA Regional Climate Centers' Applied Climate Information System. Credit NOAA and the Regional Climate Centers.",
+      "bytes": 212323,
+      "sha256": "9cdeb5f5d0d3a63cfc5fa8f656b61ad92727235ebe666973e5a1b44640aa2295"
+    },
+    {
+      "name": "Maust et al., Seattle Table 2 numerical transcription",
+      "local": "input/seattle-table2.csv",
+      "url": "https://doi.org/10.1002/ppp3.70037",
+      "version": "Published 2025-06-16. Hash identifies the tabular transcription of numerical facts. Stage definitions and method are in the paper.",
+      "license": "Paper CC BY-NC-ND 4.0. Only cited numerical measurements are transcribed.",
+      "bytes": 246,
+      "sha256": "826d11b022e6200850801e02032357e97090bea50705d48ce21cc53f95eef955"
+    },
+    {
+      "name": "Reagan National GHCN-Daily temperature excerpt",
+      "local": "input/ghcn-daily.csv.gz",
+      "url": "https://doi.org/10.7289/V5D21VHZ",
+      "version": "Query-derived excerpt, USW00013743, 23 complete February–May seasons. SHA256 of uncompressed CSV. Exact 33 source URLs and hashes in input/weather-objects.json.",
+      "license": "Publicly available NOAA/NCEI observations distributed through the NOAA Open Data Dissemination program. Credit GHCN-Daily.",
+      "bytes": 213747,
+      "sha256": "e8b0743c045a70f952afde4112c05af94c4525e9642b7d51f47264e1d16da976"
+    }
+  ],
+  "station": {
+    "identifier": "USW00013743",
+    "name": "WASHINGTON REAGAN NATL AP",
+    "latitude": 38.8472,
+    "longitude": -77.0344,
+    "elevation_m": 4.0,
+    "reported_distance_from_tidal_basin_km": 4.13,
+    "distance_reference": "https://doi.org/10.1371/journal.pone.0027439",
+    "field_units": "GHCN-Daily DATA_VALUE tenths of degrees Celsius, ACIS maxt/mint whole degrees Fahrenheit.",
+    "schema": "https://noaa-ghcn-pds.s3.amazonaws.com/readme.txt",
+    "archive_catalog": "https://registry.opendata.aws/noaa-ghcn/",
+    "source_objects": "input/weather-objects.json",
+    "historical_station_object": "https://noaa-ghcn-pds.s3.amazonaws.com/csv/by_station/USW00013743.csv",
+    "source_split": "By-station release last modified 2025-02-09 supplies 2004–2024. Annual TMAX/TMIN Parquet objects dated 2026-12-01 supply 2025–2026 for the same identifier.",
+    "annual_object_count": 32,
+    "annual_object_bytes": 53481101,
+    "archive_version_notice": "The current version of GHCN Daily is 3.35-upd-2026112918 (i.e, an update that started at 2026112918 [yyyymmddhh] UTC; yyyy=year; mm=month; dd=day; hh=hour),\ncreated by appending recently available data updates to the last fully reprocessed version: 3.35-por-2026112023.",
+    "archive_version_note": "The notice describes the contemporaneous GHCN release. Each captured object has its own date and content digest."
+  },
+  "article": {
+    "citation": "Maust A, Bradshaw MJ, Braun M, Kim S-H, Tobin PC. Citizen science data reveals winter warming delays cherry bloom in the Pacific Northwest, USA. Plants, People, Planet (2025).",
+    "url": "https://doi.org/10.1002/ppp3.70037",
+    "source_table": "Table 2",
+    "license_record": "https://api.crossref.org/works/10.1002/ppp3.70037",
+    "version_of_record_date": "2025-06-16",
+    "registration_note": "Stage increments and cumulative column independently transcribed. Recorded Seattle tree histories are not required for this transfer test."
+  },
+  "protocol": {
+    "url": "https://github.com/RickyDash/unsolved-science/blob/a0ab0fca0e54706706ae818e8eb843f038f74b74/research-handoff/checks/cherry-stage-heat-plan.md",
+    "commit": "a0ab0fca0e54706706ae818e8eb843f038f74b74",
+    "sha256": "4dc4ea9d04f8ed5acd4c67809c5fafbad50cf605c22e86114756987a1d989ea7"
+  },
+  "supporting_primary_records": [
+    {
+      "url": "https://www.epa.gov/system/files/documents/2024-05/cherry-blossoms_documentation.pdf",
+      "local_bytes_sha256": "f1776e410e2d179e0bc439e21704f7b4b0fcdc21a1f1e580db0a99149f8dd045",
+      "purpose": "NPS freeze and survivor-based peak definition in 2017."
+    },
+    {
+      "url": "https://digital.lib.washington.edu/researchworks/bitstream/handle/1773/48040/Yun_washington_0250E_23538.pdf?sequence=1",
+      "local_bytes_sha256": "159b2bdf54ab5bd0d7e2f612f622029c0f43cdc74e4bbe49f00b5bed093f55c5",
+      "purpose": "Prior full-bloom models and Tidal Basin evaluation."
+    }
+  ]
+}

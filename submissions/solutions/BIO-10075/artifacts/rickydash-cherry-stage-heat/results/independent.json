@@ -1,0 +1,12 @@
+{
+  "historical_stage_cells_matched": 78,
+  "field_comparisons_verified": 50,
+  "method_durations_verified": 350,
+  "stage_summary_metrics_verified": 420,
+  "alternate_station_extremes_compared": 5532,
+  "max_acis_difference_fahrenheit": 0.26,
+  "primary_green_mae": 1.6666666666666667,
+  "issue_time_green_mae": 6.777777777777778,
+  "acis_green_mae": 1.6666666666666667,
+  "acis_changed_seattle_dates_all_stages": 0
+}
