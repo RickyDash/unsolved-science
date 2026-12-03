@@ -1,0 +1,66 @@
+{
+  "title": "Self-compatible blueberry cultivars require fewer floral visits to maximise fruit production than a partially self-incompatible cultivar",
+  "authors": [
+    "Liam K. Kendall",
+    "Vesna Gagic",
+    "Lisa Evans",
+    "Brian Cutting",
+    "Jessica Scalzo",
+    "Yolanda Hanusch",
+    "Jeremy Jones",
+    "Maurizio Rocchetti",
+    "Carolyn Sonter",
+    "Matthew Keir",
+    "Romina Rader"
+  ],
+  "dataset": "https://doi.org/10.5061/dryad.tmpg4f4wj",
+  "paper": "https://doi.org/10.1111/1365-2664.13751",
+  "dryad_version": 4,
+  "dryad_version_id": 77827,
+  "dryad_dataset_id": 52478,
+  "publication_date": "2020-08-16",
+  "license": "https://spdx.org/licenses/CC0-1.0.html",
+  "zenodo_record": "https://zenodo.org/records/3987488",
+  "published_file_digests": "https://datadryad.org/api/v2/versions/77827/files",
+  "source_files": [
+    {
+      "name": "fruit_set_multiple_visits_experiments_JAPPL-2020-00197.csv",
+      "version": "Dryad version 4, ID 77827. Zenodo record 3987488.",
+      "url": "https://zenodo.org/api/records/3987488/files/fruit_set_multiple_visits_experiments_JAPPL-2020-00197.csv/content",
+      "sha256": "d54646e67a7bdd986f27195954b77abf07631cb0d0863ba7edadcf99e32a1f2e",
+      "license": "CC0-1.0",
+      "archive_md5": "md5:5617777fcef1c46bb4e0bab5ccc22ce6",
+      "size": 187849,
+      "local_path": "input/fruit_set_multiple_visits_experiments_JAPPL-2020-00197.csv.gz",
+      "dryad_file": "https://datadryad.org/api/v2/files/394750"
+    },
+    {
+      "name": "README.pdf",
+      "version": "Dryad version 4, ID 77827. Zenodo record 3987488.",
+      "url": "https://zenodo.org/api/records/3987488/files/README.pdf/content",
+      "sha256": "02bf354874449e58f96bb54fec586e8e3cde0bc927fe0501be6f6d3762ced1b7",
+      "license": "CC0-1.0",
+      "archive_md5": "md5:fce6d69734b9d587aca8bffc363fda3b",
+      "size": 181443,
+      "local_path": "input/README.pdf",
+      "dryad_file": "https://datadryad.org/api/v2/files/394741"
+    },
+    {
+      "name": "fruit_set_multiple_visits_experiments_JAPPL-2020-00197.R",
+      "version": "Dryad version 4, ID 77827. Zenodo record 3987488.",
+      "url": "https://zenodo.org/api/records/3987488/files/fruit_set_multiple_visits_experiments_JAPPL-2020-00197.R/content",
+      "sha256": "b46575f69cc6b6fda21898178f4be06bfb9de8819390436988ac10718009aa2e",
+      "license": "CC0-1.0",
+      "archive_md5": "md5:51c7cbcdd1327a1b3401f6654005a16e",
+      "size": 10875,
+      "local_path": "input/fruit_set_multiple_visits_experiments_JAPPL-2020-00197.R.gz",
+      "dryad_file": "https://datadryad.org/api/v2/files/394748"
+    }
+  ],
+  "registration": {
+    "commit": "30f04ef30ad6802684b598101d77c8a277ce9f2f",
+    "url": "https://github.com/RickyDash/unsolved-science/blob/30f04ef30ad6802684b598101d77c8a277ce9f2f/research-handoff/checks/blueberry-second-visit-plan.md",
+    "sha256": "8fcf071181b4de68590c6dd5789224cc39876245d23bf29ebc8187baec1fe746"
+  },
+  "processing": "The CSV and the authors' R script are losslessly gzip-compressed. The authors' data dictionary PDF is unmodified. The new calculations use the multiple-visit CSV only. The code and dictionary document the previously published analysis and variable definitions."
+}

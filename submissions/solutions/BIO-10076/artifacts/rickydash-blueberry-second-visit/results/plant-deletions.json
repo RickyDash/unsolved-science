@@ -1,0 +1,1166 @@
+[
+  {
+    "cultivar": "Blue Rose",
+    "block": "Jilly",
+    "plant": "Jilly_13_15",
+    "lost_block_years": [],
+    "gain": 0.026448024068944403
+  },
+  {
+    "cultivar": "Blue Rose",
+    "block": "Jilly",
+    "plant": "Jilly_13_2",
+    "lost_block_years": [],
+    "gain": 0.026812132779099246
+  },
+  {
+    "cultivar": "Blue Rose",
+    "block": "Jilly",
+    "plant": "Jilly_13_20",
+    "lost_block_years": [],
+    "gain": 0.026568026205493953
+  },
+  {
+    "cultivar": "Blue Rose",
+    "block": "Jilly",
+    "plant": "Jilly_13_23",
+    "lost_block_years": [],
+    "gain": 0.02666049308575505
+  },
+  {
+    "cultivar": "Blue Rose",
+    "block": "Jilly",
+    "plant": "Jilly_13_3",
+    "lost_block_years": [],
+    "gain": 0.02657365120065987
+  },
+  {
+    "cultivar": "Blue Rose",
+    "block": "Jilly",
+    "plant": "Jilly_3_18",
+    "lost_block_years": [],
+    "gain": 0.02604842369405109
+  },
+  {
+    "cultivar": "Blue Rose",
+    "block": "Jilly",
+    "plant": "Jilly_3_28",
+    "lost_block_years": [],
+    "gain": 0.026841111893070917
+  },
+  {
+    "cultivar": "Blue Rose",
+    "block": "Jilly",
+    "plant": "Jilly_3_39",
+    "lost_block_years": [],
+    "gain": 0.02444212172633954
+  },
+  {
+    "cultivar": "Blue Rose",
+    "block": "Jilly",
+    "plant": "Jilly_3_49",
+    "lost_block_years": [],
+    "gain": 0.02657500292354924
+  },
+  {
+    "cultivar": "Blue Rose",
+    "block": "Jilly",
+    "plant": "Jilly_3_52",
+    "lost_block_years": [],
+    "gain": 0.027510864838173506
+  },
+  {
+    "cultivar": "Blue Rose",
+    "block": "Jilly",
+    "plant": "Jilly_4_2",
+    "lost_block_years": [],
+    "gain": 0.025815832839811263
+  },
+  {
+    "cultivar": "Blue Rose",
+    "block": "Jilly",
+    "plant": "Jilly_4_34",
+    "lost_block_years": [],
+    "gain": 0.02707550602107843
+  },
+  {
+    "cultivar": "Blue Rose",
+    "block": "Jilly",
+    "plant": "Jilly_4_49",
+    "lost_block_years": [],
+    "gain": 0.027390467195776202
+  },
+  {
+    "cultivar": "Blue Rose",
+    "block": "Jilly",
+    "plant": "Jilly_4_51",
+    "lost_block_years": [],
+    "gain": 0.026836949720777117
+  },
+  {
+    "cultivar": "Blue Rose",
+    "block": "Jilly",
+    "plant": "Jilly_4_7",
+    "lost_block_years": [],
+    "gain": 0.02642722376805987
+  },
+  {
+    "cultivar": "Blue Rose",
+    "block": "Jilly",
+    "plant": "Jilly_6_12",
+    "lost_block_years": [],
+    "gain": 0.026833478193447356
+  },
+  {
+    "cultivar": "Blue Rose",
+    "block": "Jilly",
+    "plant": "Jilly_6_24",
+    "lost_block_years": [],
+    "gain": 0.03071381587519016
+  },
+  {
+    "cultivar": "Blue Rose",
+    "block": "Jilly",
+    "plant": "Jilly_6_28",
+    "lost_block_years": [],
+    "gain": 0.026700880615847675
+  },
+  {
+    "cultivar": "Blue Rose",
+    "block": "Jilly",
+    "plant": "Jilly_6_32",
+    "lost_block_years": [],
+    "gain": 0.02771888451027187
+  },
+  {
+    "cultivar": "Blue Rose",
+    "block": "Jilly",
+    "plant": "Jilly_6_34",
+    "lost_block_years": [],
+    "gain": 0.026814867236189484
+  },
+  {
+    "cultivar": "Blue Rose",
+    "block": "Jilly",
+    "plant": "Jilly_9_10",
+    "lost_block_years": [],
+    "gain": 0.02657365120065987
+  },
+  {
+    "cultivar": "Blue Rose",
+    "block": "Jilly",
+    "plant": "Jilly_9_11",
+    "lost_block_years": [],
+    "gain": 0.026706624753460865
+  },
+  {
+    "cultivar": "Blue Rose",
+    "block": "Jilly",
+    "plant": "Jilly_9_17",
+    "lost_block_years": [],
+    "gain": 0.026100951428487354
+  },
+  {
+    "cultivar": "Blue Rose",
+    "block": "Jilly",
+    "plant": "Jilly_9_26",
+    "lost_block_years": [],
+    "gain": 0.026329315573258908
+  },
+  {
+    "cultivar": "Blue Rose",
+    "block": "Jilly",
+    "plant": "Jilly_9_4",
+    "lost_block_years": [],
+    "gain": 0.02284735617082893
+  },
+  {
+    "cultivar": "Powder Blue",
+    "block": "B81",
+    "plant": "B81_1_1",
+    "lost_block_years": [],
+    "gain": 0.026567155408156115
+  },
+  {
+    "cultivar": "Powder Blue",
+    "block": "B81",
+    "plant": "B81_1_18",
+    "lost_block_years": [],
+    "gain": 0.026567155408156115
+  },
+  {
+    "cultivar": "Powder Blue",
+    "block": "B81",
+    "plant": "B81_1_20",
+    "lost_block_years": [],
+    "gain": 0.026567155408156115
+  },
+  {
+    "cultivar": "Powder Blue",
+    "block": "B81",
+    "plant": "B81_1_23",
+    "lost_block_years": [],
+    "gain": 0.026567155408156115
+  },
+  {
+    "cultivar": "Powder Blue",
+    "block": "B81",
+    "plant": "B81_1_26",
+    "lost_block_years": [],
+    "gain": 0.026567155408156115
+  },
+  {
+    "cultivar": "Powder Blue",
+    "block": "B81",
+    "plant": "B81_1_27",
+    "lost_block_years": [],
+    "gain": 0.026567155408156115
+  },
+  {
+    "cultivar": "Powder Blue",
+    "block": "B81",
+    "plant": "B81_1_28",
+    "lost_block_years": [],
+    "gain": 0.026567155408156115
+  },
+  {
+    "cultivar": "Powder Blue",
+    "block": "B81",
+    "plant": "B81_1_4",
+    "lost_block_years": [],
+    "gain": 0.026567155408156115
+  },
+  {
+    "cultivar": "Powder Blue",
+    "block": "B81",
+    "plant": "B81_1_6",
+    "lost_block_years": [],
+    "gain": 0.026567155408156115
+  },
+  {
+    "cultivar": "Powder Blue",
+    "block": "B81",
+    "plant": "B81_1_9",
+    "lost_block_years": [],
+    "gain": 0.026567155408156115
+  },
+  {
+    "cultivar": "Powder Blue",
+    "block": "B81",
+    "plant": "B81_3_10",
+    "lost_block_years": [],
+    "gain": 0.026567155408156115
+  },
+  {
+    "cultivar": "Powder Blue",
+    "block": "B81",
+    "plant": "B81_3_11",
+    "lost_block_years": [],
+    "gain": 0.026567155408156115
+  },
+  {
+    "cultivar": "Powder Blue",
+    "block": "B81",
+    "plant": "B81_3_15",
+    "lost_block_years": [],
+    "gain": 0.026567155408156115
+  },
+  {
+    "cultivar": "Powder Blue",
+    "block": "B81",
+    "plant": "B81_3_17",
+    "lost_block_years": [],
+    "gain": 0.026567155408156115
+  },
+  {
+    "cultivar": "Powder Blue",
+    "block": "B81",
+    "plant": "B81_3_2",
+    "lost_block_years": [],
+    "gain": 0.026567155408156115
+  },
+  {
+    "cultivar": "Powder Blue",
+    "block": "B81",
+    "plant": "B81_3_22",
+    "lost_block_years": [],
+    "gain": 0.026567155408156115
+  },
+  {
+    "cultivar": "Powder Blue",
+    "block": "B81",
+    "plant": "B81_3_3",
+    "lost_block_years": [],
+    "gain": 0.026567155408156115
+  },
+  {
+    "cultivar": "Powder Blue",
+    "block": "B81",
+    "plant": "B81_3_4",
+    "lost_block_years": [],
+    "gain": 0.026567155408156115
+  },
+  {
+    "cultivar": "Powder Blue",
+    "block": "B81",
+    "plant": "B81_3_5",
+    "lost_block_years": [],
+    "gain": 0.026567155408156115
+  },
+  {
+    "cultivar": "Powder Blue",
+    "block": "B81",
+    "plant": "B81_3_7",
+    "lost_block_years": [],
+    "gain": 0.026567155408156115
+  },
+  {
+    "cultivar": "Powder Blue",
+    "block": "B81",
+    "plant": "B81_3_8",
+    "lost_block_years": [],
+    "gain": 0.026567155408156115
+  },
+  {
+    "cultivar": "Powder Blue",
+    "block": "B81",
+    "plant": "B81_5_4",
+    "lost_block_years": [],
+    "gain": 0.026567155408156115
+  },
+  {
+    "cultivar": "Powder Blue",
+    "block": "B81",
+    "plant": "B81_5_5",
+    "lost_block_years": [],
+    "gain": 0.026567155408156115
+  },
+  {
+    "cultivar": "Powder Blue",
+    "block": "B81",
+    "plant": "B81_9_10",
+    "lost_block_years": [],
+    "gain": 0.02651384358231201
+  },
+  {
+    "cultivar": "Powder Blue",
+    "block": "B81",
+    "plant": "B81_9_12",
+    "lost_block_years": [],
+    "gain": 0.01850297932449951
+  },
+  {
+    "cultivar": "Powder Blue",
+    "block": "B81",
+    "plant": "B81_9_13",
+    "lost_block_years": [],
+    "gain": 0.02651384358231201
+  },
+  {
+    "cultivar": "Powder Blue",
+    "block": "B81",
+    "plant": "B81_9_14",
+    "lost_block_years": [],
+    "gain": 0.02503693399600344
+  },
+  {
+    "cultivar": "Powder Blue",
+    "block": "B81",
+    "plant": "B81_9_18",
+    "lost_block_years": [],
+    "gain": 0.02651384358231201
+  },
+  {
+    "cultivar": "Powder Blue",
+    "block": "B81",
+    "plant": "B81_9_2",
+    "lost_block_years": [],
+    "gain": 0.024939529253112932
+  },
+  {
+    "cultivar": "Powder Blue",
+    "block": "B81",
+    "plant": "B81_9_20",
+    "lost_block_years": [],
+    "gain": 0.02651384358231201
+  },
+  {
+    "cultivar": "Powder Blue",
+    "block": "B81",
+    "plant": "B81_9_21",
+    "lost_block_years": [],
+    "gain": 0.02504899983231201
+  },
+  {
+    "cultivar": "Powder Blue",
+    "block": "B81",
+    "plant": "B81_9_23",
+    "lost_block_years": [],
+    "gain": 0.02651384358231201
+  },
+  {
+    "cultivar": "Powder Blue",
+    "block": "B81",
+    "plant": "B81_9_25",
+    "lost_block_years": [],
+    "gain": 0.02651384358231201
+  },
+  {
+    "cultivar": "Powder Blue",
+    "block": "B81",
+    "plant": "B81_9_27",
+    "lost_block_years": [],
+    "gain": 0.02651384358231201
+  },
+  {
+    "cultivar": "Powder Blue",
+    "block": "B81",
+    "plant": "B81_9_3",
+    "lost_block_years": [],
+    "gain": 0.02677596118573736
+  },
+  {
+    "cultivar": "Powder Blue",
+    "block": "B81",
+    "plant": "B81_9_5",
+    "lost_block_years": [],
+    "gain": 0.026502229225312843
+  },
+  {
+    "cultivar": "Powder Blue",
+    "block": "B81",
+    "plant": "B81_9_7",
+    "lost_block_years": [],
+    "gain": 0.02503693399600344
+  },
+  {
+    "cultivar": "Powder Blue",
+    "block": "B81",
+    "plant": "B81_9_9",
+    "lost_block_years": [],
+    "gain": 0.03129899983231201
+  },
+  {
+    "cultivar": "Powder Blue",
+    "block": "S3R",
+    "plant": "S3R_10_12",
+    "lost_block_years": [],
+    "gain": 0.026567155408156115
+  },
+  {
+    "cultivar": "Powder Blue",
+    "block": "S3R",
+    "plant": "S3R_10_15",
+    "lost_block_years": [],
+    "gain": 0.026567155408156115
+  },
+  {
+    "cultivar": "Powder Blue",
+    "block": "S3R",
+    "plant": "S3R_10_17",
+    "lost_block_years": [],
+    "gain": 0.026326783328201684
+  },
+  {
+    "cultivar": "Powder Blue",
+    "block": "S3R",
+    "plant": "S3R_10_24",
+    "lost_block_years": [],
+    "gain": 0.026385400525080434
+  },
+  {
+    "cultivar": "Powder Blue",
+    "block": "S3R",
+    "plant": "S3R_10_25",
+    "lost_block_years": [],
+    "gain": 0.02639370772242125
+  },
+  {
+    "cultivar": "Powder Blue",
+    "block": "S3R",
+    "plant": "S3R_10_32",
+    "lost_block_years": [],
+    "gain": 0.026567155408156115
+  },
+  {
+    "cultivar": "Powder Blue",
+    "block": "S3R",
+    "plant": "S3R_10_6",
+    "lost_block_years": [],
+    "gain": 0.026453172919542096
+  },
+  {
+    "cultivar": "Powder Blue",
+    "block": "S3R",
+    "plant": "S3R_1_1",
+    "lost_block_years": [],
+    "gain": 0.026567155408156115
+  },
+  {
+    "cultivar": "Powder Blue",
+    "block": "S3R",
+    "plant": "S3R_1_10",
+    "lost_block_years": [],
+    "gain": 0.026567155408156115
+  },
+  {
+    "cultivar": "Powder Blue",
+    "block": "S3R",
+    "plant": "S3R_1_11",
+    "lost_block_years": [],
+    "gain": 0.026567155408156115
+  },
+  {
+    "cultivar": "Powder Blue",
+    "block": "S3R",
+    "plant": "S3R_1_12",
+    "lost_block_years": [],
+    "gain": 0.026567155408156115
+  },
+  {
+    "cultivar": "Powder Blue",
+    "block": "S3R",
+    "plant": "S3R_1_14",
+    "lost_block_years": [],
+    "gain": 0.026567155408156115
+  },
+  {
+    "cultivar": "Powder Blue",
+    "block": "S3R",
+    "plant": "S3R_1_15",
+    "lost_block_years": [],
+    "gain": 0.026567155408156115
+  },
+  {
+    "cultivar": "Powder Blue",
+    "block": "S3R",
+    "plant": "S3R_1_16",
+    "lost_block_years": [],
+    "gain": 0.026567155408156115
+  },
+  {
+    "cultivar": "Powder Blue",
+    "block": "S3R",
+    "plant": "S3R_1_7",
+    "lost_block_years": [],
+    "gain": 0.026567155408156115
+  },
+  {
+    "cultivar": "Powder Blue",
+    "block": "S3R",
+    "plant": "S3R_1_8",
+    "lost_block_years": [],
+    "gain": 0.026567155408156115
+  },
+  {
+    "cultivar": "Powder Blue",
+    "block": "S3R",
+    "plant": "S3R_4_11",
+    "lost_block_years": [],
+    "gain": 0.026326783328201684
+  },
+  {
+    "cultivar": "Powder Blue",
+    "block": "S3R",
+    "plant": "S3R_4_13",
+    "lost_block_years": [],
+    "gain": 0.027394501550694762
+  },
+  {
+    "cultivar": "Powder Blue",
+    "block": "S3R",
+    "plant": "S3R_4_16",
+    "lost_block_years": [],
+    "gain": 0.026703600190150546
+  },
+  {
+    "cultivar": "Powder Blue",
+    "block": "S3R",
+    "plant": "S3R_4_17",
+    "lost_block_years": [],
+    "gain": 0.026510003023759762
+  },
+  {
+    "cultivar": "Powder Blue",
+    "block": "S3R",
+    "plant": "S3R_4_19",
+    "lost_block_years": [],
+    "gain": 0.026567155408156115
+  },
+  {
+    "cultivar": "Powder Blue",
+    "block": "S3R",
+    "plant": "S3R_4_2",
+    "lost_block_years": [],
+    "gain": 0.026567155408156115
+  },
+  {
+    "cultivar": "Powder Blue",
+    "block": "S3R",
+    "plant": "S3R_4_23",
+    "lost_block_years": [],
+    "gain": 0.026567155408156115
+  },
+  {
+    "cultivar": "Powder Blue",
+    "block": "S3R",
+    "plant": "S3R_4_4",
+    "lost_block_years": [],
+    "gain": 0.026567155408156115
+  },
+  {
+    "cultivar": "Powder Blue",
+    "block": "S3R",
+    "plant": "S3R_4_5",
+    "lost_block_years": [],
+    "gain": 0.026186217318852414
+  },
+  {
+    "cultivar": "Powder Blue",
+    "block": "S3R",
+    "plant": "S3R_4_6",
+    "lost_block_years": [],
+    "gain": 0.026567155408156115
+  },
+  {
+    "cultivar": "Powder Blue",
+    "block": "S3R",
+    "plant": "S3R_4_NA",
+    "lost_block_years": [],
+    "gain": 0.026567155408156115
+  },
+  {
+    "cultivar": "Powder Blue",
+    "block": "S3R",
+    "plant": "S3R_7_11",
+    "lost_block_years": [],
+    "gain": 0.026527756574643117
+  },
+  {
+    "cultivar": "Powder Blue",
+    "block": "S3R",
+    "plant": "S3R_7_12",
+    "lost_block_years": [],
+    "gain": 0.027447042192067693
+  },
+  {
+    "cultivar": "Powder Blue",
+    "block": "S3R",
+    "plant": "S3R_7_13",
+    "lost_block_years": [],
+    "gain": 0.02567233580861701
+  },
+  {
+    "cultivar": "Powder Blue",
+    "block": "S3R",
+    "plant": "S3R_7_2",
+    "lost_block_years": [],
+    "gain": 0.026451833348209688
+  },
+  {
+    "cultivar": "Snowchaser",
+    "block": "GR12",
+    "plant": "GR12_14_11",
+    "lost_block_years": [],
+    "gain": 0.027376446532263034
+  },
+  {
+    "cultivar": "Snowchaser",
+    "block": "GR12",
+    "plant": "GR12_14_12",
+    "lost_block_years": [],
+    "gain": 0.026339882680883386
+  },
+  {
+    "cultivar": "Snowchaser",
+    "block": "GR12",
+    "plant": "GR12_14_14",
+    "lost_block_years": [],
+    "gain": 0.027663869019919175
+  },
+  {
+    "cultivar": "Snowchaser",
+    "block": "GR12",
+    "plant": "GR12_14_17",
+    "lost_block_years": [],
+    "gain": 0.025653105821379255
+  },
+  {
+    "cultivar": "Snowchaser",
+    "block": "GR12",
+    "plant": "GR12_14_23",
+    "lost_block_years": [],
+    "gain": 0.026036852377853085
+  },
+  {
+    "cultivar": "Snowchaser",
+    "block": "GR12",
+    "plant": "GR12_14_24",
+    "lost_block_years": [],
+    "gain": 0.025653105821379255
+  },
+  {
+    "cultivar": "Snowchaser",
+    "block": "GR12",
+    "plant": "GR12_14_30",
+    "lost_block_years": [],
+    "gain": 0.025653105821379255
+  },
+  {
+    "cultivar": "Snowchaser",
+    "block": "GR12",
+    "plant": "GR12_14_31",
+    "lost_block_years": [],
+    "gain": 0.026080160992506922
+  },
+  {
+    "cultivar": "Snowchaser",
+    "block": "GR12",
+    "plant": "GR12_14_35",
+    "lost_block_years": [],
+    "gain": 0.026945943286943993
+  },
+  {
+    "cultivar": "Snowchaser",
+    "block": "GR12",
+    "plant": "GR12_14_36",
+    "lost_block_years": [],
+    "gain": 0.027376446532263034
+  },
+  {
+    "cultivar": "Snowchaser",
+    "block": "GR12",
+    "plant": "GR12_14_47",
+    "lost_block_years": [],
+    "gain": 0.025653105821379255
+  },
+  {
+    "cultivar": "Snowchaser",
+    "block": "GR12",
+    "plant": "GR12_14_49",
+    "lost_block_years": [],
+    "gain": 0.027299541771792477
+  },
+  {
+    "cultivar": "Snowchaser",
+    "block": "GR12",
+    "plant": "GR12_14_53",
+    "lost_block_years": [],
+    "gain": 0.026339882680883386
+  },
+  {
+    "cultivar": "Snowchaser",
+    "block": "GR12",
+    "plant": "GR12_14_6",
+    "lost_block_years": [],
+    "gain": 0.025653105821379255
+  },
+  {
+    "cultivar": "Snowchaser",
+    "block": "GR12",
+    "plant": "GR12_14_9",
+    "lost_block_years": [],
+    "gain": 0.027376446532263034
+  },
+  {
+    "cultivar": "Snowchaser",
+    "block": "GR12",
+    "plant": "GR12_15_11",
+    "lost_block_years": [],
+    "gain": 0.025653105821379255
+  },
+  {
+    "cultivar": "Snowchaser",
+    "block": "GR12",
+    "plant": "GR12_15_13",
+    "lost_block_years": [],
+    "gain": 0.025949105821379256
+  },
+  {
+    "cultivar": "Snowchaser",
+    "block": "GR12",
+    "plant": "GR12_15_15",
+    "lost_block_years": [],
+    "gain": 0.025653105821379255
+  },
+  {
+    "cultivar": "Snowchaser",
+    "block": "GR12",
+    "plant": "GR12_15_17",
+    "lost_block_years": [],
+    "gain": 0.027623353755263553
+  },
+  {
+    "cultivar": "Snowchaser",
+    "block": "GR12",
+    "plant": "GR12_15_19",
+    "lost_block_years": [],
+    "gain": 0.027021339015906323
+  },
+  {
+    "cultivar": "Snowchaser",
+    "block": "GR12",
+    "plant": "GR12_15_21",
+    "lost_block_years": [],
+    "gain": 0.02626695623689172
+  },
+  {
+    "cultivar": "Snowchaser",
+    "block": "GR12",
+    "plant": "GR12_15_23",
+    "lost_block_years": [],
+    "gain": 0.02723677929076701
+  },
+  {
+    "cultivar": "Snowchaser",
+    "block": "GR12",
+    "plant": "GR12_15_5",
+    "lost_block_years": [],
+    "gain": 0.025653105821379255
+  },
+  {
+    "cultivar": "Snowchaser",
+    "block": "GR12",
+    "plant": "GR12_15_7",
+    "lost_block_years": [],
+    "gain": 0.028739496353923633
+  },
+  {
+    "cultivar": "Snowchaser",
+    "block": "GR12",
+    "plant": "GR12_15_9",
+    "lost_block_years": [],
+    "gain": 0.027591881331583336
+  },
+  {
+    "cultivar": "Snowchaser",
+    "block": "S1S",
+    "plant": "S1S_10_18",
+    "lost_block_years": [],
+    "gain": 0.02657054293124284
+  },
+  {
+    "cultivar": "Snowchaser",
+    "block": "S1S",
+    "plant": "S1S_10_20",
+    "lost_block_years": [],
+    "gain": 0.026568109469258895
+  },
+  {
+    "cultivar": "Snowchaser",
+    "block": "S1S",
+    "plant": "S1S_10_21",
+    "lost_block_years": [],
+    "gain": 0.026555826195178663
+  },
+  {
+    "cultivar": "Snowchaser",
+    "block": "S1S",
+    "plant": "S1S_2_21",
+    "lost_block_years": [],
+    "gain": 0.02772429826529897
+  },
+  {
+    "cultivar": "Snowchaser",
+    "block": "S1S",
+    "plant": "S1S_2_22",
+    "lost_block_years": [],
+    "gain": 0.026481566607346536
+  },
+  {
+    "cultivar": "Snowchaser",
+    "block": "S1S",
+    "plant": "S1S_2_30",
+    "lost_block_years": [],
+    "gain": 0.026392602624079522
+  },
+  {
+    "cultivar": "Snowchaser",
+    "block": "S1S",
+    "plant": "S1S_2_32",
+    "lost_block_years": [],
+    "gain": 0.026392602624079522
+  },
+  {
+    "cultivar": "Snowchaser",
+    "block": "S1S",
+    "plant": "S1S_2_35",
+    "lost_block_years": [],
+    "gain": 0.02130486433027961
+  },
+  {
+    "cultivar": "Snowchaser",
+    "block": "S1S",
+    "plant": "S1S_2_40",
+    "lost_block_years": [],
+    "gain": 0.027662128590817608
+  },
+  {
+    "cultivar": "Snowchaser",
+    "block": "S1S",
+    "plant": "S1S_2_42",
+    "lost_block_years": [],
+    "gain": 0.026392602624079522
+  },
+  {
+    "cultivar": "Snowchaser",
+    "block": "S1S",
+    "plant": "S1S_2_44",
+    "lost_block_years": [],
+    "gain": 0.026300060574494633
+  },
+  {
+    "cultivar": "Snowchaser",
+    "block": "S1S",
+    "plant": "S1S_2_52",
+    "lost_block_years": [],
+    "gain": 0.026392602624079522
+  },
+  {
+    "cultivar": "Snowchaser",
+    "block": "S1S",
+    "plant": "S1S_2_57",
+    "lost_block_years": [],
+    "gain": 0.026392602624079522
+  },
+  {
+    "cultivar": "Snowchaser",
+    "block": "S1S",
+    "plant": "S1S_4_12",
+    "lost_block_years": [],
+    "gain": 0.026300060574494633
+  },
+  {
+    "cultivar": "Snowchaser",
+    "block": "S1S",
+    "plant": "S1S_4_15",
+    "lost_block_years": [],
+    "gain": 0.025490249215551306
+  },
+  {
+    "cultivar": "Snowchaser",
+    "block": "S1S",
+    "plant": "S1S_4_16",
+    "lost_block_years": [],
+    "gain": 0.033314168867895295
+  },
+  {
+    "cultivar": "Snowchaser",
+    "block": "S1S",
+    "plant": "S1S_4_17",
+    "lost_block_years": [],
+    "gain": 0.026392602624079522
+  },
+  {
+    "cultivar": "Snowchaser",
+    "block": "S1S",
+    "plant": "S1S_4_19",
+    "lost_block_years": [],
+    "gain": 0.0239075343210625
+  },
+  {
+    "cultivar": "Snowchaser",
+    "block": "S1S",
+    "plant": "S1S_4_21",
+    "lost_block_years": [],
+    "gain": 0.02772429826529897
+  },
+  {
+    "cultivar": "Snowchaser",
+    "block": "S1S",
+    "plant": "S1S_4_24",
+    "lost_block_years": [],
+    "gain": 0.02130486433027961
+  },
+  {
+    "cultivar": "Snowchaser",
+    "block": "S1S",
+    "plant": "S1S_4_25",
+    "lost_block_years": [],
+    "gain": 0.026300060574494633
+  },
+  {
+    "cultivar": "Snowchaser",
+    "block": "S1S",
+    "plant": "S1S_4_28",
+    "lost_block_years": [],
+    "gain": 0.026392602624079522
+  },
+  {
+    "cultivar": "Snowchaser",
+    "block": "S1S",
+    "plant": "S1S_4_29",
+    "lost_block_years": [],
+    "gain": 0.026481566607346536
+  },
+  {
+    "cultivar": "Snowchaser",
+    "block": "S1S",
+    "plant": "S1S_4_31",
+    "lost_block_years": [],
+    "gain": 0.026392602624079522
+  },
+  {
+    "cultivar": "Snowchaser",
+    "block": "S1S",
+    "plant": "S1S_5_12",
+    "lost_block_years": [],
+    "gain": 0.026567222671234816
+  },
+  {
+    "cultivar": "Snowchaser",
+    "block": "S1S",
+    "plant": "S1S_5_13",
+    "lost_block_years": [],
+    "gain": 0.023883440811809074
+  },
+  {
+    "cultivar": "Snowchaser",
+    "block": "S1S",
+    "plant": "S1S_5_24",
+    "lost_block_years": [],
+    "gain": 0.02656635858915195
+  },
+  {
+    "cultivar": "Snowchaser",
+    "block": "S1S",
+    "plant": "S1S_5_26",
+    "lost_block_years": [],
+    "gain": 0.026058101806923598
+  },
+  {
+    "cultivar": "Snowchaser",
+    "block": "S1S",
+    "plant": "S1S_5_4",
+    "lost_block_years": [],
+    "gain": 0.027892134394894293
+  },
+  {
+    "cultivar": "Snowchaser",
+    "block": "S1S",
+    "plant": "S1S_5_5",
+    "lost_block_years": [],
+    "gain": 0.029318248180842426
+  },
+  {
+    "cultivar": "Snowchaser",
+    "block": "S1S",
+    "plant": "S1S_5_8",
+    "lost_block_years": [],
+    "gain": 0.025490249215551306
+  },
+  {
+    "cultivar": "Snowchaser",
+    "block": "S1S",
+    "plant": "S1S_5_9",
+    "lost_block_years": [],
+    "gain": 0.026058101806923598
+  },
+  {
+    "cultivar": "Snowchaser",
+    "block": "S1S",
+    "plant": "S1S_6_14",
+    "lost_block_years": [],
+    "gain": 0.026392602624079522
+  },
+  {
+    "cultivar": "Snowchaser",
+    "block": "S1S",
+    "plant": "S1S_6_18",
+    "lost_block_years": [],
+    "gain": 0.026573799200714725
+  },
+  {
+    "cultivar": "Snowchaser",
+    "block": "S1S",
+    "plant": "S1S_6_22",
+    "lost_block_years": [],
+    "gain": 0.026392602624079522
+  },
+  {
+    "cultivar": "Snowchaser",
+    "block": "S1S",
+    "plant": "S1S_6_23",
+    "lost_block_years": [],
+    "gain": 0.026392602624079522
+  },
+  {
+    "cultivar": "Snowchaser",
+    "block": "S1S",
+    "plant": "S1S_6_27",
+    "lost_block_years": [],
+    "gain": 0.026481566607346536
+  },
+  {
+    "cultivar": "Snowchaser",
+    "block": "S1S",
+    "plant": "S1S_6_28",
+    "lost_block_years": [],
+    "gain": 0.02772429826529897
+  },
+  {
+    "cultivar": "Snowchaser",
+    "block": "S1S",
+    "plant": "S1S_6_30",
+    "lost_block_years": [],
+    "gain": 0.026392602624079522
+  },
+  {
+    "cultivar": "Snowchaser",
+    "block": "S1S",
+    "plant": "S1S_6_33",
+    "lost_block_years": [],
+    "gain": 0.026481566607346536
+  },
+  {
+    "cultivar": "Snowchaser",
+    "block": "S1S",
+    "plant": "S1S_6_36",
+    "lost_block_years": [],
+    "gain": 0.026392602624079522
+  },
+  {
+    "cultivar": "Snowchaser",
+    "block": "S1S",
+    "plant": "S1S_6_38",
+    "lost_block_years": [],
+    "gain": 0.026481566607346536
+  },
+  {
+    "cultivar": "Snowchaser",
+    "block": "S1S",
+    "plant": "S1S_6_39",
+    "lost_block_years": [
+      "Snowchaser / S1S / 2018"
+    ],
+    "gain": null
+  },
+  {
+    "cultivar": "Snowchaser",
+    "block": "S1S",
+    "plant": "S1S_6_4",
+    "lost_block_years": [],
+    "gain": 0.026058101806923598
+  },
+  {
+    "cultivar": "Snowchaser",
+    "block": "S1S",
+    "plant": "S1S_6_9",
+    "lost_block_years": [],
+    "gain": 0.026392602624079522
+  },
+  {
+    "cultivar": "Snowchaser",
+    "block": "S1S",
+    "plant": "S1S_9_20",
+    "lost_block_years": [],
+    "gain": 0.026554642612168475
+  },
+  {
+    "cultivar": "Snowchaser",
+    "block": "S1S",
+    "plant": "S1S_9_26",
+    "lost_block_years": [],
+    "gain": 0.026576706914246715
+  }
+]

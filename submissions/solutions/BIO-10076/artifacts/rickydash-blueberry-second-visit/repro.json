@@ -1,0 +1,487 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10076",
+  "title": "Predicting blueberry fruit set after exactly two honeybee visits",
+  "entrypoint": {
+    "script": "analyze.py",
+    "command": "python analyze.py input/fruit_set_multiple_visits_experiments_JAPPL-2020-00197.csv.gz /tmp/blueberry-scores"
+  },
+  "environment": {
+    "python": "3.12.14",
+    "requirements": "requirements.txt",
+    "hardware": "CPU. Exact fractions in the primary calculation. NumPy 2.3.5 and SQLite in the independent reader and scorer."
+  },
+  "random_seed": 0,
+  "deterministic_notes": "No random estimation. The two calibration groups are disjoint from the two-visit test flowers. All plant-label and block-year omissions are enumerated.",
+  "datasets": [
+    {
+      "name": "fruit_set_multiple_visits_experiments_JAPPL-2020-00197.csv",
+      "version": "Dryad version 4, ID 77827. Zenodo record 3987488.",
+      "url": "https://zenodo.org/api/records/3987488/files/fruit_set_multiple_visits_experiments_JAPPL-2020-00197.csv/content",
+      "sha256": "d54646e67a7bdd986f27195954b77abf07631cb0d0863ba7edadcf99e32a1f2e",
+      "license": "CC0-1.0"
+    },
+    {
+      "name": "README.pdf",
+      "version": "Dryad version 4, ID 77827. Zenodo record 3987488.",
+      "url": "https://zenodo.org/api/records/3987488/files/README.pdf/content",
+      "sha256": "02bf354874449e58f96bb54fec586e8e3cde0bc927fe0501be6f6d3762ced1b7",
+      "license": "CC0-1.0"
+    },
+    {
+      "name": "fruit_set_multiple_visits_experiments_JAPPL-2020-00197.R",
+      "version": "Dryad version 4, ID 77827. Zenodo record 3987488.",
+      "url": "https://zenodo.org/api/records/3987488/files/fruit_set_multiple_visits_experiments_JAPPL-2020-00197.R/content",
+      "sha256": "b46575f69cc6b6fda21898178f4be06bfb9de8819390436988ac10718009aa2e",
+      "license": "CC0-1.0"
+    }
+  ],
+  "files": [
+    {
+      "path": "analyze.py",
+      "sha256": "7d27797d1ba94951f3a98c2b33bb40660d3bb4a69b1914ab93301b54205c52d1"
+    },
+    {
+      "path": "check_prospective.py",
+      "sha256": "2b1bb095d88e7f3c0268cc5b99ac35ac28c15e868b19b64a11ff236f506c452a"
+    },
+    {
+      "path": "independent.py",
+      "sha256": "5aa79497a952b7cf90fd428bf7b53eae30aeb99452508e73343d8cb892b39d2b"
+    },
+    {
+      "path": "input/README.pdf",
+      "sha256": "02bf354874449e58f96bb54fec586e8e3cde0bc927fe0501be6f6d3762ced1b7"
+    },
+    {
+      "path": "input/fruit_set_multiple_visits_experiments_JAPPL-2020-00197.R.gz",
+      "sha256": "d91a783839c847a30ca247cc098d5804ff46088c9f8eda8e00bf2d258eb3fe39"
+    },
+    {
+      "path": "input/fruit_set_multiple_visits_experiments_JAPPL-2020-00197.csv.gz",
+      "sha256": "d48dd2f4ecd0f51b8ba62d2fe0d2abad94735f15bdab2980fc2510c3dac1ef2b"
+    },
+    {
+      "path": "prior-art.json",
+      "sha256": "3a348ce4a09b47fd0479acfc36c8a04849768e9efae6c0e1268081d7be72af3a"
+    },
+    {
+      "path": "prospective.py",
+      "sha256": "ea69da7511da27dc3454f6dc048158f50b0a9271ddd96291f47de36a9211d6b2"
+    },
+    {
+      "path": "protocol.md",
+      "sha256": "8fcf071181b4de68590c6dd5789224cc39876245d23bf29ebc8187baec1fe746"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "7bd6b8946940b79948c548c8048e545684b91c8edc9444d8dfc0c8f76a97c0a7"
+    },
+    {
+      "path": "results/independent.json",
+      "sha256": "9a90ba77c0388fb1e518367169e01ca44dc2ef06579ebe8bb54809f67a7e0944"
+    },
+    {
+      "path": "results/plant-deletions.json",
+      "sha256": "bc3813ba8735f270b22a8503fee6bfd90e3f4aeb0dabb1759a2e023ba582fc54"
+    },
+    {
+      "path": "results/scores.json",
+      "sha256": "f6262485ca23460ae05c57a8e4ad10d8bc4c23b05b1197fc2f1c9df24162e084"
+    },
+    {
+      "path": "sources.json",
+      "sha256": "aa51de13352c5ea45ec86476524ce77459628acb29527a69c2571c289c838dd0"
+    },
+    {
+      "path": "study.md",
+      "sha256": "4f303505c4d07ac36adef73e0424637141473300c82bb40cbf0581463578248e"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "source_rows",
+      "value": 2080,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "sequence_and_identity_eligible",
+      "value": 1090,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "missing_identity",
+      "value": 1,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "other_species_or_sequence",
+      "value": 281,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "three_or_more",
+      "value": 708,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "primary n0",
+      "value": 751,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "primary n1",
+      "value": 168,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "primary n2",
+      "value": 127,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "primary set2",
+      "value": 81,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "primary strata",
+      "value": 8,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "primary balanced brier_repeat",
+      "value": 0.19901627528647683,
+      "tolerance": 1e-10,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "primary balanced brier_persistence",
+      "value": 0.22558343069463294,
+      "tolerance": 1e-10,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "primary balanced gain",
+      "value": 0.026567155408156115,
+      "tolerance": 1e-10,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "primary balanced abs_error_repeat",
+      "value": 0.1988559745024577,
+      "tolerance": 1e-10,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "primary balanced abs_error_persistence",
+      "value": 0.24888957132124037,
+      "tolerance": 1e-10,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "primary flower-weighted gain",
+      "value": 0.01077576936983569,
+      "tolerance": 1e-10,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "jeffreys n0",
+      "value": 751,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "jeffreys n1",
+      "value": 168,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "jeffreys n2",
+      "value": 127,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "jeffreys set2",
+      "value": 81,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "jeffreys strata",
+      "value": 8,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "jeffreys balanced brier_repeat",
+      "value": 0.1902416573237555,
+      "tolerance": 1e-10,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "jeffreys balanced brier_persistence",
+      "value": 0.2065622106011965,
+      "tolerance": 1e-10,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "jeffreys balanced gain",
+      "value": 0.016320553277441013,
+      "tolerance": 1e-10,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "jeffreys balanced abs_error_repeat",
+      "value": 0.1829272532641441,
+      "tolerance": 1e-10,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "jeffreys balanced abs_error_persistence",
+      "value": 0.2255529405415031,
+      "tolerance": 1e-10,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "jeffreys flower-weighted gain",
+      "value": 0.008930951831746626,
+      "tolerance": 1e-10,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "sequence_only n0",
+      "value": 751,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "sequence_only n1",
+      "value": 169,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "sequence_only n2",
+      "value": 130,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "sequence_only set2",
+      "value": 84,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "sequence_only strata",
+      "value": 8,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "sequence_only balanced brier_repeat",
+      "value": 0.19807094458425153,
+      "tolerance": 1e-10,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "sequence_only balanced brier_persistence",
+      "value": 0.22471584603977415,
+      "tolerance": 1e-10,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "sequence_only balanced gain",
+      "value": 0.026644901455522618,
+      "tolerance": 1e-10,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "sequence_only balanced abs_error_repeat",
+      "value": 0.19821193111675264,
+      "tolerance": 1e-10,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "sequence_only balanced abs_error_persistence",
+      "value": 0.24906779522671843,
+      "tolerance": 1e-10,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "sequence_only flower-weighted gain",
+      "value": 0.010965772775520834,
+      "tolerance": 1e-10,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "include_unlabelled_zero n0",
+      "value": 768,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "include_unlabelled_zero n1",
+      "value": 170,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "include_unlabelled_zero n2",
+      "value": 132,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "include_unlabelled_zero set2",
+      "value": 86,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "include_unlabelled_zero strata",
+      "value": 9,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "include_unlabelled_zero balanced brier_repeat",
+      "value": 0.18737512165190315,
+      "tolerance": 1e-10,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "include_unlabelled_zero balanced brier_persistence",
+      "value": 0.21168110589885872,
+      "tolerance": 1e-10,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "include_unlabelled_zero balanced gain",
+      "value": 0.02430598424695558,
+      "tolerance": 1e-10,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "include_unlabelled_zero balanced abs_error_repeat",
+      "value": 0.19417378242391406,
+      "tolerance": 1e-10,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "include_unlabelled_zero balanced abs_error_persistence",
+      "value": 0.2289199748591066,
+      "tolerance": 1e-10,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "include_unlabelled_zero flower-weighted gain",
+      "value": 0.010367596287644944,
+      "tolerance": 1e-10,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "Blue Rose gain",
+      "value": 0.013567026967203199,
+      "tolerance": 1e-10,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "Powder Blue gain",
+      "value": 0.02031458707449922,
+      "tolerance": 1e-10,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "Snowchaser gain",
+      "value": 0.04581985218276592,
+      "tolerance": 1e-10,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "plant deletion plant_labels",
+      "value": 166,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "plant deletion supported",
+      "value": 165,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "plant deletion lost_support",
+      "value": 1,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "plant deletion min_gain",
+      "value": 0.01850297932449951,
+      "tolerance": 1e-10,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "plant deletion max_gain",
+      "value": 0.033314168867895295,
+      "tolerance": 1e-10,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "omit Snowchaser S1S 2018, exploratory",
+      "value": 0.0024160423365762853,
+      "tolerance": 1e-10,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "source_rows",
+      "value": 2080,
+      "tolerance": 0,
+      "output_file": "results/independent.json"
+    },
+    {
+      "metric": "archive_panels",
+      "value": 4,
+      "tolerance": 0,
+      "output_file": "results/independent.json"
+    },
+    {
+      "metric": "block_year_scores_checked",
+      "value": 33,
+      "tolerance": 0,
+      "output_file": "results/independent.json"
+    },
+    {
+      "metric": "plant_deletions_checked",
+      "value": 166,
+      "tolerance": 0,
+      "output_file": "results/independent.json"
+    },
+    {
+      "metric": "block_year_deletions_checked",
+      "value": 8,
+      "tolerance": 0,
+      "output_file": "results/independent.json"
+    },
+    {
+      "metric": "two_visit_flowers",
+      "value": 127,
+      "tolerance": 0,
+      "output_file": "results/independent.json"
+    }
+  ]
+}

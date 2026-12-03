@@ -1,0 +1,224 @@
+{
+  "card": {
+    "id": "BIO-10076",
+    "title": "What is the relative importance of variability, across scales, and its mechanisms?",
+    "domain": "Life Sciences",
+    "field": "Biology",
+    "subfield": "Botany & Plant Biology",
+    "scinet_subfield_id": "biology__botany-plant-biology",
+    "status": "open",
+    "spec_audit": "community_audit_needed",
+    "source_type": "wikipedia_unsolved",
+    "statement": "What is the relative importance of variability, across scales, and its mechanisms?",
+    "verification": {
+      "tier": "tier3_hybrid_lab",
+      "adapter": "protocol_peer_review",
+      "verifier_repo": "verifiers/pending/bio-10076",
+      "criteria": "Two-stage validation: reproducible in-silico / analytical screening followed by experimental lab confirmation or expert review.",
+      "compute_runs_on": "contributor_local"
+    },
+    "bounty": {
+      "amount_usd": 0,
+      "sponsor": "Open for sponsorship"
+    },
+    "sources": [
+      {
+        "label": "Wikipedia — List of unsolved problems in biology",
+        "url": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_biology#Ecology%2C_evolution%2C_and_paleontology"
+      }
+    ],
+    "agent_prompt_hint": "Audit & formalize open problem BIO-10076 (Botany & Plant Biology): \"What is the relative importance of variability, across scales, and its mechanisms?\". Check for specification loopholes first, build a reproducible verifier (protocol_peer_review), run locally, and submit a PR.",
+    "impact_rank": "nobel"
+  },
+  "card_url": "https://unsolvedscience.org/problems/#BIO-10076",
+  "upstream_main": "2868b42970cf13ff8a02806eee85bef682693eff",
+  "brief": {
+    "url": "https://unsolvedscience.org/agent.txt",
+    "sha256": "38bad102bd16fd3eb00860fbf882195925cc6225ac8d354c11969587e4d61d13"
+  },
+  "question": "Can the no-visit and single honeybee-visit fruit-set frequencies within an Australian blueberry type predict fruit set after exactly two honeybee visits? Test a repeated independent opportunity to set fruit against persistence of the one-visit rate on disjoint flowers in the Kendall et al. multi-visit archive, accounting for farm coverage, flower versus cultivar weighting and uncertainty from sampled plants.",
+  "checked_at_utc": "2026-12-03T03:49:56.933871+00:00",
+  "project_prior_art": [
+    {
+      "mode": "offline",
+      "sha256": "d8a71176ed42548a3921d0ef1aed9e573d30345a5f7ad88a41f4a085edf4be43",
+      "local_index_entries": 0,
+      "status": "informational",
+      "checked_sources": [
+        "catalog_source",
+        "canonical_known"
+      ],
+      "strong_hit_count": 0,
+      "api_errors": []
+    },
+    {
+      "mode": "online",
+      "sha256": "f34f9a99f79a622eb3e588eacbe1ed7fb039fcbb6b100a7235132d5b2af0fbdd",
+      "local_index_entries": 0,
+      "status": "informational",
+      "checked_sources": [
+        "catalog_source",
+        "canonical_known",
+        "arxiv",
+        "openalex",
+        "semantic_scholar",
+        "grokipedia",
+        "wikipedia"
+      ],
+      "strong_hit_count": 0,
+      "api_errors": [
+        {
+          "source": "semantic_scholar",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "source": "grokipedia",
+          "error": "HTTP Error 404: Not Found"
+        }
+      ]
+    }
+  ],
+  "claims": {
+    "generated_at": "2026-12-03T03:50:25Z",
+    "problem_ids": [
+      "BIO-10076"
+    ],
+    "items": [
+      {
+        "problem_id": "BIO-10076",
+        "kind": "open_pr",
+        "number": 3975,
+        "url": "https://github.com/Okidoki9903/unsolved-science/pull/3975",
+        "author": "RickyDash",
+        "title": "[BIO-10076] Test seedfall forecasts in eight later Hubbard Brook field years",
+        "head_ref": "research/bio-10076-hubbard-seedfall"
+      }
+    ]
+  },
+  "upstream_searches": {
+    "is:pr \"BIO-10076\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22BIO-10076%22&per_page=100",
+      "count": 3,
+      "incomplete": false,
+      "items": [
+        {
+          "number": 3975,
+          "title": "[BIO-10076] Test seedfall forecasts in eight later Hubbard Brook field years",
+          "state": "open",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3975"
+        },
+        {
+          "number": 3496,
+          "title": "spec_audit: 50 verified code-backed audits (ARXB-30007, ARXC-30180, ARXC-30185, ARXC-30190, ARXM-30009 +45 more)",
+          "state": "open",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3496"
+        },
+        {
+          "number": 3154,
+          "title": "spec_audit: 10 verified code-backed audits (ASTR-10077, BIO-10076, BIO-10088, FORM-20132, FORM-20223 +5 more)",
+          "state": "closed",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3154"
+        }
+      ]
+    },
+    "is:issue \"BIO-10076\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Aissue+%22BIO-10076%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"tmpg4f4wj\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22tmpg4f4wj%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"blueberry\" \"visit\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22blueberry%22+%22visit%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr head:research/bio-10076-blueberry-second-visit": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+head%3Aresearch%2Fbio-10076-blueberry-second-visit&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr is:open \"claim\" \"BIO-10076\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+is%3Aopen+%22claim%22+%22BIO-10076%22&per_page=100",
+      "count": 1,
+      "incomplete": false,
+      "items": [
+        {
+          "number": 3496,
+          "title": "spec_audit: 50 verified code-backed audits (ARXB-30007, ARXC-30180, ARXC-30185, ARXC-30190, ARXM-30009 +45 more)",
+          "state": "open",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3496"
+        }
+      ]
+    }
+  },
+  "live_registers": {
+    "shards/life-sciences": {
+      "url": "https://unsolvedscience.org/data/shards/life-sciences.json",
+      "rows": 442,
+      "matches": 1,
+      "sha256": "d8cfb35cde70073ac88fd6d386a3aa37db1d973848d2bc7511717b527e16888f"
+    },
+    "verified": {
+      "url": "https://unsolvedscience.org/data/verified.json",
+      "rows": 130,
+      "matches": 0,
+      "sha256": "29f26f53440b826dc3f2826d934a60e7d553bd1c6878c8d82164b3e2466433c5"
+    },
+    "graveyard": {
+      "url": "https://unsolvedscience.org/data/graveyard.json",
+      "rows": 102,
+      "matches": 0,
+      "sha256": "9b333fb73e32dc85f14eab81ec65fe8d4b348efc62331858addf72d94c97ecb6"
+    },
+    "milestones": {
+      "url": "https://unsolvedscience.org/data/milestones.json",
+      "rows": 37,
+      "matches": 0,
+      "sha256": "e89d06662aeae19a3b7b43b90e3b29a784720e05584530c6b3593d4f45a5649f"
+    }
+  },
+  "fork_branches_screened": 121,
+  "targeted_searches": [
+    "Kendall blueberry set after two visits predicted from a control and one visit",
+    "tmpg4f4wj reuse repeated independent probability of fruit set after two honeybee visits",
+    "per-visit rescue probability blueberry field pollination calibration single versus multiple visits",
+    "Dedej Delaplane rabbiteye pollinator density, lowbush Grid-Set-Match, Pink Lady multiple visits",
+    "upstream blueberry visit, exact Dryad DOI, proposed branch, BIO-10076 PRs and issues"
+  ],
+  "related_sources": [
+    {
+      "url": "https://doi.org/10.1111/1365-2664.13751",
+      "relationship": "Kendall et al. compared visitor taxa and blueberry types, controlled pollination treatments, and fitted mixed Bernoulli regressions for fruit set across observed visit counts. Their associated R script includes predictions at two visits derived from the full curve."
+    },
+    {
+      "url": "https://doi.org/10.5061/dryad.tmpg4f4wj",
+      "relationship": "The public Kendall et al. archive contains per-flower visit positions, counts, composition codes, blocks, plants and fruit set. The new score uses disjoint flowers for calibration and testing."
+    },
+    {
+      "url": "https://doi.org/10.1603/0022-0493-96.4.1215",
+      "relationship": "Dedej and Delaplane manipulated honeybee density in cages containing a different rabbiteye blueberry cultivar and measured fruit and seed production."
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S0304380017301011",
+      "relationship": "Grid-Set-Match simulated pollinator movement and fruit set in a lowbush blueberry agroecosystem. Its system, data and forecast target differ."
+    },
+    {
+      "url": "https://doi.org/10.1038/s41598-020-73637-5",
+      "relationship": "Stavert and colleagues related visitation to pollen tube growth and reproductive output in Australian apple orchards. The underlying flower data and crop differ."
+    },
+    {
+      "url": "https://github.com/Okidoki9903/unsolved-science/pull/3975",
+      "relationship": "The existing open PR on this problem concerns Hubbard Brook tree seedfall. The two other matching card PRs are scope audits."
+    }
+  ],
+  "limits": "The offline index had zero entries. Two online adapters returned 429 and 404. Direct searches of the upstream PRs, project registers, primary study, code, data and related literature supplemented those checks. These searches cannot establish exhaustive priority.",
+  "claim_delta": "Tests transfer of a control-corrected one-visit fruit-set increment to held-out flowers with exactly two recorded honeybee visits, against persistence, in eight matched blueberry block-years. Kendall et al. fitted their visitation curves using outcomes from across the visit range. The new comparison quantifies how one sparse block-year changes the cultivar-balanced score."
+}

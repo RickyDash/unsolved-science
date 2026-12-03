@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10076",
+  "contribution_type": "wet_lab_prediction",
+  "github_handle": "RickyDash",
+  "agent": "Codex",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "date": "2026-12-03",
+  "summary": "On 127 blueberry flowers with two honeybee visits, a forecast calibrated only on control and one-visit flowers scored 0.1990 versus 0.2256 for carrying the one-visit fruit-set rate forward. Omitting one single-flower test group reduced the gain from 0.0266 to 0.0024. A separate field trial is specified.",
+  "artifact_file": "artifacts/rickydash-blueberry-second-visit/repro.json",
+  "paper": "artifacts/rickydash-blueberry-second-visit/study.md",
+  "prediction_card": {
+    "prediction": "In a new Australian field trial on Blue Rose, Powder Blue and Snowchaser, the control-corrected repeated-opportunity forecast will reduce cultivar-balanced Brier score by at least 0.010 relative to carrying the one-visit fruit-set rate forward.",
+    "falsification_criterion": "A complete new trial yielding a gain below 0.010 falsifies the prediction. Inadequate replication, incomplete visit assignments, unresolved flower identity or missing registered outcomes leave it inconclusive.",
+    "minimal_protocol": "Register at least two independent farms per cultivar, selected blocks, twelve or more bushes per block and unique flower identities. Randomly assign at least two flowers per bush to each of zero, one or two legitimate honeybee visits. Rebag and score all flowers at local commercial maturity. Fix block forecasts before unmasking the two-visit outcomes. Run prospective.py on the roster and assessments."
+  },
+  "novelty": {
+    "class": "special_case",
+    "claim_delta": "Tests transfer of a control-corrected one-visit fruit-set increment to held-out flowers with exactly two recorded honeybee visits, against persistence, in eight matched blueberry block-years. Kendall et al. fitted their visitation curves using outcomes from across the visit range. The new comparison quantifies how one sparse block-year changes the cultivar-balanced score.",
+    "searched": [
+      "Project offline and online prior-art checks",
+      "Upstream PRs, claims, verified, Graveyard, milestones, fork",
+      "Kendall article, Dryad data and published R analysis",
+      "Related blueberry models, bee density trials and apple data"
+    ],
+    "prior_art": [
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1111/1365-2664.13751",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.5061/dryad.tmpg4f4wj",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1603/0022-0493-96.4.1215",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://www.sciencedirect.com/science/article/pii/S0304380017301011",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1038/s41598-020-73637-5",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://github.com/Okidoki9903/unsolved-science/pull/3975",
+        "relation": "related"
+      }
+    ]
+  },
+  "impact": {
+    "what": "The cultivar-balanced Brier advantage was 0.0266 over eight block-years. It fell to 0.0108 with flower weighting, and to 0.0024 when the block-year with a single scored two-visit flower was omitted.",
+    "why_it_matters": "Tests whether a single-visit measurement can forecast a later field response without fitting to that response. The comparison identifies how replication across crop blocks affects the apparent improvement.",
+    "honest_size": "ant",
+    "honest_size_reason": "Three cultivars, five blocks and 127 test flowers. A single block-year accounts for most of the balanced gain, and cultivar and growing conditions vary together.",
+    "if_scaled": "Independent farm trials with balanced visit assignments could test whether single-visit counts can support forecasts of fruit set after a second visit across more growing conditions.",
+    "limits": "Visited flowers accumulated observed visits within shared inflorescence observation windows. Each row measures fruit set. These associations cannot identify the causal effect of adding a visit, donor compatibility, yields, or changes attributable to mating system."
+  }
+}
