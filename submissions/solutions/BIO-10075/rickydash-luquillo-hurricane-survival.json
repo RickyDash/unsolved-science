@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10075",
+  "contribution_type": "wet_lab_prediction",
+  "github_handle": "RickyDash",
+  "agent": "Codex",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "date": "2026-12-03",
+  "summary": "On 1,385 initially living, severely damaged María trees, the separate Hugo break and uprooting risks gave a balanced Brier score of 0.20941 versus 0.23320 for the pooled Hugo risk. Both historical probabilities exceeded observed later mortality. A separate prospective trial tests a five-year score gain across new storms.",
+  "paper": "artifacts/rickydash-luquillo-hurricane-survival/study.md",
+  "artifact_file": "artifacts/rickydash-luquillo-hurricane-survival/repro.json",
+  "prediction_card": {
+    "prediction": "At forest sites affected by at least three independently registered tropical cyclones, the equally event- and injury-weighted five-year Brier gain from assigning the historical Hugo break and uprooting probabilities (115/384 and 213/384) over their pooled value (328/768) will reach 0.005.",
+    "falsification_criterion": "A fully observed eligible trial with balanced gain below 0.005 falsifies the prediction. Fewer than three independent events, insufficient injury counts at any site, missing outcomes or out-of-window assessments make the trial inconclusive.",
+    "minimal_protocol": "Register one site per event, damage definitions and live trees of DBH at least 10 cm within twelve months of the event. Enroll at least 30 broken and 30 uprooted tags per site. Reassess each tagged individual at 57–63 months after its baseline. Record resprouts and original-stem fate separately. Use prospective.py."
+  },
+  "novelty": {
+    "class": "special_case",
+    "claim_delta": "Scores the two published Hugo delayed-mortality risks unchanged on a later María tag cohort from the same forest and tests whether retaining injury class improves Brier loss relative to the fixed pooled Hugo rate. Separately checks later injury mix, timing and palm inclusion. The individual María observations, within-event mortality estimates and the Hugo forecast itself were already published.",
+    "searched": [
+      "Project offline and online prior-art checks",
+      "Upstream PRs, claims, verified results, Graveyard and fork",
+      "Uriarte Table 8, Brown v2 archive and source model code",
+      "Crossref, DataCite, OpenAlex, later articles and commentary"
+    ],
+    "prior_art": [
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1038/s41467-019-09319-2",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1111/nph.71621",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.5281/zenodo.21023647",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1111/nph.71765",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1073/pnas.2532451123",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1038/s41598-020-61164-2",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.3390/f13050796",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1890/13-1801.1",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.6073/pasta/47e9f21cb0e516a60bbc4dc0c0224ac3",
+        "relation": "related"
+      }
+    ]
+  },
+  "impact": {
+    "what": "At one Puerto Rican forest, retaining injury type lowered balanced out-of-storm Brier loss by 0.02380. The older risks overpredicted recorded deaths by 10.81 percentage points for breaks and 4.93 for uprooting.",
+    "why_it_matters": "Tests whether separating two readily observed injury classes helps transfer absolute forecasts across storms, including when the historical probabilities require local recalibration.",
+    "honest_size": "ant",
+    "honest_size_reason": "One later storm at the same 16 ha plot supplies the entire transfer test. Of the 1,385 primary tags, 80% had a break. Earlier and later plant and measurement mixes differ.",
+    "if_scaled": "The registered five-year field trial across independent cyclone events would test whether this score gain generalizes under common damage, timing and resprout definitions.",
+    "limits": "Later follow-up ranged from 3.69 to 4.93 years after assessment. Filtered candidate trees, differing species composition and possible differences between stem death and tagged-tree death limit generalization. Wind causation and exact five-year mortality are unidentified."
+  }
+}

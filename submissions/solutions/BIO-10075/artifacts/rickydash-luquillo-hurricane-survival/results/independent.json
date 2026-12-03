@@ -1,0 +1,11 @@
+{
+  "archive_tag_rows_reconciled": 1426,
+  "historical_table_cells": 9,
+  "maximum_absolute_difference": 8.881784197001252e-16,
+  "numeric_values_checked": 5838,
+  "primary_gain_exact_decimal": 0.023795019609594365,
+  "primary_gain_exact_fraction": "971915/40845312",
+  "primary_tag_forecasts_checked": 1385,
+  "scoring_scenarios": 7,
+  "species_omissions": 21
+}

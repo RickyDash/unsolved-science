@@ -1,0 +1,20 @@
+{
+  "eligible_supplement_palm_records_before_tag_checks": 41,
+  "included_sources": {
+    "primary": 1385,
+    "supplementary_palm": 41
+  },
+  "primary_all_damage": {
+    "Break": 1108,
+    "HeavyCrown": 325,
+    "MediumCrown": 1174,
+    "Undamaged": 1205,
+    "Uprooting": 277
+  },
+  "primary_distinct_tags": 4089,
+  "primary_severe_missing_status": 0,
+  "primary_source_rows": 4089,
+  "supplement_distinct_tags": 9701,
+  "supplement_repeated_tag_ids": 4,
+  "supplement_rows": 9725
+}

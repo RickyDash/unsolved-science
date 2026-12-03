@@ -1,0 +1,244 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10075",
+  "title": "Transferring severe-injury mortality probabilities from Hurricane Hugo to Hurricane María",
+  "entrypoint": {
+    "script": "analyze.py",
+    "command": "python analyze.py input /tmp/luquillo-offline"
+  },
+  "environment": {
+    "python": "3.12.14",
+    "requirements": "requirements.txt",
+    "hardware": "CPU. The group score and future field scorer use the standard library. Source extraction uses Poppler pdftotext. The independent PDF reader is PyMuPDF, and SQLite is included in Python."
+  },
+  "datasets": [
+    {
+      "name": "Uriarte, Thompson and Zimmerman, Supplementary Information, Table 8",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6433954.1/41467_2019_9319_MOESM1_ESM.pdf",
+      "version": "Nature Communications 10, 1362 (2019), PMC6433954.1, MOESM1",
+      "sha256": "45bc68f882d511ead91e54e8362097f15c5767034b98c9c99bc6bccc728fb9f6",
+      "license": "CC BY 4.0 as published with article"
+    },
+    {
+      "name": "Brown et al., Luquillo delayed-mortality data and model code",
+      "url": "https://zenodo.org/api/records/21023647/files/Version2.zip/content",
+      "version": "Zenodo 21023647, v2, published 2026-06-29",
+      "sha256": "4eb7bd12a5236b6716152fea11307f45834250f5ded5bafcf4d4ee4088ab0809",
+      "license": "CC BY 4.0"
+    }
+  ],
+  "random_seed": 0,
+  "deterministic_notes": "Fixed historical counts and a frozen later source cohort. No fitted model, stochastic fitting or simulated outcomes. The reproducible independent check uses separate PDF extraction, SQL risk calculations and an exact-rational identity.",
+  "files": [
+    {
+      "path": "analyze.py",
+      "sha256": "ebae0433b8dd660608d62b586f54bba7b0e5cacbc1e971f3eba040f4c3285fa9"
+    },
+    {
+      "path": "extract.py",
+      "sha256": "45e805c908bfc9d059d4af4f8e1eb83b28041a7cb1b2d30ee50287c3759ee646"
+    },
+    {
+      "path": "input/coverage.json",
+      "sha256": "30a24b9544435b27e1e34b862ba73a3766adaef2afbe44341976686de8584d38"
+    },
+    {
+      "path": "input/hugo-counts.csv",
+      "sha256": "f2e8c204c1082ba138244c5f429e9493ba7303e85bc80ff459e0dbbe293afae9"
+    },
+    {
+      "path": "input/maria-cohort.csv",
+      "sha256": "91a2866d71b0128a7195a9aa0d03ba7baa38ca028f790ffb9c74c193ca7f4c62"
+    },
+    {
+      "path": "prior-art.json",
+      "sha256": "63aeadcd9c9f29d0b2383ed4d20f249f3a088a6905d5f9a2154538736cecc57b"
+    },
+    {
+      "path": "prospective.py",
+      "sha256": "26f6b7f743a7b8d3be003f0452060ed95e6857c32e3962d21d62b0f478a69116"
+    },
+    {
+      "path": "protocol.md",
+      "sha256": "eee56eda52c6f24246fb04fdb3177bcbe64865296af341e9aaa79b701bd04556"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "35862353935b3121f5702c4e6c292fc8f796c7c169cc0be9a6b7c7bc8acaaf64"
+    },
+    {
+      "path": "results/independent.json",
+      "sha256": "449bcd998bddfcfaa4e2689b606c2ed6d47c1e77a286ce28dd18a8e844d9245f"
+    },
+    {
+      "path": "results/primary-forecasts.csv",
+      "sha256": "982aebe3e3446d6aab0717642067ca10a2e9163f78c6d1e8025c4d6606d5836e"
+    },
+    {
+      "path": "results/scores.json",
+      "sha256": "30bc22811f86d598a71f170b7fb644b5f47d136773693d396f262063a6fbbccb"
+    },
+    {
+      "path": "sources.json",
+      "sha256": "6a0d823dd83b2dfc51b79b44072d895dbb71a6c122c1a99401a4aa90491c3503"
+    },
+    {
+      "path": "study.md",
+      "sha256": "524e6985584b22bd805f7862b6286ccf90ffe0370d408f064d3ae5d4d25d112f"
+    },
+    {
+      "path": "test_prospective.py",
+      "sha256": "5b82408e9dc8d07867f023817adb78024beffec148824db6802304819249dcfe"
+    },
+    {
+      "path": "verify.py",
+      "sha256": "509faf2aefad7a5f410cc575b1d6b7cff4c526d77ea8a67d89800c4efe89a2ba"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "constant_hazard_4y equally injury-weighted Brier gain, pooled minus separated",
+      "value": 0.022791268334206027,
+      "tolerance": 1e-09,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "constant_hazard_5y equally injury-weighted Brier gain, pooled minus separated",
+      "value": 0.02196253884000038,
+      "tolerance": 1e-09,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "constant_hazard_6y equally injury-weighted Brier gain, pooled minus separated",
+      "value": 0.02152142819882527,
+      "tolerance": 1e-09,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "followup_at_least_4_5 equally injury-weighted Brier gain, pooled minus separated",
+      "value": 0.02798859743282317,
+      "tolerance": 1e-09,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "growth_recorded equally injury-weighted Brier gain, pooled minus separated",
+      "value": 0.0261828226569521,
+      "tolerance": 1e-09,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "including_palm equally injury-weighted Brier gain, pooled minus separated",
+      "value": 0.02604924068665465,
+      "tolerance": 1e-09,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "primary equally injury-weighted Brier gain, pooled minus separated",
+      "value": 0.023795019609594403,
+      "tolerance": 1e-09,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "primary equally weighted Brier score split",
+      "value": 0.20940990731078268,
+      "tolerance": 1e-09,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "primary equally weighted Brier score pooled",
+      "value": 0.2332049269203771,
+      "tolerance": 1e-09,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "primary individual-weighted Brier gain pooled_minus_split",
+      "value": 0.03584716405153182,
+      "tolerance": 1e-09,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "primary individual-weighted Brier gain later_mix_minus_split",
+      "value": 0.015228812550140414,
+      "tolerance": 1e-09,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "Break observed",
+      "value": 0.19133574007220217,
+      "tolerance": 1e-09,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "Break count_dead",
+      "value": 212,
+      "tolerance": 1e-09,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "Break n",
+      "value": 1108,
+      "tolerance": 1e-09,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "Break forecast",
+      "value": 0.2994791666666667,
+      "tolerance": 1e-09,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "Uprooting observed",
+      "value": 0.5054151624548736,
+      "tolerance": 1e-09,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "Uprooting count_dead",
+      "value": 140,
+      "tolerance": 1e-09,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "Uprooting n",
+      "value": 277,
+      "tolerance": 1e-09,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "Uprooting forecast",
+      "value": 0.5546875,
+      "tolerance": 1e-09,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "archive_tag_rows_reconciled",
+      "value": 1426,
+      "tolerance": 1e-09,
+      "output_file": "results/independent.json"
+    },
+    {
+      "metric": "primary_tag_forecasts_checked",
+      "value": 1385,
+      "tolerance": 1e-09,
+      "output_file": "results/independent.json"
+    },
+    {
+      "metric": "scoring_scenarios",
+      "value": 7,
+      "tolerance": 1e-09,
+      "output_file": "results/independent.json"
+    },
+    {
+      "metric": "species_omissions",
+      "value": 21,
+      "tolerance": 1e-09,
+      "output_file": "results/independent.json"
+    },
+    {
+      "metric": "primary_gain_exact_decimal",
+      "value": 0.023795019609594365,
+      "tolerance": 1e-09,
+      "output_file": "results/independent.json"
+    }
+  ]
+}

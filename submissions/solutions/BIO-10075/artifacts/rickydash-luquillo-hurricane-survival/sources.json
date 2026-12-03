@@ -1,0 +1,60 @@
+{
+  "datasets": [
+    {
+      "name": "Uriarte, Thompson and Zimmerman, Supplementary Information, Table 8",
+      "filename": "hugo-supplement.pdf",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6433954.1/41467_2019_9319_MOESM1_ESM.pdf",
+      "version": "Nature Communications 10, 1362 (2019), PMC6433954.1, MOESM1",
+      "license": "CC BY 4.0 as published with article",
+      "doi": "10.1038/s41467-019-09319-2",
+      "mirror": "https://media.springernature.com/full/springer-static/esm/art%3A10.1038%2Fs41467-019-09319-2/MediaObjects/41467_2019_9319_MOESM1_ESM.pdf",
+      "sha256": "45bc68f882d511ead91e54e8362097f15c5767034b98c9c99bc6bccc728fb9f6",
+      "bytes": 864174
+    },
+    {
+      "name": "Brown et al., Luquillo delayed-mortality data and model code",
+      "filename": "Version2.zip",
+      "url": "https://zenodo.org/api/records/21023647/files/Version2.zip/content",
+      "version": "Zenodo 21023647, v2, published 2026-06-29",
+      "license": "CC BY 4.0",
+      "doi": "10.5281/zenodo.21023647",
+      "registered_checksum": "md5:be71df0ff8d67bfc57616af0626d2e19",
+      "sha256": "4eb7bd12a5236b6716152fea11307f45834250f5ded5bafcf4d4ee4088ab0809",
+      "bytes": 151446440
+    }
+  ],
+  "members": {
+    "DelayedMortalityCandidateTrees.csv": "2db9d2e2d0b74046847f3188b4519f8f0cddd91069ea3a39959246b0a41c7a3d",
+    "DelayedMortalityCandidateTreesandPalms.csv": "3cfbd331cac9e7df7c0dc7abb1220fc9a5f6046cd4d3b5e35edc846705876734",
+    "README.txt": "afc41c8bfbda0405b9f330153030183ddbe6118ee88f38bb1fa45a4e8b84f306",
+    "CODE/MainResultsandFigures.R": "ca656a12ab6dbd59fe85e470f4427dd7aa534b18a0296754d58b7b5b79e36003",
+    "CODE/ModelFitting.R": "c2ed95b3a95eca4a62240f42fe5a5758c29df0e6c52f111e002d795f0d0348d5",
+    "CODE/SuppPalm.R": "0a2c8086cb855b599ee585e6ae7cae45609d7e289ca1d5a4c84086bf9c53f796"
+  },
+  "registration": {
+    "commit": "756737b7febff5629a4ee41943c7b9bc003533bb",
+    "design_sha256": "eee56eda52c6f24246fb04fdb3177bcbe64865296af341e9aaa79b701bd04556"
+  },
+  "context_sources": [
+    {
+      "doi": "10.1111/nph.71621",
+      "role": "The María team already published within-storm damage models and raw species-by-damage mortality in Table S2."
+    },
+    {
+      "doi": "10.1111/nph.71765",
+      "role": "Discussion of the within-storm model."
+    },
+    {
+      "doi": "10.1073/pnas.2532451123",
+      "role": "Different poststorm growth endpoint. Resprouting can preserve a living tagged tree after the original stem breaks."
+    },
+    {
+      "doi": "10.1038/s41598-020-61164-2",
+      "role": "Biomass and physical damage assessment for the María event, including the limitations of treating uprooted biomass as lost."
+    },
+    {
+      "doi": "10.6073/pasta/47e9f21cb0e516a60bbc4dc0c0224ac3",
+      "role": "Historical Luquillo field damage archive. The frozen numerical forecasts come from the published supplementary table."
+    }
+  ]
+}

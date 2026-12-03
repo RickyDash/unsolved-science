@@ -1,0 +1,480 @@
+{
+  "cases": {
+    "constant_hazard_4y": {
+      "balanced": {
+        "later_mix": 0.22562954732798995,
+        "later_mix_minus_split": 0.01235330119061226,
+        "pooled": 0.23606751447158372,
+        "pooled_minus_split": 0.022791268334206027,
+        "split": 0.2132762461373777
+      },
+      "injuries": {
+        "Break": {
+          "count_dead": 212,
+          "expected_dead": 351.41916791211275,
+          "forecast": 0.3171653140001018,
+          "later_mix": 0.18660174770563556,
+          "n": 1108,
+          "observed": 0.19133574007220217,
+          "observed_minus_forecast": -0.12582957392789962,
+          "pooled": 0.2215102553854622,
+          "species": 21,
+          "split": 0.17062475930166487,
+          "years_max": 4.926027397,
+          "years_mean": 4.293961722949459,
+          "years_min": 3.687671233
+        },
+        "Uprooting": {
+          "count_dead": 140,
+          "expected_dead": 163.8049366730943,
+          "forecast": 0.5913535619967303,
+          "later_mix": 0.2646573469503443,
+          "n": 277,
+          "observed": 0.5054151624548736,
+          "observed_minus_forecast": -0.08593839954185667,
+          "pooled": 0.25062477355770524,
+          "species": 20,
+          "split": 0.2559277329730905,
+          "years_max": 4.926027397,
+          "years_mean": 4.439770535563177,
+          "years_min": 3.687671233
+        }
+      },
+      "n": 1385,
+      "observed_uproot_minus_break": 0.31407942238267145,
+      "species": 21,
+      "tree_weighted": {
+        "later_mix": 0.20221286755457732,
+        "later_mix_minus_split": 0.0145275135186273,
+        "pooled": 0.22733315901991083,
+        "pooled_minus_split": 0.03964780498396081,
+        "split": 0.18768535403595002
+      }
+    },
+    "constant_hazard_5y": {
+      "balanced": {
+        "later_mix": 0.22626249473665647,
+        "later_mix_minus_split": 0.022026011367592552,
+        "pooled": 0.2261990222090643,
+        "pooled_minus_split": 0.02196253884000038,
+        "split": 0.20423648336906391
+      },
+      "injuries": {
+        "Break": {
+          "count_dead": 212,
+          "expected_dead": 291.5086999200739,
+          "forecast": 0.26309449451270206,
+          "later_mix": 0.16895169419156003,
+          "n": 1108,
+          "observed": 0.19133574007220217,
+          "observed_minus_forecast": -0.0717587544404999,
+          "pooled": 0.19033705433774856,
+          "species": 21,
+          "split": 0.15987011072994498,
+          "years_max": 4.926027397,
+          "years_mean": 4.293961722949459,
+          "years_min": 3.687671233
+        },
+        "Uprooting": {
+          "count_dead": 140,
+          "expected_dead": 141.6846485765083,
+          "forecast": 0.511496926268983,
+          "later_mix": 0.2835732952817529,
+          "n": 277,
+          "observed": 0.5054151624548736,
+          "observed_minus_forecast": -0.006081763814109409,
+          "pooled": 0.26206099008038003,
+          "species": 20,
+          "split": 0.24860285600818283,
+          "years_max": 4.926027397,
+          "years_mean": 4.439770535563177,
+          "years_min": 3.687671233
+        }
+      },
+      "n": 1385,
+      "observed_uproot_minus_break": 0.31407942238267145,
+      "species": 21,
+      "tree_weighted": {
+        "later_mix": 0.19187601440959862,
+        "later_mix_minus_split": 0.014259354624006071,
+        "pooled": 0.20468184148627488,
+        "pooled_minus_split": 0.02706518170068234,
+        "split": 0.17761665978559255
+      }
+    },
+    "constant_hazard_6y": {
+      "balanced": {
+        "later_mix": 0.23122577396227387,
+        "later_mix_minus_split": 0.02747775502826924,
+        "pooled": 0.2252694471328299,
+        "pooled_minus_split": 0.02152142819882527,
+        "split": 0.20374801893400463
+      },
+      "injuries": {
+        "Break": {
+          "count_dead": 212,
+          "expected_dead": 248.93309477989126,
+          "forecast": 0.22466885810459503,
+          "later_mix": 0.1605146047828141,
+          "n": 1108,
+          "observed": 0.19133574007220217,
+          "observed_minus_forecast": -0.03333311803239286,
+          "pooled": 0.17357622055130345,
+          "species": 21,
+          "split": 0.15578996226621475,
+          "years_max": 4.926027397,
+          "years_mean": 4.293961722949459,
+          "years_min": 3.687671233
+        },
+        "Uprooting": {
+          "count_dead": 140,
+          "expected_dead": 124.56466086576687,
+          "forecast": 0.44969191648291285,
+          "later_mix": 0.30193694314173364,
+          "n": 277,
+          "observed": 0.5054151624548736,
+          "observed_minus_forecast": 0.055723245971960766,
+          "pooled": 0.27696267371435634,
+          "species": 20,
+          "split": 0.2517060756017945,
+          "years_max": 4.926027397,
+          "years_mean": 4.439770535563177,
+          "years_min": 3.687671233
+        }
+      },
+      "n": 1385,
+      "observed_uproot_minus_break": 0.31407942238267145,
+      "species": 21,
+      "tree_weighted": {
+        "later_mix": 0.188799072454598,
+        "later_mix_minus_split": 0.013825887521267316,
+        "pooled": 0.19425351118391404,
+        "pooled_minus_split": 0.019280326250583346,
+        "split": 0.1749731849333307
+      }
+    },
+    "followup_at_least_4_5": {
+      "balanced": {
+        "later_mix": 0.23364368503344898,
+        "later_mix_minus_split": 0.024984609043145062,
+        "pooled": 0.2366476734231271,
+        "pooled_minus_split": 0.02798859743282317,
+        "split": 0.20865907599030392
+      },
+      "injuries": {
+        "Break": {
+          "count_dead": 80,
+          "expected_dead": 120.69010416666667,
+          "forecast": 0.2994791666666667,
+          "later_mix": 0.18726410135547822,
+          "n": 403,
+          "observed": 0.19851116625310175,
+          "observed_minus_forecast": -0.10096800041356493,
+          "pooled": 0.21134971868968846,
+          "species": 21,
+          "split": 0.16929902023344878,
+          "years_max": 4.926027397,
+          "years_mean": 4.752982766255583,
+          "years_min": 4.512328767
+        },
+        "Uprooting": {
+          "count_dead": 78,
+          "expected_dead": 79.3203125,
+          "forecast": 0.5546875,
+          "later_mix": 0.28002326871141975,
+          "n": 143,
+          "observed": 0.5454545454545454,
+          "observed_minus_forecast": -0.009232954545454586,
+          "pooled": 0.2619456281565657,
+          "species": 18,
+          "split": 0.2480191317471591,
+          "years_max": 4.926027397,
+          "years_mean": 4.778867707587413,
+          "years_min": 4.512328767
+        }
+      },
+      "n": 546,
+      "observed_uproot_minus_break": 0.3469433792014437,
+      "species": 21,
+      "tree_weighted": {
+        "later_mix": 0.21155816899632005,
+        "later_mix_minus_split": 0.02164197669975665,
+        "pooled": 0.22460102831196585,
+        "pooled_minus_split": 0.034684836015402454,
+        "split": 0.1899161922965634
+      }
+    },
+    "growth_recorded": {
+      "balanced": {
+        "later_mix": 0.22901404391806102,
+        "later_mix_minus_split": 0.021025162907867434,
+        "pooled": 0.23417170366714568,
+        "pooled_minus_split": 0.0261828226569521,
+        "split": 0.20798888101019358
+      },
+      "injuries": {
+        "Break": {
+          "count_dead": 202,
+          "expected_dead": 320.7421875,
+          "forecast": 0.2994791666666667,
+          "later_mix": 0.17871856601958988,
+          "n": 1071,
+          "observed": 0.18860877684407096,
+          "observed_minus_forecast": -0.11087038982259573,
+          "pooled": 0.2099056202342048,
+          "species": 21,
+          "split": 0.16532774948086873,
+          "years_max": 4.926027397,
+          "years_mean": 4.29075630250887,
+          "years_min": 3.687671233
+        },
+        "Uprooting": {
+          "count_dead": 134,
+          "expected_dead": 142.5546875,
+          "forecast": 0.5546875,
+          "later_mix": 0.2793095218165321,
+          "n": 257,
+          "observed": 0.5214007782101168,
+          "observed_minus_forecast": -0.033286721789883233,
+          "pooled": 0.2584377871000865,
+          "species": 20,
+          "split": 0.25065001253951846,
+          "years_max": 4.926027397,
+          "years_mean": 4.432951335190661,
+          "years_min": 3.687671233
+        }
+      },
+      "n": 1328,
+      "observed_uproot_minus_break": 0.3327920013660458,
+      "species": 21,
+      "tree_weighted": {
+        "later_mix": 0.19818533984475115,
+        "later_mix_minus_split": 0.016345676503887685,
+        "pooled": 0.2192977639725569,
+        "pooled_minus_split": 0.03745810063169344,
+        "split": 0.18183966334086346
+      }
+    },
+    "including_palm": {
+      "balanced": {
+        "later_mix": 0.23035492570882507,
+        "later_mix_minus_split": 0.021537760756870833,
+        "pooled": 0.2348664056386089,
+        "pooled_minus_split": 0.02604924068665465,
+        "split": 0.20881716495195424
+      },
+      "injuries": {
+        "Break": {
+          "count_dead": 216,
+          "expected_dead": 333.6197916666667,
+          "forecast": 0.2994791666666667,
+          "later_mix": 0.18235709954425722,
+          "n": 1114,
+          "observed": 0.19389587073608616,
+          "observed_minus_forecast": -0.10558329593058052,
+          "pooled": 0.21067665476012368,
+          "species": 22,
+          "split": 0.16744809442714567,
+          "years_max": 4.926027397,
+          "years_mean": 4.294835345896768,
+          "years_min": 3.687671233
+        },
+        "Uprooting": {
+          "count_dead": 164,
+          "expected_dead": 173.0625,
+          "forecast": 0.5546875,
+          "later_mix": 0.2783527518733929,
+          "n": 312,
+          "observed": 0.5256410256410257,
+          "observed_minus_forecast": -0.02904647435897434,
+          "pooled": 0.25905615651709407,
+          "species": 21,
+          "split": 0.25018623547676283,
+          "years_max": 4.926027397,
+          "years_mean": 4.402388479086539,
+          "years_min": 3.687671233
+        }
+      },
+      "n": 1426,
+      "observed_uproot_minus_break": 0.3317451549049395,
+      "species": 22,
+      "tree_weighted": {
+        "later_mix": 0.2033603558743346,
+        "later_mix_minus_split": 0.017809666771536337,
+        "pooled": 0.22126179118941874,
+        "pooled_minus_split": 0.03571110208662048,
+        "split": 0.18555068910279826
+      }
+    },
+    "primary": {
+      "balanced": {
+        "later_mix": 0.2270145988846896,
+        "later_mix_minus_split": 0.017604691573906928,
+        "pooled": 0.2332049269203771,
+        "pooled_minus_split": 0.023795019609594403,
+        "split": 0.20940990731078268
+      },
+      "injuries": {
+        "Break": {
+          "count_dead": 212,
+          "expected_dead": 331.8229166666667,
+          "forecast": 0.2994791666666667,
+          "later_mix": 0.1800662685597799,
+          "n": 1108,
+          "observed": 0.19133574007220217,
+          "observed_minus_forecast": -0.10814342659446452,
+          "pooled": 0.2103033023716406,
+          "species": 21,
+          "split": 0.16642137535881718,
+          "years_max": 4.926027397,
+          "years_mean": 4.293961722949459,
+          "years_min": 3.687671233
+        },
+        "Uprooting": {
+          "count_dead": 140,
+          "expected_dead": 153.6484375,
+          "forecast": 0.5546875,
+          "later_mix": 0.27396292920959936,
+          "n": 277,
+          "observed": 0.5054151624548736,
+          "observed_minus_forecast": -0.04927233754512639,
+          "pooled": 0.25610655146911354,
+          "species": 20,
+          "split": 0.2523984392627482,
+          "years_max": 4.926027397,
+          "years_mean": 4.439770535563177,
+          "years_min": 3.687671233
+        }
+      },
+      "n": 1385,
+      "observed_uproot_minus_break": 0.31407942238267145,
+      "species": 21,
+      "tree_weighted": {
+        "later_mix": 0.1988456006897438,
+        "later_mix_minus_split": 0.015228812550140414,
+        "pooled": 0.2194639521911352,
+        "pooled_minus_split": 0.03584716405153182,
+        "split": 0.1836167881396034
+      }
+    }
+  },
+  "hugo_pooled": 0.4270833333333333,
+  "hugo_split": {
+    "Break": 0.2994791666666667,
+    "Uprooting": 0.5546875
+  },
+  "leave_one_species_out_balanced_gain": {
+    "ALCFLO": 0.024061333168132554,
+    "ALCLAT": 0.022694063363331768,
+    "ANDINE": 0.023138817670485534,
+    "BUCTET": 0.02703155552339792,
+    "CASARB": 0.028571974629103575,
+    "CASSYL": 0.0243649036093036,
+    "CECSCH": 0.018473979397934492,
+    "CORSUL": 0.023909727154356103,
+    "DACEXC": 0.021341837405200265,
+    "DRYGLA": 0.024165974327580858,
+    "GUAGUI": 0.02427355054169622,
+    "HOMRAC": 0.023059197957472743,
+    "INGLAU": 0.025758841426813006,
+    "LAEPRO": 0.023351202752053074,
+    "MANBID": 0.022301254707463386,
+    "MATDOM": 0.02483617635115415,
+    "OCOLEU": 0.02579081187010812,
+    "SCHMOR": 0.02195376686159653,
+    "SLOBER": 0.022948393738313866,
+    "TABHET": 0.0249517443188548,
+    "TETBAL": 0.023195627622059095
+  },
+  "leave_one_species_out_range": [
+    0.018473979397934492,
+    0.028571974629103575
+  ],
+  "n_species_with_both_injuries": 20,
+  "species_injury_counts": {
+    "ALCFLO": {
+      "Break": 21,
+      "Uprooting": 11
+    },
+    "ALCLAT": {
+      "Break": 39,
+      "Uprooting": 6
+    },
+    "ANDINE": {
+      "Break": 29,
+      "Uprooting": 0
+    },
+    "BUCTET": {
+      "Break": 35,
+      "Uprooting": 21
+    },
+    "CASARB": {
+      "Break": 118,
+      "Uprooting": 79
+    },
+    "CASSYL": {
+      "Break": 17,
+      "Uprooting": 5
+    },
+    "CECSCH": {
+      "Break": 54,
+      "Uprooting": 28
+    },
+    "CORSUL": {
+      "Break": 16,
+      "Uprooting": 2
+    },
+    "DACEXC": {
+      "Break": 155,
+      "Uprooting": 5
+    },
+    "DRYGLA": {
+      "Break": 16,
+      "Uprooting": 9
+    },
+    "GUAGUI": {
+      "Break": 83,
+      "Uprooting": 10
+    },
+    "HOMRAC": {
+      "Break": 28,
+      "Uprooting": 4
+    },
+    "INGLAU": {
+      "Break": 66,
+      "Uprooting": 23
+    },
+    "LAEPRO": {
+      "Break": 15,
+      "Uprooting": 2
+    },
+    "MANBID": {
+      "Break": 129,
+      "Uprooting": 20
+    },
+    "MATDOM": {
+      "Break": 33,
+      "Uprooting": 4
+    },
+    "OCOLEU": {
+      "Break": 29,
+      "Uprooting": 10
+    },
+    "SCHMOR": {
+      "Break": 77,
+      "Uprooting": 14
+    },
+    "SLOBER": {
+      "Break": 104,
+      "Uprooting": 19
+    },
+    "TABHET": {
+      "Break": 22,
+      "Uprooting": 1
+    },
+    "TETBAL": {
+      "Break": 22,
+      "Uprooting": 4
+    }
+  }
+}

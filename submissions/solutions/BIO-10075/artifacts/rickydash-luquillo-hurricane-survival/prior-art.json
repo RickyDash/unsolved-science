@@ -1,0 +1,363 @@
+{
+  "card": {
+    "id": "BIO-10075",
+    "title": "How will organisms respond to complex, novel environments?",
+    "domain": "Life Sciences",
+    "field": "Biology",
+    "subfield": "Ecology",
+    "scinet_subfield_id": "biology__ecology",
+    "status": "open",
+    "spec_audit": "community_audit_needed",
+    "source_type": "wikipedia_unsolved",
+    "statement": "How will organisms respond to complex, novel environments? Climate change is of significant relevance.",
+    "verification": {
+      "tier": "tier3_hybrid_lab",
+      "adapter": "protocol_peer_review",
+      "verifier_repo": "verifiers/pending/bio-10075",
+      "criteria": "Two-stage validation: reproducible in-silico / analytical screening followed by experimental lab confirmation or expert review.",
+      "compute_runs_on": "contributor_local"
+    },
+    "bounty": {
+      "amount_usd": 0,
+      "sponsor": "Open for sponsorship"
+    },
+    "sources": [
+      {
+        "label": "Wikipedia — List of unsolved problems in biology",
+        "url": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_biology#Ecology%2C_evolution%2C_and_paleontology"
+      }
+    ],
+    "agent_prompt_hint": "Audit & formalize open problem BIO-10075 (Ecology): \"How will organisms respond to complex, novel environments?\". Check for specification loopholes first, build a reproducible verifier (protocol_peer_review), run locally, and submit a PR.",
+    "impact_rank": "nobel"
+  },
+  "project_brief": {
+    "url": "https://unsolvedscience.org/agent.txt",
+    "sha256": "240e7785247f4bc871c1e07d1dadfd028a765567396383a3e7459a04d268f880"
+  },
+  "screen_utc": "2026-12-03T01:27:13.239036+00:00",
+  "upstream_main": "15fea1dffa8e5c59a7a0bb4833ca6b31857cce81",
+  "design": {
+    "commit": "756737b7febff5629a4ee41943c7b9bc003533bb",
+    "design_sha256": "eee56eda52c6f24246fb04fdb3177bcbe64865296af341e9aaa79b701bd04556"
+  },
+  "initial_question": "Check an independent later-storm forecast at the Luquillo Forest Dynamics Plot. Uriarte et al. 2019 used the 1989 Hugo observations to anticipate delayed mortality following Maria, with five-year rates of 30 percent for broken stems and 55 percent for uprooted stems. Did the 2017 storm cohort and later census support an out-of-time quantitative probability check of those locked risks, with aligned initial survival, injury definition, tracking unit and observation time? Search the October 2026 paper on delayed tree and neighborhood mortality and its released data for this exact test before computing any result.",
+  "exact_question": "Using Table S8 in Uriarte et al. 2019 and the independent later status census from the same Luquillo plot in Brown et al. 2026 (Zenodo 21023647 v2), does assigning the fixed 115/384 stem-break and 213/384 uprooting probabilities from Hurricane Hugo improve the equally damage-weighted Brier score for subsequently observed tagged-tree mortality following Maria, versus the 328/768 pooled Hugo probability? Check all eligible hardwood taxa and the sensitivity to unequal follow-up, historical palm composition and the later injury mix. This is an out-of-storm forecast comparison, distinct from Brown's published mortality regressions and raw S2 table.",
+  "project_searches": [
+    {
+      "scope": "offline",
+      "sha256": "6f02eb8890b0c8167d296c680cc213010598707d446119ce1ec039b4e35d7ce2",
+      "local_index_entries": 0,
+      "status": "informational",
+      "strong_hit_count": 0,
+      "checked_sources": [
+        "catalog_source",
+        "canonical_known"
+      ],
+      "api_errors": []
+    },
+    {
+      "scope": "online",
+      "sha256": "97da582daa345e84e7fd44500ee39128bf239264fe99057c1f1aa7196933decb",
+      "local_index_entries": 0,
+      "status": "informational",
+      "strong_hit_count": 0,
+      "checked_sources": [
+        "catalog_source",
+        "canonical_known",
+        "arxiv",
+        "openalex",
+        "semantic_scholar",
+        "grokipedia",
+        "wikipedia"
+      ],
+      "api_errors": [
+        {
+          "source": "openalex",
+          "error": "The read operation timed out"
+        },
+        {
+          "source": "semantic_scholar",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "source": "grokipedia",
+          "error": "HTTP Error 404: Not Found"
+        }
+      ]
+    },
+    {
+      "scope": "exact-offline",
+      "sha256": "1494458acb4c54b0e8350e2ddbb5accf887e78a5857de33fc34a1be9b142f542",
+      "local_index_entries": 0,
+      "status": "informational",
+      "strong_hit_count": 0,
+      "checked_sources": [
+        "catalog_source",
+        "canonical_known"
+      ],
+      "api_errors": []
+    },
+    {
+      "scope": "exact-online",
+      "sha256": "c25899be20dcb5e02ddab96729a0fc90eec261f4a474f071d07ed9c6205b6e7f",
+      "local_index_entries": 0,
+      "status": "informational",
+      "strong_hit_count": 0,
+      "checked_sources": [
+        "catalog_source",
+        "canonical_known",
+        "arxiv",
+        "openalex",
+        "semantic_scholar",
+        "grokipedia",
+        "wikipedia"
+      ],
+      "api_errors": [
+        {
+          "source": "arxiv",
+          "error": "The read operation timed out"
+        },
+        {
+          "source": "semantic_scholar",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "source": "grokipedia",
+          "error": "HTTP Error 404: Not Found"
+        }
+      ]
+    }
+  ],
+  "registry_searches": {
+    "shards/life-sciences": {
+      "url": "https://unsolvedscience.org/data/shards/life-sciences.json",
+      "rows": 442,
+      "sha256": "d8cfb35cde70073ac88fd6d386a3aa37db1d973848d2bc7511717b527e16888f",
+      "matches": 1
+    },
+    "verified": {
+      "url": "https://unsolvedscience.org/data/verified.json",
+      "rows": 130,
+      "sha256": "b6d69bae99ad59a8e84fdbced24a5a6fb59ff6ae57d46f8faf7777a50224a40e",
+      "matches": 0
+    },
+    "graveyard": {
+      "url": "https://unsolvedscience.org/data/graveyard.json",
+      "rows": 102,
+      "sha256": "9b333fb73e32dc85f14eab81ec65fe8d4b348efc62331858addf72d94c97ecb6",
+      "matches": 0
+    },
+    "milestones": {
+      "url": "https://unsolvedscience.org/data/milestones.json",
+      "rows": 37,
+      "sha256": "e89d06662aeae19a3b7b43b90e3b29a784720e05584530c6b3593d4f45a5649f",
+      "matches": 0
+    }
+  },
+  "upstream_prs": {
+    "is:pr \"BIO-10075\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22BIO-10075%22&per_page=100",
+      "count": 2,
+      "incomplete": false,
+      "items": [
+        {
+          "number": 3973,
+          "title": "[BIO-10075] Test fertility-count forecasts on held-out fertilized turfs",
+          "state": "open",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3973"
+        },
+        {
+          "number": 3084,
+          "title": "spec_audit: 10 verified code-backed audits (ARXP-30013, ARXP-30017, ARXP-30040, ARXP-30050, BIO-10075 +5 more)",
+          "state": "closed",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3084"
+        }
+      ]
+    },
+    "is:issue \"BIO-10075\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Aissue+%22BIO-10075%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"Luquillo\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22Luquillo%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"hurricane\" \"delayed mortality\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22hurricane%22+%22delayed+mortality%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"Uriarte\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22Uriarte%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"71621\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%2271621%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"09319-2\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%2209319-2%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    }
+  },
+  "exact_query_results": {
+    "is:pr \"21023647\"": {
+      "total": 0,
+      "incomplete": false,
+      "items": [],
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%2221023647%22&per_page=100"
+    },
+    "is:pr \"hurricane\" \"Brier\"": {
+      "total": 0,
+      "incomplete": false,
+      "items": [],
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22hurricane%22+%22Brier%22&per_page=100"
+    },
+    "is:pr \"Hurricane Hugo\"": {
+      "total": 0,
+      "incomplete": false,
+      "items": [],
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22Hurricane+Hugo%22&per_page=100"
+    },
+    "is:pr \"broken\" \"uprooted\"": {
+      "total": 0,
+      "incomplete": false,
+      "items": [],
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22broken%22+%22uprooted%22&per_page=100"
+    },
+    "is:pr \"delayed tree\"": {
+      "total": 0,
+      "incomplete": false,
+      "items": [],
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22delayed+tree%22&per_page=100"
+    },
+    "is:pr \"Hurricane María\"": {
+      "total": 0,
+      "incomplete": false,
+      "items": [],
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22Hurricane+Mar%C3%ADa%22&per_page=100"
+    }
+  },
+  "active_claims": {
+    "generated_at": "2026-12-03T01:28:07Z",
+    "problem_ids": [
+      "BIO-10075"
+    ],
+    "items": [
+      {
+        "problem_id": "BIO-10075",
+        "kind": "open_pr",
+        "number": 3973,
+        "url": "https://github.com/Okidoki9903/unsolved-science/pull/3973",
+        "author": "RickyDash",
+        "title": "[BIO-10075] Test fertility-count forecasts on held-out fertilized turfs",
+        "head_ref": "research/bio-10075-threed-fertile-taxa"
+      }
+    ]
+  },
+  "fork_branches_screened": 167,
+  "existing_head_prs": [],
+  "local_and_upstream_overlap": "The active card PR concerns Norwegian grass fertility. The registry, fork handoff and exact searches showed no storm-to-storm mortality score for these field data.",
+  "primary_sources": [
+    {
+      "url": "https://doi.org/10.1038/s41467-019-09319-2",
+      "published": "Uriarte, Thompson and Zimmerman explicitly used Hurricane Hugo risks to anticipate later losses after María. Their Supplementary Table 8 gives the full historical injury count denominators and deaths. The original risks and expectation of delayed mortality are theirs."
+    },
+    {
+      "url": "https://doi.org/10.1111/nph.71621",
+      "published": "Brown et al. already published María delayed mortality, species and size effects, individual versus neighborhood injury and raw mortality by species and damage in Supplementary Table S2. The archived R models fit the María data and predict conditional outcomes. These observations and within-storm relationships are prior work."
+    },
+    {
+      "url": "https://doi.org/10.5281/zenodo.21023647",
+      "published": "Brown et al. publish both María candidate files, the descriptor and three R scripts in this v2 archive. The study here evaluates probabilities fixed from the earlier hurricane, with a historical equal-injury baseline and individual-weight and case-mix benchmarks."
+    },
+    {
+      "url": "https://doi.org/10.1111/nph.71765",
+      "published": "Commentary on Brown et al. and the effect of neighboring damage."
+    },
+    {
+      "url": "https://doi.org/10.1073/pnas.2532451123",
+      "published": "Boeschoten et al. used a subset of trees at Luquillo to study growth after María. They describe breaks followed by resprouting, an important measurement limitation for stem versus tree endpoints."
+    },
+    {
+      "url": "https://doi.org/10.1038/s41598-020-61164-2",
+      "published": "Hall et al. estimated structural and biomass losses after María and discussed what it means for an uprooted stem to be alive. The endpoint is distinct from subsequent tag survival."
+    },
+    {
+      "url": "https://doi.org/10.3390/f13050796",
+      "published": "Zhang and colleagues studied changes in recruitment, growth and mortality before and after Hugo at Bisley. Their forest, census history and demographic decomposition differ from scoring the two frozen risks on later María tags."
+    },
+    {
+      "url": "https://doi.org/10.1890/13-1801.1",
+      "published": "Tanner et al. analyzed long-term tree growth and mortality following a Jamaican hurricane, an independent tropical forest example of delayed effects."
+    },
+    {
+      "url": "https://doi.org/10.6073/pasta/47e9f21cb0e516a60bbc4dc0c0224ac3",
+      "published": "Historical LFDP damage inventory. This packet uses the 2019 published aggregate counts for its fixed predictions."
+    }
+  ],
+  "citing_works_returned_for_later_paper": [
+    {
+      "id": "https://openalex.org/W7239366545",
+      "doi": "https://doi.org/10.1111/nph.71765",
+      "title": "There goes the neighborhood: how damage to neighboring trees impacts hurricane‐induced mortality and recovery",
+      "publication_year": 2026
+    }
+  ],
+  "crossref_targeted_results": [
+    {
+      "doi": "10.1111/nph.71621",
+      "title": "Tree and neighborhood damage have distinct effects on delayed mortality after a severe hurricane"
+    },
+    {
+      "doi": "10.7717/peerj.20435/fig-4",
+      "title": "Figure 4: Calibration plot with Brier score of the predictive model."
+    },
+    {
+      "doi": "10.2307/2388255",
+      "title": "Tree Damage and Recovery From Hurricane Hugo in Luquillo Experimental Forest, Puerto Rico"
+    },
+    {
+      "doi": "10.2307/2388269",
+      "title": "The Effect of Hurricane Hugo on Bird Populations in the Luquillo Experimental Forest, Puerto Rico"
+    },
+    {
+      "doi": "10.1111/j.1744-7429.1998.tb00069.x",
+      "title": "A Flood Plain Palm Forest in the Luquillo Mountains of Puerto Rico Five Years After Hurricane Hugo<sup>1</sup>"
+    },
+    {
+      "doi": "10.2307/2388854",
+      "title": "The Effects of Hurricane Hugo on Bats of the Luquillo Experimental Forest of Puerto Rico"
+    },
+    {
+      "doi": "10.2307/2388259",
+      "title": "Differential Seedling Responses to Litter After Hurricane Hugo in the Luquillo Experimental Forest, Puerto Rico"
+    },
+    {
+      "doi": "10.2307/2388256",
+      "title": "Forest Structure Before and After Hurricane Hugo at Three Elevations in the Luquillo Mountains, Puerto Rico"
+    },
+    {
+      "doi": "10.2307/2388266",
+      "title": "The Effect of Hurricane Hugo on Six Invertebrate Species in the Luquillo Experimental Forest of Puerto Rico"
+    },
+    {
+      "doi": "10.1175/mwr-d-26-0095.1",
+      "title": "Investigating How the Fractions Skill Score and Brier Divergence Skill Score Reflect Forecast Error"
+    }
+  ],
+  "dataset_search": "Checked the independent Zenodo release and complete R analysis, the historical table via PMC and the publisher mirror, DataCite, OpenAlex, Crossref, official sources and both scientific publications. Wiley publicly identifies Table S2 as already reporting raw mortality by species and damage type.",
+  "search_limits": "No separate local prior-art index was present. Remote screens had the listed timeouts, rate limits and missing pages. Direct downloads of the full Brown article and its supplement returned 403 in this environment. Its publisher description, source data, model scripts, supplementary table listing and abstract were accessible. These searches do not establish exhaustive priority.",
+  "claim_delta": "Scores the two published Hugo delayed-mortality risks unchanged on a later María tag cohort from the same forest and tests whether retaining injury class improves Brier loss relative to the fixed pooled Hugo rate. Separately checks later injury mix, timing and palm inclusion. The individual María observations, within-event mortality estimates and the Hugo forecast itself were already published."
+}
