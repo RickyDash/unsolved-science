@@ -1,0 +1,328 @@
+{
+  "card": {
+    "id": "BIO-10075",
+    "title": "How will organisms respond to complex, novel environments?",
+    "domain": "Life Sciences",
+    "field": "Biology",
+    "subfield": "Ecology",
+    "scinet_subfield_id": "biology__ecology",
+    "status": "open",
+    "spec_audit": "community_audit_needed",
+    "source_type": "wikipedia_unsolved",
+    "statement": "How will organisms respond to complex, novel environments? Climate change is of significant relevance.",
+    "verification": {
+      "tier": "tier3_hybrid_lab",
+      "adapter": "protocol_peer_review",
+      "verifier_repo": "verifiers/pending/bio-10075",
+      "criteria": "Two-stage validation: reproducible in-silico / analytical screening followed by experimental lab confirmation or expert review.",
+      "compute_runs_on": "contributor_local"
+    },
+    "bounty": {
+      "amount_usd": 0,
+      "sponsor": "Open for sponsorship"
+    },
+    "sources": [
+      {
+        "label": "Wikipedia — List of unsolved problems in biology",
+        "url": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_biology#Ecology%2C_evolution%2C_and_paleontology"
+      }
+    ],
+    "agent_prompt_hint": "Audit & formalize open problem BIO-10075 (Ecology): \"How will organisms respond to complex, novel environments?\". Check for specification loopholes first, build a reproducible verifier (protocol_peer_review), run locally, and submit a PR.",
+    "impact_rank": "nobel"
+  },
+  "agent_brief": {
+    "url": "https://unsolvedscience.org/agent.txt",
+    "sha256": "240e7785247f4bc871c1e07d1dadfd028a765567396383a3e7459a04d268f880"
+  },
+  "upstream_main": "15fea1dffa8e5c59a7a0bb4833ca6b31857cce81",
+  "screen_utc": "2026-12-03T01:55:47.754941+00:00",
+  "original_question": "Test whether published resistance-height thresholds from a six-year seasonal-fire study in Lamto (N’Dri et al. 2022, Dryad 9s4mw6mj5) discriminate complete loss of the established aboveground stem in an independent savanna field archive with pre-fire height and known fire timing. Separate this definition from recruitment to adulthood and from whole-plant mortality. Check earlier quantitative topkill and fire-trap models, both original and independent field sources, and all repository records before estimation.",
+  "exact_scope": "Held-out whole-fire comparison of the 2 m onset of resistance proposed by N'Dri et al. (2022, 10.1111/1365-2664.14149) in archived Kruger plot-scale dry-season fires (Ongole et al., Zenodo 23915836). For 0.50 to 2.54 m stems with a documented topkill response, compare a logistic model flat in log height below 2 m with continuously increasing log-height odds of stem persistence. Also compare the 1 m restriction and a height-free benchmark. Fit parameters only on other fires and evaluate a fire-weighted Brier score. Contrast with the published in-park species and intensity regressions, and check whether the same held-out cross-reserve curve-shape comparison has been reported.",
+  "project_checks_before_scoring": [
+    {
+      "scope": "offline",
+      "sha256": "11747b49e356486238393a0ba41a11519724aaa712f1e0215e8d9583f73c6cd0",
+      "local_index_entries": 0,
+      "status": "informational",
+      "strong_hit_count": 0,
+      "checked_sources": [
+        "catalog_source",
+        "canonical_known"
+      ],
+      "api_errors": []
+    },
+    {
+      "scope": "online",
+      "sha256": "d0de4cb4dc0f229222361656221c60a210c70f380ad4bf1ff26ab9912c6ff9a8",
+      "local_index_entries": 0,
+      "status": "informational",
+      "strong_hit_count": 0,
+      "checked_sources": [
+        "catalog_source",
+        "canonical_known",
+        "arxiv",
+        "openalex",
+        "semantic_scholar",
+        "grokipedia",
+        "wikipedia"
+      ],
+      "api_errors": [
+        {
+          "source": "arxiv",
+          "error": "HTTP Error 400: Bad Request"
+        },
+        {
+          "source": "semantic_scholar",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "source": "grokipedia",
+          "error": "HTTP Error 404: Not Found"
+        }
+      ]
+    },
+    {
+      "scope": "narrow/offline",
+      "sha256": "75730e6eec6a9513a63d725c720bedaf2df229344e077da5df98409b96e74216",
+      "local_index_entries": 0,
+      "status": "informational",
+      "strong_hit_count": 0,
+      "checked_sources": [
+        "catalog_source",
+        "canonical_known"
+      ],
+      "api_errors": []
+    },
+    {
+      "scope": "narrow/online",
+      "sha256": "d2c81d9d3e15427b7041db82aabd1ecc904a4824f6bf3362273b9ea55b5114b2",
+      "local_index_entries": 0,
+      "status": "informational",
+      "strong_hit_count": 0,
+      "checked_sources": [
+        "catalog_source",
+        "canonical_known",
+        "arxiv",
+        "openalex",
+        "semantic_scholar",
+        "grokipedia",
+        "wikipedia"
+      ],
+      "api_errors": [
+        {
+          "source": "semantic_scholar",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "source": "grokipedia",
+          "error": "HTTP Error 404: Not Found"
+        }
+      ]
+    }
+  ],
+  "claims": {
+    "generated_at": "2026-12-03T01:46:42Z",
+    "problem_ids": [
+      "BIO-10075"
+    ],
+    "items": [
+      {
+        "problem_id": "BIO-10075",
+        "kind": "open_pr",
+        "number": 3973,
+        "url": "https://github.com/Okidoki9903/unsolved-science/pull/3973",
+        "author": "RickyDash",
+        "title": "[BIO-10075] Test fertility-count forecasts on held-out fertilized turfs",
+        "head_ref": "research/bio-10075-threed-fertile-taxa"
+      }
+    ]
+  },
+  "upstream_searches": {
+    "is:pr \"BIO-10075\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22BIO-10075%22&per_page=100",
+      "count": 2,
+      "incomplete": false,
+      "items": [
+        {
+          "number": 3973,
+          "title": "[BIO-10075] Test fertility-count forecasts on held-out fertilized turfs",
+          "state": "open",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3973"
+        },
+        {
+          "number": 3084,
+          "title": "spec_audit: 10 verified code-backed audits (ARXP-30013, ARXP-30017, ARXP-30040, ARXP-30050, BIO-10075 +5 more)",
+          "state": "closed",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3084"
+        }
+      ]
+    },
+    "is:issue \"BIO-10075\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Aissue+%22BIO-10075%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"23915836\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%2223915836%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"topkill\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22topkill%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"Kruger\" \"Lamto\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22Kruger%22+%22Lamto%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"Ongole\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22Ongole%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr head:research/bio-10075-kruger-fire-resistance": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+head%3Aresearch%2Fbio-10075-kruger-fire-resistance&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    }
+  },
+  "initial_upstream_searches": {
+    "is:pr \"BIO-10075\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22BIO-10075%22&per_page=100",
+      "count": 2,
+      "incomplete": false,
+      "items": [
+        {
+          "number": 3973,
+          "title": "[BIO-10075] Test fertility-count forecasts on held-out fertilized turfs",
+          "state": "open",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3973"
+        },
+        {
+          "number": 3084,
+          "title": "spec_audit: 10 verified code-backed audits (ARXP-30013, ARXP-30017, ARXP-30040, ARXP-30050, BIO-10075 +5 more)",
+          "state": "closed",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3084"
+        }
+      ]
+    },
+    "is:issue \"BIO-10075\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Aissue+%22BIO-10075%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"topkill\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22topkill%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"fire trap\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22fire+trap%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"resistance height\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22resistance+height%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"Lamto\" \"fire\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22Lamto%22+%22fire%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"Kruger\" \"fire\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22Kruger%22+%22fire%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"9s4mw6mj5\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%229s4mw6mj5%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    }
+  },
+  "public_registries": {
+    "shards/life-sciences": {
+      "url": "https://unsolvedscience.org/data/shards/life-sciences.json",
+      "sha256": "d8cfb35cde70073ac88fd6d386a3aa37db1d973848d2bc7511717b527e16888f",
+      "rows": 442,
+      "matches": 1
+    },
+    "verified": {
+      "url": "https://unsolvedscience.org/data/verified.json",
+      "sha256": "b6d69bae99ad59a8e84fdbced24a5a6fb59ff6ae57d46f8faf7777a50224a40e",
+      "rows": 130,
+      "matches": 0
+    },
+    "graveyard": {
+      "url": "https://unsolvedscience.org/data/graveyard.json",
+      "sha256": "9b333fb73e32dc85f14eab81ec65fe8d4b348efc62331858addf72d94c97ecb6",
+      "rows": 102,
+      "matches": 0
+    },
+    "milestones": {
+      "url": "https://unsolvedscience.org/data/milestones.json",
+      "sha256": "e89d06662aeae19a3b7b43b90e3b29a784720e05584530c6b3593d4f45a5649f",
+      "rows": 37,
+      "matches": 0
+    }
+  },
+  "fork_screen": {
+    "research_branches": 112,
+    "previous_Lamto_branch": "research/bio-10076-lamto-shrub-heights",
+    "overlap": "Earlier Lamto work concerned shrub height and biomass. The open card PR covered Norwegian fertile taxa. No matching head, registered claim, verified result, Graveyard entry or upstream PR appeared."
+  },
+  "literature_queries": [
+    "Kruger Lamto height resistance threshold out of sample topkill leave one fire out Brier",
+    "Kruger topkill threshold held out segmented regression 2 m tree height savanna",
+    "23915836 topkill Kruger size thresholds Ongole calibration cross validation"
+  ],
+  "primary_sources": [
+    {
+      "url": "https://doi.org/10.1111/1365-2664.14149",
+      "existing_result": "N’Dri et al. measured annual resistance and resprouting at Lamto. They described a roughly 1 or 2 m onset depending on season. Their paper does not require a literally flat probability below either height."
+    },
+    {
+      "url": "https://doi.org/10.5061/dryad.9s4mw6mj5",
+      "existing_result": "Original Lamto data, dataset version 10. Metadata and file digests were public. From this machine the data API download returned 401 and the landing-page download returned 403. The new forecast uses the published heights and the independent Kruger records."
+    },
+    {
+      "url": "https://doi.org/10.1111/j.1365-2745.2012.02026.x",
+      "existing_result": "Higgins et al. analyzed overlapping Kruger observations. They estimated species-specific probabilities at 2 m under standard fire conditions and continuous effects of tree height, traits and intensity. Those results and the direction of the height relationship are prior art."
+    },
+    {
+      "url": "https://doi.org/10.5281/zenodo.23915836",
+      "existing_result": "Ongole et al. provide the processed field rows and R and JAGS code. Their archived analyses model height, intensity, season, species and elephant damage. Their model and processing scripts contain no Lamto-onset holdout score."
+    },
+    {
+      "url": "https://doi.org/10.1890/ES10-00204.1",
+      "existing_result": "The Australian field study quantifies how stem diameter, height and bark thickness predict survival. It supplies an independent precedent for a size effect on fire response."
+    },
+    {
+      "url": "https://doi.org/10.1111/aec.12516",
+      "existing_result": "Australian fire-trap work concerns growth and recovery under successive fires. Its demographic endpoint differs from retention of aboveground height after one observed fire."
+    },
+    {
+      "url": "https://doi.org/10.1093/biosci/biag008",
+      "existing_result": "An African savanna synthesis discusses tree recruitment, herbivory and fire. A general fire-escape size is distinct from the publishable comparison of two equally complex forecast shapes in these Kruger events."
+    }
+  ],
+  "limits": "The local prior-art index contained zero entries. Some online adapters returned 400, 404 or 429 as recorded. The new archive's metadata, readme and original model code were checked directly. These checks cannot establish exhaustive priority.",
+  "claim_delta": "Evaluates the held-out forecast cost of imposing the Lamto-inspired 2 m resistance onset on Kruger plot-scale dry-season records, with continuous log height, a 1 m onset and a height-free benchmark compared under equal fire weights."
+}

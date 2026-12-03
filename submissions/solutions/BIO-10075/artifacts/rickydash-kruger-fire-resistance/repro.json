@@ -1,0 +1,301 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10075",
+  "title": "Held-out Kruger forecasts of stem persistence after fire",
+  "entrypoint": {
+    "script": "analyze.py",
+    "command": "python analyze.py input/records.csv /tmp/kruger-offline"
+  },
+  "environment": {
+    "python": "3.12.14",
+    "requirements": "requirements.txt",
+    "hardware": "CPU. NumPy and SciPy for fitting. The separate field scorer uses the Python standard library."
+  },
+  "datasets": [
+    {
+      "name": "Ongole et al. Kruger data.zip",
+      "url": "https://zenodo.org/api/records/23915836/files/data.zip/content",
+      "version": "Zenodo 23915836, issued 2026-11-03",
+      "sha256": "a09a2e582d2d334170f9b0a7a4115fdcac1587b951619df6f3390affb2dfa57e",
+      "license": "CC BY 4.0"
+    },
+    {
+      "name": "Ongole et al. Kruger scripts.zip",
+      "url": "https://zenodo.org/api/records/23915836/files/scripts.zip/content",
+      "version": "Zenodo 23915836, issued 2026-11-03",
+      "sha256": "4d9bd2d0097dc37192fca4cec5b59f13eb46815194380024ac6848d699dbb1a8",
+      "license": "CC BY 4.0"
+    },
+    {
+      "name": "Ongole et al. Kruger READMe.md",
+      "url": "https://zenodo.org/api/records/23915836/files/READMe.md/content",
+      "version": "Zenodo 23915836, issued 2026-11-03",
+      "sha256": "fafa1d11e912957936bc6f4813c3592079bca0536f5e5b56095fbff102784604",
+      "license": "CC BY 4.0"
+    }
+  ],
+  "random_seed": 0,
+  "deterministic_notes": "Deterministic fits on complete fires. A separate SQLite selection and a nested root solver check the primary probabilities, all fire scores, sensitivity analyses and frozen parameters.",
+  "files": [
+    {
+      "path": "analyze.py",
+      "sha256": "7a068966ac62b35a70e1176c2ad4e3add4ad3c9886424bfd04ddbd3b020e9e28"
+    },
+    {
+      "path": "extract.py",
+      "sha256": "313343aeed76ce88b3964f07b87ac5c23c73cae2309691eef28b07efcb18c770"
+    },
+    {
+      "path": "input/records.csv",
+      "sha256": "7738fe06c085792179a016fbae3c4c86e560b21611985e1bbdd23d368de257c1"
+    },
+    {
+      "path": "prior-art.json",
+      "sha256": "e6e0a3e91801f222e6e2b7e7eb22249c20e9eb1d23bcadd322948bb22994b8e7"
+    },
+    {
+      "path": "prospective.py",
+      "sha256": "5b52ce9162222980d86a2677cf08937cc26824d94ea04eb8dfb139d6a2e33bf5"
+    },
+    {
+      "path": "protocol.md",
+      "sha256": "ad18c766966d81bb7801295fe90dc45dc7e6d74dfc60269b507eddc0980285d4"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "1668a3152e33680d94637b13421c15e68bd97cd8701f7f555c691f5bc5c0b9f3"
+    },
+    {
+      "path": "results/fire_scores.csv",
+      "sha256": "eff41b313347d7900b82826856012dbcbb4f390c0ba4c2b19698f40183d64547"
+    },
+    {
+      "path": "results/forecasts.csv",
+      "sha256": "bfd2809e813acd268ce172e5622d510de6ff8a14717f2b642f425f67e8d82182"
+    },
+    {
+      "path": "results/independent.json",
+      "sha256": "fd00ae86fb6bb8864c1f1cf7db972456e54dcbd6e0fb571c94d98237f2efe978"
+    },
+    {
+      "path": "results/scores.json",
+      "sha256": "f22787f2ea8eab0400b084450f0f10059d6011fe0ebf6d9fb83cd121cd76f4d7"
+    },
+    {
+      "path": "sources.json",
+      "sha256": "3993df457f8c05ab6ef8984d0f8493975f16da2e81d20d5e2a2387b017e5fbdd"
+    },
+    {
+      "path": "study.md",
+      "sha256": "c4a8159184ff8af95cf7b9a59fcd68c2812e578c3f8c7c4891aa7dee9382ce62"
+    },
+    {
+      "path": "test_prospective.py",
+      "sha256": "8117a7c632996ad64ea1b159e12a395f230915b4adeb21ce1844e1e8d5ee4289"
+    },
+    {
+      "path": "verify.py",
+      "sha256": "c1a972056daaa752ad4bfb2c0563ff2d7a07b833995625174bfd57a6c7afab17"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "primary equal-fire Brier score constant",
+      "value": 0.13095869630234716,
+      "tolerance": 1e-07,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "primary equal-fire Brier score continuous",
+      "value": 0.11797930407684058,
+      "tolerance": 1e-07,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "primary equal-fire Brier score onset_1m",
+      "value": 0.12038109716449012,
+      "tolerance": 1e-07,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "primary equal-fire Brier score onset_2m",
+      "value": 0.13447440175096273,
+      "tolerance": 1e-07,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "primary onset_2m_minus_continuous",
+      "value": 0.016495097674122168,
+      "tolerance": 1e-07,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "primary records",
+      "value": 2860,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "primary fires",
+      "value": 31,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "primary fires_favoring_continuous",
+      "value": 28,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "held_out_landscape equal-fire Brier score constant",
+      "value": 0.13140452242550837,
+      "tolerance": 1e-07,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "held_out_landscape equal-fire Brier score continuous",
+      "value": 0.11531896724867831,
+      "tolerance": 1e-07,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "held_out_landscape equal-fire Brier score onset_1m",
+      "value": 0.11712828962939906,
+      "tolerance": 1e-07,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "held_out_landscape equal-fire Brier score onset_2m",
+      "value": 0.13221754615919676,
+      "tolerance": 1e-07,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "held_out_landscape onset_2m_minus_continuous",
+      "value": 0.016898578910518467,
+      "tolerance": 1e-07,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "held_out_landscape records",
+      "value": 2860,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "held_out_landscape fires",
+      "value": 31,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "held_out_landscape fires_favoring_continuous",
+      "value": 29,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "height_to_3_5m equal-fire Brier score constant",
+      "value": 0.16639980863500858,
+      "tolerance": 1e-07,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "height_to_3_5m equal-fire Brier score continuous",
+      "value": 0.13041558872792594,
+      "tolerance": 1e-07,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "height_to_3_5m equal-fire Brier score onset_1m",
+      "value": 0.13184214054224838,
+      "tolerance": 1e-07,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "height_to_3_5m equal-fire Brier score onset_2m",
+      "value": 0.1429910477201689,
+      "tolerance": 1e-07,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "height_to_3_5m onset_2m_minus_continuous",
+      "value": 0.012575458992242975,
+      "tolerance": 1e-07,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "height_to_3_5m records",
+      "value": 3253,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "height_to_3_5m fires",
+      "value": 31,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "height_to_3_5m fires_favoring_continuous",
+      "value": 24,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "source_records_reconciled",
+      "value": 3253,
+      "tolerance": 0,
+      "output_file": "results/independent.json"
+    },
+    {
+      "metric": "primary_records_checked",
+      "value": 2860,
+      "tolerance": 0,
+      "output_file": "results/independent.json"
+    },
+    {
+      "metric": "primary_probabilities_checked",
+      "value": 11440,
+      "tolerance": 0,
+      "output_file": "results/independent.json"
+    },
+    {
+      "metric": "event_score_rows_checked",
+      "value": 93,
+      "tolerance": 0,
+      "output_file": "results/independent.json"
+    },
+    {
+      "metric": "event_model_scores_checked",
+      "value": 372,
+      "tolerance": 0,
+      "output_file": "results/independent.json"
+    },
+    {
+      "metric": "model_scores_by_scenario_and_weighting_checked",
+      "value": 24,
+      "tolerance": 0,
+      "output_file": "results/independent.json"
+    },
+    {
+      "metric": "max_probability_difference",
+      "value": 4.71e-09,
+      "tolerance": 1e-07,
+      "output_file": "results/independent.json"
+    },
+    {
+      "metric": "max_event_or_summary_brier_difference",
+      "value": 1.07e-09,
+      "tolerance": 1e-07,
+      "output_file": "results/independent.json"
+    },
+    {
+      "metric": "max_frozen_coefficient_difference",
+      "value": 1.6e-08,
+      "tolerance": 1e-07,
+      "output_file": "results/independent.json"
+    }
+  ]
+}

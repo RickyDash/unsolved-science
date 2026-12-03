@@ -1,0 +1,125 @@
+{
+  "primary": {
+    "records": 2860,
+    "fires": 31,
+    "landscapes": 3,
+    "species": 38,
+    "equal_fire_brier": {
+      "constant": 0.13095869630234716,
+      "continuous": 0.11797930407684058,
+      "onset_1m": 0.12038109716449012,
+      "onset_2m": 0.13447440175096273
+    },
+    "stem_weighted_brier": {
+      "constant": 0.12006427043115307,
+      "continuous": 0.10098596678645974,
+      "onset_1m": 0.10128781955752811,
+      "onset_2m": 0.11452358401260726
+    },
+    "onset_2m_minus_continuous": 0.016495097674122168,
+    "fire_gain_q25_median_q75": [
+      0.0031622545263686117,
+      0.01495714914922247,
+      0.025601518268794553
+    ],
+    "fires_favoring_continuous": 28,
+    "fires_tied": 0,
+    "landscape_mean_fire_gains": {
+      "Pretoriuskop": 0.02256709958682014,
+      "Satara": 0.01221627041986028,
+      "Skukuza": 0.013153347628593638
+    }
+  },
+  "held_out_landscape": {
+    "records": 2860,
+    "fires": 31,
+    "landscapes": 3,
+    "species": 38,
+    "equal_fire_brier": {
+      "constant": 0.13140452242550837,
+      "continuous": 0.11531896724867831,
+      "onset_1m": 0.11712828962939906,
+      "onset_2m": 0.13221754615919676
+    },
+    "stem_weighted_brier": {
+      "constant": 0.11953216337828546,
+      "continuous": 0.09995462550274249,
+      "onset_1m": 0.10021071345217425,
+      "onset_2m": 0.11375313766574413
+    },
+    "onset_2m_minus_continuous": 0.016898578910518467,
+    "fire_gain_q25_median_q75": [
+      0.0038660599877444815,
+      0.010157458810842401,
+      0.025548194681088758
+    ],
+    "fires_favoring_continuous": 29,
+    "fires_tied": 0,
+    "landscape_mean_fire_gains": {
+      "Pretoriuskop": 0.02094204208247674,
+      "Satara": 0.014339167468581401,
+      "Skukuza": 0.01435108517228194
+    }
+  },
+  "height_to_3_5m": {
+    "records": 3253,
+    "fires": 31,
+    "landscapes": 3,
+    "species": 38,
+    "equal_fire_brier": {
+      "constant": 0.16639980863500858,
+      "continuous": 0.13041558872792594,
+      "onset_1m": 0.13184214054224838,
+      "onset_2m": 0.1429910477201689
+    },
+    "stem_weighted_brier": {
+      "constant": 0.15738689524459998,
+      "continuous": 0.11814627174911672,
+      "onset_1m": 0.11901462723352242,
+      "onset_2m": 0.13200558961193426
+    },
+    "onset_2m_minus_continuous": 0.012575458992242975,
+    "fire_gain_q25_median_q75": [
+      0.0014138191934879134,
+      0.0096210729113963,
+      0.023259804685328636
+    ],
+    "fires_favoring_continuous": 24,
+    "fires_tied": 0,
+    "landscape_mean_fire_gains": {
+      "Pretoriuskop": 0.01382023139056924,
+      "Satara": 0.011520617152901428,
+      "Skukuza": 0.012087808949298557
+    }
+  },
+  "primary_bands": [
+    {
+      "height_m": "[0.5,1)",
+      "n": 1150,
+      "persisted": 25,
+      "fraction": 0.021739130434782608
+    },
+    {
+      "height_m": "[1,2)",
+      "n": 1429,
+      "persisted": 230,
+      "fraction": 0.1609517144856543
+    },
+    {
+      "height_m": "[2,2.54]",
+      "n": 281,
+      "persisted": 140,
+      "fraction": 0.498220640569395
+    }
+  ],
+  "future_coefficients": {
+    "continuous": {
+      "intercept": -2.4120116585711853,
+      "slope": 2.3710819303636774
+    },
+    "onset_2m": {
+      "intercept": -1.8997290023952242,
+      "slope": 6.114103014665563
+    }
+  }
+}

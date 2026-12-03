@@ -1,0 +1,59 @@
+{
+  "archive": "https://doi.org/10.5281/zenodo.23915836",
+  "authors": [
+    "Ongole, Shasank",
+    "Midzi, Tercia",
+    "Govender, Navashni",
+    "Smit, Izak",
+    "Kruger, Laurence",
+    "Higgins, Steven"
+  ],
+  "archive_title": "Data from: Calibrating a fire intensity model to predict topkill risk for trees in an African savanna",
+  "issued": "2026-11-03",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "datasets": [
+    {
+      "name": "Ongole et al. Kruger data.zip",
+      "url": "https://zenodo.org/api/records/23915836/files/data.zip/content",
+      "version": "Zenodo 23915836, issued 2026-11-03",
+      "sha256": "a09a2e582d2d334170f9b0a7a4115fdcac1587b951619df6f3390affb2dfa57e",
+      "license": "CC BY 4.0",
+      "publisher_checksum": "md5:c1791c25382015f4ee9d01ce83da8221"
+    },
+    {
+      "name": "Ongole et al. Kruger scripts.zip",
+      "url": "https://zenodo.org/api/records/23915836/files/scripts.zip/content",
+      "version": "Zenodo 23915836, issued 2026-11-03",
+      "sha256": "4d9bd2d0097dc37192fca4cec5b59f13eb46815194380024ac6848d699dbb1a8",
+      "license": "CC BY 4.0",
+      "publisher_checksum": "md5:a330d4cadd94ae95a82f82674f6f6ab9"
+    },
+    {
+      "name": "Ongole et al. Kruger READMe.md",
+      "url": "https://zenodo.org/api/records/23915836/files/READMe.md/content",
+      "version": "Zenodo 23915836, issued 2026-11-03",
+      "sha256": "fafa1d11e912957936bc6f4813c3592079bca0536f5e5b56095fbff102784604",
+      "license": "CC BY 4.0",
+      "publisher_checksum": "md5:afa0b3276d062d7dabd69b9fd93d8e8b"
+    }
+  ],
+  "lamto_reference": "https://doi.org/10.1111/1365-2664.14149",
+  "lamto_quantities": "Section 2.3 reports the initial height range, 0.50 to 2.54 m. Section 3 and Figure 5 give a 1 m early and 2 m mid/late resistance onset. These published quantities were extracted from the text. No Lamto survival probabilities were estimated or used.",
+  "kruger_members": [
+    "data/topkill_dataset_pfe_lfe_fireid.csv",
+    "data/pfe_and_lfe_fires.csv",
+    "data/interim/topkill_afsaal_dataset_final_fireid_subset.csv"
+  ],
+  "kruger_original_analysis": "https://doi.org/10.1111/j.1365-2745.2012.02026.x",
+  "record_id": "The CSV record column is the unique source row index, not a longitudinal tree identifier.",
+  "modifications": "Joined processed tree and event rows, selected dry-season plot observations, retained measured heights, inverted the binary topkill outcome, and omitted unused columns. The source archive credits SANParks for the underlying field records.",
+  "fresh_retrieval": {
+    "second_url": "https://zenodo.org/records/23915836/files/data.zip?download=1",
+    "sha256": "a09a2e582d2d334170f9b0a7a4115fdcac1587b951619df6f3390affb2dfa57e"
+  },
+  "protocol_registration": {
+    "url": "https://github.com/RickyDash/unsolved-science/blob/4bf6751cefb12ee248e9b0862dd660124330019f/research-handoff/checks/kruger-stem-height-plan.md",
+    "commit": "4bf6751cefb12ee248e9b0862dd660124330019f",
+    "sha256": "ad18c766966d81bb7801295fe90dc45dc7e6d74dfc60269b507eddc0980285d4"
+  }
+}

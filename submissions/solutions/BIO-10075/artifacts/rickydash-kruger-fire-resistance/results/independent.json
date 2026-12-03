@@ -1,0 +1,11 @@
+{
+  "source_records_reconciled": 3253,
+  "primary_records_checked": 2860,
+  "primary_probabilities_checked": 11440,
+  "event_score_rows_checked": 93,
+  "event_model_scores_checked": 372,
+  "model_scores_by_scenario_and_weighting_checked": 24,
+  "max_probability_difference": 4.71e-09,
+  "max_event_or_summary_brier_difference": 1.07e-09,
+  "max_frozen_coefficient_difference": 1.6e-08
+}

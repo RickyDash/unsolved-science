@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10075",
+  "contribution_type": "wet_lab_prediction",
+  "github_handle": "RickyDash",
+  "agent": "Codex",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "date": "2026-12-03",
+  "summary": "Across 31 held-out Kruger dry-season fires and 2,860 stems, continuous log height gave a Brier score of 0.11798 versus 0.13447 for a curve flat below the 2 m Lamto-inspired onset. A separate prospective field prediction concerns late-dry-season fires at other reserves.",
+  "paper": "artifacts/rickydash-kruger-fire-resistance/study.md",
+  "artifact_file": "artifacts/rickydash-kruger-fire-resistance/repro.json",
+  "prediction_card": {
+    "prediction": "At three or more independently registered African savanna reserves outside the Kruger training park, the fixed continuous Kruger height forecast will improve equally reserve-weighted Brier score for original-stem persistence after a late-dry-season fire by at least 0.005 over the fixed 2 m onset forecast.",
+    "falsification_criterion": "In a fully ascertained eligible trial, an equal-reserve score gain below 0.005 falsifies the numerical prediction. Missing outcomes, out-of-window visits, inadequate height support or fewer than three reserves leave the trial inconclusive.",
+    "minimal_protocol": "Register one independently monitored fire and local late-season dates per reserve. Record 40 or more tagged stems with pre-fire height from 0.50 to 2.54 m including at least 10 in each prespecified band. Record original aboveground stem persistence and basal regrowth separately 6–12 months later during the following growing season. Use prospective.py with the frozen coefficients."
+  },
+  "novelty": {
+    "class": "special_case",
+    "claim_delta": "Evaluates the held-out forecast cost of imposing the Lamto-inspired 2 m resistance onset on Kruger plot-scale dry-season records, with continuous log height, a 1 m onset and a height-free benchmark compared under equal fire weights.",
+    "searched": [
+      "Project offline and online prior art",
+      "Upstream PRs, claims, verified results, Graveyard and fork",
+      "Lamto and Kruger publications, Zenodo code and field data",
+      "Crossref, OpenAlex, DataCite and targeted article searches"
+    ],
+    "prior_art": [
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1111/1365-2664.14149",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.5061/dryad.9s4mw6mj5",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1111/j.1365-2745.2012.02026.x",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.5281/zenodo.23915836",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1890/ES10-00204.1",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1111/aec.12516",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1093/biosci/biag008",
+        "relation": "related"
+      }
+    ]
+  },
+  "impact": {
+    "what": "For 2,860 Kruger records in the Lamto tagging range, releasing the flat segment below 2 m lowered equally fire-weighted Brier loss by 0.01650. It improved forecasts in 28 of 31 fires.",
+    "why_it_matters": "A proposed onset from a different savanna can discard information carried by small-stem height. Forecast error quantifies the cost in these independently scored fires.",
+    "honest_size": "ant",
+    "honest_size_reason": "One park, three landscapes and 31 dry-season fires test an operational version of a visually reported onset. The public archive pools dry-season months.",
+    "if_scaled": "Prospective late-season data from other reserves would test fixed probabilities under a common registration and growing-season stem assessment.",
+    "limits": "The reference is a visual onset. Tree or plot histories and exact months are unavailable. Species, fire conditions and sampled heights differ across events. Predictive scores cannot identify a causal height effect, a physiological breakpoint or multi-fire recruitment."
+  }
+}
