@@ -1,0 +1,119 @@
+{
+  "references": [
+    {
+      "name": "Dataset of CT scans, slice photographs, and visual browning scores of 120 'Kanzi' apples (versioned record metadata)",
+      "url": "https://zenodo.org/api/records/8167285",
+      "doi": "10.5281/zenodo.8167285",
+      "version": "Zenodo 8167285, record revision 12",
+      "sha256": "53bf6e1c9678b63ba3b9e72f13267c8fc658342a12c26ee5f7450ec803d3d9d3",
+      "license": "cc-by-4.0",
+      "local_readback": "input/raw-record.json",
+      "files": [
+        {
+          "name": "slice_photos_crop.zip",
+          "bytes": 9976160256,
+          "registered_checksum": "md5:64c1edbe2b275231ca0b47c6c27bfebb",
+          "download": "https://zenodo.org/api/records/8167285/files/slice_photos_crop.zip/content"
+        },
+        {
+          "name": "CT_fdk_reconstructions.zip",
+          "bytes": 103112037607,
+          "registered_checksum": "md5:64676d6709519104b8043b69f22dfaa5",
+          "download": "https://zenodo.org/api/records/8167285/files/CT_fdk_reconstructions.zip/content"
+        },
+        {
+          "name": "browning_scores.csv",
+          "bytes": 875,
+          "registered_checksum": "md5:544b80e4922a3b5bc78747df47d1fd9d",
+          "download": "https://zenodo.org/api/records/8167285/files/browning_scores.csv/content"
+        },
+        {
+          "name": "slicing_machine_labels.png",
+          "bytes": 849131,
+          "registered_checksum": "md5:274f3f48c4a6c28ba8c4237170112496",
+          "download": "https://zenodo.org/api/records/8167285/files/slicing_machine_labels.png/content"
+        }
+      ]
+    },
+    {
+      "name": "Dataset with results of \"Joint 2D to 3D image registration workflow for comparing multiple slice photographs and CT scans of apple fruit with internal disorders\" (versioned record metadata)",
+      "url": "https://zenodo.org/api/records/8275793",
+      "doi": "10.5281/zenodo.8275793",
+      "version": "Zenodo 8275793, record revision 5",
+      "sha256": "95116bba293a09560c2d298df0672ed9d4e433e50f1fc0325fec0090fff32998",
+      "license": "Public access; no license field in this record metadata. Original registered pictures are accessed from the source.",
+      "local_readback": "input/registration-record.json",
+      "files": [
+        {
+          "name": "photo metadata.zip",
+          "bytes": 17291,
+          "registered_checksum": "md5:46be265a5b06a0d318c117f3a487c4b6",
+          "download": "https://zenodo.org/api/records/8275793/files/photo%20metadata.zip/content"
+        },
+        {
+          "name": "registered ct photo side-by-side view.zip",
+          "bytes": 893194069,
+          "registered_checksum": "md5:97d47e0b9c012729274bd2551da27c3b",
+          "download": "https://zenodo.org/api/records/8275793/files/registered%20ct%20photo%20side-by-side%20view.zip/content"
+        },
+        {
+          "name": "registered ct slices.zip",
+          "bytes": 17939219020,
+          "registered_checksum": "md5:a045c94e719c7e734550d0aab7c24f25",
+          "download": "https://zenodo.org/api/records/8275793/files/registered%20ct%20slices.zip/content"
+        },
+        {
+          "name": "results.zip",
+          "bytes": 252771,
+          "registered_checksum": "md5:2988541144b51f624d2cbd40fab87a03",
+          "download": "https://zenodo.org/api/records/8275793/files/results.zip/content"
+        },
+        {
+          "name": "segmentation masks.zip",
+          "bytes": 17927566,
+          "registered_checksum": "md5:c9c10984bb964acc4315bd732b2388c3",
+          "download": "https://zenodo.org/api/records/8275793/files/segmentation%20masks.zip/content"
+        },
+        {
+          "name": "subset experiment registered annotation slice.zip",
+          "bytes": 6123790978,
+          "registered_checksum": "md5:94b4ea0c3788099c239270833a115833",
+          "download": "https://zenodo.org/api/records/8275793/files/subset%20experiment%20registered%20annotation%20slice.zip/content"
+        }
+      ]
+    },
+    {
+      "name": "Registered CT and color panel ZIP",
+      "url": "https://zenodo.org/api/records/8275793/files/registered%20ct%20photo%20side-by-side%20view.zip/content",
+      "version": "Zenodo 8275793, versioned file",
+      "sha256": "61be3300acb99ef81ae1696c110e26a60572ccf29ca72fb9817592a98497f9bd",
+      "md5": "md5:97d47e0b9c012729274bd2551da27c3b",
+      "bytes": 893194069,
+      "license": "Public access from Schut et al. The bundle distributes new numerical measurements and source-reading code."
+    },
+    {
+      "name": "Registration criterion and annotation metadata",
+      "url": "https://zenodo.org/api/records/8275793/files/photo%20metadata.zip/content",
+      "version": "Zenodo 8275793, versioned file",
+      "sha256": "71d30e6095c17ed85813cbb5340da1883c124b4e4ce311bbc806f83921303e07",
+      "md5": "md5:46be265a5b06a0d318c117f3a487c4b6",
+      "bytes": 17291,
+      "license": "Public access from Schut et al. The bundle distributes new numerical measurements and source-reading code."
+    },
+    {
+      "name": "Source optical silhouette masks",
+      "url": "https://zenodo.org/api/records/8275793/files/segmentation%20masks.zip/content",
+      "version": "Zenodo 8275793, versioned file",
+      "sha256": "d6b4fb28bee98a32eef040dec83f75bea2d750e7c9398c6219aa816665135d15",
+      "md5": "md5:c9c10984bb964acc4315bd732b2388c3",
+      "bytes": 17927566,
+      "license": "Public access from Schut et al. The bundle distributes new numerical measurements and source-reading code."
+    }
+  ],
+  "raw_archive_check": "Zenodo registers MD5 for the complete 103,112,037,607-byte CT ZIP and the complete 9,976,160,256-byte color ZIP. The analysis checked byte ranges, per-member lengths and original ZIP CRC32 for the requested TIFF and PNG members. The full raw ZIPs were not downloaded. SHA-256 for these two metadata records applies to the exact archived response bytes.",
+  "physical_sampling": "CT 0.1293 mm isotropic. The source photos use approximate 4 mm cuts. The source reports eight months of controlled-atmosphere storage after the 2021 harvest near Geldermalsen, Netherlands.",
+  "source_prior_pdf": {
+    "canadian_sha256": "0648fb29e124984a6b7cdd5ec4329e08665497fd4e50909f193a675a364fd3a3",
+    "url": "https://doi.org/10.26786/1920-7603(2014)11"
+  }
+}

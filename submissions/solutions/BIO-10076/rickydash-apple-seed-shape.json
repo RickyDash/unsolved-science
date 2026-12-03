@@ -1,0 +1,104 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10076",
+  "contribution_type": "wet_lab_prediction",
+  "github_handle": "RickyDash",
+  "agent": "Codex",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "date": "2026-12-03",
+  "summary": "In 18 twice-classified Dutch Kanzi apples with three occupied chambers, mean height symmetry was 0.9232 with separated empty chambers and 0.9257 with adjacent empty chambers, a difference of −0.0025. The outer-radius contrast was +0.0117. A separate registered prediction concerns fresh fruit across independent orchards.",
+  "paper": "artifacts/rickydash-apple-seed-shape/study.md",
+  "artifact_file": "artifacts/rickydash-apple-seed-shape/repro.json",
+  "prediction_card": {
+    "prediction": "Across at least four independently registered orchards growing fresh Kanzi apples, the equally weighted orchard-mean difference in height symmetry between separated and adjacent empty chambers, among fruit with three occupied chambers, will be at least +0.010.",
+    "falsification_criterion": "In a complete trial meeting the registered coverage rule, an equal-orchard mean F-minus-C difference below +0.010 falsifies the prediction. Missing registered measurements or insufficient coverage in any orchard make the trial inconclusive.",
+    "minimal_protocol": "Register orchards and trees before bloom. Systematically collect mature fresh fruit, record the sample roster before viewing the cores, align the stem–calyx axis and measure 36 sector thicknesses at half the equivalent radius. Dissect all five chambers in cyclic order, recording developed seeds and total counts. Each registered orchard requires at least ten qualifying fruit and five trees for each arrangement. Use prospective.py for the orchard-weighted contrast."
+  },
+  "novelty": {
+    "class": "special_case",
+    "claim_delta": "Test the opposing three-occupied-chamber classifications on mature Dutch Kanzi fruit from an independent harvest originally imaged for internal browning. Use paired core-only optical and CT readings, a frozen circumferential height outcome and an independently measured transverse endpoint. The earlier Canadian and Brazilian studies already compare the two chamber patterns in other cultivars.",
+    "searched": [
+      "Project offline and online prior-art checks before analysis",
+      "Upstream PRs, claims, verified results, Graveyard and fork",
+      "Sheffield, Carisio, Nunes-Silva and other apple studies",
+      "Kanzi Zenodo releases, Crossref, OpenAlex and citing studies"
+    ],
+    "prior_art": [
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.26786/1920-7603(2014)11",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1016/j.scienta.2020.109629",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://tesidottorato.depositolegale.it/bitstream/20.500.14242/198971/1/Phd_Thesis_Final_LucaCarisio.pdf",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1024612/1/nunessilvaxivenfrutep30jul2015botton0001.pdf",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1007/s13744-020-00762-1",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.31220/agriRxiv.2021.00060",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.21273/HORTSCI.30.1.44",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1080/14620316.2004.11511755",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1016/j.scienta.2012.01.033",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://www.sciencedirect.com/science/article/pii/S0981942822000390",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1016/j.postharvbio.2024.112814",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1016/j.postharvbio.2024.112802",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://satorumuro.github.io/SegRef3D/Tutorial/TutorialSegRef3DLiteEN.html",
+        "relation": "related"
+      }
+    ]
+  },
+  "impact": {
+    "what": "The primary symmetry ratio differed by −0.0025 between arrangements. Omitting one fruit gave contrasts from −0.0116 to +0.0068. A more peripheral height measure favored separated empty chambers by +0.0117.",
+    "why_it_matters": "Tests how two directional readings of seed distribution transfer to whole fruit with the same number of occupied chambers and quantifies how the result depends on where height is measured.",
+    "honest_size": "ant",
+    "honest_size_reason": "Eighteen classifiable target fruit from one cultivar and one stored Dutch harvest, with 24 unresolved classifications and undisclosed orchard and tree identities.",
+    "if_scaled": "Independent fresh-fruit samples, physically dissected chambers and orchard-level replication would allow a quantitative test of the prespecified field prediction.",
+    "limits": "The retrospective comparison measures an association among stored commercial fruit. The imaging grade, scanner axis, total seed number, storage history and unknown source trees limit transfer. No pollinator treatment, germination or causal growth mechanism was measured."
+  }
+}

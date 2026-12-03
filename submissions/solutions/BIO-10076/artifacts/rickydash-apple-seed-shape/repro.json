@@ -1,0 +1,287 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10076",
+  "title": "Three occupied seed chambers and orchard-grown Kanzi apple symmetry",
+  "entrypoint": {
+    "script": "analyze.py",
+    "command": "python analyze.py input /tmp/kanzi-scores.json"
+  },
+  "environment": {
+    "python": "3.12.14",
+    "requirements": "requirements.txt",
+    "hardware": "CPU. The group comparison and prospective scorer use the Python standard library. NumPy, SciPy and Pillow are needed for independent exterior measurement or remote image replay."
+  },
+  "datasets": [
+    {
+      "name": "Dataset of CT scans, slice photographs, and visual browning scores of 120 'Kanzi' apples (versioned record metadata)",
+      "url": "https://zenodo.org/api/records/8167285",
+      "version": "Zenodo 8167285, record revision 12",
+      "sha256": "53bf6e1c9678b63ba3b9e72f13267c8fc658342a12c26ee5f7450ec803d3d9d3",
+      "license": "cc-by-4.0"
+    },
+    {
+      "name": "Dataset with results of \"Joint 2D to 3D image registration workflow for comparing multiple slice photographs and CT scans of apple fruit with internal disorders\" (versioned record metadata)",
+      "url": "https://zenodo.org/api/records/8275793",
+      "version": "Zenodo 8275793, record revision 5",
+      "sha256": "95116bba293a09560c2d298df0672ed9d4e433e50f1fc0325fec0090fff32998",
+      "license": "Public access. License unspecified in Zenodo record 8275793."
+    },
+    {
+      "name": "Registered CT and color panel ZIP",
+      "url": "https://zenodo.org/api/records/8275793/files/registered%20ct%20photo%20side-by-side%20view.zip/content",
+      "version": "Zenodo 8275793, versioned file",
+      "sha256": "61be3300acb99ef81ae1696c110e26a60572ccf29ca72fb9817592a98497f9bd",
+      "license": "Public access. License unspecified in Zenodo record 8275793."
+    },
+    {
+      "name": "Registration criterion and annotation metadata",
+      "url": "https://zenodo.org/api/records/8275793/files/photo%20metadata.zip/content",
+      "version": "Zenodo 8275793, versioned file",
+      "sha256": "71d30e6095c17ed85813cbb5340da1883c124b4e4ce311bbc806f83921303e07",
+      "license": "Public access. License unspecified in Zenodo record 8275793."
+    },
+    {
+      "name": "Source optical silhouette masks",
+      "url": "https://zenodo.org/api/records/8275793/files/segmentation%20masks.zip/content",
+      "version": "Zenodo 8275793, versioned file",
+      "sha256": "d6b4fb28bee98a32eef040dec83f75bea2d750e7c9398c6219aa816665135d15",
+      "license": "Public access. License unspecified in Zenodo record 8275793."
+    }
+  ],
+  "random_seed": 84713,
+  "deterministic_notes": "All 104 nonpilot registered fruit enter the classification ledger. Python Random shuffles use separate fixed seeds for the first photo reading (84713), first CT reading (32561), dense CT reading (10927) and original photo reading (557903). Rotations use SHA-256. All recorded summaries and prospective scoring are deterministic. Image grades reflect a single reviewer reading the two modalities separately and are available for domain re-reading.",
+  "files": [
+    {
+      "path": "analyze.py",
+      "sha256": "97cc89b9e196004377c9b0a08707647a9fd4514839a6f5de35ac5723f33e7abb"
+    },
+    {
+      "path": "exterior.py",
+      "sha256": "03f65dcfc464a09877e03eb1bdde9092f59d9d2f18e6911e7663c4b67762f49e"
+    },
+    {
+      "path": "input/exterior-masks.zip",
+      "sha256": "30552959fc12d848a30be2ae12b5af5b08b731381860dcb15d1cf073c7dad0c4"
+    },
+    {
+      "path": "input/photo-annotations.csv",
+      "sha256": "d316412ecd887f793f2a87a0601778199096e29d23018b28e3979dea0e292ee9"
+    },
+    {
+      "path": "input/raw-record.json",
+      "sha256": "53bf6e1c9678b63ba3b9e72f13267c8fc658342a12c26ee5f7450ec803d3d9d3"
+    },
+    {
+      "path": "input/registration-record.json",
+      "sha256": "95116bba293a09560c2d298df0672ed9d4e433e50f1fc0325fec0090fff32998"
+    },
+    {
+      "path": "input/roster.csv",
+      "sha256": "b6a59831995a4b9d0de7b937d68b7e1e38e2b693e297df7cdd11bf0bf2d41383"
+    },
+    {
+      "path": "input/shape.csv",
+      "sha256": "139caf84ebe78e0d5e4c796ddcfc25bc2cd3faf8c9bc33cd427617d4197cbe42"
+    },
+    {
+      "path": "prior-art.json",
+      "sha256": "b2b3fc2f6e7c2f73bcd716e67933af32942d395e3a7b6d2e3a29c998b2179ca0"
+    },
+    {
+      "path": "prospective-plan.md",
+      "sha256": "becbf2d11c960addadcbbe9eab28c4d212431a5bde1c39556ece74208bc1a1ce"
+    },
+    {
+      "path": "prospective.py",
+      "sha256": "deccc46a352d5c49c655d8dc1a40845f33d722d08e43580e58f81fe0a0117998"
+    },
+    {
+      "path": "replicate_shape.py",
+      "sha256": "d6f8bb57b9e275d8057bcae0385fb0d5d11c9506ab3e4fcc903785b9f70bcf3c"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "c671d53773b037fa8598a15110d6082bdc2c397350648837560954eb307d9dd7"
+    },
+    {
+      "path": "results/independent.json",
+      "sha256": "a9081060f905825fbd141bc9dc32479c8ad8c05c493535797d06334285f3ef05"
+    },
+    {
+      "path": "results/scores.json",
+      "sha256": "9ab352ab2d6bad901cef59f575d3194422a8ca370f11d409d59464483b87fd2d"
+    },
+    {
+      "path": "results/source-replay.json",
+      "sha256": "bbee98e9fffe8351f5c6079cec467428310abf76bb634be0877b131f064347b2"
+    },
+    {
+      "path": "retrospective-plan.md",
+      "sha256": "a1b00cd255e2865d73972f75563d830967879a5e915f1f46ec0f297b663a3a08"
+    },
+    {
+      "path": "source_replay.py",
+      "sha256": "1bb104c39a35d8f03ca6a7fdbb42db51e8bdd20cb9aadd918cb17c4aad99de9f"
+    },
+    {
+      "path": "sources.json",
+      "sha256": "8ce9a3cac2c95f5c7d8d846f8ce93ae9c4f7583b604722845e858b2ad8662d59"
+    },
+    {
+      "path": "study.md",
+      "sha256": "3b9c861792ca5405bc7ecf737876a1e3cff210e25afbc242a7140594ba9da86e"
+    },
+    {
+      "path": "test_prospective.py",
+      "sha256": "713310ee4de9d431be50eab0bef53fc7ccd8a290b64b930458d7d4f5b7d1caea"
+    },
+    {
+      "path": "verify.py",
+      "sha256": "ee0d3e2526568310beef903f742a3a72c897e465c63314b80fe9c2bec470e5cd"
+    },
+    {
+      "path": "verify_downloads.py",
+      "sha256": "ec0d6c50c00017f9c73deaa90d2a5d33ef7483a0623a364935c5b56f80e69eff"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "Height at 0.50 radius, 2.0688 mm axial step mean F minus C",
+      "value": -0.004053923521575187,
+      "tolerance": 1e-10,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "Height at 0.50 radius, 2.0688 mm axial step empirical probability of higher F, ties half",
+      "value": 0.5,
+      "tolerance": 1e-10,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "Height at 0.40 radius mean F minus C",
+      "value": -0.005591409390400481,
+      "tolerance": 1e-10,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "Height at 0.40 radius empirical probability of higher F, ties half",
+      "value": 0.6,
+      "tolerance": 1e-10,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "Height at 0.60 radius mean F minus C",
+      "value": 0.011723214852483066,
+      "tolerance": 1e-10,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "Height at 0.60 radius empirical probability of higher F, ties half",
+      "value": 0.6125,
+      "tolerance": 1e-10,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "Height at 0.50 radius (primary) mean F minus C",
+      "value": -0.0024776354548939894,
+      "tolerance": 1e-10,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "Height at 0.50 radius (primary) empirical probability of higher F, ties half",
+      "value": 0.55,
+      "tolerance": 1e-10,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "Width, CT silhouette mean F minus C",
+      "value": -0.009189103220882178,
+      "tolerance": 1e-10,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "Width, CT silhouette empirical probability of higher F, ties half",
+      "value": 0.4,
+      "tolerance": 1e-10,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "Width, cut photograph mean F minus C",
+      "value": -0.011587361969288668,
+      "tolerance": 1e-10,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "Width, cut photograph empirical probability of higher F, ties half",
+      "value": 0.4125,
+      "tolerance": 1e-10,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "Primary mean for C",
+      "value": 0.9256623528686904,
+      "tolerance": 1e-10,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "Primary mean for F",
+      "value": 0.9231847174137964,
+      "tolerance": 1e-10,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "Number classified C",
+      "value": 8,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "Number classified F",
+      "value": 10,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "Number classified outside",
+      "value": 62,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "Number classified unresolved",
+      "value": 24,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "independent_exterior_ratios",
+      "value": 90,
+      "tolerance": 0,
+      "output_file": "results/independent.json"
+    },
+    {
+      "metric": "CT_sections",
+      "value": 1362,
+      "tolerance": 0,
+      "output_file": "results/independent.json"
+    },
+    {
+      "metric": "SQL_pairwise_comparisons",
+      "value": 480,
+      "tolerance": 0,
+      "output_file": "results/independent.json"
+    },
+    {
+      "metric": "Fresh raw CT exterior masks compared",
+      "value": 148,
+      "tolerance": 0,
+      "output_file": "results/source-replay.json"
+    },
+    {
+      "metric": "Source optical widths compared",
+      "value": 18,
+      "tolerance": 0,
+      "output_file": "results/source-replay.json"
+    }
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "coverage": {
+    "C": 8,
+    "F": 10,
+    "outside": 62,
+    "unresolved": 24
+  },
+  "decisions": {
+    "CT_outside_three_with_inconclusive_optical_count": 17,
+    "agreement_outside_exactly_three": 49,
+    "outside_three_confirmed_by_optical_and_CT": 13,
+    "raw_CT_anatomy_or_development_uncertain": 6,
+    "raw_modalities_disagree_or_photo_uncertain": 1,
+    "two_raw_modalities_agree": 18
+  },
+  "eligible_frame": 104,
+  "max_pairwise_absolute_CT_vs_photo_transverse": 0.05045892596487889,
+  "max_primary_fine_vs_coarse": 0.014329489667348705,
+  "mean_absolute_CT_vs_photo_transverse": 0.009113651966348422,
+  "measurement_summaries": {
+    "coarse": {
+      "C": {
+        "maximum": 0.9663719908562608,
+        "mean": 0.927761209885489,
+        "median": 0.931526071017139,
+        "minimum": 0.8681194350904226,
+        "n": 8
+      },
+      "F": {
+        "maximum": 0.9632230015137181,
+        "mean": 0.9237072863639139,
+        "median": 0.9402452841277325,
+        "minimum": 0.8410120162120547,
+        "n": 10
+      },
+      "F_higher": 40,
+      "P_F_higher_ties_half": 0.5,
+      "cross_class_pairs": 80,
+      "leave_one_fruit_out_range": [
+        -0.012574177063727543,
+        0.005134439828631376
+      ],
+      "mean_F_minus_C": -0.004053923521575187,
+      "median_F_minus_C": 0.008719213110593427,
+      "ties": 0
+    },
+    "inner": {
+      "C": {
+        "maximum": 0.9491490627773745,
+        "mean": 0.9293922704167759,
+        "median": 0.9276544477357334,
+        "minimum": 0.9050834263092581,
+        "n": 8
+      },
+      "F": {
+        "maximum": 0.9776168426436709,
+        "mean": 0.9238008610263754,
+        "median": 0.9475406743907681,
+        "minimum": 0.8050466450801622,
+        "n": 10
+      },
+      "F_higher": 48,
+      "P_F_higher_ties_half": 0.6,
+      "cross_class_pairs": 80,
+      "leave_one_fruit_out_range": [
+        -0.01157096290343329,
+        0.007603503492512154
+      ],
+      "mean_F_minus_C": -0.005591409390400481,
+      "median_F_minus_C": 0.0198862266550347,
+      "ties": 0
+    },
+    "outer": {
+      "C": {
+        "maximum": 0.9322397656043611,
+        "mean": 0.8963651799117882,
+        "median": 0.9071092184975043,
+        "minimum": 0.817658852323527,
+        "n": 8
+      },
+      "F": {
+        "maximum": 0.944882054951441,
+        "mean": 0.9080883947642713,
+        "median": 0.9162499336894092,
+        "minimum": 0.8422583283028761,
+        "n": 10
+      },
+      "F_higher": 49,
+      "P_F_higher_ties_half": 0.6125,
+      "cross_class_pairs": 80,
+      "leave_one_fruit_out_range": [
+        0.00047945376844582555,
+        0.019037666681526955
+      ],
+      "mean_F_minus_C": 0.011723214852483066,
+      "median_F_minus_C": 0.009140715191904958,
+      "ties": 0
+    },
+    "primary": {
+      "C": {
+        "maximum": 0.9727945442675049,
+        "mean": 0.9256623528686904,
+        "median": 0.9244848477211803,
+        "minimum": 0.861652488670449,
+        "n": 8
+      },
+      "F": {
+        "maximum": 0.9707841113171797,
+        "mean": 0.9231847174137964,
+        "median": 0.9390717352729736,
+        "minimum": 0.839442712969809,
+        "n": 10
+      },
+      "F_higher": 44,
+      "P_F_higher_ties_half": 0.55,
+      "cross_class_pairs": 80,
+      "leave_one_fruit_out_range": [
+        -0.011621901768928411,
+        0.0068270317055489915
+      ],
+      "mean_F_minus_C": -0.0024776354548939894,
+      "median_F_minus_C": 0.01458688755179327,
+      "ties": 0
+    },
+    "transverse": {
+      "C": {
+        "maximum": 0.9821081075677531,
+        "mean": 0.9492376504055389,
+        "median": 0.9507814280715061,
+        "minimum": 0.9177926636644311,
+        "n": 8
+      },
+      "F": {
+        "maximum": 0.9738968845871082,
+        "mean": 0.9400485471846567,
+        "median": 0.9424048572420429,
+        "minimum": 0.891679049209324,
+        "n": 10
+      },
+      "F_higher": 32,
+      "P_F_higher_ties_half": 0.4,
+      "cross_class_pairs": 80,
+      "leave_one_fruit_out_range": [
+        -0.01368124418389749,
+        -0.0038147145569562557
+      ],
+      "mean_F_minus_C": -0.009189103220882178,
+      "median_F_minus_C": -0.008376570829463192,
+      "ties": 0
+    },
+    "transverse_photo": {
+      "C": {
+        "maximum": 0.9621693191135108,
+        "mean": 0.9441696138133459,
+        "median": 0.9441705886184553,
+        "minimum": 0.926297474844108,
+        "n": 8
+      },
+      "F": {
+        "maximum": 0.9741668234857891,
+        "mean": 0.9325822518440572,
+        "median": 0.9399034347604289,
+        "minimum": 0.8858525388839709,
+        "n": 10
+      },
+      "F_higher": 33,
+      "P_F_higher_ties_half": 0.4125,
+      "cross_class_pairs": 80,
+      "leave_one_fruit_out_range": [
+        -0.0162078699294812,
+        -0.006395171640390274
+      ],
+      "mean_F_minus_C": -0.011587361969288668,
+      "median_F_minus_C": -0.00426715385802634,
+      "ties": 0
+    }
+  },
+  "source_harvests": 1
+}

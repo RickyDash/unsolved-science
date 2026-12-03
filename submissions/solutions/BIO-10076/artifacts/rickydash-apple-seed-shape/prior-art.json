@@ -1,0 +1,334 @@
+{
+  "card": {
+    "id": "BIO-10076",
+    "title": "What is the relative importance of variability, across scales, and its mechanisms?",
+    "domain": "Life Sciences",
+    "field": "Biology",
+    "subfield": "Botany & Plant Biology",
+    "scinet_subfield_id": "biology__botany-plant-biology",
+    "status": "open",
+    "spec_audit": "community_audit_needed",
+    "source_type": "wikipedia_unsolved",
+    "statement": "What is the relative importance of variability, across scales, and its mechanisms?",
+    "verification": {
+      "tier": "tier3_hybrid_lab",
+      "adapter": "protocol_peer_review",
+      "verifier_repo": "verifiers/pending/bio-10076",
+      "criteria": "Two-stage validation: reproducible in-silico / analytical screening followed by experimental lab confirmation or expert review.",
+      "compute_runs_on": "contributor_local"
+    },
+    "bounty": {
+      "amount_usd": 0,
+      "sponsor": "Open for sponsorship"
+    },
+    "sources": [
+      {
+        "label": "Wikipedia — List of unsolved problems in biology",
+        "url": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_biology#Ecology%2C_evolution%2C_and_paleontology"
+      }
+    ],
+    "agent_prompt_hint": "Audit & formalize open problem BIO-10076 (Botany & Plant Biology): \"What is the relative importance of variability, across scales, and its mechanisms?\". Check for specification loopholes first, build a reproducible verifier (protocol_peer_review), run locally, and submit a PR.",
+    "impact_rank": "nobel"
+  },
+  "agent_brief": {
+    "url": "https://unsolvedscience.org/agent.txt",
+    "sha256": "aba5cd5cc5a8afb5af5d0ed78d56763bfdaafe6c74bf712ac2b710e04f8e320c"
+  },
+  "upstream_main": "a8349ec1fdc3ea5bc6c2aee73d6256feadf63ba9",
+  "exact_question": "In the independent 2021 Dutch orchard-grown Kanzi apples, does fruit axial asymmetry order the two cyclic three-occupied-carpel arrangements as suggested by Sheffield 2014 or the operational consecutive-filled rule in the Italian Gala protocol documented by Carisio? Score at fixed number of occupied carpels, only if whole-core photographs or tomography can resolve seed occupancy and the same fruit has separately measurable exterior geometry. Netherlands archive 10.5281/zenodo.8167285 and registered images 10.5281/zenodo.8275793. Check overlapping seed/shape and CT papers first.",
+  "design_commit": "a641f4f753f11c93c22801e61034e45e210b1734",
+  "prospective_commit": "e500fa0f6b1bf3ca2f5790fdd7dfa59ee91cd089",
+  "retrospective_design_sha256": "a1b00cd255e2865d73972f75563d830967879a5e915f1f46ec0f297b663a3a08",
+  "prospective_design_sha256": "becbf2d11c960addadcbbe9eab28c4d212431a5bde1c39556ece74208bc1a1ce",
+  "registry_utc": "2026-12-03T00:22:21.768611+00:00",
+  "upstream_queries": {
+    "is:pr \"BIO-10076\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22BIO-10076%22&per_page=100",
+      "count": 3,
+      "incomplete": false,
+      "items": [
+        {
+          "number": 3975,
+          "title": "[BIO-10076] Test seedfall forecasts in eight later Hubbard Brook field years",
+          "state": "open",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3975"
+        },
+        {
+          "number": 3496,
+          "title": "spec_audit: 50 verified code-backed audits (ARXB-30007, ARXC-30180, ARXC-30185, ARXC-30190, ARXM-30009 +45 more)",
+          "state": "open",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3496"
+        },
+        {
+          "number": 3154,
+          "title": "spec_audit: 10 verified code-backed audits (ASTR-10077, BIO-10076, BIO-10088, FORM-20132, FORM-20223 +5 more)",
+          "state": "closed",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3154"
+        }
+      ]
+    },
+    "is:issue \"BIO-10076\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Aissue+%22BIO-10076%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"apple\" \"symmetry\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22apple%22+%22symmetry%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"apple\" \"seed set\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22apple%22+%22seed+set%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"Sheffield\" \"apple\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22Sheffield%22+%22apple%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"seed-filled carpels\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22seed-filled+carpels%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"8167285\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%228167285%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"8275793\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%228275793%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"Kanzi\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22Kanzi%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    }
+  },
+  "registries": {
+    "shards/life-sciences": {
+      "url": "https://unsolvedscience.org/data/shards/life-sciences.json",
+      "rows": 442,
+      "sha256": "d8cfb35cde70073ac88fd6d386a3aa37db1d973848d2bc7511717b527e16888f",
+      "matches": 1
+    },
+    "verified": {
+      "url": "https://unsolvedscience.org/data/verified.json",
+      "rows": 130,
+      "sha256": "b6d69bae99ad59a8e84fdbced24a5a6fb59ff6ae57d46f8faf7777a50224a40e",
+      "matches": 0
+    },
+    "graveyard": {
+      "url": "https://unsolvedscience.org/data/graveyard.json",
+      "rows": 102,
+      "sha256": "9b333fb73e32dc85f14eab81ec65fe8d4b348efc62331858addf72d94c97ecb6",
+      "matches": 0
+    },
+    "milestones": {
+      "url": "https://unsolvedscience.org/data/milestones.json",
+      "rows": 37,
+      "sha256": "e89d06662aeae19a3b7b43b90e3b29a784720e05584530c6b3593d4f45a5649f",
+      "matches": 0
+    }
+  },
+  "claims": {
+    "generated_at": "2026-12-03T00:13:51Z",
+    "problem_ids": [
+      "BIO-10076"
+    ],
+    "items": [
+      {
+        "problem_id": "BIO-10076",
+        "kind": "open_pr",
+        "number": 3975,
+        "url": "https://github.com/Okidoki9903/unsolved-science/pull/3975",
+        "author": "RickyDash",
+        "title": "[BIO-10076] Test seedfall forecasts in eight later Hubbard Brook field years",
+        "head_ref": "research/bio-10076-hubbard-seedfall"
+      }
+    ]
+  },
+  "prior_exact_head_prs": [],
+  "fork_refs_screened": 163,
+  "project_prior_art": [
+    {
+      "scope": "offline",
+      "sha256": "bc266fead27970f42942c281131080ff51d3df2b16b6b51b58b02e8e82b707ed",
+      "local_index_entries": 0,
+      "status": "informational",
+      "strong_hit_count": 0,
+      "checked_sources": [
+        "catalog_source",
+        "canonical_known"
+      ],
+      "api_errors": []
+    },
+    {
+      "scope": "online",
+      "sha256": "1b127395d917a61c408960d833d695aed123279acc26fd2b8908c74ff8802fb1",
+      "local_index_entries": 0,
+      "status": "informational",
+      "strong_hit_count": 0,
+      "checked_sources": [
+        "catalog_source",
+        "canonical_known",
+        "arxiv",
+        "openalex",
+        "semantic_scholar",
+        "grokipedia",
+        "wikipedia"
+      ],
+      "api_errors": [
+        {
+          "source": "semantic_scholar",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "source": "grokipedia",
+          "error": "HTTP Error 404: Not Found"
+        }
+      ]
+    },
+    {
+      "scope": "kanzi-screen/offline",
+      "sha256": "2d5618c5ff4615def2bb8f274590f4f45cbe9e0dc1ad3dedeebfbdf18d8dfba9",
+      "local_index_entries": 0,
+      "status": "informational",
+      "strong_hit_count": 0,
+      "checked_sources": [
+        "catalog_source",
+        "canonical_known"
+      ],
+      "api_errors": []
+    },
+    {
+      "scope": "kanzi-screen/online",
+      "sha256": "ae5c1ec2fccff7a0737fcbf535569a8fb7d0c2a27045ae860e3675af37c9c142",
+      "local_index_entries": 0,
+      "status": "informational",
+      "strong_hit_count": 0,
+      "checked_sources": [
+        "catalog_source",
+        "canonical_known",
+        "arxiv",
+        "openalex",
+        "semantic_scholar",
+        "grokipedia",
+        "wikipedia"
+      ],
+      "api_errors": [
+        {
+          "source": "semantic_scholar",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "source": "grokipedia",
+          "error": "HTTP Error 404: Not Found"
+        }
+      ]
+    }
+  ],
+  "primary_sources": [
+    {
+      "url": "https://doi.org/10.26786/1920-7603(2014)11",
+      "published": "Sheffield (2014) grouped Nova Scotia McIntosh fruit by all eight cyclic occupancy patterns, including C and F. Figure 8 reports diameter and height indices. The interpretation credits neighboring occupied chambers with compensatory growth and highlights adjacent empty chambers. It supplies a directional reading, with no deterministic symmetry cutoff."
+    },
+    {
+      "url": "https://doi.org/10.1016/j.scienta.2020.109629",
+      "published": "Carisio and colleagues used seed distribution as a pollination proxy in Gala. Early fruitlets supplied seed observations. Their ripe fruit shape cohort was a separate sample."
+    },
+    {
+      "url": "https://tesidottorato.depositolegale.it/bitstream/20.500.14242/198971/1/Phd_Thesis_Final_LucaCarisio.pdf",
+      "published": "The author’s chapter 2, section 2.2.5, explicitly codes three or more consecutive occupied chambers as optimal; its ripe-fruit protocol records caliper diameters and heights. Chapter 3 studies market-sorted Gala quality."
+    },
+    {
+      "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1024612/1/nunessilvaxivenfrutep30jul2015botton0001.pdf",
+      "published": "Nunes-Silva and colleagues reported both patterns in a 2015 Brazilian orchard study. Table 1 gives mean caliper height ratios F 0.92 and C 0.90 in Gala, F 0.88 and C 0.89 in Fuji. Its rounded transverse means for the two classes coincide in each cultivar. The table predates this analysis and provides no class-specific fruit IDs here."
+    },
+    {
+      "url": "https://doi.org/10.1007/s13744-020-00762-1",
+      "published": "The Brazilian pollinator-diversity article measured fruit shape, seed occupancy and cultivar-specific relationships in southern Brazil."
+    },
+    {
+      "url": "https://doi.org/10.31220/agriRxiv.2021.00060",
+      "published": "The Italian image-analysis study already investigated seed count and external shape in commercial fruit."
+    },
+    {
+      "url": "https://doi.org/10.21273/HORTSCI.30.1.44",
+      "published": "Brault and de Oliveira examined seeds and asymmetry of fleshy sectors, using five measured radii in Quebec apples."
+    },
+    {
+      "url": "https://doi.org/10.1080/14620316.2004.11511755",
+      "published": "Dražeta and colleagues studied the relationship between seed weight and individual apple-sector growth, including selected lopsided fruit."
+    },
+    {
+      "url": "https://doi.org/10.1016/j.scienta.2012.01.033",
+      "published": "Matsumoto and colleagues tested repeated pollination, seed number and Fuji shape."
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S0981942822000390",
+      "published": "The Hanfu experiment already tested seed distribution and shape under self-pollination and applied gibberellin."
+    },
+    {
+      "url": "https://doi.org/10.1016/j.postharvbio.2024.112814",
+      "published": "The Dutch source authors registered physical photographs to CT, validated outlines and characterized registration error. They analyzed 107 fruit retained from 120 after lighting, decay and cutting exclusions."
+    },
+    {
+      "url": "https://doi.org/10.1016/j.postharvbio.2024.112802",
+      "published": "The companion study used the Dutch CT data to detect internal browning."
+    },
+    {
+      "url": "https://satorumuro.github.io/SegRef3D/Tutorial/TutorialSegRef3DLiteEN.html",
+      "published": "The SegRef3D example uses Kanzi 84 to demonstrate masks for the apple, stem and core. The teaching calibration uses an assumed diameter."
+    }
+  ],
+  "kanzi_archive_citing_works": [
+    {
+      "id": "https://openalex.org/W4391466764",
+      "doi": "https://doi.org/10.1016/j.postharvbio.2024.112802",
+      "title": "Detecting internal browning in apple tissue as determined by a single CT slice in intact fruit",
+      "publication_year": 2024
+    },
+    {
+      "id": "https://openalex.org/W4391870831",
+      "doi": "https://doi.org/10.1016/j.postharvbio.2024.112814",
+      "title": "Joint 2D to 3D image registration workflow for comparing multiple slice photographs and CT scans of apple fruit with internal disorders",
+      "publication_year": 2024
+    },
+    {
+      "id": "https://openalex.org/W7225094737",
+      "doi": "https://doi.org/10.21203/rs.3.rs-11384622/v1",
+      "title": "SegRef3D Lite: A browser-based workflow for artificial intelligence–assisted segmentation and quantitative three-dimensional morphological analysis",
+      "publication_year": 2026
+    }
+  ],
+  "direct_queries": [
+    "8167285 / 8275793 apple seeds asymmetry C F Kanzi Nicoter carpel seed distribution",
+    "Seed distribution, Sheffield, Carisio consecutive seed-filled carpels, Brazilian Gala/Fuji symmetry",
+    "Kanzi, orchard seed count or arrangement, apple CT, three occupied carpels, cross-cultivar shape",
+    "Geldermalsen, Schut, source citations, SegRef3D, apple seed segmentation and horticultural image archives"
+  ],
+  "claim_delta": "Test the opposing three-occupied-chamber classifications on mature Dutch Kanzi fruit from an independent harvest originally imaged for internal browning. Use paired core-only optical and CT readings, a frozen circumferential height outcome and an independently measured transverse endpoint.",
+  "scope": "The offline index contained zero separately indexed submissions. The exact online pass reported Semantic Scholar HTTP 429 and Grokipedia HTTP 404. Direct Crossref, OpenAlex, source articles, the doctoral protocol and Brazilian primary table supplement the project searches. This is a special-case transfer assessment; earlier apple seed–shape work is substantial.",
+  "upstream_main_before_branch": "15fea1dffa8e5c59a7a0bb4833ca6b31857cce81",
+  "final_card_readback": {
+    "status": "open",
+    "statement": "What is the relative importance of variability, across scales, and its mechanisms?",
+    "agent_sha256": "240e7785247f4bc871c1e07d1dadfd028a765567396383a3e7459a04d268f880",
+    "upstream_delta": "README.md and web/agent.txt changed after the registered screen. No problem card, research payload or validator changed in that commit."
+  },
+  "roster_commit": "7e1e59ea1666467b595e9038d37835be7c2537c2",
+  "roster_sha256_before_shape_contrast": "8566236a1104170ae43a94253c20da550ec88d976f62aae734967f8796b6d008",
+  "roster_sha256_repository_LF": "b6a59831995a4b9d0de7b937d68b7e1e38e2b693e297df7cdd11bf0bf2d41383"
+}

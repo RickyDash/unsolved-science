@@ -1,0 +1,19 @@
+{
+  "CT_sections": 1362,
+  "SQL_contrasts": 6,
+  "SQL_pairwise_comparisons": 480,
+  "blind_score_sha256": {
+    "P": "365ace081e3e59fdd3840dd03f43f5b09850edcad6b676fa7c92fe6501fae675",
+    "X": "947d5f2b7d345c4d77b86ac7cbab2d70ed44c566bab34a9aaa519c363d682770"
+  },
+  "fruit_classifications": 104,
+  "included_fruit": 18,
+  "independent_exterior_ratios": 90,
+  "maximum_SQL_delta_difference": 1.1102230246251565e-16,
+  "maximum_exterior_difference": 3.3306690738754696e-16,
+  "paired_image_readings": 208,
+  "preregistered_roster_sha256_CRLF": "8566236a1104170ae43a94253c20da550ec88d976f62aae734967f8796b6d008",
+  "raw_CT_core_readings": 55,
+  "raw_color_core_readings": 40,
+  "repository_roster_sha256_LF": "b6a59831995a4b9d0de7b937d68b7e1e38e2b693e297df7cdd11bf0bf2d41383"
+}

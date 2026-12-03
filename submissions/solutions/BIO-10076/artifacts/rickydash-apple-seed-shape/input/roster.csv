@@ -1,0 +1,105 @@
+apple,P_id,P,P_note,X_id,X,X_note,R_id,Q_id,dense_CT,dense_note,raw_photo,raw_photo_note,class,decision
+10,P080,U,likely three contiguous on last available core plane,X053,U,cutoff at first seed-bearing plane,R029,Q071,C,"264 northwest, north, east",C,"west, north-northwest, northeast",C,two_raw_modalities_agree
+11,P025,U,possible fourth small seed and poorly separated central profiles,X094,H,four distinct chambers across planes,R051,Q010,U,304 three clear chambers plus a partly hollow elongated fourth profile,,,unresolved,raw_CT_anatomy_or_development_uncertain
+12,P087,L,two,X076,L,two right chambers,R041,Q052,,,,,outside,agreement_outside_exactly_three
+13,P013,L,one clear chamber,X099,L,one,R104,Q050,,,,,outside,agreement_outside_exactly_three
+15,P031,L,one south,X081,L,one,R016,Q085,,,,,outside,agreement_outside_exactly_three
+16,P022,F,two upper and one south,X006,F,"west, northeast, southeast",R065,Q047,F,"256 northwest, northeast, south",F,"northwest, southwest, east",F,two_raw_modalities_agree
+17,P038,F,"northwest, west, southeast",X074,F,"northwest, west, east-southeast",R050,Q049,F,"328 northwest, southwest, east-southeast",F,"west, east, southwest",F,two_raw_modalities_agree
+18,P006,U,likely F; core still open when registration ends,X019,H,at least four,R028,Q033,H,264 four or more occupied chambers,,,unresolved,CT_outside_three_with_inconclusive_optical_count
+19,P078,U,dark core with missing next plane,X028,U,missing central plane and fused cavities,R091,Q090,L,328 only one central body in the full series,L,one,outside,outside_three_confirmed_by_optical_and_CT
+20,P062,U,last registered frame has open seed-bearing chambers,X003,U,two seed-bearing chambers on last registered plane,R022,Q042,L,336 two chambers on left,L,two seed-bearing regions including central cut profile,outside,outside_three_confirmed_by_optical_and_CT
+21,P090,U,core cut off on a seed-bearing plane,X046,U,early cutoff,R020,Q039,L,264 one west,L,one,outside,outside_three_confirmed_by_optical_and_CT
+22,P036,H,five chambers,X009,H,five chambers,R074,Q044,,,,,outside,agreement_outside_exactly_three
+23,P044,U,core cut off at last registered frame,X060,U,early cutoff,R032,Q017,L,264 one,L,one,outside,outside_three_confirmed_by_optical_and_CT
+24,P032,U,last registered section retains large open cavities,X020,U,core remains open on last plane,R080,Q069,L,272 one,L,one,outside,outside_three_confirmed_by_optical_and_CT
+26,P037,L,one southwest,X068,L,one,R021,Q030,,,,,outside,agreement_outside_exactly_three
+27,P096,L,two on left,X096,L,two,R081,Q082,,,,,outside,agreement_outside_exactly_three
+28,P097,L,no clearly outlined seed within five arms,X040,L,no developed seed body visible,R084,Q048,,,,,outside,agreement_outside_exactly_three
+29,P058,H,four distinct chambers,X035,H,four chambers,R045,Q078,,,,,outside,agreement_outside_exactly_three
+30,P065,H,four chambers,X036,H,four chambers,R094,Q019,,,,,outside,agreement_outside_exactly_three
+31,P068,L,two,X055,L,two,R052,Q099,,,,,outside,agreement_outside_exactly_three
+32,P098,L,two,X015,L,two,R100,Q086,,,,,outside,agreement_outside_exactly_three
+33,P060,L,one lower right,X002,L,one upper left,R075,Q064,,,,,outside,agreement_outside_exactly_three
+34,P007,L,two clear profiles,X086,L,two,R033,Q089,,,,,outside,agreement_outside_exactly_three
+35,P056,L,one upper right,X038,L,one,R097,Q067,,,,,outside,agreement_outside_exactly_three
+36,P002,H,at least four,X075,H,four,R057,Q083,,,,,outside,agreement_outside_exactly_three
+37,P069,L,two,X047,L,two,R077,Q006,,,,,outside,agreement_outside_exactly_three
+38,P016,C,"northeast, east, south; loose fragment outside the chambers on following plane",X097,U,"three apparent contiguous, endpoints still in the core",R060,Q007,C,"264 northeast, east, south",C,"north, east, southeast, loose seed on subsequent slice",C,two_raw_modalities_agree
+39,P003,C,"upper left, upper right, west sectors",X012,U,faint or missing chamber walls outside the three bright bodies,R012,Q027,U,272 three bright chambers; five separate walls not clear even in full field,U,three adjacent-looking filled chambers; two remaining walls faint,unresolved,raw_CT_anatomy_or_development_uncertain
+40,P104,L,one east,X071,L,one central body,R042,Q022,,,,,outside,agreement_outside_exactly_three
+41,P095,U,different exposed seed profiles change position across adjacent cuts,X026,U,"north and east clear, two lower profiles partly bounded",R096,Q036,U,288 distinct west and northeast profiles with overlapping central bodies and hollow southeast structure,H,four chambers in successive planes,unresolved,raw_CT_anatomy_or_development_uncertain
+42,P055,H,four clear sectors,X082,H,four,R039,Q091,,,,,outside,agreement_outside_exactly_three
+43,P103,F,"northwest, east, south-southeast",X058,F,"north, east, southwest",R073,Q016,F,"280 northwest, east, south-southeast",F,"north, west, southeast",F,two_raw_modalities_agree
+44,P073,U,"three possible separated profile, last core plane",X061,U,three bright chambers on final plane,R003,Q095,F,"248 northeast, west-southwest, east-southeast",F,two upper and one south,F,two_raw_modalities_agree
+45,P001,L,2 left chambers,X014,L,two upper chambers,R013,Q043,,,,,outside,agreement_outside_exactly_three
+46,P071,U,"two visible sectors, other walls faint and series cut short",X088,U,incomplete core coverage at end,R031,Q101,L,224 two,L,two chambers,outside,outside_three_confirmed_by_optical_and_CT
+47,P010,H,four clear profiles,X023,H,four,R079,Q096,,,,,outside,agreement_outside_exactly_three
+48,P099,H,four chambers,X057,H,four,R005,Q074,,,,,outside,agreement_outside_exactly_three
+49,P075,F,"upper right, south, southwest",X091,F,"northwest, west, east-southeast",R103,Q025,F,"296 west-northwest, east and southeast",F,"northwest, southeast, south",F,two_raw_modalities_agree
+51,P018,U,three possible separated pattern; two core planes missing,X070,U,two consecutive missed planes within core,R049,Q057,F,"264 north-northwest, southwest, southeast",F,"northwest, east, south-southeast",F,two_raw_modalities_agree
+52,P046,L,one right,X045,L,one,R083,Q080,,,,,outside,agreement_outside_exactly_three
+53,P066,U,two clear at end of series,X078,U,two visible and interval ends in the core,R055,Q088,L,264 two,L,two,outside,outside_three_confirmed_by_optical_and_CT
+54,P089,L,one,X062,L,one,R093,Q054,,,,,outside,agreement_outside_exactly_three
+55,P063,L,one west,X093,L,one,R098,Q031,,,,,outside,agreement_outside_exactly_three
+56,P040,H,four chambers,X030,H,four chambers,R064,Q024,,,,,outside,agreement_outside_exactly_three
+57,P102,H,four chambers,X018,H,at least four bright chamber profiles,R027,Q001,,,,,outside,agreement_outside_exactly_three
+58,P043,L,no distinct developed seed in five arms,X103,L,no visible developed seed tissue in five arms,R047,Q051,,,,,outside,agreement_outside_exactly_three
+59,P019,U,core coverage ends as the cavities open,X027,U,registration ends before mature core observed,R090,Q093,L,280 no developed seed body in the central five rays,L,no distinct developed seed,outside,outside_three_confirmed_by_optical_and_CT
+60,P076,L,one east,X073,L,one,R095,Q005,,,,,outside,agreement_outside_exactly_three
+61,P008,U,two clear profiles; an intervening slice missing near exposed seed,X011,C,"north, east, southeast; next registered slice missing",R062,Q087,C,"296 north, east, southeast",C,"southwest, west, north; distinct tissue appears across three successive sections",C,two_raw_modalities_agree
+62,P077,U,possible three contiguous; missing plane followed by displaced seed,X032,C,"west, southwest, southeast",R014,Q004,C,"272 northwest, northeast, east-southeast",C,"upper left, lower left, bottom; a detached seed is visible only after direct cores recorded",C,two_raw_modalities_agree
+63,P052,C,"west, south, east with both upper chambers empty",X048,C,"west, north, east",R008,Q061,C,"296 north, west, south-southwest",C,"west, south, east",C,two_raw_modalities_agree
+64,P082,F,"north, southeast, south-southwest",X083,F,"north, southwest, southeast",R043,Q038,F,"240 west, northeast, east-southeast",F,"northwest, west-southwest, east-southeast",F,two_raw_modalities_agree
+66,P005,U,dark disrupted core,X064,H,four,R048,Q003,H,288 four,,,unresolved,CT_outside_three_with_inconclusive_optical_count
+67,P064,L,no distinct developed seed in five chambers,X042,L,no developed seed body in five arms,R009,Q062,,,,,outside,agreement_outside_exactly_three
+68,P015,H,four clear chambers,X072,H,four chambers,R078,Q072,,,,,outside,agreement_outside_exactly_three
+69,P021,H,five chambers,X005,H,at least four,R018,Q097,,,,,outside,agreement_outside_exactly_three
+70,P039,L,one west,X056,L,one,R040,Q081,,,,,outside,agreement_outside_exactly_three
+71,P081,L,two on left,X031,L,two chambers,R072,Q035,,,,,outside,agreement_outside_exactly_three
+72,P020,L,two clear chambers across core,X090,L,two,R063,Q059,,,,,outside,agreement_outside_exactly_three
+73,P026,F,"northwest, right, south; two seeds each in some chambers",X043,F,"west, northeast, south",R037,Q011,F,"280 west, northeast, south-southwest",F,"west, northeast, south",F,two_raw_modalities_agree
+74,P050,L,two chambers,X059,U,two upper chambers plus a small hollow object in a lower chamber,R044,Q076,U,256 two developed lower chambers plus dark hollow structure in upper chamber,,,unresolved,raw_CT_anatomy_or_development_uncertain
+75,P072,U,first recorded core slice already shows exposed seed tissue,X034,U,starts on seed-bearing planes,R101,Q034,L,"304 upper and west arms, with two bodies in the upper arm",U,"starts with two exposed profiles, one loose or poorly attached",unresolved,CT_outside_three_with_inconclusive_optical_count
+76,P029,U,three possible left-side and south chambers; confluent cavities on right,X077,H,at least four,R082,Q009,H,328 at least four,,,unresolved,CT_outside_three_with_inconclusive_optical_count
+77,P049,U,dark chambers and probable loose seed,X039,L,two chambers on left,R023,Q012,L,328 bottom and southeast; two seed profiles in a shared chamber,,,unresolved,CT_outside_three_with_inconclusive_optical_count
+78,P088,H,four chambers,X080,H,four,R067,Q103,,,,,outside,agreement_outside_exactly_three
+79,P093,U,three clear profiles and a dark possible fourth to south,X089,F,"northwest, west, east-southeast; dark hollow mark in south chamber",R088,Q073,U,304 three developed bodies plus an elongated hollow profile in the northern chamber,U,three light outlines and a projecting dark object whose chamber of origin is unclear,unresolved,raw_CT_anatomy_or_development_uncertain
+80,P054,C,"north, west, southwest",X049,U,bright tissue near joined central walls and series ends with seeds still visible,R066,Q008,H,"240 four chambers, western seed confirmed in enlarged source",C,"west, north-northwest, northeast",unresolved,CT_outside_three_with_inconclusive_optical_count
+81,P085,U,four clearly occupied arms; five-chamber anatomy not resolved,X024,U,"four visible arms, all with seeds",R061,Q032,H,"272 four different seed-bearing arms, possible four-chamber fruit",H,four clearly separate seed-bearing chambers,outside,outside_three_confirmed_by_optical_and_CT
+82,P100,F,"upper right, lower right, lower left",X052,F,"north, southwest, south-southeast",R059,Q018,F,"304 northeast, south, west-southwest",F,"northwest, northeast, south",F,two_raw_modalities_agree
+83,P101,F,"west-northwest, east, south",X013,F,"northeast, south, west-southwest",R024,Q075,F,"280 northwest, east, south",F,"west, northeast, south",F,two_raw_modalities_agree
+84,P091,L,two upper chambers,X095,L,two,R058,Q020,,,,,outside,agreement_outside_exactly_three
+85,P061,U,large confluent central cavity dark across planes,X084,L,no seed body visible in five chambers,R086,Q068,L,264 complete series showed no developed seed body,,,unresolved,CT_outside_three_with_inconclusive_optical_count
+86,P024,C,"west, southwest, southeast",X067,C,"northeast, southeast, southwest",R036,Q094,C,"264 northwest, northeast, east-southeast",C,"northwest, northeast, west-southwest",C,two_raw_modalities_agree
+87,P079,L,two upper chambers,X001,L,two right chambers,R068,Q002,,,,,outside,agreement_outside_exactly_three
+88,P070,H,four chambers,X016,H,four,R035,Q063,,,,,outside,agreement_outside_exactly_three
+89,P011,U,only three arms readily distinguishable,X033,U,confluent lower cavity,R053,Q058,U,272 two bright upper chambers and confluent lower cavity,U,two outlines and a wide unresolved upper chamber,unresolved,raw_CT_anatomy_or_development_uncertain
+90,P048,U,only one clear seed; not all chamber walls clearly resolved,X025,L,one upper chamber,R025,Q066,L,256 one,,,unresolved,CT_outside_three_with_inconclusive_optical_count
+91,P086,C,"northwest, northeast, southeast",X098,C,"northeast, southeast, southwest",R019,Q021,C,"296 north, west-northwest, southwest",C,"northwest, northeast, southwest; two profiles share the northwest chamber",C,two_raw_modalities_agree
+92,P017,H,four clear chambers,X017,H,four,R102,Q084,,,,,outside,agreement_outside_exactly_three
+93,P047,U,central profile origin uncertain in wide dark chambers,X065,H,four or more,R071,Q013,H,320 five,,,unresolved,CT_outside_three_with_inconclusive_optical_count
+94,P051,U,extensive missing core coverage,X101,U,just two registered core planes,R076,Q056,L,288 two right chambers,U,"original source contains just two relevant planes, both showing cut seed tissue",unresolved,CT_outside_three_with_inconclusive_optical_count
+95,P083,L,two evident chambers,X079,L,two,R056,Q041,,,,,outside,agreement_outside_exactly_three
+96,P074,L,one south,X085,L,one,R099,Q102,,,,,outside,agreement_outside_exactly_three
+97,P014,U,two at last registered core plane,X063,U,last registered section retains seed-bearing core,R002,Q023,L,272 west and southwest,L,two upper/right chambers,outside,outside_three_confirmed_by_optical_and_CT
+99,P084,U,detached centered profiles with uncertain origins,X050,L,one,R070,Q104,L,288 one,,,unresolved,CT_outside_three_with_inconclusive_optical_count
+100,P045,U,three candidate chambers across different planes; low contrast on first,X069,L,two right chambers,R001,Q037,L,"280 two right sectors, full chamber sequence",,,unresolved,CT_outside_three_with_inconclusive_optical_count
+101,P028,C,"right, southeast, southwest",X066,C,"northwest, southwest, south-southeast",R092,Q028,C,"264 northwest, northeast and west-southwest",C,"northwest, northeast, southwest",C,two_raw_modalities_agree
+102,P041,L,one north,X102,L,one,R069,Q045,,,,,outside,agreement_outside_exactly_three
+103,P033,L,two upper chambers,X100,L,two,R087,Q014,,,,,outside,agreement_outside_exactly_three
+104,P067,U,displaced seed near edge and faint chamber walls,X008,L,one,R006,Q015,L,272 one east-southeast,,,unresolved,CT_outside_three_with_inconclusive_optical_count
+105,P034,U,lobes at left and lower right unclear,X104,C,"upper left, upper right, lower left with both right/lower-right adjacent sectors empty",R034,Q100,C,"312 northwest, north, east",U,circular dark body at center and faint lower profiles,unresolved,raw_modalities_disagree_or_photo_uncertain
+106,P042,U,confluent dark cavities,X007,H,four or more,R017,Q092,H,320 four or more,,,unresolved,CT_outside_three_with_inconclusive_optical_count
+107,P004,H,at least four; two seed profiles in some chambers,X092,H,at least four,R038,Q065,,,,,outside,agreement_outside_exactly_three
+108,P092,L,two lower chambers,X041,U,"two clear upper-right and right profiles, small doubtful body on left",R089,Q026,L,248 west and southwest,,,outside,outside_three_confirmed_by_optical_and_CT
+109,P023,L,one upper right,X004,L,one lower left,R004,Q070,,,,,outside,agreement_outside_exactly_three
+110,P012,H,four clear chambers,X022,H,four,R054,Q029,,,,,outside,agreement_outside_exactly_three
+111,P027,U,dark material with poorly resolved outlines,X044,U,last registered section contains newly visible seed tissue,R085,Q046,L,272 one,U,dark enclosed material in broad confluent chambers,unresolved,CT_outside_three_with_inconclusive_optical_count
+112,P094,L,one,X087,L,one,R010,Q040,,,,,outside,agreement_outside_exactly_three
+113,P035,L,one west chamber with multiple seed profiles,X051,L,one chamber with two adjacent seeds,R030,Q079,,,,,outside,agreement_outside_exactly_three
+114,P030,H,four chambers,X054,H,four or more,R026,Q077,,,,,outside,agreement_outside_exactly_three
+115,P009,U,confluent dark chambers,X010,U,right sectors confluent,R011,Q053,L,296 two lower chambers,U,distinct seed at lower left; two confluent chambers on right,unresolved,CT_outside_three_with_inconclusive_optical_count
+116,P059,U,open chambers and seeds at end of registration,X021,U,two clear chambers; seed profiles persist at end of the series,R007,Q055,L,"312 northwest and south, two seeds in northwestern chamber",L,two chambers,outside,outside_three_confirmed_by_optical_and_CT
+118,P057,U,loose seed on slice and missing next plane,X037,L,two,R015,Q060,L,288 two on right,,,unresolved,CT_outside_three_with_inconclusive_optical_count
+119,P053,U,fewer than five distinct chamber walls in core,X029,U,distorted or fused cavity walls,R046,Q098,L,280 no developed seed in the visible core sequence,L,no clear seed tissue,outside,outside_three_confirmed_by_optical_and_CT
