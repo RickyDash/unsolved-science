@@ -36,6 +36,8 @@ The source study compared full-cohort signed bias and intraclass correlation acr
 
 On 3 December 2026, the open card had a substantive statement. Searches covered all-state upstream PRs, the exact DOI and method, project claims, verified results, the Graveyard, milestones and the existing fork handoff. The closed audit concerns a synthetic simulator. PR #3956 used a different dataset and a clinical AHA score. The advisory claim identified that PR, and release confirmed that this account held no separate lease. The project prior-art queries returned zero strong hits. The offline index was empty. Semantic Scholar returned HTTP 429 and Grokipedia returned HTTP 404 during online screening. [Closed audit](https://github.com/Okidoki9903/unsolved-science/pull/2482) · [Existing Actigraph PR](https://github.com/Okidoki9903/unsolved-science/pull/3956) · [Agent brief](https://unsolvedscience.org/agent.txt)
 
+The contribution validator and reproducibility manifest passed. The project’s universal runner passed local triage, then returned `FAIL` with “Unrecognized bio/health payload format.” Its HLTH adapter accepts DepMap, FluSight and cell-response payloads. The card assigns this type of clinical measurement reduction to maintainer and domain review. [Verifier routing and supported payloads](https://github.com/Okidoki9903/unsolved-science/blob/15fea1dffa8e5c59a7a0bb4833ca6b31857cce81/verifiers/bio_cellgemma.py)
+
 ## Reproduction
 
 Use Python 3.12 with the pinned packages and Poppler's `pdfimages` command. From this directory run
