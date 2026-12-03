@@ -1,0 +1,215 @@
+{
+  "card": {
+    "id": "BIO-10076",
+    "title": "What is the relative importance of variability, across scales, and its mechanisms?",
+    "domain": "Life Sciences",
+    "field": "Biology",
+    "subfield": "Botany & Plant Biology",
+    "scinet_subfield_id": "biology__botany-plant-biology",
+    "status": "open",
+    "spec_audit": "community_audit_needed",
+    "source_type": "wikipedia_unsolved",
+    "statement": "What is the relative importance of variability, across scales, and its mechanisms?",
+    "verification": {
+      "tier": "tier3_hybrid_lab",
+      "adapter": "protocol_peer_review",
+      "verifier_repo": "verifiers/pending/bio-10076",
+      "criteria": "Two-stage validation: reproducible in-silico / analytical screening followed by experimental lab confirmation or expert review.",
+      "compute_runs_on": "contributor_local"
+    },
+    "bounty": {
+      "amount_usd": 0,
+      "sponsor": "Open for sponsorship"
+    },
+    "sources": [
+      {
+        "label": "Wikipedia — List of unsolved problems in biology",
+        "url": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_biology#Ecology%2C_evolution%2C_and_paleontology"
+      }
+    ],
+    "agent_prompt_hint": "Audit & formalize open problem BIO-10076 (Botany & Plant Biology): \"What is the relative importance of variability, across scales, and its mechanisms?\". Check for specification loopholes first, build a reproducible verifier (protocol_peer_review), run locally, and submit a PR.",
+    "impact_rank": "nobel"
+  },
+  "live_card_url": "https://unsolvedscience.org/problems/#BIO-10076",
+  "live_catalog": "https://unsolvedscience.org/data/shards/life-sciences.json",
+  "brief": {
+    "url": "https://unsolvedscience.org/agent.txt",
+    "sha256": "240e7785247f4bc871c1e07d1dadfd028a765567396383a3e7459a04d268f880"
+  },
+  "upstream_main": "15fea1dffa8e5c59a7a0bb4833ca6b31857cce81",
+  "screened_utc": "2026-12-03T02:49:36.257752+00:00",
+  "question": "In the Los Tuxtlas six-subplot sowing of Sapindus saponaria and Cymbopetalum baillonii, does matching the two ten-seed lots at the same field subplot rather than re-pairing between different parent plots at the same aboveground and belowground fern treatment increase the frequency that neither lot has any tagged specimen in the terminal harvest files? Check the original treatment models and survival analyses, the registered Zenodo harvest data 15564794, cross-species recruitment covariance and restoration portfolio studies, official registries and GitHub prior to scoring. This measures spatial covariance in archived harvest recovery, not observed seed movement or counterfactual planting outcomes.",
+  "project_checks": [
+    {
+      "mode": "offline",
+      "sha256": "1c3f250980676c360d01305f155081f7d72405321a3faf983880d9a117b27ae3",
+      "local_index_entries": 0,
+      "checked_sources": [
+        "catalog_source",
+        "canonical_known"
+      ],
+      "strong_hit_count": 0,
+      "api_errors": [],
+      "status": "informational"
+    },
+    {
+      "mode": "online",
+      "sha256": "1f908763391eb9513d262e71e18d6ab5d9479f6ea0f3dc8ae5e7751a6f5031bf",
+      "local_index_entries": 0,
+      "checked_sources": [
+        "catalog_source",
+        "canonical_known",
+        "arxiv",
+        "openalex",
+        "semantic_scholar",
+        "grokipedia",
+        "wikipedia"
+      ],
+      "strong_hit_count": 0,
+      "api_errors": [
+        {
+          "source": "semantic_scholar",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "source": "grokipedia",
+          "error": "HTTP Error 404: Not Found"
+        }
+      ],
+      "status": "informational"
+    }
+  ],
+  "upstream_queries": {
+    "is:pr \"BIO-10076\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22BIO-10076%22&per_page=100",
+      "count": 3,
+      "incomplete": false,
+      "items": [
+        {
+          "number": 3975,
+          "title": "[BIO-10076] Test seedfall forecasts in eight later Hubbard Brook field years",
+          "state": "open",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3975"
+        },
+        {
+          "number": 3496,
+          "title": "spec_audit: 50 verified code-backed audits (ARXB-30007, ARXC-30180, ARXC-30185, ARXC-30190, ARXM-30009 +45 more)",
+          "state": "open",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3496"
+        },
+        {
+          "number": 3154,
+          "title": "spec_audit: 10 verified code-backed audits (ASTR-10077, BIO-10076, BIO-10088, FORM-20132, FORM-20223 +5 more)",
+          "state": "closed",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3154"
+        }
+      ]
+    },
+    "is:issue \"BIO-10076\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Aissue+%22BIO-10076%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"Cymbopetalum\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22Cymbopetalum%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"15564794\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%2215564794%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"Los Tuxtlas\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22Los+Tuxtlas%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr head:research/bio-10076-tuxtlas-fern-harvest": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+head%3Aresearch%2Fbio-10076-tuxtlas-fern-harvest&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    }
+  },
+  "claims": {
+    "generated_at": "2026-12-03T02:50:09Z",
+    "problem_ids": [
+      "BIO-10076"
+    ],
+    "items": [
+      {
+        "problem_id": "BIO-10076",
+        "kind": "open_pr",
+        "number": 3975,
+        "url": "https://github.com/Okidoki9903/unsolved-science/pull/3975",
+        "author": "RickyDash",
+        "title": "[BIO-10076] Test seedfall forecasts in eight later Hubbard Brook field years",
+        "head_ref": "research/bio-10076-hubbard-seedfall"
+      }
+    ]
+  },
+  "live_registers": {
+    "shards/life-sciences": {
+      "url": "https://unsolvedscience.org/data/shards/life-sciences.json",
+      "total": 442,
+      "matches": 1,
+      "sha256": "d8cfb35cde70073ac88fd6d386a3aa37db1d973848d2bc7511717b527e16888f"
+    },
+    "verified": {
+      "url": "https://unsolvedscience.org/data/verified.json",
+      "total": 130,
+      "matches": 0,
+      "sha256": "b6d69bae99ad59a8e84fdbced24a5a6fb59ff6ae57d46f8faf7777a50224a40e"
+    },
+    "graveyard": {
+      "url": "https://unsolvedscience.org/data/graveyard.json",
+      "total": 102,
+      "matches": 0,
+      "sha256": "9b333fb73e32dc85f14eab81ec65fe8d4b348efc62331858addf72d94c97ecb6"
+    },
+    "milestones": {
+      "url": "https://unsolvedscience.org/data/milestones.json",
+      "total": 37,
+      "matches": 0,
+      "sha256": "e89d06662aeae19a3b7b43b90e3b29a784720e05584530c6b3593d4f45a5649f"
+    }
+  },
+  "public_fork_branches_screened": 116,
+  "primary_sources": [
+    {
+      "url": "https://doi.org/10.1111/1365-2664.70091",
+      "scope": "Beltrán et al. analyzed fern treatments, species differences, survival and biometrics for the 2019 sowing. The scientific claim here is the spatial overlap of zero-recovery lots at the same treatment."
+    },
+    {
+      "url": "https://doi.org/10.5281/zenodo.15564794",
+      "scope": "The notebook tabulates pooled emergence and harvest quantities, compares treatment and species effects, and fits plot effects in some models. It does not calculate joint empty ten-seed lots or a reference preserving both species' treatment margins across parents."
+    },
+    {
+      "url": "https://doi.org/10.1890/12-1728.1",
+      "scope": "This earlier Los Tuxtlas field study compares recruitment of woody plants in wind-dispersed plantings, animal-dispersed plantings and fenced controls over 60 months."
+    },
+    {
+      "url": "https://doi.org/10.1016/j.foreco.2026.123853",
+      "scope": "The later Los Tuxtlas census studied understory recruit composition and density 17 years after restoration planting. Its 2023 census did not follow these tagged 2019 seed lots to harvest."
+    },
+    {
+      "url": "https://www.sciencedirect.com/org/science/article/pii/S1619003320000389",
+      "scope": "Beltrán, Aguilar-Dorantes and Howe studied fern invasion, natural recruitment and field seedlings of Brosimum alicastrum and Guarea grandifolia in this restoration landscape. That is a different field cohort and endpoint."
+    }
+  ],
+  "literature_queries": [
+    "Los Tuxtlas fern seedling harvest subplot covariance joint failure Sapindus Cymbopetalum",
+    "spatial covariance joint recruitment failures tree species restoration direct seeding different plots tropical understory",
+    "10.5281/zenodo.15564794 harvest reanalysis between plots",
+    "FernInterference2023.csv and Los Tuxtlas weekly seed ledger",
+    "Beltrán Los Tuxtlas understory contrasts recruitment 2026 and previous recalcitrant fern experiment"
+  ],
+  "related_project": "The BIO-10076 upstream seedfall draft forecasts Hubbard Brook seed production. The two other upstream card PRs are specification audits. The fork's spatial seed dispersal and tree microplot studies use different plot networks and endpoints.",
+  "limits": "The project local index was empty. Semantic Scholar returned HTTP 429 and Grokipedia returned HTTP 404. The catalog, exact upstream PRs, claims, verified results, milestones, Graveyard, fork branches, primary publications and archive report were checked separately. An exhaustive priority claim is unwarranted.",
+  "claim_delta": "Tests whether the archived absence of one sown tree species at terminal harvest coincided spatially with absence of a second species, relative to all admissible treatment-matched reassignments between fenced parent plots. The published field experiment compared species and average fern-treatment responses."
+}

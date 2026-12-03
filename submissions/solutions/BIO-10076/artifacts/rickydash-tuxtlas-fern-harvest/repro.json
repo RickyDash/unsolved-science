@@ -1,0 +1,308 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10076",
+  "title": "Matched terminal harvest absence in Los Tuxtlas tree seed lots",
+  "entrypoint": {
+    "script": "analyze.py",
+    "command": "python analyze.py input /tmp/tuxtlas-scores"
+  },
+  "environment": {
+    "python": "3.12.14",
+    "requirements": "requirements.txt",
+    "hardware": "CPU. Python standard library, SQLite and NumPy 2.3.5 for independent CSV parsing."
+  },
+  "random_seed": 0,
+  "deterministic_notes": "Enumerates every admissible one-to-one cross-parent assignment. Independent SQLite and dynamic programming verify the counts and probabilities without drawing any random samples.",
+  "datasets": [
+    {
+      "name": "InterFerDryMass.csv",
+      "url": "https://zenodo.org/api/records/15564794/files/InterFerDryMass.csv/content",
+      "version": "Zenodo record 15564794, 2025-05-31",
+      "sha256": "181004149647f5dbfa2a59e4ffd6f88b27ffb4bc13b402b635305f7a2170df1e",
+      "license": "CC BY 4.0"
+    },
+    {
+      "name": "InterFerWetMass.csv",
+      "url": "https://zenodo.org/api/records/15564794/files/InterFerWetMass.csv/content",
+      "version": "Zenodo record 15564794, 2025-05-31",
+      "sha256": "86c7f65afc81806d61a435d9e8f1fad059e3080cb9831b91a110032c8d774b56",
+      "license": "CC BY 4.0"
+    }
+  ],
+  "files": [
+    {
+      "path": "analyze.py",
+      "sha256": "c0269195b593f7f91b4bbc41c72a8632214acb04bdf0a372beb8636af59974b0"
+    },
+    {
+      "path": "input/InterFerDryMass.csv.gz",
+      "sha256": "a9127561380ea82175c2c7ca92037f1c0ac9d059a4ead701ef2274efed79e874"
+    },
+    {
+      "path": "input/InterFerWetMass.csv.gz",
+      "sha256": "53a1c2e267a8adb355d45258556cae6748dc15fd2c9820ffb05a868370a3144f"
+    },
+    {
+      "path": "prior-art.json",
+      "sha256": "2215bf1626cdb9a7d8d6db4b895152f80674063e72f43cd53403db3cce02b434"
+    },
+    {
+      "path": "prospective.py",
+      "sha256": "bc0654a5fd58e5689a44be16c5d1b190b18021103571c869110a844c1c4b23a0"
+    },
+    {
+      "path": "protocol.md",
+      "sha256": "dd06511659a3e3a8ecbff5a14646f13e5d3562501b7d72709ef7c26221895204"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "6bfbce0941ef722032be767da658f2aa90561d768ef8c7ab9e2a5cc013df4186"
+    },
+    {
+      "path": "results/independent.json",
+      "sha256": "8d189f49591e52b41e1827eea3a96b00e47ca10bf01587637f99c410d8d58b4f"
+    },
+    {
+      "path": "results/lot_counts.csv",
+      "sha256": "579423c9f7e8c9d15d7a016181ed540f972a5522cad164ddc07c78889c51efca"
+    },
+    {
+      "path": "results/scores.json",
+      "sha256": "8d2155bab6ffafd2bf89e8895a77df7d6b6440aee064cac3f0985b1735e381d6"
+    },
+    {
+      "path": "sources.json",
+      "sha256": "1dad832a7c17ee7d5e1a9a9c92b21dc146e68c3d53ff473848ccd7a8847acd4b"
+    },
+    {
+      "path": "study.md",
+      "sha256": "1e794c0b7eedb3f008c466448bb446b7da2b154db9c5f11a31746ac4c80ec986"
+    },
+    {
+      "path": "test_prospective.py",
+      "sha256": "f1dd58a917fd0c40a7f459d0996283037a3e0ddfa0a78cbaab24bc75d9f29014"
+    },
+    {
+      "path": "verify.py",
+      "sha256": "7ac78231682337badd6d986534f0d06901aa74c1cbe3811ede9ab0cb0ecfc2d7"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "primary blocks",
+      "value": 5,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "primary parents",
+      "value": 4,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "primary paired_lots",
+      "value": 20,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "primary seeds_by_design",
+      "value": 400,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "primary same_empty_pairs",
+      "value": 3,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "primary valid_assignments",
+      "value": 24,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "primary reference_min_percent",
+      "value": 0.0,
+      "tolerance": 1e-10,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "primary reference_max_percent",
+      "value": 15.0,
+      "tolerance": 1e-10,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "primary same_empty_percent",
+      "value": 15.0,
+      "tolerance": 1e-10,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "primary reference_empty_percent",
+      "value": 7.5,
+      "tolerance": 1e-10,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "primary excess_empty_pp",
+      "value": 7.5,
+      "tolerance": 1e-10,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "primary same_absent_seed_pair_percent",
+      "value": 79.6,
+      "tolerance": 1e-10,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "primary reference_absent_seed_pair_percent",
+      "value": 78.88333333333334,
+      "tolerance": 1e-10,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "primary excess_absent_seed_pair_pp",
+      "value": 0.7166666666666667,
+      "tolerance": 1e-10,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "primary sapindus_specimens",
+      "value": 28,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "primary sapindus_empty_lots",
+      "value": 3,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "primary cymbopetalum_specimens",
+      "value": 16,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "primary cymbopetalum_empty_lots",
+      "value": 13,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "source_rows_per_ledger",
+      "value": 78,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "field_specimens",
+      "value": 55,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "drop_parent 15 excess empty pp",
+      "value": 4.166666666666667,
+      "tolerance": 1e-10,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "drop_parent 24 excess empty pp",
+      "value": 12.5,
+      "tolerance": 1e-10,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "drop_parent 6 excess empty pp",
+      "value": 12.5,
+      "tolerance": 1e-10,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "drop_parent 8 excess empty pp",
+      "value": 0.0,
+      "tolerance": 1e-10,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "by_treatment Covered Protected excess empty pp",
+      "value": 13.333333333333334,
+      "tolerance": 1e-10,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "by_treatment Covered Unprotected excess empty pp",
+      "value": 13.333333333333334,
+      "tolerance": 1e-10,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "by_treatment Exposed Protected excess empty pp",
+      "value": 3.3333333333333335,
+      "tolerance": 1e-10,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "by_treatment Exposed Unprotected excess empty pp",
+      "value": 0.0,
+      "tolerance": 1e-10,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "including_pooled_plot_10 excess empty pp",
+      "value": 8.333333333333334,
+      "tolerance": 1e-10,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "excluding_compromised_tags excess empty pp",
+      "value": 7.5,
+      "tolerance": 1e-10,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "source_lots_checked",
+      "value": 48,
+      "tolerance": 0,
+      "output_file": "results/independent.json"
+    },
+    {
+      "metric": "comparisons_checked",
+      "value": 11,
+      "tolerance": 0,
+      "output_file": "results/independent.json"
+    },
+    {
+      "metric": "numeric_comparison_fields_checked",
+      "value": 198,
+      "tolerance": 0,
+      "output_file": "results/independent.json"
+    },
+    {
+      "metric": "source_totals_checked",
+      "value": 2,
+      "tolerance": 0,
+      "output_file": "results/independent.json"
+    },
+    {
+      "metric": "primary_excess_pp_numerator",
+      "value": 15,
+      "tolerance": 0,
+      "output_file": "results/independent.json"
+    },
+    {
+      "metric": "primary_excess_pp_denominator",
+      "value": 2,
+      "tolerance": 0,
+      "output_file": "results/independent.json"
+    }
+  ]
+}

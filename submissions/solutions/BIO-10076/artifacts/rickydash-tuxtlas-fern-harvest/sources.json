@@ -1,0 +1,66 @@
+{
+  "researchers": [
+    "Beltrán, Luis Carlos",
+    "Aguilar-Dorantes, Karla María",
+    "Roa-Fuentes, Lilia",
+    "Martínez-Garza, Cristina",
+    "Howe, Henry F"
+  ],
+  "title": "Data and Code for: Aboveground competition by Nephrolepis brownii inhibits tree seedling recruitment in a tropical restoration experiment",
+  "doi": "https://doi.org/10.5281/zenodo.15564794",
+  "release_date": "2025-05-31",
+  "record": 15564794,
+  "license": {
+    "name": "Creative Commons Attribution 4.0 International",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "source_files": [
+    {
+      "name": "FernInterference2024.6.html",
+      "url": "https://zenodo.org/api/records/15564794/files/FernInterference2024.6.html/content",
+      "version": "Zenodo record 15564794, 2025-05-31",
+      "sha256": "f89e0dc306a896e379f0148f83dfdbf8ce0b08451acf9bf9a4db1f4fccd82014",
+      "publisher_md5": "fbd266dcb5a9163608df5dfa1882230a",
+      "license": "CC BY 4.0",
+      "bytes": 18096809
+    },
+    {
+      "name": "Fern.csv",
+      "url": "https://zenodo.org/api/records/15564794/files/Fern.csv/content",
+      "version": "Zenodo record 15564794, 2025-05-31",
+      "sha256": "d08248478d22ece87484e9d9708e3ae3534103c7e9f08bb56615e4449541e9bd",
+      "publisher_md5": "002cec48fadbf010d693bd4209d1d659",
+      "license": "CC BY 4.0",
+      "bytes": 49327
+    },
+    {
+      "name": "InterFerDryMass.csv",
+      "url": "https://zenodo.org/api/records/15564794/files/InterFerDryMass.csv/content",
+      "version": "Zenodo record 15564794, 2025-05-31",
+      "sha256": "181004149647f5dbfa2a59e4ffd6f88b27ffb4bc13b402b635305f7a2170df1e",
+      "publisher_md5": "06c056e42895c3443d1a51d301c81bad",
+      "license": "CC BY 4.0",
+      "bytes": 13399
+    },
+    {
+      "name": "InterFerWetMass.csv",
+      "url": "https://zenodo.org/api/records/15564794/files/InterFerWetMass.csv/content",
+      "version": "Zenodo record 15564794, 2025-05-31",
+      "sha256": "86c7f65afc81806d61a435d9e8f1fad059e3080cb9831b91a110032c8d774b56",
+      "publisher_md5": "e074c5415fa58968325e3e767866dbd8",
+      "license": "CC BY 4.0",
+      "bytes": 20876
+    }
+  ],
+  "copies": "The two input mass ledgers are gzip-compressed with attribution. Decompression returns the unmodified source bytes, including line endings. Other source files are linked and checksummed.",
+  "derivatives": "Joined tags and allocated recovered specimens to experimental subplots and treatments. Lot counts, comparisons and independent checks are derived from those records.",
+  "design": {
+    "primary_article": "https://doi.org/10.1111/1365-2664.70091",
+    "archive_note": "The notebook names FernInterference2023.csv, which is absent from the posted files. Fern.csv has 384 vegetation survey rows. The field notebook documents the ten-seed allocation, the 10.2/10.3 pooled block, repeat subplots in plot 15 and five exclusion IDs. Both harvest ledgers carry plot, species and treatment."
+  },
+  "registered_plan": {
+    "url": "https://github.com/RickyDash/unsolved-science/blob/3bd63e92e810d48110f67d84e1cdab6d45a2cd74/research-handoff/checks/tuxtlas-fern-harvest-plan.md",
+    "commit": "3bd63e92e810d48110f67d84e1cdab6d45a2cd74",
+    "sha256": "dd06511659a3e3a8ecbff5a14646f13e5d3562501b7d72709ef7c26221895204"
+  }
+}

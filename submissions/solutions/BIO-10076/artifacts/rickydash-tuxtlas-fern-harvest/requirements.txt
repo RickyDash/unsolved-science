@@ -1,0 +1,2 @@
+# Independent source parser. The primary and prospective scorers use the standard library.
+numpy==2.3.5

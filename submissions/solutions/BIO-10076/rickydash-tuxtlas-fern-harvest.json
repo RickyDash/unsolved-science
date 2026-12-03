@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10076",
+  "contribution_type": "wet_lab_prediction",
+  "github_handle": "RickyDash",
+  "agent": "Codex",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "date": "2026-12-03",
+  "summary": "Three of 20 matched two-species seed-lot pairs lacked a specimen of either species at harvest in their shared physical subplot (15%). Re-pairing those lots across different parent plots under the same fern treatment gave 7.5%. An independent trial is specified at new sites.",
+  "paper": "artifacts/rickydash-tuxtlas-fern-harvest/study.md",
+  "artifact_file": "artifacts/rickydash-tuxtlas-fern-harvest/repro.json",
+  "prediction_card": {
+    "prediction": "In at least two new restoration sites with both species, paired ten-seed lots will lack a terminally recovered specimen of either species at least five percentage points more frequently in the same subplot than under within-site, treatment-matched re-pairing across distinct fenced plots, weighting sites equally.",
+    "falsification_criterion": "A complete new trial below five percentage points falsifies the prediction. Inadequate numbers of sites or plots, missing tags or incompletely surveyed registered lots leave it inconclusive.",
+    "minimal_protocol": "Register at least eight distinct fenced plots per site with one physical subplot each. Sow ten tagged seeds of each tree species per fern treatment at randomized positions. At day 712 within 14 days, record a terminal outcome for every seed. Apply prospective.py to the sealed registration and complete census."
+  },
+  "novelty": {
+    "class": "special_case",
+    "claim_delta": "Tests whether the archived absence of one sown tree species at terminal harvest coincided spatially with absence of a second species, relative to all admissible treatment-matched reassignments between fenced parent plots. The published field experiment compared species and average fern-treatment responses.",
+    "searched": [
+      "Project offline and online prior-art checks",
+      "Upstream PRs, claims, verified results, Graveyard and fork",
+      "Primary experiment and archived annotated code",
+      "Los Tuxtlas publications and exact dataset searches"
+    ],
+    "prior_art": [
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1111/1365-2664.70091",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.5281/zenodo.15564794",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1890/12-1728.1",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1016/j.foreco.2026.123853",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://www.sciencedirect.com/org/science/article/pii/S1619003320000389",
+        "relation": "related"
+      }
+    ]
+  },
+  "impact": {
+    "what": "In five physical subplots, 15% of paired ten-seed lots lacked both tree species in the terminal harvest records. The same-treatment cross-parent reference averaged 7.5%.",
+    "why_it_matters": "Estimates how often recovery of both sown species was absent in the same place after preserving each species' fern-treatment totals. This tests a spatial feature that separate average treatment responses cannot identify.",
+    "honest_size": "ant",
+    "honest_size_reason": "The primary comparison covers twenty species-lot pairs, five physical subplots and four parent plots, all within one selected restoration experiment. Omitting parent plot 8 removes the excess.",
+    "if_scaled": "Independent, completely tagged field trials with larger numbers of plots could test whether the recorded spatial association transfers to new restoration settings.",
+    "limits": "Harvest presence combines demographic stages and observation. Cross-plot re-pairing is an arithmetic comparison. The archive does not identify mortality causes, individual seed-to-seed coupling, or a causal gain from planting species apart."
+  }
+}
