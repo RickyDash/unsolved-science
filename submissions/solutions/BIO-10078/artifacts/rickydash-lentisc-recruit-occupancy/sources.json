@@ -1,0 +1,91 @@
+{
+  "garrapilos": {
+    "authors": [
+      "Juan P. González-Varo",
+      "Juan M. Arroyo",
+      "Pedro Jordano"
+    ],
+    "paper": "https://doi.org/10.1111/mec.14850",
+    "archive": "https://doi.org/10.5061/dryad.3c4n8nc",
+    "version": 1,
+    "version_id": 2837,
+    "version_listing": "https://datadryad.org/api/v2/versions/2837/files",
+    "mirror": "https://zenodo.org/records/4979901",
+    "license": "https://spdx.org/licenses/CC0-1.0.html"
+  },
+  "el_puntal": {
+    "authors": [
+      "Elena Quintero",
+      "Juan Miguel Arroyo",
+      "Rodolfo Dirzo",
+      "Pedro Jordano",
+      "Francisco Rodríguez-Sánchez"
+    ],
+    "paper": "https://doi.org/10.1111/1365-2745.14260",
+    "repository": "https://github.com/elequintero/MS_P.lentiscus_demography",
+    "commit": "b5eaed83c63591b214b30dfcaf87dfd6058efd2b",
+    "license": "MIT, original notice in input/quintero-LICENSE",
+    "verification": "Pinned GitHub raw files matched a second download via the Contents service and their original Git blob IDs."
+  },
+  "files": [
+    {
+      "name": "sowing_experiment_pistacia.csv",
+      "local_path": "input/sowing_experiment_pistacia.csv.gz",
+      "sha256": "edaea6f8e167568e03df8b5598863adb544d609a3fbcd897e9d354cd2f5abded",
+      "bytes": 30575,
+      "version": "Dryad v1, 2018-08-16, ID 2837. Zenodo record 4979901.",
+      "url": "https://zenodo.org/api/records/4979901/files/sowing_experiment_pistacia.csv/content",
+      "license": "CC0-1.0",
+      "publisher_md5": "b6503cb045494889536a386bd1fbcbff"
+    },
+    {
+      "name": "README_for_sowing_experiment_pistacia.pdf",
+      "local_path": "input/README_for_sowing_experiment_pistacia.pdf",
+      "sha256": "5b519e04a69cc1b7bfa9f42de9f0207a084598297ccca75e9de91eafdb761b41",
+      "bytes": 116295,
+      "version": "Dryad v1, 2018-08-16, ID 2837. Zenodo record 4979901.",
+      "url": "https://zenodo.org/api/records/4979901/files/README_for_sowing_experiment_pistacia.pdf/content",
+      "license": "CC0-1.0",
+      "publisher_md5": "3ea551dce108ef75ec9f375ce49615d8"
+    },
+    {
+      "name": "quintero-seedling_emergence.csv",
+      "local_path": "input/quintero-seedling_emergence.csv.gz",
+      "sha256": "e9c7976d067139ae0e811e7b73c49425899f63064879808f4961503e4aceae56",
+      "bytes": 2665609,
+      "version": "b5eaed83c63591b214b30dfcaf87dfd6058efd2b",
+      "url": "https://raw.githubusercontent.com/elequintero/MS_P.lentiscus_demography/b5eaed83c63591b214b30dfcaf87dfd6058efd2b/data/seedling_emergence.csv",
+      "license": "MIT",
+      "source_blob": "7969a574419d37805114f7f28d3762fce48212d0",
+      "original_path": "data/seedling_emergence.csv"
+    },
+    {
+      "name": "quintero-Prob.surv.1st.summer.Rmd",
+      "local_path": "input/quintero-Prob.surv.1st.summer.Rmd.gz",
+      "sha256": "df8e71c605afcebe227e2f448308c01dacb6395ce31ddc5b92ff23b3ece835c8",
+      "bytes": 6042,
+      "version": "b5eaed83c63591b214b30dfcaf87dfd6058efd2b",
+      "url": "https://raw.githubusercontent.com/elequintero/MS_P.lentiscus_demography/b5eaed83c63591b214b30dfcaf87dfd6058efd2b/code/Prob.surv.1st.summer.Rmd",
+      "license": "MIT",
+      "source_blob": "f53549a58cf7e9e7c19f8b597414fc31a23edc17",
+      "original_path": "code/Prob.surv.1st.summer.Rmd"
+    },
+    {
+      "name": "quintero-LICENSE",
+      "local_path": "input/quintero-LICENSE",
+      "sha256": "018c88fd32dddbb7168a3c30b7b1bf3d15d8745fe1016b993890a02120569e89",
+      "bytes": 1071,
+      "version": "b5eaed83c63591b214b30dfcaf87dfd6058efd2b",
+      "url": "https://raw.githubusercontent.com/elequintero/MS_P.lentiscus_demography/b5eaed83c63591b214b30dfcaf87dfd6058efd2b/LICENSE",
+      "license": "MIT",
+      "source_blob": "5538f51af6dad373860f17335a6a7340ec76fdc1",
+      "original_path": "LICENSE"
+    }
+  ],
+  "registration": {
+    "url": "https://github.com/RickyDash/unsolved-science/blob/7d0d7af27580a0ea35d961e5ffcb5a1a97b7d5ad/research-handoff/checks/lentisc-recruit-occupancy-plan.md",
+    "commit": "7d0d7af27580a0ea35d961e5ffcb5a1a97b7d5ad",
+    "sha256": "8f5f138c8da45135489d72b7c497c75394123f761c393deda9f9f109a9a1fc80"
+  },
+  "derivation": "The authors' two CSV files and the original El Puntal first-summer model file are losslessly gzip-compressed. The PDF and license notice retain their original bytes. The older semicolon-delimited seed file uses carriage-return line endings. New results are station counts and finite allocation probabilities."
+}

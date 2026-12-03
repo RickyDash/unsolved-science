@@ -1,0 +1,113 @@
+cohort,period,habitat,station,sown,emerged,alive,early_emerged,early_alive,late_emerged,late_alive,unknown_emerged,unknown_alive
+Garrapilos 2014-15,early,fb_shrub,fb_shrub_1,9,7,5,5,5,1,0,1,0
+Garrapilos 2014-15,early,fb_shrub,fb_shrub_2,9,6,0,5,0,0,0,1,0
+Garrapilos 2014-15,early,fb_shrub,fb_shrub_3,9,4,4,4,4,0,0,0,0
+Garrapilos 2014-15,early,fb_shrub,fb_shrub_4,9,2,0,2,0,0,0,0,0
+Garrapilos 2014-15,early,fb_shrub,fb_shrub_6,9,7,3,4,3,3,0,0,0
+Garrapilos 2014-15,early,fb_shrub,fb_shrub_7,9,3,2,2,1,1,1,0,0
+Garrapilos 2014-15,early,shrub,shrub_3,9,0,0,0,0,0,0,0,0
+Garrapilos 2014-15,early,shrub,shrub_4,9,9,0,9,0,0,0,0,0
+Garrapilos 2014-15,early,shrub,shrub_5,9,5,0,5,0,0,0,0,0
+Garrapilos 2014-15,early,shrub,shrub_6,9,0,0,0,0,0,0,0,0
+Garrapilos 2014-15,early,shrub,shrub_8,9,0,0,0,0,0,0,0,0
+Garrapilos 2014-15,early,tree,tree_2,9,0,0,0,0,0,0,0,0
+Garrapilos 2014-15,early,tree,tree_5,9,4,1,4,1,0,0,0,0
+Garrapilos 2014-15,early,tree,tree_6,9,6,0,5,0,1,0,0,0
+Garrapilos 2014-15,early,tree,tree_8,9,1,0,1,0,0,0,0,0
+Garrapilos 2014-15,late,fb_shrub,fb_shrub_1,9,5,4,5,4,0,0,0,0
+Garrapilos 2014-15,late,fb_shrub,fb_shrub_2,9,4,3,4,3,0,0,0,0
+Garrapilos 2014-15,late,fb_shrub,fb_shrub_3,9,1,0,1,0,0,0,0,0
+Garrapilos 2014-15,late,fb_shrub,fb_shrub_4,9,2,0,2,0,0,0,0,0
+Garrapilos 2014-15,late,fb_shrub,fb_shrub_6,9,4,2,4,2,0,0,0,0
+Garrapilos 2014-15,late,shrub,shrub_1,9,3,0,3,0,0,0,0,0
+Garrapilos 2014-15,late,shrub,shrub_3,9,4,3,4,3,0,0,0,0
+Garrapilos 2014-15,late,shrub,shrub_4,9,4,0,4,0,0,0,0,0
+Garrapilos 2014-15,late,shrub,shrub_6,9,4,1,4,1,0,0,0,0
+Garrapilos 2014-15,late,shrub,shrub_8,9,5,0,5,0,0,0,0,0
+Garrapilos 2014-15,late,shrub,shrub_9,9,2,0,2,0,0,0,0,0
+Garrapilos 2014-15,late,tree,tree_11,9,4,0,4,0,0,0,0,0
+Garrapilos 2014-15,late,tree,tree_12,9,3,0,3,0,0,0,0,0
+Garrapilos 2014-15,late,tree,tree_13,9,1,0,1,0,0,0,0,0
+Garrapilos 2014-15,late,tree,tree_1N,9,3,0,3,0,0,0,0,0
+Garrapilos 2014-15,late,tree,tree_2,9,1,0,1,0,0,0,0,0
+Garrapilos 2014-15,late,tree,tree_5,9,3,0,3,0,0,0,0,0
+Garrapilos 2014-15,late,tree,tree_6,9,1,0,1,0,0,0,0,0
+Garrapilos 2014-15,late,tree,tree_8,9,1,0,1,0,0,0,0,0
+Garrapilos 2014-15,late,tree,tree_9,9,3,0,3,0,0,0,0,0
+Garrapilos 2014-15,mid,fb_shrub,fb_shrub_1,9,1,0,0,0,1,0,0,0
+Garrapilos 2014-15,mid,fb_shrub,fb_shrub_2,9,1,0,0,0,1,0,0,0
+Garrapilos 2014-15,mid,fb_shrub,fb_shrub_3,9,1,1,1,1,0,0,0,0
+Garrapilos 2014-15,mid,fb_shrub,fb_shrub_4,9,3,2,3,2,0,0,0,0
+Garrapilos 2014-15,mid,fb_shrub,fb_shrub_6,9,1,0,1,0,0,0,0,0
+Garrapilos 2014-15,mid,fb_shrub,fb_shrub_7,9,2,2,1,1,1,1,0,0
+Garrapilos 2014-15,mid,shrub,shrub_1,9,2,1,1,1,1,0,0,0
+Garrapilos 2014-15,mid,shrub,shrub_3,9,0,0,0,0,0,0,0,0
+Garrapilos 2014-15,mid,shrub,shrub_4,9,1,0,0,0,1,0,0,0
+Garrapilos 2014-15,mid,shrub,shrub_5,9,3,3,2,2,1,1,0,0
+Garrapilos 2014-15,mid,shrub,shrub_6,9,1,0,0,0,1,0,0,0
+Garrapilos 2014-15,mid,shrub,shrub_8,9,2,0,1,0,1,0,0,0
+Garrapilos 2014-15,mid,tree,tree_1N,9,1,0,0,0,1,0,0,0
+Garrapilos 2014-15,mid,tree,tree_2,9,0,0,0,0,0,0,0,0
+Garrapilos 2014-15,mid,tree,tree_5,9,1,0,1,0,0,0,0,0
+Garrapilos 2014-15,mid,tree,tree_6,9,3,1,3,1,0,0,0,0
+Garrapilos 2014-15,mid,tree,tree_8,9,0,0,0,0,0,0,0,0
+El Puntal 2018-19,2018-19,FR,FR1,16,1,0,0,0,1,0,0,0
+El Puntal 2018-19,2018-19,FR,FR11,16,1,0,1,0,0,0,0,0
+El Puntal 2018-19,2018-19,FR,FR12,16,0,0,0,0,0,0,0,0
+El Puntal 2018-19,2018-19,FR,FR13,16,2,1,2,1,0,0,0,0
+El Puntal 2018-19,2018-19,FR,FR14,16,0,0,0,0,0,0,0,0
+El Puntal 2018-19,2018-19,FR,FR4,16,0,0,0,0,0,0,0,0
+El Puntal 2018-19,2018-19,NF,NF12,16,12,9,11,9,1,0,0,0
+El Puntal 2018-19,2018-19,NF,NF13,16,1,0,1,0,0,0,0,0
+El Puntal 2018-19,2018-19,NF,NF3,16,0,0,0,0,0,0,0,0
+El Puntal 2018-19,2018-19,NF,NF4,16,3,2,2,2,1,0,0,0
+El Puntal 2018-19,2018-19,NF,NF8,16,0,0,0,0,0,0,0,0
+El Puntal 2018-19,2018-19,OA,OA1,16,1,0,0,0,1,0,0,0
+El Puntal 2018-19,2018-19,OA,OA2,16,0,0,0,0,0,0,0,0
+El Puntal 2018-19,2018-19,OA,OA3,16,0,0,0,0,0,0,0,0
+El Puntal 2018-19,2018-19,OA,OA4,16,1,0,1,0,0,0,0,0
+El Puntal 2018-19,2018-19,OA,OA5,16,0,0,0,0,0,0,0,0
+El Puntal 2018-19,2018-19,OA,OA6,16,9,2,9,2,0,0,0,0
+El Puntal 2018-19,2018-19,PL,PL304,16,5,2,4,2,1,0,0,0
+El Puntal 2018-19,2018-19,PL,PL314,16,0,0,0,0,0,0,0,0
+El Puntal 2018-19,2018-19,PL,PL320,16,1,0,1,0,0,0,0,0
+El Puntal 2018-19,2018-19,PL,PL324,16,3,2,3,2,0,0,0,0
+El Puntal 2018-19,2018-19,PL,PL327,16,3,0,2,0,1,0,0,0
+El Puntal 2018-19,2018-19,PL,PL338,16,0,0,0,0,0,0,0,0
+El Puntal 2018-19,2018-19,PP,PP10,16,1,0,1,0,0,0,0,0
+El Puntal 2018-19,2018-19,PP,PP2,16,1,0,1,0,0,0,0,0
+El Puntal 2018-19,2018-19,PP,PP3,16,2,0,1,0,1,0,0,0
+El Puntal 2018-19,2018-19,PP,PP4A,16,0,0,0,0,0,0,0,0
+El Puntal 2018-19,2018-19,PP,PP4B,16,0,0,0,0,0,0,0,0
+El Puntal 2019-20,2019-20,FR,FR1,16,1,0,0,0,1,0,0,0
+El Puntal 2019-20,2019-20,FR,FR11,16,3,0,2,0,1,0,0,0
+El Puntal 2019-20,2019-20,FR,FR12,16,0,0,0,0,0,0,0,0
+El Puntal 2019-20,2019-20,FR,FR13,16,0,0,0,0,0,0,0,0
+El Puntal 2019-20,2019-20,FR,FR14,16,0,0,0,0,0,0,0,0
+El Puntal 2019-20,2019-20,FR,FR15,16,7,0,6,0,1,0,0,0
+El Puntal 2019-20,2019-20,FR,FR4,16,0,0,0,0,0,0,0,0
+El Puntal 2019-20,2019-20,NF,NF13,16,0,0,0,0,0,0,0,0
+El Puntal 2019-20,2019-20,NF,NF3,16,0,0,0,0,0,0,0,0
+El Puntal 2019-20,2019-20,NF,NF8,16,2,1,2,1,0,0,0,0
+El Puntal 2019-20,2019-20,NF,NF9,16,0,0,0,0,0,0,0,0
+El Puntal 2019-20,2019-20,OA,OA1,16,4,1,4,1,0,0,0,0
+El Puntal 2019-20,2019-20,OA,OA2,16,11,7,10,6,1,1,0,0
+El Puntal 2019-20,2019-20,OA,OA3,16,4,2,1,1,3,1,0,0
+El Puntal 2019-20,2019-20,OA,OA4,16,2,0,2,0,0,0,0,0
+El Puntal 2019-20,2019-20,OA,OA5,16,6,2,5,2,1,0,0,0
+El Puntal 2019-20,2019-20,OA,OA6,16,10,5,9,5,1,0,0,0
+El Puntal 2019-20,2019-20,OA,OA7,16,0,0,0,0,0,0,0,0
+El Puntal 2019-20,2019-20,PL,PL304,16,4,1,2,0,2,1,0,0
+El Puntal 2019-20,2019-20,PL,PL314,16,0,0,0,0,0,0,0,0
+El Puntal 2019-20,2019-20,PL,PL320,16,0,0,0,0,0,0,0,0
+El Puntal 2019-20,2019-20,PL,PL324,16,6,1,3,0,3,1,0,0
+El Puntal 2019-20,2019-20,PL,PL327,16,0,0,0,0,0,0,0,0
+El Puntal 2019-20,2019-20,PL,PL335,16,4,2,1,1,3,1,0,0
+El Puntal 2019-20,2019-20,PL,PL338,16,1,0,1,0,0,0,0,0
+El Puntal 2019-20,2019-20,PP,PP10,16,0,0,0,0,0,0,0,0
+El Puntal 2019-20,2019-20,PP,PP11,16,0,0,0,0,0,0,0,0
+El Puntal 2019-20,2019-20,PP,PP12,16,0,0,0,0,0,0,0,0
+El Puntal 2019-20,2019-20,PP,PP2,16,0,0,0,0,0,0,0,0
+El Puntal 2019-20,2019-20,PP,PP3,16,8,0,3,0,5,0,0,0
+El Puntal 2019-20,2019-20,PP,PP4A,16,1,0,0,0,1,0,0,0
+El Puntal 2019-20,2019-20,PP,PP7,16,5,3,3,2,2,1,0,0

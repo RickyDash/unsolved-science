@@ -1,0 +1,605 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10078",
+  "title": "Conditional first-summer occupancy of lentisc sowing stations",
+  "entrypoint": {
+    "script": "analyze.py",
+    "command": "python analyze.py input /tmp/lentisc-occupancy"
+  },
+  "environment": {
+    "python": "3.12.14",
+    "requirements": "requirements.txt",
+    "hardware": "CPU. Python standard library with exact integer allocations. The independent reader and checker use SQLite and NumPy 2.3.5."
+  },
+  "random_seed": 0,
+  "deterministic_notes": "Enumerates all allocations within fixed survival margins. An independent combinatorial inversion checks every occupancy probability. No simulation seed affects the result.",
+  "datasets": [
+    {
+      "name": "sowing_experiment_pistacia.csv",
+      "version": "Dryad v1, 2018-08-16, ID 2837. Zenodo record 4979901.",
+      "url": "https://zenodo.org/api/records/4979901/files/sowing_experiment_pistacia.csv/content",
+      "sha256": "edaea6f8e167568e03df8b5598863adb544d609a3fbcd897e9d354cd2f5abded",
+      "license": "CC0-1.0"
+    },
+    {
+      "name": "README_for_sowing_experiment_pistacia.pdf",
+      "version": "Dryad v1, 2018-08-16, ID 2837. Zenodo record 4979901.",
+      "url": "https://zenodo.org/api/records/4979901/files/README_for_sowing_experiment_pistacia.pdf/content",
+      "sha256": "5b519e04a69cc1b7bfa9f42de9f0207a084598297ccca75e9de91eafdb761b41",
+      "license": "CC0-1.0"
+    },
+    {
+      "name": "quintero-seedling_emergence.csv",
+      "version": "b5eaed83c63591b214b30dfcaf87dfd6058efd2b",
+      "url": "https://raw.githubusercontent.com/elequintero/MS_P.lentiscus_demography/b5eaed83c63591b214b30dfcaf87dfd6058efd2b/data/seedling_emergence.csv",
+      "sha256": "e9c7976d067139ae0e811e7b73c49425899f63064879808f4961503e4aceae56",
+      "license": "MIT"
+    },
+    {
+      "name": "quintero-Prob.surv.1st.summer.Rmd",
+      "version": "b5eaed83c63591b214b30dfcaf87dfd6058efd2b",
+      "url": "https://raw.githubusercontent.com/elequintero/MS_P.lentiscus_demography/b5eaed83c63591b214b30dfcaf87dfd6058efd2b/code/Prob.surv.1st.summer.Rmd",
+      "sha256": "df8e71c605afcebe227e2f448308c01dacb6395ce31ddc5b92ff23b3ece835c8",
+      "license": "MIT"
+    },
+    {
+      "name": "quintero-LICENSE",
+      "version": "b5eaed83c63591b214b30dfcaf87dfd6058efd2b",
+      "url": "https://raw.githubusercontent.com/elequintero/MS_P.lentiscus_demography/b5eaed83c63591b214b30dfcaf87dfd6058efd2b/LICENSE",
+      "sha256": "018c88fd32dddbb7168a3c30b7b1bf3d15d8745fe1016b993890a02120569e89",
+      "license": "MIT"
+    }
+  ],
+  "files": [
+    {
+      "path": "analyze.py",
+      "sha256": "20b9ddb252c33d1af25226be1b96c82bdb212326f232487ecd626218a9fa8675"
+    },
+    {
+      "path": "check_prospective.py",
+      "sha256": "6cdeeeb713c3bf3d19726f9413057bd8a1f6d02ac88cbde8c08c01fa33627e1d"
+    },
+    {
+      "path": "independent.py",
+      "sha256": "57333129b685b92d8e906861c0f3c656a2fea3c309de053d4390cb18f3d0ceda"
+    },
+    {
+      "path": "input/README_for_sowing_experiment_pistacia.pdf",
+      "sha256": "5b519e04a69cc1b7bfa9f42de9f0207a084598297ccca75e9de91eafdb761b41"
+    },
+    {
+      "path": "input/quintero-LICENSE",
+      "sha256": "018c88fd32dddbb7168a3c30b7b1bf3d15d8745fe1016b993890a02120569e89"
+    },
+    {
+      "path": "input/quintero-Prob.surv.1st.summer.Rmd.gz",
+      "sha256": "ad1485782ed0ed1fde692f1e4b39e32c596a5018fa49a8b5cb11595b0f7d4c0b"
+    },
+    {
+      "path": "input/quintero-seedling_emergence.csv.gz",
+      "sha256": "3e7933d6f910ca5afa3cd30ad89a838e9e58a650737c181809a51e23190e59a0"
+    },
+    {
+      "path": "input/sowing_experiment_pistacia.csv.gz",
+      "sha256": "f32e72b31fda10c53dab836cf44e0dfd33e09db7fd233121f1f0a7ce4bb25ed2"
+    },
+    {
+      "path": "prior-art.json",
+      "sha256": "875eeb5fd5c6fbf1cd6051ecc6769821630075ef1f38396c7229d0016f638ffa"
+    },
+    {
+      "path": "prospective.py",
+      "sha256": "34374861d31ab7b88ce12ba8456e8b272803560ef2140b536f347d64b39d6dca"
+    },
+    {
+      "path": "protocol.md",
+      "sha256": "8f5f138c8da45135489d72b7c497c75394123f761c393deda9f9f109a9a1fc80"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "7bd6b8946940b79948c548c8048e545684b91c8edc9444d8dfc0c8f76a97c0a7"
+    },
+    {
+      "path": "results/independent.json",
+      "sha256": "b93b3e1b2c4a6b73b95ebe58520d78afb30d69bce855c4a674c4f1ad664210ec"
+    },
+    {
+      "path": "results/occupancy.json",
+      "sha256": "c4337bb17ebc61a1b61b79173df6be7f52541e5a50392d3dec1c54752974d0e4"
+    },
+    {
+      "path": "results/stations.csv",
+      "sha256": "95ef9e282aec54fb9f3e94e698671016d36f66901e0353528ac4c0b7ee12a091"
+    },
+    {
+      "path": "sources.json",
+      "sha256": "6f55bbd38f679dd9457b363008a335c38fff814778e43f41b50bfc70291ac858"
+    },
+    {
+      "path": "study.md",
+      "sha256": "f2d505067bcb999d2f8d80e184405bc47128e3c89161046708750d10b771fb11"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "Garrapilos 2014-15 complete",
+      "value": 52,
+      "tolerance": 0,
+      "output_file": "results/occupancy.json"
+    },
+    {
+      "metric": "Garrapilos 2014-15 excluded",
+      "value": 19,
+      "tolerance": 0,
+      "output_file": "results/occupancy.json"
+    },
+    {
+      "metric": "Garrapilos 2014-15 sown_stations",
+      "value": 71,
+      "tolerance": 0,
+      "output_file": "results/occupancy.json"
+    },
+    {
+      "metric": "Garrapilos 2014-15 post_emergence capacity",
+      "value": 135,
+      "tolerance": 0,
+      "output_file": "results/occupancy.json"
+    },
+    {
+      "metric": "Garrapilos 2014-15 post_emergence successes",
+      "value": 38,
+      "tolerance": 0,
+      "output_file": "results/occupancy.json"
+    },
+    {
+      "metric": "Garrapilos 2014-15 post_emergence occupied",
+      "value": 16,
+      "tolerance": 0,
+      "output_file": "results/occupancy.json"
+    },
+    {
+      "metric": "Garrapilos 2014-15 post_emergence expected",
+      "value": 22.334535474476688,
+      "tolerance": 1e-12,
+      "output_file": "results/occupancy.json"
+    },
+    {
+      "metric": "Garrapilos 2014-15 post_emergence relative_deficit",
+      "value": 0.28362065025778693,
+      "tolerance": 1e-12,
+      "output_file": "results/occupancy.json"
+    },
+    {
+      "metric": "Garrapilos 2014-15 post_emergence lower_tail",
+      "value": 2.058115459802213e-05,
+      "tolerance": 1e-12,
+      "output_file": "results/occupancy.json"
+    },
+    {
+      "metric": "Garrapilos 2014-15 emergence capacity",
+      "value": 468,
+      "tolerance": 0,
+      "output_file": "results/occupancy.json"
+    },
+    {
+      "metric": "Garrapilos 2014-15 emergence successes",
+      "value": 135,
+      "tolerance": 0,
+      "output_file": "results/occupancy.json"
+    },
+    {
+      "metric": "Garrapilos 2014-15 emergence occupied",
+      "value": 45,
+      "tolerance": 0,
+      "output_file": "results/occupancy.json"
+    },
+    {
+      "metric": "Garrapilos 2014-15 emergence expected",
+      "value": 47.568275435651294,
+      "tolerance": 1e-12,
+      "output_file": "results/occupancy.json"
+    },
+    {
+      "metric": "Garrapilos 2014-15 emergence relative_deficit",
+      "value": 0.05399135058250263,
+      "tolerance": 1e-12,
+      "output_file": "results/occupancy.json"
+    },
+    {
+      "metric": "Garrapilos 2014-15 emergence lower_tail",
+      "value": 0.08581074401137903,
+      "tolerance": 1e-12,
+      "output_file": "results/occupancy.json"
+    },
+    {
+      "metric": "Garrapilos 2014-15 all_sown_to_autumn capacity",
+      "value": 468,
+      "tolerance": 0,
+      "output_file": "results/occupancy.json"
+    },
+    {
+      "metric": "Garrapilos 2014-15 all_sown_to_autumn successes",
+      "value": 38,
+      "tolerance": 0,
+      "output_file": "results/occupancy.json"
+    },
+    {
+      "metric": "Garrapilos 2014-15 all_sown_to_autumn occupied",
+      "value": 16,
+      "tolerance": 0,
+      "output_file": "results/occupancy.json"
+    },
+    {
+      "metric": "Garrapilos 2014-15 all_sown_to_autumn expected",
+      "value": 22.18880404427786,
+      "tolerance": 1e-12,
+      "output_file": "results/occupancy.json"
+    },
+    {
+      "metric": "Garrapilos 2014-15 all_sown_to_autumn relative_deficit",
+      "value": 0.27891562032492034,
+      "tolerance": 1e-12,
+      "output_file": "results/occupancy.json"
+    },
+    {
+      "metric": "Garrapilos 2014-15 all_sown_to_autumn lower_tail",
+      "value": 4.65791866007998e-05,
+      "tolerance": 1e-12,
+      "output_file": "results/occupancy.json"
+    },
+    {
+      "metric": "Garrapilos 2014-15 timing expected",
+      "value": 22.036239579134318,
+      "tolerance": 1e-12,
+      "output_file": "results/occupancy.json"
+    },
+    {
+      "metric": "Garrapilos 2014-15 timing relative_deficit",
+      "value": 0.2739233051745323,
+      "tolerance": 1e-12,
+      "output_file": "results/occupancy.json"
+    },
+    {
+      "metric": "Garrapilos 2014-15 timing unknown_time_germinants",
+      "value": 2,
+      "tolerance": 0,
+      "output_file": "results/occupancy.json"
+    },
+    {
+      "metric": "El Puntal 2018-19 complete",
+      "value": 28,
+      "tolerance": 0,
+      "output_file": "results/occupancy.json"
+    },
+    {
+      "metric": "El Puntal 2018-19 excluded",
+      "value": 2,
+      "tolerance": 0,
+      "output_file": "results/occupancy.json"
+    },
+    {
+      "metric": "El Puntal 2018-19 sown_stations",
+      "value": 30,
+      "tolerance": 0,
+      "output_file": "results/occupancy.json"
+    },
+    {
+      "metric": "El Puntal 2018-19 post_emergence capacity",
+      "value": 47,
+      "tolerance": 0,
+      "output_file": "results/occupancy.json"
+    },
+    {
+      "metric": "El Puntal 2018-19 post_emergence successes",
+      "value": 18,
+      "tolerance": 0,
+      "output_file": "results/occupancy.json"
+    },
+    {
+      "metric": "El Puntal 2018-19 post_emergence occupied",
+      "value": 6,
+      "tolerance": 0,
+      "output_file": "results/occupancy.json"
+    },
+    {
+      "metric": "El Puntal 2018-19 post_emergence expected",
+      "value": 7.768632756132756,
+      "tolerance": 1e-12,
+      "output_file": "results/occupancy.json"
+    },
+    {
+      "metric": "El Puntal 2018-19 post_emergence relative_deficit",
+      "value": 0.22766332399179925,
+      "tolerance": 1e-12,
+      "output_file": "results/occupancy.json"
+    },
+    {
+      "metric": "El Puntal 2018-19 post_emergence lower_tail",
+      "value": 0.07711488006942552,
+      "tolerance": 1e-12,
+      "output_file": "results/occupancy.json"
+    },
+    {
+      "metric": "El Puntal 2018-19 emergence capacity",
+      "value": 448,
+      "tolerance": 0,
+      "output_file": "results/occupancy.json"
+    },
+    {
+      "metric": "El Puntal 2018-19 emergence successes",
+      "value": 47,
+      "tolerance": 0,
+      "output_file": "results/occupancy.json"
+    },
+    {
+      "metric": "El Puntal 2018-19 emergence occupied",
+      "value": 16,
+      "tolerance": 0,
+      "output_file": "results/occupancy.json"
+    },
+    {
+      "metric": "El Puntal 2018-19 emergence expected",
+      "value": 21.752591762978625,
+      "tolerance": 1e-12,
+      "output_file": "results/occupancy.json"
+    },
+    {
+      "metric": "El Puntal 2018-19 emergence relative_deficit",
+      "value": 0.2644554646940568,
+      "tolerance": 1e-12,
+      "output_file": "results/occupancy.json"
+    },
+    {
+      "metric": "El Puntal 2018-19 emergence lower_tail",
+      "value": 0.00010869521808887663,
+      "tolerance": 1e-12,
+      "output_file": "results/occupancy.json"
+    },
+    {
+      "metric": "El Puntal 2018-19 all_sown_to_autumn capacity",
+      "value": 448,
+      "tolerance": 0,
+      "output_file": "results/occupancy.json"
+    },
+    {
+      "metric": "El Puntal 2018-19 all_sown_to_autumn successes",
+      "value": 18,
+      "tolerance": 0,
+      "output_file": "results/occupancy.json"
+    },
+    {
+      "metric": "El Puntal 2018-19 all_sown_to_autumn occupied",
+      "value": 6,
+      "tolerance": 0,
+      "output_file": "results/occupancy.json"
+    },
+    {
+      "metric": "El Puntal 2018-19 all_sown_to_autumn expected",
+      "value": 10.630666942400333,
+      "tolerance": 1e-12,
+      "output_file": "results/occupancy.json"
+    },
+    {
+      "metric": "El Puntal 2018-19 all_sown_to_autumn relative_deficit",
+      "value": 0.4355951482151091,
+      "tolerance": 1e-12,
+      "output_file": "results/occupancy.json"
+    },
+    {
+      "metric": "El Puntal 2018-19 all_sown_to_autumn lower_tail",
+      "value": 1.4243892031949745e-05,
+      "tolerance": 1e-12,
+      "output_file": "results/occupancy.json"
+    },
+    {
+      "metric": "El Puntal 2018-19 timing expected",
+      "value": 7.781318681318681,
+      "tolerance": 1e-12,
+      "output_file": "results/occupancy.json"
+    },
+    {
+      "metric": "El Puntal 2018-19 timing relative_deficit",
+      "value": 0.22892246857788448,
+      "tolerance": 1e-12,
+      "output_file": "results/occupancy.json"
+    },
+    {
+      "metric": "El Puntal 2018-19 timing unknown_time_germinants",
+      "value": 0,
+      "tolerance": 0,
+      "output_file": "results/occupancy.json"
+    },
+    {
+      "metric": "El Puntal 2019-20 complete",
+      "value": 32,
+      "tolerance": 0,
+      "output_file": "results/occupancy.json"
+    },
+    {
+      "metric": "El Puntal 2019-20 excluded",
+      "value": 3,
+      "tolerance": 0,
+      "output_file": "results/occupancy.json"
+    },
+    {
+      "metric": "El Puntal 2019-20 sown_stations",
+      "value": 35,
+      "tolerance": 0,
+      "output_file": "results/occupancy.json"
+    },
+    {
+      "metric": "El Puntal 2019-20 post_emergence capacity",
+      "value": 79,
+      "tolerance": 0,
+      "output_file": "results/occupancy.json"
+    },
+    {
+      "metric": "El Puntal 2019-20 post_emergence successes",
+      "value": 25,
+      "tolerance": 0,
+      "output_file": "results/occupancy.json"
+    },
+    {
+      "metric": "El Puntal 2019-20 post_emergence occupied",
+      "value": 10,
+      "tolerance": 0,
+      "output_file": "results/occupancy.json"
+    },
+    {
+      "metric": "El Puntal 2019-20 post_emergence expected",
+      "value": 11.170011119621797,
+      "tolerance": 1e-12,
+      "output_file": "results/occupancy.json"
+    },
+    {
+      "metric": "El Puntal 2019-20 post_emergence relative_deficit",
+      "value": 0.10474574349944006,
+      "tolerance": 1e-12,
+      "output_file": "results/occupancy.json"
+    },
+    {
+      "metric": "El Puntal 2019-20 post_emergence lower_tail",
+      "value": 0.23842286664072612,
+      "tolerance": 1e-12,
+      "output_file": "results/occupancy.json"
+    },
+    {
+      "metric": "El Puntal 2019-20 emergence capacity",
+      "value": 512,
+      "tolerance": 0,
+      "output_file": "results/occupancy.json"
+    },
+    {
+      "metric": "El Puntal 2019-20 emergence successes",
+      "value": 79,
+      "tolerance": 0,
+      "output_file": "results/occupancy.json"
+    },
+    {
+      "metric": "El Puntal 2019-20 emergence occupied",
+      "value": 17,
+      "tolerance": 0,
+      "output_file": "results/occupancy.json"
+    },
+    {
+      "metric": "El Puntal 2019-20 emergence expected",
+      "value": 27.298722087268633,
+      "tolerance": 1e-12,
+      "output_file": "results/occupancy.json"
+    },
+    {
+      "metric": "El Puntal 2019-20 emergence relative_deficit",
+      "value": 0.3772602268467237,
+      "tolerance": 1e-12,
+      "output_file": "results/occupancy.json"
+    },
+    {
+      "metric": "El Puntal 2019-20 emergence lower_tail",
+      "value": 2.553127243766152e-12,
+      "tolerance": 1e-12,
+      "output_file": "results/occupancy.json"
+    },
+    {
+      "metric": "El Puntal 2019-20 all_sown_to_autumn capacity",
+      "value": 512,
+      "tolerance": 0,
+      "output_file": "results/occupancy.json"
+    },
+    {
+      "metric": "El Puntal 2019-20 all_sown_to_autumn successes",
+      "value": 25,
+      "tolerance": 0,
+      "output_file": "results/occupancy.json"
+    },
+    {
+      "metric": "El Puntal 2019-20 all_sown_to_autumn occupied",
+      "value": 10,
+      "tolerance": 0,
+      "output_file": "results/occupancy.json"
+    },
+    {
+      "metric": "El Puntal 2019-20 all_sown_to_autumn expected",
+      "value": 13.461778377592209,
+      "tolerance": 1e-12,
+      "output_file": "results/occupancy.json"
+    },
+    {
+      "metric": "El Puntal 2019-20 all_sown_to_autumn relative_deficit",
+      "value": 0.25715609635607345,
+      "tolerance": 1e-12,
+      "output_file": "results/occupancy.json"
+    },
+    {
+      "metric": "El Puntal 2019-20 all_sown_to_autumn lower_tail",
+      "value": 0.0030749582458563076,
+      "tolerance": 1e-12,
+      "output_file": "results/occupancy.json"
+    },
+    {
+      "metric": "El Puntal 2019-20 timing expected",
+      "value": 11.095883632318872,
+      "tolerance": 1e-12,
+      "output_file": "results/occupancy.json"
+    },
+    {
+      "metric": "El Puntal 2019-20 timing relative_deficit",
+      "value": 0.09876488152118876,
+      "tolerance": 1e-12,
+      "output_file": "results/occupancy.json"
+    },
+    {
+      "metric": "El Puntal 2019-20 timing unknown_time_germinants",
+      "value": 0,
+      "tolerance": 0,
+      "output_file": "results/occupancy.json"
+    },
+    {
+      "metric": "source_census_rows",
+      "value": 28159,
+      "tolerance": 0,
+      "output_file": "results/independent.json"
+    },
+    {
+      "metric": "complete_station_cohorts",
+      "value": 112,
+      "tolerance": 0,
+      "output_file": "results/independent.json"
+    },
+    {
+      "metric": "field_cohorts",
+      "value": 3,
+      "tolerance": 0,
+      "output_file": "results/independent.json"
+    },
+    {
+      "metric": "stage_distributions",
+      "value": 9,
+      "tolerance": 0,
+      "output_file": "results/independent.json"
+    },
+    {
+      "metric": "period_distributions",
+      "value": 3,
+      "tolerance": 0,
+      "output_file": "results/independent.json"
+    },
+    {
+      "metric": "occupancy_probabilities_checked",
+      "value": 169,
+      "tolerance": 0,
+      "output_file": "results/independent.json"
+    },
+    {
+      "metric": "timing_sensitivities",
+      "value": 3,
+      "tolerance": 0,
+      "output_file": "results/independent.json"
+    },
+    {
+      "metric": "partial_station_completions",
+      "value": 9,
+      "tolerance": 0,
+      "output_file": "results/independent.json"
+    }
+  ]
+}

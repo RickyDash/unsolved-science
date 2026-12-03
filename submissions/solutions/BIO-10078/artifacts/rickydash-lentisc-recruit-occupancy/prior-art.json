@@ -1,0 +1,264 @@
+{
+  "open_card": {
+    "id": "BIO-10078",
+    "title": "What determines population density?",
+    "domain": "Life Sciences",
+    "field": "Biology",
+    "subfield": "Ecology",
+    "scinet_subfield_id": "biology__ecology",
+    "status": "open",
+    "spec_audit": "community_audit_needed",
+    "source_type": "wikipedia_unsolved",
+    "statement": "What determines population density? There is disagreement over which regulatory mechanisms of population are density-dependent, or density-independent.",
+    "verification": {
+      "tier": "tier3_hybrid_lab",
+      "adapter": "protocol_peer_review",
+      "verifier_repo": "verifiers/pending/bio-10078",
+      "criteria": "Two-stage validation: reproducible in-silico / analytical screening followed by experimental lab confirmation or expert review.",
+      "compute_runs_on": "contributor_local"
+    },
+    "bounty": {
+      "amount_usd": 0,
+      "sponsor": "Open for sponsorship"
+    },
+    "sources": [
+      {
+        "label": "Wikipedia — List of unsolved problems in biology",
+        "url": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_biology#Ecology%2C_evolution%2C_and_paleontology"
+      }
+    ],
+    "agent_prompt_hint": "Audit & formalize open problem BIO-10078 (Ecology): \"What determines population density?\". Check for specification loopholes first, build a reproducible verifier (protocol_peer_review), run locally, and submit a PR.",
+    "impact_rank": "nobel"
+  },
+  "card_url": "https://unsolvedscience.org/problems/#BIO-10078",
+  "agent_brief": {
+    "url": "https://unsolvedscience.org/agent.txt",
+    "sha256": "38bad102bd16fd3eb00860fbf882195925cc6225ac8d354c11969587e4d61d13"
+  },
+  "upstream_main": "2868b42970cf13ff8a02806eee85bef682693eff",
+  "checked_at_utc": "2026-12-03T04:06:28.271704+00:00",
+  "question": "After the first summer, do surviving Pistacia lentiscus seedlings occupy fewer protected Mediterranean sowing stations than expected given each station’s observed emergence and each sowing-period by microhabitat survivor total? An exact conditional occupancy comparison quantifies spatial concentration at the post-emergence stage in the González-Varo archive. Check the separate Quintero field series as an independent replication only if it has aligned station, emergence and first-summer endpoints.",
+  "project_checks": [
+    {
+      "mode": "offline",
+      "sha256": "9e4f42f3518df960daaf34eaa03fa1bad9a7b6f39400f30bdf5c1b40c516b302",
+      "local_index_entries": 0,
+      "status": "informational",
+      "strong_hit_count": 0,
+      "checked_sources": [
+        "catalog_source",
+        "canonical_known"
+      ],
+      "api_errors": []
+    },
+    {
+      "mode": "online",
+      "sha256": "e34e26b8ee145ef85d2167744588274de923b59886e1c0c2cad3dec278e1d252",
+      "local_index_entries": 0,
+      "status": "informational",
+      "strong_hit_count": 0,
+      "checked_sources": [
+        "catalog_source",
+        "canonical_known",
+        "arxiv",
+        "openalex",
+        "semantic_scholar",
+        "grokipedia",
+        "wikipedia"
+      ],
+      "api_errors": [
+        {
+          "source": "semantic_scholar",
+          "error": "HTTP Error 503: Service Unavailable"
+        },
+        {
+          "source": "grokipedia",
+          "error": "HTTP Error 404: Not Found"
+        }
+      ]
+    }
+  ],
+  "upstream_prs_and_issues": {
+    "is:pr \"BIO-10078\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22BIO-10078%22&per_page=100",
+      "count": 4,
+      "incomplete": false,
+      "items": [
+        {
+          "number": 3974,
+          "title": "[BIO-10078] Compare sapling ingrowth at persistent forest boundaries",
+          "state": "open",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3974"
+        },
+        {
+          "number": 3892,
+          "title": "BIO-10078: Test density feedback on later Soay sheep censuses",
+          "state": "open",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3892"
+        },
+        {
+          "number": 3496,
+          "title": "spec_audit: 50 verified code-backed audits (ARXB-30007, ARXC-30180, ARXC-30185, ARXC-30190, ARXM-30009 +45 more)",
+          "state": "open",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3496"
+        },
+        {
+          "number": 3085,
+          "title": "spec_audit: 10 verified code-backed audits (ARXC-30185, BIO-10078, FORM-20087, FORM-20210, FORM-20419 +5 more)",
+          "state": "closed",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3085"
+        }
+      ]
+    },
+    "is:issue \"BIO-10078\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Aissue+%22BIO-10078%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"3c4n8nc\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%223c4n8nc%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"Pistacia\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22Pistacia%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"lentisc\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22lentisc%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr head:research/bio-10078-lentisc-recruit-occupancy": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+head%3Aresearch%2Fbio-10078-lentisc-recruit-occupancy&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr is:open \"claim\" \"BIO-10078\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+is%3Aopen+%22claim%22+%22BIO-10078%22&per_page=100",
+      "count": 1,
+      "incomplete": false,
+      "items": [
+        {
+          "number": 3496,
+          "title": "spec_audit: 50 verified code-backed audits (ARXB-30007, ARXC-30180, ARXC-30185, ARXC-30190, ARXM-30009 +45 more)",
+          "state": "open",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3496"
+        }
+      ]
+    },
+    "is:pr \"MS_P.lentiscus_demography\"": {
+      "count": 0,
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22MS_P.lentiscus_demography%22&per_page=100",
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"14260\" \"Quintero\"": {
+      "count": 0,
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%2214260%22+%22Quintero%22&per_page=100",
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"seedling_emergence.csv\"": {
+      "count": 0,
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22seedling_emergence.csv%22&per_page=100",
+      "incomplete": false,
+      "items": []
+    },
+    "is:issue is:open \"BIO-10078\" \"claim\"": {
+      "count": 0,
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Aissue+is%3Aopen+%22BIO-10078%22+%22claim%22&per_page=100",
+      "incomplete": false,
+      "items": []
+    }
+  },
+  "card_claims": {
+    "generated_at": "2026-12-03T04:06:56Z",
+    "problem_ids": [
+      "BIO-10078"
+    ],
+    "items": [
+      {
+        "problem_id": "BIO-10078",
+        "kind": "open_pr",
+        "number": 3974,
+        "url": "https://github.com/Okidoki9903/unsolved-science/pull/3974",
+        "author": "RickyDash",
+        "title": "[BIO-10078] Compare sapling ingrowth at persistent forest boundaries",
+        "head_ref": "research/bio-10078-fia-edge-ingrowth"
+      }
+    ]
+  },
+  "fork_research_branches": 123,
+  "live_registers": {
+    "shards/life-sciences": {
+      "url": "https://unsolvedscience.org/data/shards/life-sciences.json",
+      "rows": 442,
+      "matches": 1,
+      "sha256": "d8cfb35cde70073ac88fd6d386a3aa37db1d973848d2bc7511717b527e16888f"
+    },
+    "verified": {
+      "url": "https://unsolvedscience.org/data/verified.json",
+      "rows": 130,
+      "matches": 0,
+      "sha256": "29f26f53440b826dc3f2826d934a60e7d553bd1c6878c8d82164b3e2466433c5"
+    },
+    "graveyard": {
+      "url": "https://unsolvedscience.org/data/graveyard.json",
+      "rows": 102,
+      "matches": 0,
+      "sha256": "9b333fb73e32dc85f14eab81ec65fe8d4b348efc62331858addf72d94c97ecb6"
+    },
+    "milestones": {
+      "url": "https://unsolvedscience.org/data/milestones.json",
+      "rows": 37,
+      "matches": 0,
+      "sha256": "e89d06662aeae19a3b7b43b90e3b29a784720e05584530c6b3593d4f45a5649f"
+    }
+  },
+  "primary_sources": [
+    {
+      "url": "https://doi.org/10.1111/mec.14850",
+      "relationship": "González-Varo, Arroyo and Jordano quantified temporal and habitat effects on lentisc seed dispersal effectiveness. Their mixed models of germination and survival included station intercepts."
+    },
+    {
+      "url": "https://doi.org/10.5061/dryad.3c4n8nc",
+      "relationship": "The original field archive links individual seeds to sowing stations, timing and disturbance. Its sowing-experiment file and data dictionary are the Garrapilos inputs."
+    },
+    {
+      "url": "https://doi.org/10.1111/1365-2745.14260",
+      "relationship": "Quintero and colleagues measured post-dispersal stage probabilities, two summers of survival and microhabitat quality in a different lentisc field series."
+    },
+    {
+      "url": "https://github.com/elequintero/MS_P.lentiscus_demography/tree/b5eaed83c63591b214b30dfcaf87dfd6058efd2b",
+      "relationship": "The authors' first-summer model conditions on emergence, selects the first-October census and fits survival to habitat and year with a station random effect. Their public ledger permits exact site-occupancy reconstruction."
+    },
+    {
+      "url": "https://doi.org/10.1111/j.1365-2745.2008.01431.x",
+      "relationship": "Earlier field work examined multiscale spatial patterns of Mediterranean recruitment. The present result conditions on these two specific station ledgers and their first-summer risk sets."
+    },
+    {
+      "url": "https://doi.org/10.1111/1365-2664.12340",
+      "relationship": "Escribano-Ávila and colleagues quantified dispersal, emergence and survival across guilds and habitats in a juniper system. Its linked correction concerns symbols in figures."
+    },
+    {
+      "url": "https://github.com/Okidoki9903/unsolved-science/pull/3974",
+      "relationship": "The existing open card PR concerns northeastern forest-inventory sapling ingrowth at boundaries. Another card PR concerns Soay sheep."
+    }
+  ],
+  "targeted_searches": [
+    "3c4n8nc Pistacia lentiscus sowing stations spatial aggregation conditional survival",
+    "Quintero González-Varo first summer occupied sowing stations clustering matched emergence",
+    "MS_P.lentiscus_demography seedling_emergence.csv reuse conditional station occupancy",
+    "Mediterranean recruitment spatial patterns seedling establishment microhabitat across scales",
+    "upstream exact branch, archive DOI, species, companion repository and ledger"
+  ],
+  "limits": "The optional local index had zero records. Two online adapters returned 503 and 404. The study-specific searches, original papers, code and registry checks supplement these incomplete automated searches. Priority is limited to what was located.",
+  "claim_delta": "Quantifies the deficit in first-autumn occupied lentisc sowing stations at fixed germinants per station and fixed survivors per habitat and sowing period, with independent field checks at a second woodland. The source studies estimate stage probabilities and station effects. The new exact reference distinguishes concentration at emergence from subsequent loss of occupied stations."
+}

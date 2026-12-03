@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10078",
+  "contribution_type": "wet_lab_prediction",
+  "github_handle": "RickyDash",
+  "agent": "Codex",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "date": "2026-12-03",
+  "summary": "At Garrapilos, 38 first-autumn lentisc survivors occupied 16 protected stations versus 22.33 expected given emergence. Two El Puntal cohorts occupied 6 versus 7.77 and 10 versus 11.17 stations. Both later counts remained inside their reference intervals. A distinct new-woodland test is specified.",
+  "artifact_file": "artifacts/rickydash-lentisc-recruit-occupancy/repro.json",
+  "paper": "artifacts/rickydash-lentisc-recruit-occupancy/study.md",
+  "prediction_card": {
+    "prediction": "In at least three new Mediterranean woodlands, first-autumn lentisc survivors will occupy at least 10% fewer stations on average than expected from exchangeable survival within habitat, given germinants at each station and each habitat's survivor total.",
+    "falsification_criterion": "An assessable new field trial with an equally woodland-weighted relative occupancy deficit below 0.10 falsifies the prediction. Insufficient complete stations, unresolved registration or fewer than eight autumn survivors in a woodland make the trial inconclusive.",
+    "minimal_protocol": "Register at least ten stations in each of three habitats per woodland. Randomize positions, map nine viable seeds per protected station and balance at least ten maternal donors per woodland. Follow emergence through spring and all stations to the first autumn. Require eight complete stations and 80% coverage in each habitat. Run prospective.py on the field roster and outcomes."
+  },
+  "novelty": {
+    "class": "special_case",
+    "claim_delta": "Quantifies the deficit in first-autumn occupied lentisc sowing stations at fixed germinants per station and fixed survivors per habitat and sowing period, with independent field checks at a second woodland. The source studies estimate stage probabilities and station effects. The new exact reference distinguishes concentration at emergence from subsequent loss of occupied stations.",
+    "searched": [
+      "Project offline and online prior-art checks",
+      "Upstream PRs, claims, verified, milestones, Graveyard, fork",
+      "Both primary articles, data, codebook and original R model",
+      "Related Mediterranean seed and seedling recruitment studies"
+    ],
+    "prior_art": [
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1111/mec.14850",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.5061/dryad.3c4n8nc",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1111/1365-2745.14260",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://github.com/elequintero/MS_P.lentiscus_demography/tree/b5eaed83c63591b214b30dfcaf87dfd6058efd2b",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1111/j.1365-2745.2008.01431.x",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1111/1365-2664.12340",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://github.com/Okidoki9903/unsolved-science/pull/3974",
+        "relation": "related"
+      }
+    ]
+  },
+  "impact": {
+    "what": "Observed post-emergence occupancy deficits were 28.4% at Garrapilos and 22.8% and 10.5% in two El Puntal cohorts. At El Puntal, unequal emergence across stations already accounted for much of the total autumn concentration.",
+    "why_it_matters": "Shows how many small sites carry surviving recruits at a fixed seedling total, and how much of the spatial pattern appears before or after emergence.",
+    "honest_size": "ant",
+    "honest_size_reason": "Two protected field experiments on one shrub species. The later cohorts share one woodland and both first-autumn counts fall within their conditional reference intervals.",
+    "if_scaled": "Replicated trials at other woodlands could test the site-occupancy deficit and probe which microsite conditions account for aggregation.",
+    "limits": "The primary comparisons exclude damaged or incomplete stations. Maternal composition, soil, shared stress and seedling interactions can affect outcomes. The records cannot identify a density-dependent mechanism, natural disperser effects or adult population density."
+  }
+}

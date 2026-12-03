@@ -1,0 +1,10 @@
+{
+  "source_census_rows": 28159,
+  "complete_station_cohorts": 112,
+  "field_cohorts": 3,
+  "stage_distributions": 9,
+  "period_distributions": 3,
+  "occupancy_probabilities_checked": 169,
+  "timing_sensitivities": 3,
+  "partial_station_completions": 9
+}

@@ -1,0 +1,1067 @@
+{
+  "input_rows": {
+    "Garrapilos": 639,
+    "El Puntal": 27520
+  },
+  "cohorts": {
+    "Garrapilos 2014-15": {
+      "complete": 52,
+      "excluded": 19,
+      "sown_stations": 71,
+      "excluded_reasons": {
+        "disturbed": 18,
+        "unrecorded emergence": 1
+      },
+      "all_station_occupancy_bounds": [
+        16,
+        35
+      ],
+      "stages": {
+        "post_emergence": {
+          "stations": 52,
+          "capacity": 135,
+          "successes": 38,
+          "occupied": 16,
+          "expected": 22.334535474476688,
+          "deficit_count": 6.334535474476688,
+          "deficit_per_100_stations": 12.181798989378246,
+          "relative_deficit": 0.28362065025778693,
+          "lower_tail": 2.058115459802213e-05,
+          "reference_95": [
+            20,
+            25
+          ],
+          "strata": {
+            "early / fb_shrub": {
+              "stations": 6,
+              "capacity": 29,
+              "successes": 14,
+              "occupied": 4,
+              "expected": 5.540604697651174
+            },
+            "early / shrub": {
+              "stations": 5,
+              "capacity": 14,
+              "successes": 0,
+              "occupied": 0,
+              "expected": 0.0
+            },
+            "early / tree": {
+              "stations": 4,
+              "capacity": 11,
+              "successes": 1,
+              "occupied": 1,
+              "expected": 1.0
+            },
+            "late / fb_shrub": {
+              "stations": 5,
+              "capacity": 16,
+              "successes": 9,
+              "occupied": 3,
+              "expected": 4.344230769230769
+            },
+            "late / shrub": {
+              "stations": 6,
+              "capacity": 22,
+              "successes": 4,
+              "occupied": 2,
+              "expected": 3.227477785372522
+            },
+            "late / tree": {
+              "stations": 9,
+              "capacity": 20,
+              "successes": 0,
+              "occupied": 0,
+              "expected": 0.0
+            },
+            "mid / fb_shrub": {
+              "stations": 6,
+              "capacity": 9,
+              "successes": 5,
+              "occupied": 3,
+              "expected": 4.007936507936508
+            },
+            "mid / shrub": {
+              "stations": 6,
+              "capacity": 9,
+              "successes": 4,
+              "occupied": 2,
+              "expected": 3.2142857142857144
+            },
+            "mid / tree": {
+              "stations": 5,
+              "capacity": 5,
+              "successes": 1,
+              "occupied": 1,
+              "expected": 1.0
+            }
+          },
+          "probability": {
+            "11": 2.018603550502741e-18,
+            "12": 9.044477429784486e-14,
+            "13": 5.6472097014121364e-11,
+            "14": 9.351520149652091e-09,
+            "15": 6.324596921467536e-07,
+            "16": 1.9939286823181918e-05,
+            "17": 0.0003306769089956858,
+            "18": 0.003188923074279303,
+            "19": 0.018977230210338297,
+            "20": 0.07178215267065434,
+            "21": 0.17414935173305077,
+            "22": 0.2692807896572936,
+            "23": 0.25975688348337833,
+            "24": 0.1496573343987626,
+            "25": 0.04678182183124305,
+            "26": 0.006074254877405995
+          }
+        },
+        "emergence": {
+          "stations": 52,
+          "capacity": 468,
+          "successes": 135,
+          "occupied": 45,
+          "expected": 47.568275435651294,
+          "deficit_count": 2.568275435651297,
+          "deficit_per_100_stations": 4.938991222406341,
+          "relative_deficit": 0.05399135058250263,
+          "lower_tail": 0.08581074401137903,
+          "reference_95": [
+            45,
+            50
+          ],
+          "strata": {
+            "early / fb_shrub": {
+              "stations": 6,
+              "capacity": 54,
+              "successes": 29,
+              "occupied": 6,
+              "expected": 5.997694998698612
+            },
+            "early / shrub": {
+              "stations": 5,
+              "capacity": 45,
+              "successes": 14,
+              "occupied": 2,
+              "expected": 4.886250769165657
+            },
+            "early / tree": {
+              "stations": 4,
+              "capacity": 36,
+              "successes": 11,
+              "occupied": 3,
+              "expected": 3.913197203241697
+            },
+            "late / fb_shrub": {
+              "stations": 5,
+              "capacity": 45,
+              "successes": 16,
+              "occupied": 5,
+              "expected": 4.94349231758552
+            },
+            "late / shrub": {
+              "stations": 6,
+              "capacity": 54,
+              "successes": 22,
+              "occupied": 6,
+              "expected": 5.968353738786632
+            },
+            "late / tree": {
+              "stations": 9,
+              "capacity": 81,
+              "successes": 20,
+              "occupied": 9,
+              "expected": 8.401751055453154
+            },
+            "mid / fb_shrub": {
+              "stations": 6,
+              "capacity": 54,
+              "successes": 9,
+              "occupied": 6,
+              "expected": 5.000180041646456
+            },
+            "mid / shrub": {
+              "stations": 6,
+              "capacity": 54,
+              "successes": 9,
+              "occupied": 5,
+              "expected": 5.000180041646456
+            },
+            "mid / tree": {
+              "stations": 5,
+              "capacity": 45,
+              "successes": 5,
+              "occupied": 3,
+              "expected": 3.457175269427113
+            }
+          },
+          "probability": {
+            "19": 2.2133671519890996e-67,
+            "20": 9.159871067001165e-62,
+            "21": 1.4634454155808803e-56,
+            "22": 1.141821496578914e-51,
+            "23": 4.595621577170414e-47,
+            "24": 9.509656313938356e-43,
+            "25": 9.533261749739981e-39,
+            "26": 4.2195076754097794e-35,
+            "27": 7.223852746020879e-32,
+            "28": 6.563584259704989e-29,
+            "29": 3.6591133316661015e-26,
+            "30": 1.3484653077658048e-23,
+            "31": 3.4263349524485356e-21,
+            "32": 6.155505510299184e-19,
+            "33": 7.939386144232316e-17,
+            "34": 7.41962266251249e-15,
+            "35": 5.051440477236545e-13,
+            "36": 2.5149288447398985e-11,
+            "37": 9.191369112404631e-10,
+            "38": 2.4777030982231645e-08,
+            "39": 4.952280842190049e-07,
+            "40": 7.371338387356545e-06,
+            "41": 8.188950123790015e-05,
+            "42": 0.0006783577103319892,
+            "43": 0.004170998782351857,
+            "44": 0.018870955268534762,
+            "45": 0.062000650460621115,
+            "46": 0.14524726572460264,
+            "47": 0.23668638501127343,
+            "48": 0.25920980044787634,
+            "49": 0.18142256688264716,
+            "50": 0.07488778579190547,
+            "51": 0.015635769788391044,
+            "52": 0.0010996823419249047
+          }
+        },
+        "all_sown_to_autumn": {
+          "stations": 52,
+          "capacity": 468,
+          "successes": 38,
+          "occupied": 16,
+          "expected": 22.18880404427786,
+          "deficit_count": 6.18880404427786,
+          "deficit_per_100_stations": 11.901546238995884,
+          "relative_deficit": 0.27891562032492034,
+          "lower_tail": 4.65791866007998e-05,
+          "reference_95": [
+            19,
+            25
+          ],
+          "strata": {
+            "early / fb_shrub": {
+              "stations": 6,
+              "capacity": 54,
+              "successes": 14,
+              "occupied": 4,
+              "expected": 5.69149060842636
+            },
+            "early / shrub": {
+              "stations": 5,
+              "capacity": 45,
+              "successes": 0,
+              "occupied": 0,
+              "expected": 0.0
+            },
+            "early / tree": {
+              "stations": 4,
+              "capacity": 36,
+              "successes": 1,
+              "occupied": 1,
+              "expected": 1.0
+            },
+            "late / fb_shrub": {
+              "stations": 5,
+              "capacity": 45,
+              "successes": 9,
+              "occupied": 3,
+              "expected": 4.468815186043595
+            },
+            "late / shrub": {
+              "stations": 6,
+              "capacity": 54,
+              "successes": 4,
+              "occupied": 2,
+              "expected": 3.1732263297191157
+            },
+            "late / tree": {
+              "stations": 9,
+              "capacity": 81,
+              "successes": 0,
+              "occupied": 0,
+              "expected": 0.0
+            },
+            "mid / fb_shrub": {
+              "stations": 6,
+              "capacity": 54,
+              "successes": 5,
+              "occupied": 3,
+              "expected": 3.682045590369675
+            },
+            "mid / shrub": {
+              "stations": 6,
+              "capacity": 54,
+              "successes": 4,
+              "occupied": 2,
+              "expected": 3.1732263297191157
+            },
+            "mid / tree": {
+              "stations": 5,
+              "capacity": 45,
+              "successes": 1,
+              "occupied": 1,
+              "expected": 1.0
+            }
+          },
+          "probability": {
+            "8": 1.0901194125668161e-25,
+            "9": 1.1582347454043304e-20,
+            "10": 9.691893537731143e-17,
+            "11": 4.771024978366343e-14,
+            "12": 9.63548692571984e-12,
+            "13": 1.0162677570564786e-09,
+            "14": 6.082672044088651e-08,
+            "15": 2.1308445143697967e-06,
+            "16": 4.438648941493796e-05,
+            "17": 0.0005679521794271818,
+            "18": 0.004611583898501658,
+            "19": 0.024295713400071712,
+            "20": 0.08389285754042529,
+            "21": 0.1893685462768696,
+            "22": 0.275018591106243,
+            "23": 0.24889771657865553,
+            "24": 0.13239403940432035,
+            "25": 0.03689820407075341,
+            "26": 0.004008216358131469
+          }
+        }
+      },
+      "time_conditioned": {
+        "occupied": 16,
+        "expected": 22.036239579134318,
+        "relative_deficit": 0.2739233051745323,
+        "unknown_time_germinants": 2
+      }
+    },
+    "El Puntal 2018-19": {
+      "complete": 28,
+      "excluded": 2,
+      "sown_stations": 30,
+      "excluded_reasons": {
+        "censored October census": 2
+      },
+      "all_station_occupancy_bounds": [
+        6,
+        8
+      ],
+      "stages": {
+        "post_emergence": {
+          "stations": 28,
+          "capacity": 47,
+          "successes": 18,
+          "occupied": 6,
+          "expected": 7.768632756132756,
+          "deficit_count": 1.7686327561327562,
+          "deficit_per_100_stations": 6.316545557616986,
+          "relative_deficit": 0.22766332399179925,
+          "lower_tail": 0.07711488006942552,
+          "reference_95": [
+            6,
+            9
+          ],
+          "strata": {
+            "2018-19 / FR": {
+              "stations": 6,
+              "capacity": 4,
+              "successes": 1,
+              "occupied": 1,
+              "expected": 1.0
+            },
+            "2018-19 / NF": {
+              "stations": 5,
+              "capacity": 16,
+              "successes": 11,
+              "occupied": 2,
+              "expected": 2.669642857142857
+            },
+            "2018-19 / OA": {
+              "stations": 6,
+              "capacity": 11,
+              "successes": 2,
+              "occupied": 1,
+              "expected": 1.3454545454545455
+            },
+            "2018-19 / PL": {
+              "stations": 6,
+              "capacity": 12,
+              "successes": 4,
+              "occupied": 2,
+              "expected": 2.7535353535353537
+            },
+            "2018-19 / PP": {
+              "stations": 5,
+              "capacity": 4,
+              "successes": 0,
+              "occupied": 0,
+              "expected": 0.0
+            }
+          },
+          "probability": {
+            "4": 1.8163654527290892e-05,
+            "5": 0.0027277772732318185,
+            "6": 0.07436893914166641,
+            "7": 0.3019632892360165,
+            "8": 0.4144483042210315,
+            "9": 0.18535714285714286,
+            "10": 0.021116383616383617
+          }
+        },
+        "emergence": {
+          "stations": 28,
+          "capacity": 448,
+          "successes": 47,
+          "occupied": 16,
+          "expected": 21.752591762978625,
+          "deficit_count": 5.752591762978624,
+          "deficit_per_100_stations": 20.544970582066515,
+          "relative_deficit": 0.2644554646940568,
+          "lower_tail": 0.00010869521808887663,
+          "reference_95": [
+            19,
+            24
+          ],
+          "strata": {
+            "2018-19 / FR": {
+              "stations": 6,
+              "capacity": 96,
+              "successes": 4,
+              "occupied": 3,
+              "expected": 3.143409312574504
+            },
+            "2018-19 / NF": {
+              "stations": 5,
+              "capacity": 80,
+              "successes": 16,
+              "occupied": 3,
+              "expected": 4.90939184475219
+            },
+            "2018-19 / OA": {
+              "stations": 6,
+              "capacity": 96,
+              "successes": 11,
+              "occupied": 3,
+              "expected": 5.287140034950227
+            },
+            "2018-19 / PL": {
+              "stations": 6,
+              "capacity": 96,
+              "successes": 12,
+              "occupied": 4,
+              "expected": 5.421325440136066
+            },
+            "2018-19 / PP": {
+              "stations": 5,
+              "capacity": 80,
+              "successes": 4,
+              "occupied": 3,
+              "expected": 2.9913251305656368
+            }
+          },
+          "probability": {
+            "5": 1.8224348461081483e-41,
+            "6": 2.191559633801421e-32,
+            "7": 8.497005301085946e-27,
+            "8": 5.3711004234841e-22,
+            "9": 2.2583990252803635e-18,
+            "10": 1.6338401852826263e-15,
+            "11": 4.630636746233082e-13,
+            "12": 6.36600581074491e-11,
+            "13": 4.783243207625425e-09,
+            "14": 2.1270265125843166e-07,
+            "15": 5.862739002885928e-06,
+            "16": 0.00010261492906676676,
+            "17": 0.0011543241084609214,
+            "18": 0.008405567517381746,
+            "19": 0.03979768798089797,
+            "20": 0.12221031244562519,
+            "21": 0.23994641401987363,
+            "22": 0.2919560768588972,
+            "23": 0.20779013013418376,
+            "24": 0.07727827478014894,
+            "25": 0.011352516936441771
+          }
+        },
+        "all_sown_to_autumn": {
+          "stations": 28,
+          "capacity": 448,
+          "successes": 18,
+          "occupied": 6,
+          "expected": 10.630666942400333,
+          "deficit_count": 4.6306669424003335,
+          "deficit_per_100_stations": 16.538096222858336,
+          "relative_deficit": 0.4355951482151091,
+          "lower_tail": 1.4243892031949745e-05,
+          "reference_95": [
+            9,
+            12
+          ],
+          "strata": {
+            "2018-19 / FR": {
+              "stations": 6,
+              "capacity": 96,
+              "successes": 1,
+              "occupied": 1,
+              "expected": 1.0
+            },
+            "2018-19 / NF": {
+              "stations": 5,
+              "capacity": 80,
+              "successes": 11,
+              "occupied": 2,
+              "expected": 4.645152366667935
+            },
+            "2018-19 / OA": {
+              "stations": 6,
+              "capacity": 96,
+              "successes": 2,
+              "occupied": 1,
+              "expected": 1.8421052631578947
+            },
+            "2018-19 / PL": {
+              "stations": 6,
+              "capacity": 96,
+              "successes": 4,
+              "occupied": 2,
+              "expected": 3.143409312574504
+            },
+            "2018-19 / PP": {
+              "stations": 5,
+              "capacity": 80,
+              "successes": 0,
+              "occupied": 0,
+              "expected": 0.0
+            }
+          },
+          "probability": {
+            "4": 1.0818910263698322e-12,
+            "5": 6.396450444808585e-08,
+            "6": 1.4179926445610632e-05,
+            "7": 0.0007349867096629958,
+            "8": 0.012926314800127802,
+            "9": 0.09382546426527687,
+            "10": 0.3060053960294202,
+            "11": 0.42038015267730916,
+            "12": 0.16611344162617106
+          }
+        }
+      },
+      "time_conditioned": {
+        "occupied": 6,
+        "expected": 7.781318681318681,
+        "relative_deficit": 0.22892246857788448,
+        "unknown_time_germinants": 0
+      }
+    },
+    "El Puntal 2019-20": {
+      "complete": 32,
+      "excluded": 3,
+      "sown_stations": 35,
+      "excluded_reasons": {
+        "censored October census": 3
+      },
+      "all_station_occupancy_bounds": [
+        10,
+        13
+      ],
+      "stages": {
+        "post_emergence": {
+          "stations": 32,
+          "capacity": 79,
+          "successes": 25,
+          "occupied": 10,
+          "expected": 11.170011119621797,
+          "deficit_count": 1.1700111196217982,
+          "deficit_per_100_stations": 3.6562847488181194,
+          "relative_deficit": 0.10474574349944006,
+          "lower_tail": 0.23842286664072612,
+          "reference_95": [
+            9,
+            13
+          ],
+          "strata": {
+            "2019-20 / FR": {
+              "stations": 7,
+              "capacity": 11,
+              "successes": 0,
+              "occupied": 0,
+              "expected": 0.0
+            },
+            "2019-20 / NF": {
+              "stations": 4,
+              "capacity": 2,
+              "successes": 1,
+              "occupied": 1,
+              "expected": 1.0
+            },
+            "2019-20 / OA": {
+              "stations": 7,
+              "capacity": 37,
+              "successes": 17,
+              "occupied": 5,
+              "expected": 5.5505972002078785
+            },
+            "2019-20 / PL": {
+              "stations": 7,
+              "capacity": 15,
+              "successes": 4,
+              "occupied": 3,
+              "expected": 2.690842490842491
+            },
+            "2019-20 / PP": {
+              "stations": 7,
+              "capacity": 14,
+              "successes": 3,
+              "occupied": 1,
+              "expected": 1.9285714285714286
+            }
+          },
+          "probability": {
+            "5": 8.498686186732324e-10,
+            "6": 1.545394048413314e-06,
+            "7": 0.00013739353580649827,
+            "8": 0.003925674063191014,
+            "9": 0.042484005905147414,
+            "10": 0.19187424689266416,
+            "11": 0.38037548230508267,
+            "12": 0.30778286250544046,
+            "13": 0.06885152142468286,
+            "14": 0.004567267124067926
+          }
+        },
+        "emergence": {
+          "stations": 32,
+          "capacity": 512,
+          "successes": 79,
+          "occupied": 17,
+          "expected": 27.298722087268633,
+          "deficit_count": 10.298722087268631,
+          "deficit_per_100_stations": 32.183506522714474,
+          "relative_deficit": 0.3772602268467237,
+          "lower_tail": 2.553127243766152e-12,
+          "reference_95": [
+            25,
+            30
+          ],
+          "strata": {
+            "2019-20 / FR": {
+              "stations": 7,
+              "capacity": 112,
+              "successes": 11,
+              "occupied": 3,
+              "expected": 5.82366187027943
+            },
+            "2019-20 / NF": {
+              "stations": 4,
+              "capacity": 64,
+              "successes": 2,
+              "occupied": 1,
+              "expected": 1.7619047619047619
+            },
+            "2019-20 / OA": {
+              "stations": 7,
+              "capacity": 112,
+              "successes": 37,
+              "occupied": 6,
+              "expected": 6.993710759985345
+            },
+            "2019-20 / PL": {
+              "stations": 7,
+              "capacity": 112,
+              "successes": 15,
+              "occupied": 4,
+              "expected": 6.416635916656254
+            },
+            "2019-20 / PP": {
+              "stations": 7,
+              "capacity": 112,
+              "successes": 14,
+              "occupied": 3,
+              "expected": 6.302808778442841
+            }
+          },
+          "probability": {
+            "7": 4.7328909221966453e-60,
+            "8": 7.35572975414132e-52,
+            "9": 2.689569317023119e-44,
+            "10": 2.2545002569181744e-37,
+            "11": 3.438652760100729e-32,
+            "12": 1.3961590020281656e-27,
+            "13": 9.016142692424235e-24,
+            "14": 2.2200552675372816e-20,
+            "15": 2.3919523905709866e-17,
+            "16": 1.1045488417164762e-14,
+            "17": 2.5420578136155113e-12,
+            "18": 3.159663788781636e-10,
+            "19": 2.1958003805732936e-08,
+            "20": 8.723567529563522e-07,
+            "21": 2.0667401029602515e-05,
+            "22": 0.00030278475003288346,
+            "23": 0.0028185162902232275,
+            "24": 0.017007777208630132,
+            "25": 0.0671427108257416,
+            "26": 0.17256275226257436,
+            "27": 0.28207254161956963,
+            "28": 0.2782998941449363,
+            "29": 0.1481024055805387,
+            "30": 0.031669055283447343
+          }
+        },
+        "all_sown_to_autumn": {
+          "stations": 32,
+          "capacity": 512,
+          "successes": 25,
+          "occupied": 10,
+          "expected": 13.461778377592209,
+          "deficit_count": 3.4617783775922084,
+          "deficit_per_100_stations": 10.818057429975651,
+          "relative_deficit": 0.25715609635607345,
+          "lower_tail": 0.0030749582458563076,
+          "reference_95": [
+            11,
+            15
+          ],
+          "strata": {
+            "2019-20 / FR": {
+              "stations": 7,
+              "capacity": 112,
+              "successes": 0,
+              "occupied": 0,
+              "expected": 0.0
+            },
+            "2019-20 / NF": {
+              "stations": 4,
+              "capacity": 64,
+              "successes": 1,
+              "occupied": 1,
+              "expected": 1.0
+            },
+            "2019-20 / OA": {
+              "stations": 7,
+              "capacity": 112,
+              "successes": 17,
+              "occupied": 5,
+              "expected": 6.594050766745331
+            },
+            "2019-20 / PL": {
+              "stations": 7,
+              "capacity": 112,
+              "successes": 4,
+              "occupied": 3,
+              "expected": 3.255933999053265
+            },
+            "2019-20 / PP": {
+              "stations": 7,
+              "capacity": 112,
+              "successes": 3,
+              "occupied": 1,
+              "expected": 2.611793611793612
+            }
+          },
+          "probability": {
+            "5": 7.799312420720853e-15,
+            "6": 9.80628489856861e-11,
+            "7": 3.851419572485108e-08,
+            "8": 3.751537057016962e-06,
+            "9": 0.0001520577851666595,
+            "10": 0.0029191103113662582,
+            "11": 0.027726409461569988,
+            "12": 0.13329463248315346,
+            "13": 0.3229949762708912,
+            "14": 0.3659076665468291,
+            "15": 0.14700135699169994
+          }
+        }
+      },
+      "time_conditioned": {
+        "occupied": 10,
+        "expected": 11.095883632318872,
+        "relative_deficit": 0.09876488152118876,
+        "unknown_time_germinants": 0
+      }
+    }
+  },
+  "garrapilos_by_period": {
+    "early": {
+      "stations": 15,
+      "capacity": 54,
+      "successes": 15,
+      "occupied": 5,
+      "expected": 6.540604697651174,
+      "deficit_count": 1.5406046976511745,
+      "deficit_per_100_stations": 10.270697984341163,
+      "relative_deficit": 0.23554468873564974,
+      "lower_tail": 0.04233608170115149,
+      "reference_95": [
+        5,
+        7
+      ],
+      "strata": {
+        "early / fb_shrub": {
+          "stations": 6,
+          "capacity": 29,
+          "successes": 14,
+          "occupied": 4,
+          "expected": 5.540604697651174
+        },
+        "early / shrub": {
+          "stations": 5,
+          "capacity": 14,
+          "successes": 0,
+          "occupied": 0,
+          "expected": 0.0
+        },
+        "early / tree": {
+          "stations": 4,
+          "capacity": 11,
+          "successes": 1,
+          "occupied": 1,
+          "expected": 1.0
+        }
+      },
+      "probability": {
+        "3": 1.28934500757877e-08,
+        "4": 0.0005705093789534541,
+        "5": 0.04176555942874796,
+        "6": 0.374152603780669,
+        "7": 0.5835113145181795
+      }
+    },
+    "late": {
+      "stations": 20,
+      "capacity": 58,
+      "successes": 13,
+      "occupied": 5,
+      "expected": 7.571708554603291,
+      "deficit_count": 2.5717085546032914,
+      "deficit_per_100_stations": 12.858542773016458,
+      "relative_deficit": 0.33964706064126005,
+      "lower_tail": 0.008957812522405824,
+      "reference_95": [
+        6,
+        9
+      ],
+      "strata": {
+        "late / fb_shrub": {
+          "stations": 5,
+          "capacity": 16,
+          "successes": 9,
+          "occupied": 3,
+          "expected": 4.344230769230769
+        },
+        "late / shrub": {
+          "stations": 6,
+          "capacity": 22,
+          "successes": 4,
+          "occupied": 2,
+          "expected": 3.227477785372522
+        },
+        "late / tree": {
+          "stations": 9,
+          "capacity": 20,
+          "successes": 0,
+          "occupied": 0,
+          "expected": 0.0
+        }
+      },
+      "probability": {
+        "3": 1.9119636344516728e-07,
+        "4": 0.00010056928717215798,
+        "5": 0.00885705203887022,
+        "6": 0.09722131935050596,
+        "7": 0.3493455348479272,
+        "8": 0.40200421587981394,
+        "9": 0.14247111739934706
+      }
+    },
+    "mid": {
+      "stations": 17,
+      "capacity": 23,
+      "successes": 10,
+      "occupied": 6,
+      "expected": 8.222222222222221,
+      "deficit_count": 2.2222222222222223,
+      "deficit_per_100_stations": 13.071895424836601,
+      "relative_deficit": 0.2702702702702703,
+      "lower_tail": 0.02670697908793147,
+      "reference_95": [
+        6,
+        10
+      ],
+      "strata": {
+        "mid / fb_shrub": {
+          "stations": 6,
+          "capacity": 9,
+          "successes": 5,
+          "occupied": 3,
+          "expected": 4.007936507936508
+        },
+        "mid / shrub": {
+          "stations": 6,
+          "capacity": 9,
+          "successes": 4,
+          "occupied": 2,
+          "expected": 3.2142857142857144
+        },
+        "mid / tree": {
+          "stations": 5,
+          "capacity": 5,
+          "successes": 1,
+          "occupied": 1,
+          "expected": 1.0
+        }
+      },
+      "probability": {
+        "5": 0.000818846056941295,
+        "6": 0.025888133030990173,
+        "7": 0.17939027462836987,
+        "8": 0.4111237087427564,
+        "9": 0.3097127739984883,
+        "10": 0.07306626354245402
+      }
+    }
+  },
+  "partial_station_completions": [
+    {
+      "completion": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "occupied": 17,
+      "expected": 23.143555479239726,
+      "relative_deficit": 0.26545426370423636
+    },
+    {
+      "completion": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "occupied": 17,
+      "expected": 23.107177770261398,
+      "relative_deficit": 0.2642978658398192
+    },
+    {
+      "completion": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "occupied": 17,
+      "expected": 23.26468551019948,
+      "relative_deficit": 0.26927875330414314
+    },
+    {
+      "completion": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "occupied": 17,
+      "expected": 23.107177770261398,
+      "relative_deficit": 0.2642978658398192
+    },
+    {
+      "completion": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "occupied": 17,
+      "expected": 23.04890709356967,
+      "relative_deficit": 0.26243791382443604
+    },
+    {
+      "completion": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "occupied": 17,
+      "expected": 23.204885274315654,
+      "relative_deficit": 0.26739564539814964
+    },
+    {
+      "completion": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "occupied": 17,
+      "expected": 23.26468551019948,
+      "relative_deficit": 0.26927875330414314
+    },
+    {
+      "completion": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "occupied": 17,
+      "expected": 23.204885274315654,
+      "relative_deficit": 0.26739564539814964
+    },
+    {
+      "completion": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "occupied": 17,
+      "expected": 23.33581554115923,
+      "relative_deficit": 0.27150606885730005
+    }
+  ]
+}
