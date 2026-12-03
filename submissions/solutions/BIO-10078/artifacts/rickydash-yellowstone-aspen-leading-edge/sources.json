@@ -1,0 +1,60 @@
+{
+  "authors": [
+    "Elaine Brice",
+    "Eric Larsen",
+    "Daniel MacNulty"
+  ],
+  "title": "Sampling bias exaggerates a textbook example of a trophic cascade",
+  "dataset": "https://doi.org/10.5061/dryad.2z34tmpnj",
+  "license": "https://spdx.org/licenses/CC0-1.0.html",
+  "original_release_7_files": "https://datadryad.org/api/v2/versions/148096/files",
+  "updated_release_12_files": "https://datadryad.org/api/v2/versions/265290/files",
+  "original_release_mirror": "https://zenodo.org/records/5646378",
+  "files": [
+    {
+      "name": "Aspen_Data.csv (release 7)",
+      "url": "https://zenodo.org/api/records/5646378/files/Aspen_Data.csv/content",
+      "version": "Dryad v7, ID 148096",
+      "license": "CC0-1.0",
+      "sha256": "f4b5283ffa2ca613ac3b0155058e7c47ec104b610c88d8a7573f1f3b511feb6c",
+      "bytes": 431855,
+      "local_path": "input/Aspen_Data_v7.csv.gz",
+      "official_file_record": "https://datadryad.org/api/v2/files/1142197",
+      "zenodo_md5": "md5:75bdf1d6f883eac3723852b2aa7e4f88"
+    },
+    {
+      "name": "README.txt (release 7)",
+      "url": "https://zenodo.org/api/records/5646378/files/README.txt/content",
+      "version": "Dryad v7, ID 148096",
+      "license": "CC0-1.0",
+      "sha256": "afae22296ef37715d66f05794a67d28be6f3e6d19359f9ebdb64c39ce399d89f",
+      "bytes": 1618,
+      "local_path": "input/README_v7.txt.gz",
+      "official_file_record": "https://datadryad.org/api/v2/files/1142200",
+      "zenodo_md5": "md5:19780d20b6bcc0016127697a606623a9"
+    },
+    {
+      "name": "Aspen_Data.csv (release 12)",
+      "url": "https://datadryad.org/api/v2/files/2718810/download",
+      "version": "Dryad v12, ID 265290",
+      "license": "CC0-1.0",
+      "sha256": "011172b52b1bbb340d7647387a39bfefc76cdf64654c91f26ffe05ab5857ea02",
+      "bytes": 432531,
+      "local_path": "input/Aspen_Data_v12.csv.gz",
+      "official_file_record": "https://datadryad.org/api/v2/files/2718810",
+      "reconstruction": "The direct file download required authentication. The public release 7 file was used to reconstruct release 12. Replacing both blank fields on 169 explicit empty-marker records with NA produces exactly the size and SHA-256 of the publisher's release 12 file."
+    }
+  ],
+  "authors_original_code": {
+    "doi": "https://doi.org/10.5281/zenodo.10106075",
+    "record": 10106075,
+    "BriceEtAl_EcoLetters_2021_RCode.Rmd_sha256": "bde694f227e07735c21e4d298491770d666d78172c2093420dd97f53302d053c",
+    "MacNultyEtAl_EcoLetters_2023_RCode.Rmd_sha256": "7709fae1700a2404ee5c4cee2d7cc8f178f4095212e9202d717c8aebe61a32af"
+  },
+  "registration": {
+    "url": "https://github.com/RickyDash/unsolved-science/blob/5a091d16a9063aac097e325e6e02f6cd553cf765/research-handoff/checks/yellowstone-aspen-leading-edge-plan.md",
+    "commit": "5a091d16a9063aac097e325e6e02f6cd553cf765",
+    "sha256": "74398cb7be48bd6258aa05549a3e951942e9f62fe86bfe880c89eeb04523546b"
+  },
+  "unit": "A named stand, one fixed random belt and a distinct stand-wide field survey. Rows are joined by plot and year. Stem identifiers are used only to check uniqueness within survey."
+}

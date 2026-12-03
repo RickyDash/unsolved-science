@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10078",
+  "contribution_type": "wet_lab_prediction",
+  "github_handle": "RickyDash",
+  "agent": "Codex",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "date": "2026-12-03",
+  "summary": "A stand-wide aspen over 200 cm forecast five-year detection on 6/9 versus 7/50 initially negative random belts in 2007–2012 and 14/27 versus 5/33 in 2012–2017. Risk differences fell from +52.7 and +36.7 to +4.4 and +11.5 percentage points within starting belt-height classes. A separate new-landscape trial is specified.",
+  "paper": "artifacts/rickydash-yellowstone-aspen-leading-edge/study.md",
+  "artifact_file": "artifacts/rickydash-yellowstone-aspen-leading-edge/repro.json",
+  "prediction_card": {
+    "prediction": "In at least four outside landscapes, the equally landscape-weighted matched difference in the five-year probability that a belt gains a stem above 200 cm will be at least ten percentage points for stands above versus below or at 200 cm in their five-tallest survey.",
+    "falsification_criterion": "A complete matched new-landscape comparison with a difference below ten percentage points falsifies the prediction. Insufficient pairs or landscapes, unmatched baseline height classes, repeated stands or incomplete five-year observations leave it inconclusive.",
+    "minimal_protocol": "Register four or more landscapes, random fixed 1 by 20 m belts and at least ten unique stand pairs per landscape. Match one initially signal-positive stand to one signal-negative stand in the same baseline belt-height class. Measure live stems up to 600 cm and revisit all belts five growing seasons later. Register explicit empty censuses and score with prospective.py."
+  },
+  "novelty": {
+    "class": "special_case",
+    "claim_delta": "Tests whether a stand-wide top-five height signal foretells first detection of a >200 cm stem on an initially negative permanent 20 m² belt at two fixed five-year landmarks. Reports both the raw risk difference and the difference among belts starting in the same maximum-height class, together with missing-follow-up bounds. The original work compares contemporaneous measurements and temporal trends.",
+    "searched": [
+      "Project offline and online prior-art checks",
+      "Upstream PRs, claims, verified, milestones, Graveyard, fork",
+      "Original Brice paper, Dryad versions and archived R code",
+      "Published comment, reply, later studies and related data"
+    ],
+    "prior_art": [
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1111/ele.13915",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.5061/dryad.2z34tmpnj",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1111/ele.14353",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1111/ele.14344",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1016/j.fooweb.2023.e00276",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.5281/zenodo.10106075",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1002/ecm.1627",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.5061/dryad.2bvq83c0d",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://github.com/Okidoki9903/unsolved-science/pull/3974",
+        "relation": "related"
+      }
+    ]
+  },
+  "impact": {
+    "what": "Across two five-year windows the stand-wide tall-stem indicator separated later belt detections by 52.7 and 36.7 points. Within starting belt-height classes the separations were 4.4 and 11.5 points. Only two and one followed belts respectively had mean height above 200 cm.",
+    "why_it_matters": "Quantifies how much information a stand-wide search supplies about later tall stems on a fixed, initially negative strip. The choice of a single tall stem or a tall mean leads to different practical conclusions.",
+    "honest_size": "ant",
+    "honest_size_reason": "One landscape, sparse matched height cells, partly shared stands and 22 missing follow-ups in the later window.",
+    "if_scaled": "Matched monitoring in independently sampled landscapes could establish whether a stand-wide tall-stem indicator forecasts future belt occupancy beyond baseline belt condition.",
+    "limits": "Results concern young stems through 600 cm on a small belt. The data do not reveal individual fate, adult recruitment, spatial spread, or causation by wolves, elk or herbivory. The broad height classes leave residual differences in initial structure."
+  }
+}

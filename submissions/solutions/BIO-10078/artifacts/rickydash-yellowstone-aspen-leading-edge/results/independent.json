@@ -1,0 +1,9 @@
+{
+  "source_rows": 18792,
+  "primary_stand_windows": 141,
+  "distinct_primary_stands": 101,
+  "primary_endpoints_observed": 119,
+  "setting_windows": 8,
+  "additional_endpoint_checks": 4,
+  "height_band_checks": 8
+}

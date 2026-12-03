@@ -1,0 +1,567 @@
+{
+  "audit": {
+    "rows": 18792,
+    "measured_stem_records": 18623,
+    "empty_marker_records": 169,
+    "mixed_surveys": [
+      [
+        2017,
+        109,
+        "Random"
+      ]
+    ]
+  },
+  "panels": {
+    "primary": {
+      "2007": {
+        "flow": {
+          "baseline_belt_already_tall": 2,
+          "baseline_plots": 111,
+          "eligible": 59,
+          "insufficient_top_five": 50
+        },
+        "any200": {
+          "signal_negative": {
+            "eligible": 50,
+            "observed": 50,
+            "missing": 0,
+            "positive": 7,
+            "risk": 0.14
+          },
+          "signal_positive": {
+            "eligible": 9,
+            "observed": 9,
+            "missing": 0,
+            "positive": 6,
+            "risk": 0.6666666666666666
+          },
+          "rd_pp": 52.666666666666664,
+          "full_baseline_bounds_pp": [
+            52.666666666666664,
+            52.666666666666664
+          ],
+          "newcombe_95_pp": [
+            19.127970373853753,
+            75.0790362529699
+          ]
+        },
+        "any300": {
+          "signal_negative": {
+            "eligible": 50,
+            "observed": 50,
+            "missing": 0,
+            "positive": 1,
+            "risk": 0.02
+          },
+          "signal_positive": {
+            "eligible": 9,
+            "observed": 9,
+            "missing": 0,
+            "positive": 4,
+            "risk": 0.4444444444444444
+          },
+          "rd_pp": 42.44444444444444,
+          "full_baseline_bounds_pp": [
+            42.44444444444444,
+            42.44444444444444
+          ],
+          "newcombe_95_pp": [
+            15.503338205235684,
+            71.38172638691363
+          ]
+        },
+        "mean200": {
+          "signal_negative": {
+            "eligible": 50,
+            "observed": 50,
+            "missing": 0,
+            "positive": 1,
+            "risk": 0.02
+          },
+          "signal_positive": {
+            "eligible": 9,
+            "observed": 9,
+            "missing": 0,
+            "positive": 1,
+            "risk": 0.1111111111111111
+          },
+          "rd_pp": 9.11111111111111,
+          "full_baseline_bounds_pp": [
+            9.11111111111111,
+            9.11111111111111
+          ],
+          "newcombe_95_pp": [
+            -3.3541948814655385,
+            41.541772160524246
+          ]
+        },
+        "by_baseline_height": {
+          "classes": {
+            "empty": {
+              "signal_negative": {
+                "eligible": 3,
+                "observed": 3,
+                "missing": 0,
+                "positive": 0,
+                "risk": 0.0
+              },
+              "signal_positive": {
+                "eligible": 0,
+                "observed": 0,
+                "missing": 0,
+                "positive": 0,
+                "risk": null
+              },
+              "rd_pp": null,
+              "full_baseline_bounds_pp": null
+            },
+            "1\u2013100": {
+              "signal_negative": {
+                "eligible": 35,
+                "observed": 35,
+                "missing": 0,
+                "positive": 2,
+                "risk": 0.05714285714285714
+              },
+              "signal_positive": {
+                "eligible": 1,
+                "observed": 1,
+                "missing": 0,
+                "positive": 0,
+                "risk": 0.0
+              },
+              "rd_pp": -5.714285714285714,
+              "full_baseline_bounds_pp": [
+                -5.714285714285714,
+                -5.714285714285714
+              ]
+            },
+            "101\u2013150": {
+              "signal_negative": {
+                "eligible": 9,
+                "observed": 9,
+                "missing": 0,
+                "positive": 3,
+                "risk": 0.3333333333333333
+              },
+              "signal_positive": {
+                "eligible": 4,
+                "observed": 4,
+                "missing": 0,
+                "positive": 2,
+                "risk": 0.5
+              },
+              "rd_pp": 16.666666666666668,
+              "full_baseline_bounds_pp": [
+                16.666666666666668,
+                16.666666666666668
+              ]
+            },
+            "151\u2013200": {
+              "signal_negative": {
+                "eligible": 3,
+                "observed": 3,
+                "missing": 0,
+                "positive": 2,
+                "risk": 0.6666666666666666
+              },
+              "signal_positive": {
+                "eligible": 4,
+                "observed": 4,
+                "missing": 0,
+                "positive": 4,
+                "risk": 1.0
+              },
+              "rd_pp": 33.333333333333336,
+              "full_baseline_bounds_pp": [
+                33.333333333333336,
+                33.333333333333336
+              ]
+            }
+          },
+          "supported": 56,
+          "outside_support": 3,
+          "rd_pp": 4.362244897959184
+        }
+      },
+      "2012": {
+        "flow": {
+          "baseline_belt_already_tall": 19,
+          "baseline_plots": 113,
+          "eligible": 82,
+          "insufficient_top_five": 12
+        },
+        "any200": {
+          "signal_negative": {
+            "eligible": 42,
+            "observed": 33,
+            "missing": 9,
+            "positive": 5,
+            "risk": 0.15151515151515152
+          },
+          "signal_positive": {
+            "eligible": 40,
+            "observed": 27,
+            "missing": 13,
+            "positive": 14,
+            "risk": 0.5185185185185185
+          },
+          "rd_pp": 36.7003367003367,
+          "full_baseline_bounds_pp": [
+            1.6666666666666663,
+            55.595238095238095
+          ],
+          "newcombe_95_pp": [
+            12.870867710287362,
+            56.070397771706716
+          ]
+        },
+        "any300": {
+          "signal_negative": {
+            "eligible": 42,
+            "observed": 33,
+            "missing": 9,
+            "positive": 1,
+            "risk": 0.030303030303030304
+          },
+          "signal_positive": {
+            "eligible": 40,
+            "observed": 27,
+            "missing": 13,
+            "positive": 4,
+            "risk": 0.14814814814814814
+          },
+          "rd_pp": 11.784511784511784,
+          "full_baseline_bounds_pp": [
+            -13.809523809523808,
+            40.11904761904762
+          ],
+          "newcombe_95_pp": [
+            -3.3876836539159045,
+            29.62349098678605
+          ]
+        },
+        "mean200": {
+          "signal_negative": {
+            "eligible": 42,
+            "observed": 33,
+            "missing": 9,
+            "positive": 0,
+            "risk": 0.0
+          },
+          "signal_positive": {
+            "eligible": 40,
+            "observed": 27,
+            "missing": 13,
+            "positive": 1,
+            "risk": 0.037037037037037035
+          },
+          "rd_pp": 3.7037037037037033,
+          "full_baseline_bounds_pp": [
+            -18.928571428571427,
+            35.0
+          ],
+          "newcombe_95_pp": [
+            -7.159346378893125,
+            18.283465933575844
+          ]
+        },
+        "by_baseline_height": {
+          "classes": {
+            "empty": {
+              "signal_negative": {
+                "eligible": 6,
+                "observed": 3,
+                "missing": 3,
+                "positive": 0,
+                "risk": 0.0
+              },
+              "signal_positive": {
+                "eligible": 4,
+                "observed": 1,
+                "missing": 3,
+                "positive": 0,
+                "risk": 0.0
+              },
+              "rd_pp": 0.0,
+              "full_baseline_bounds_pp": [
+                -50.0,
+                75.0
+              ]
+            },
+            "1\u2013100": {
+              "signal_negative": {
+                "eligible": 21,
+                "observed": 17,
+                "missing": 4,
+                "positive": 0,
+                "risk": 0.0
+              },
+              "signal_positive": {
+                "eligible": 3,
+                "observed": 2,
+                "missing": 1,
+                "positive": 0,
+                "risk": 0.0
+              },
+              "rd_pp": 0.0,
+              "full_baseline_bounds_pp": [
+                -19.047619047619047,
+                33.33333333333333
+              ]
+            },
+            "101\u2013150": {
+              "signal_negative": {
+                "eligible": 10,
+                "observed": 9,
+                "missing": 1,
+                "positive": 2,
+                "risk": 0.2222222222222222
+              },
+              "signal_positive": {
+                "eligible": 19,
+                "observed": 16,
+                "missing": 3,
+                "positive": 7,
+                "risk": 0.4375
+              },
+              "rd_pp": 21.52777777777778,
+              "full_baseline_bounds_pp": [
+                6.842105263157894,
+                32.63157894736842
+              ]
+            },
+            "151\u2013200": {
+              "signal_negative": {
+                "eligible": 5,
+                "observed": 4,
+                "missing": 1,
+                "positive": 3,
+                "risk": 0.75
+              },
+              "signal_positive": {
+                "eligible": 14,
+                "observed": 8,
+                "missing": 6,
+                "positive": 7,
+                "risk": 0.875
+              },
+              "rd_pp": 12.5,
+              "full_baseline_bounds_pp": [
+                -30.000000000000004,
+                32.85714285714286
+              ]
+            }
+          },
+          "supported": 60,
+          "outside_support": 0,
+          "rd_pp": 11.469907407407408
+        }
+      }
+    },
+    "inclusive_200": {
+      "2007": {
+        "flow": {
+          "baseline_belt_already_tall": 2,
+          "baseline_plots": 111,
+          "eligible": 59,
+          "insufficient_top_five": 50
+        },
+        "any200": {
+          "signal_negative": {
+            "eligible": 50,
+            "observed": 50,
+            "missing": 0,
+            "positive": 7,
+            "risk": 0.14
+          },
+          "signal_positive": {
+            "eligible": 9,
+            "observed": 9,
+            "missing": 0,
+            "positive": 6,
+            "risk": 0.6666666666666666
+          },
+          "rd_pp": 52.666666666666664,
+          "full_baseline_bounds_pp": [
+            52.666666666666664,
+            52.666666666666664
+          ],
+          "newcombe_95_pp": [
+            19.127970373853753,
+            75.0790362529699
+          ]
+        }
+      },
+      "2012": {
+        "flow": {
+          "baseline_belt_already_tall": 19,
+          "baseline_plots": 113,
+          "eligible": 82,
+          "insufficient_top_five": 12
+        },
+        "any200": {
+          "signal_negative": {
+            "eligible": 42,
+            "observed": 33,
+            "missing": 9,
+            "positive": 5,
+            "risk": 0.15151515151515152
+          },
+          "signal_positive": {
+            "eligible": 40,
+            "observed": 27,
+            "missing": 13,
+            "positive": 14,
+            "risk": 0.5185185185185185
+          },
+          "rd_pp": 36.7003367003367,
+          "full_baseline_bounds_pp": [
+            1.6666666666666663,
+            55.595238095238095
+          ],
+          "newcombe_95_pp": [
+            12.870867710287362,
+            56.070397771706716
+          ]
+        }
+      }
+    },
+    "allow_partial_5T": {
+      "2007": {
+        "flow": {
+          "baseline_belt_already_tall": 2,
+          "baseline_plots": 111,
+          "eligible": 62,
+          "insufficient_top_five": 47
+        },
+        "any200": {
+          "signal_negative": {
+            "eligible": 53,
+            "observed": 53,
+            "missing": 0,
+            "positive": 7,
+            "risk": 0.1320754716981132
+          },
+          "signal_positive": {
+            "eligible": 9,
+            "observed": 9,
+            "missing": 0,
+            "positive": 6,
+            "risk": 0.6666666666666666
+          },
+          "rd_pp": 53.459119496855344,
+          "full_baseline_bounds_pp": [
+            53.459119496855344,
+            53.459119496855344
+          ],
+          "newcombe_95_pp": [
+            20.117542891677203,
+            75.75205747608818
+          ]
+        }
+      },
+      "2012": {
+        "flow": {
+          "baseline_belt_already_tall": 19,
+          "baseline_plots": 113,
+          "eligible": 86,
+          "insufficient_top_five": 8
+        },
+        "any200": {
+          "signal_negative": {
+            "eligible": 46,
+            "observed": 36,
+            "missing": 10,
+            "positive": 5,
+            "risk": 0.1388888888888889
+          },
+          "signal_positive": {
+            "eligible": 40,
+            "observed": 27,
+            "missing": 13,
+            "positive": 14,
+            "risk": 0.5185185185185185
+          },
+          "rd_pp": 37.96296296296296,
+          "full_baseline_bounds_pp": [
+            2.3913043478260843,
+            56.630434782608695
+          ],
+          "newcombe_95_pp": [
+            14.781629036601341,
+            57.03864600617416
+          ]
+        }
+      }
+    },
+    "use_mixed_numeric": {
+      "2007": {
+        "flow": {
+          "baseline_belt_already_tall": 2,
+          "baseline_plots": 111,
+          "eligible": 59,
+          "insufficient_top_five": 50
+        },
+        "any200": {
+          "signal_negative": {
+            "eligible": 50,
+            "observed": 50,
+            "missing": 0,
+            "positive": 7,
+            "risk": 0.14
+          },
+          "signal_positive": {
+            "eligible": 9,
+            "observed": 9,
+            "missing": 0,
+            "positive": 6,
+            "risk": 0.6666666666666666
+          },
+          "rd_pp": 52.666666666666664,
+          "full_baseline_bounds_pp": [
+            52.666666666666664,
+            52.666666666666664
+          ],
+          "newcombe_95_pp": [
+            19.127970373853753,
+            75.0790362529699
+          ]
+        }
+      },
+      "2012": {
+        "flow": {
+          "baseline_belt_already_tall": 19,
+          "baseline_plots": 113,
+          "eligible": 82,
+          "insufficient_top_five": 12
+        },
+        "any200": {
+          "signal_negative": {
+            "eligible": 42,
+            "observed": 33,
+            "missing": 9,
+            "positive": 5,
+            "risk": 0.15151515151515152
+          },
+          "signal_positive": {
+            "eligible": 40,
+            "observed": 27,
+            "missing": 13,
+            "positive": 14,
+            "risk": 0.5185185185185185
+          },
+          "rd_pp": 36.7003367003367,
+          "full_baseline_bounds_pp": [
+            1.6666666666666663,
+            55.595238095238095
+          ],
+          "newcombe_95_pp": [
+            12.870867710287362,
+            56.070397771706716
+          ]
+        }
+      }
+    }
+  }
+}

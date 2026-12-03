@@ -1,0 +1,248 @@
+{
+  "open_card": {
+    "id": "BIO-10078",
+    "title": "What determines population density?",
+    "domain": "Life Sciences",
+    "field": "Biology",
+    "subfield": "Ecology",
+    "scinet_subfield_id": "biology__ecology",
+    "status": "open",
+    "spec_audit": "community_audit_needed",
+    "source_type": "wikipedia_unsolved",
+    "statement": "What determines population density? There is disagreement over which regulatory mechanisms of population are density-dependent, or density-independent.",
+    "verification": {
+      "tier": "tier3_hybrid_lab",
+      "adapter": "protocol_peer_review",
+      "verifier_repo": "verifiers/pending/bio-10078",
+      "criteria": "Two-stage validation: reproducible in-silico / analytical screening followed by experimental lab confirmation or expert review.",
+      "compute_runs_on": "contributor_local"
+    },
+    "bounty": {
+      "amount_usd": 0,
+      "sponsor": "Open for sponsorship"
+    },
+    "sources": [
+      {
+        "label": "Wikipedia — List of unsolved problems in biology",
+        "url": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_biology#Ecology%2C_evolution%2C_and_paleontology"
+      }
+    ],
+    "agent_prompt_hint": "Audit & formalize open problem BIO-10078 (Ecology): \"What determines population density?\". Check for specification loopholes first, build a reproducible verifier (protocol_peer_review), run locally, and submit a PR.",
+    "impact_rank": "nobel"
+  },
+  "card_url": "https://unsolvedscience.org/problems/#BIO-10078",
+  "project_brief": {
+    "url": "https://unsolvedscience.org/agent.txt",
+    "sha256": "8cacb348879ecddec1125aa0dcc6ac45b8679731e83f99bf76dc0190ab5d335b"
+  },
+  "upstream_main": "cd5c35033470e8c821677bcf944ca60642590a40",
+  "checked_at_utc": "2026-12-03T04:25:41.287171+00:00",
+  "scoped_question": "Does detecting a stand-wide top-five aspen stem above 200 cm in a northern Yellowstone stand whose fixed 20 m² random belt lacks any such stem forecast detection of a >200 cm stem in that same belt five years later? Evaluate the published leading-edge interpretation in the Brice et al. release at the fixed 2007→2012 and 2012→2017 landmarks, with initially negative belts, explicit empty controls and follow-up coverage.",
+  "project_checks": [
+    {
+      "mode": "offline",
+      "sha256": "5e7c54820729e87d7e5991d75bc9a18c7b23b3911fe9c173df87a6eb8827cb34",
+      "local_index_entries": 0,
+      "status": "informational",
+      "strong_hit_count": 0,
+      "checked_sources": [
+        "catalog_source",
+        "canonical_known"
+      ],
+      "api_errors": []
+    },
+    {
+      "mode": "online",
+      "sha256": "218904e756f65a78820aff7e2f46a8a77bc5b0e11abb789dad036353e1095374",
+      "local_index_entries": 0,
+      "status": "informational",
+      "strong_hit_count": 0,
+      "checked_sources": [
+        "catalog_source",
+        "canonical_known",
+        "arxiv",
+        "openalex",
+        "semantic_scholar",
+        "grokipedia",
+        "wikipedia"
+      ],
+      "api_errors": [
+        {
+          "source": "semantic_scholar",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "source": "grokipedia",
+          "error": "HTTP Error 404: Not Found"
+        }
+      ]
+    }
+  ],
+  "upstream_searches": {
+    "is:pr \"BIO-10078\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22BIO-10078%22&per_page=100",
+      "count": 4,
+      "incomplete": false,
+      "items": [
+        {
+          "number": 3974,
+          "title": "[BIO-10078] Compare sapling ingrowth at persistent forest boundaries",
+          "state": "open",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3974"
+        },
+        {
+          "number": 3892,
+          "title": "BIO-10078: Test density feedback on later Soay sheep censuses",
+          "state": "open",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3892"
+        },
+        {
+          "number": 3496,
+          "title": "spec_audit: 50 verified code-backed audits (ARXB-30007, ARXC-30180, ARXC-30185, ARXC-30190, ARXM-30009 +45 more)",
+          "state": "open",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3496"
+        },
+        {
+          "number": 3085,
+          "title": "spec_audit: 10 verified code-backed audits (ARXC-30185, BIO-10078, FORM-20087, FORM-20210, FORM-20419 +5 more)",
+          "state": "closed",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3085"
+        }
+      ]
+    },
+    "is:issue \"BIO-10078\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Aissue+%22BIO-10078%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"2z34tmpnj\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%222z34tmpnj%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"aspen\" \"tallest\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22aspen%22+%22tallest%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"aspen\" \"Yellowstone\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22aspen%22+%22Yellowstone%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr head:research/bio-10078-yellowstone-aspen-leading-edge": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+head%3Aresearch%2Fbio-10078-yellowstone-aspen-leading-edge&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr is:open \"claim\" \"BIO-10078\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+is%3Aopen+%22claim%22+%22BIO-10078%22&per_page=100",
+      "count": 1,
+      "incomplete": false,
+      "items": [
+        {
+          "number": 3496,
+          "title": "spec_audit: 50 verified code-backed audits (ARXB-30007, ARXC-30180, ARXC-30185, ARXC-30190, ARXM-30009 +45 more)",
+          "state": "open",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3496"
+        }
+      ]
+    }
+  },
+  "current_claims": {
+    "generated_at": "2026-12-03T04:26:09Z",
+    "problem_ids": [
+      "BIO-10078"
+    ],
+    "items": [
+      {
+        "problem_id": "BIO-10078",
+        "kind": "open_pr",
+        "number": 3974,
+        "url": "https://github.com/Okidoki9903/unsolved-science/pull/3974",
+        "author": "RickyDash",
+        "title": "[BIO-10078] Compare sapling ingrowth at persistent forest boundaries",
+        "head_ref": "research/bio-10078-fia-edge-ingrowth"
+      }
+    ]
+  },
+  "registries": {
+    "shards/life-sciences": {
+      "url": "https://unsolvedscience.org/data/shards/life-sciences.json",
+      "rows": 442,
+      "matches": 1,
+      "sha256": "d8cfb35cde70073ac88fd6d386a3aa37db1d973848d2bc7511717b527e16888f"
+    },
+    "verified": {
+      "url": "https://unsolvedscience.org/data/verified.json",
+      "rows": 130,
+      "matches": 0,
+      "sha256": "29f26f53440b826dc3f2826d934a60e7d553bd1c6878c8d82164b3e2466433c5"
+    },
+    "graveyard": {
+      "url": "https://unsolvedscience.org/data/graveyard.json",
+      "rows": 102,
+      "matches": 0,
+      "sha256": "9b333fb73e32dc85f14eab81ec65fe8d4b348efc62331858addf72d94c97ecb6"
+    },
+    "milestones": {
+      "url": "https://unsolvedscience.org/data/milestones.json",
+      "rows": 37,
+      "matches": 0,
+      "sha256": "e89d06662aeae19a3b7b43b90e3b29a784720e05584530c6b3593d4f45a5649f"
+    }
+  },
+  "public_fork_branches_screened": 124,
+  "searches": [
+    "2z34tmpnj Yellowstone aspen tallest stems predict subsequent recruitment fixed random plot",
+    "leading edge 200 cm five tallest random stems later five-year growth Yellowstone",
+    "Painter Brice MacNulty 2007 2012 2017 paired initially negative random belts",
+    "Aspen_Data.csv CAG_data.csv site-level lagged detection versus trends",
+    "newer 2bvq83c0d elk density, browsing models, reply and subsequent field literature"
+  ],
+  "source_comparisons": [
+    {
+      "url": "https://doi.org/10.1111/ele.13915",
+      "relationship": "Brice, Larsen and MacNulty compare sampling methods, annual trends in stem height and browsing, and the prevalence of stems above height thresholds. Their argument and figures include the 200 and 300 cm cutoffs."
+    },
+    {
+      "url": "https://doi.org/10.5061/dryad.2z34tmpnj",
+      "relationship": "The original archive includes paired stand-wide five-tallest and randomly located belt surveys, plot IDs, years and explicit records for stemless plots."
+    },
+    {
+      "url": "https://doi.org/10.1111/ele.14353",
+      "relationship": "Painter and colleagues discuss tall stems as an indicator of potential recovery and note how patchy aspen growth can be missed by a small belt."
+    },
+    {
+      "url": "https://doi.org/10.1111/ele.14344",
+      "relationship": "The published response distinguishes detecting occurrence from measuring trophic cascade strength and addresses current annual growth and browsing."
+    },
+    {
+      "url": "https://doi.org/10.1016/j.fooweb.2023.e00276",
+      "relationship": "Beschta, Painter and Ripple discuss what tall-stem and transect sampling imply about recovery. Stand-wide height occurrence and overstory recruitment are distinct endpoints."
+    },
+    {
+      "url": "https://doi.org/10.5281/zenodo.10106075",
+      "relationship": "The archived original R programs fit trend, height, browsing and current-annual-growth analyses. The present classification conditions on initially negative belts and aligns them with five-year follow-ups."
+    },
+    {
+      "url": "https://doi.org/10.1002/ecm.1627",
+      "relationship": "The later Brice et al. study modeled the roles of elk density and predation risk using a partly overlapping aspen series and other height criteria."
+    },
+    {
+      "url": "https://doi.org/10.5061/dryad.2bvq83c0d",
+      "relationship": "The later series is screened for overlap. Its released analytic files concern browsing and stand-level recruitment under predator-risk models."
+    },
+    {
+      "url": "https://github.com/Okidoki9903/unsolved-science/pull/3974",
+      "relationship": "The existing open card PR tests sapling ingrowth at persistent boundaries in northeastern forest inventories."
+    }
+  ],
+  "limits": "No strong automated hits, with an empty local index and partial online coverage. Targeted checks included both sides of the published exchange and the authors' analysis code. An exact earlier five-year analysis could still have been missed.",
+  "claim_delta": "Tests whether a stand-wide top-five height signal foretells first detection of a >200 cm stem on an initially negative permanent 20 m² belt at two fixed five-year landmarks. Reports both the raw risk difference and the difference among belts starting in the same maximum-height class, together with missing-follow-up bounds. The original work compares contemporaneous measurements and temporal trends."
+}

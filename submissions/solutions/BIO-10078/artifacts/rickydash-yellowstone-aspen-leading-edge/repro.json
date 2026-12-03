@@ -1,0 +1,707 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10078",
+  "title": "Stand-wide tall aspen and five-year detection on fixed belts",
+  "entrypoint": {
+    "script": "analyze.py",
+    "command": "python analyze.py input/Aspen_Data_v12.csv.gz /tmp/aspen-leading-edge"
+  },
+  "environment": {
+    "python": "3.12.14",
+    "requirements": "requirements.txt",
+    "hardware": "CPU. Python standard library, NumPy 2.3.5 and SQLite for an independent reader and stand-year join."
+  },
+  "random_seed": 0,
+  "deterministic_notes": "Fixed five-year comparisons and explicit inclusion criteria. Directly enumerated missing-outcome bounds. Complete replay is deterministic.",
+  "datasets": [
+    {
+      "name": "Aspen_Data.csv (release 7)",
+      "version": "Dryad v7, ID 148096",
+      "url": "https://zenodo.org/api/records/5646378/files/Aspen_Data.csv/content",
+      "sha256": "f4b5283ffa2ca613ac3b0155058e7c47ec104b610c88d8a7573f1f3b511feb6c",
+      "license": "CC0-1.0"
+    },
+    {
+      "name": "README.txt (release 7)",
+      "version": "Dryad v7, ID 148096",
+      "url": "https://zenodo.org/api/records/5646378/files/README.txt/content",
+      "sha256": "afae22296ef37715d66f05794a67d28be6f3e6d19359f9ebdb64c39ce399d89f",
+      "license": "CC0-1.0"
+    },
+    {
+      "name": "Aspen_Data.csv (release 12)",
+      "version": "Dryad v12, ID 265290",
+      "url": "https://datadryad.org/api/v2/files/2718810/download",
+      "sha256": "011172b52b1bbb340d7647387a39bfefc76cdf64654c91f26ffe05ab5857ea02",
+      "license": "CC0-1.0"
+    }
+  ],
+  "files": [
+    {
+      "path": "analyze.py",
+      "sha256": "d9b07887aa46d693a2610196cf4b6b7d3317b7e39bc377159544108f5aff2d1f"
+    },
+    {
+      "path": "check_prospective.py",
+      "sha256": "533fa7f2b1a9f7fcdb6f663cbf32f6f04eaf77cbdde4d0da76bdbf139ae4748c"
+    },
+    {
+      "path": "independent.py",
+      "sha256": "8990fdf019ec4f982cfdec635a9cba5e2274098e671ed22d2b1fe260c9e85692"
+    },
+    {
+      "path": "input/Aspen_Data_v12.csv.gz",
+      "sha256": "f6e9a102c66a93031eb53c2fe1ae68bd1c9022320f54745260fbd2f8694f08db"
+    },
+    {
+      "path": "input/Aspen_Data_v7.csv.gz",
+      "sha256": "3dec4076e14c30d1771b047f0df12d1a89a5aeb0ccecad6a3d2c13e158f2516d"
+    },
+    {
+      "path": "input/README_v7.txt.gz",
+      "sha256": "96593dd4ecfda7b8c9ced9d4f725c0e4bc91941aabb3e106d0d76bd74d7cd33a"
+    },
+    {
+      "path": "prior-art.json",
+      "sha256": "df8fd0357fa7aa92696387b3509187261f49f8003a6394a08cb1ed7ebc7f3f59"
+    },
+    {
+      "path": "prospective.py",
+      "sha256": "120fddc0864e7233468ed9008c7cf227ae1c818f0d21060e6aa04a36d97f45f3"
+    },
+    {
+      "path": "protocol.md",
+      "sha256": "74398cb7be48bd6258aa05549a3e951942e9f62fe86bfe880c89eeb04523546b"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "7bd6b8946940b79948c548c8048e545684b91c8edc9444d8dfc0c8f76a97c0a7"
+    },
+    {
+      "path": "results/forecasts.json",
+      "sha256": "825261105f65109cd649e6fb973aeb01053c1aebf61c41f91bcb7c7d36f5dc44"
+    },
+    {
+      "path": "results/independent.json",
+      "sha256": "22b57ee8f08b5560c56c6d6c0bed75d9e1a442131d77a4d2596b2b4b58f6a1cd"
+    },
+    {
+      "path": "results/stand-windows.csv",
+      "sha256": "9d9f29ea0beb7d583ed993e479c465f448f035b8233d4c3fdc7b6fa97e4624a4"
+    },
+    {
+      "path": "sources.json",
+      "sha256": "04fe43041d37c41b43aea5ad837e92435b4fb032cf38f5ce90a7d1f5da2cd921"
+    },
+    {
+      "path": "study.md",
+      "sha256": "908f235f0e1344a7b169aa147f88f20faca3b7c4d5321dc5549d034ea1e60b91"
+    },
+    {
+      "path": "verify_sources.py",
+      "sha256": "10bfbd599852c0c65cf44df67f69eaf398c476c214de03963e96bc1949535d13"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "rows",
+      "value": 18792,
+      "tolerance": 0,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "measured_stem_records",
+      "value": 18623,
+      "tolerance": 0,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "empty_marker_records",
+      "value": 169,
+      "tolerance": 0,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "primary 2007 eligible",
+      "value": 59,
+      "tolerance": 0,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "primary 2007 baseline_plots",
+      "value": 111,
+      "tolerance": 0,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "primary 2007 signal_negative observed",
+      "value": 50,
+      "tolerance": 0,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "primary 2007 signal_negative positive",
+      "value": 7,
+      "tolerance": 0,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "primary 2007 signal_negative missing",
+      "value": 0,
+      "tolerance": 0,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "primary 2007 signal_positive observed",
+      "value": 9,
+      "tolerance": 0,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "primary 2007 signal_positive positive",
+      "value": 6,
+      "tolerance": 0,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "primary 2007 signal_positive missing",
+      "value": 0,
+      "tolerance": 0,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "primary 2007 any >200 risk difference pp",
+      "value": 52.666666666666664,
+      "tolerance": 1e-09,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "primary 2007 interval endpoint 1",
+      "value": 19.127970373853753,
+      "tolerance": 1e-09,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "primary 2007 full roster bound 1",
+      "value": 52.666666666666664,
+      "tolerance": 1e-09,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "primary 2007 interval endpoint 2",
+      "value": 75.0790362529699,
+      "tolerance": 1e-09,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "primary 2007 full roster bound 2",
+      "value": 52.666666666666664,
+      "tolerance": 1e-09,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "primary 2007 any300 difference",
+      "value": 42.44444444444444,
+      "tolerance": 1e-09,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "primary 2007 mean200 difference",
+      "value": 9.11111111111111,
+      "tolerance": 1e-09,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "primary 2007 height-stratified rd_pp",
+      "value": 4.362244897959184,
+      "tolerance": 1e-09,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "primary 2007 height-stratified supported",
+      "value": 56,
+      "tolerance": 0,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "primary 2007 height-stratified outside_support",
+      "value": 3,
+      "tolerance": 0,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "primary 2012 eligible",
+      "value": 82,
+      "tolerance": 0,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "primary 2012 baseline_plots",
+      "value": 113,
+      "tolerance": 0,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "primary 2012 signal_negative observed",
+      "value": 33,
+      "tolerance": 0,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "primary 2012 signal_negative positive",
+      "value": 5,
+      "tolerance": 0,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "primary 2012 signal_negative missing",
+      "value": 9,
+      "tolerance": 0,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "primary 2012 signal_positive observed",
+      "value": 27,
+      "tolerance": 0,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "primary 2012 signal_positive positive",
+      "value": 14,
+      "tolerance": 0,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "primary 2012 signal_positive missing",
+      "value": 13,
+      "tolerance": 0,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "primary 2012 any >200 risk difference pp",
+      "value": 36.7003367003367,
+      "tolerance": 1e-09,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "primary 2012 interval endpoint 1",
+      "value": 12.870867710287362,
+      "tolerance": 1e-09,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "primary 2012 full roster bound 1",
+      "value": 1.6666666666666663,
+      "tolerance": 1e-09,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "primary 2012 interval endpoint 2",
+      "value": 56.070397771706716,
+      "tolerance": 1e-09,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "primary 2012 full roster bound 2",
+      "value": 55.595238095238095,
+      "tolerance": 1e-09,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "primary 2012 any300 difference",
+      "value": 11.784511784511784,
+      "tolerance": 1e-09,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "primary 2012 mean200 difference",
+      "value": 3.7037037037037033,
+      "tolerance": 1e-09,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "primary 2012 height-stratified rd_pp",
+      "value": 11.469907407407408,
+      "tolerance": 1e-09,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "primary 2012 height-stratified supported",
+      "value": 60,
+      "tolerance": 0,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "primary 2012 height-stratified outside_support",
+      "value": 0,
+      "tolerance": 0,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "inclusive_200 2007 eligible",
+      "value": 59,
+      "tolerance": 0,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "inclusive_200 2007 baseline_plots",
+      "value": 111,
+      "tolerance": 0,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "inclusive_200 2007 signal_negative observed",
+      "value": 50,
+      "tolerance": 0,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "inclusive_200 2007 signal_negative positive",
+      "value": 7,
+      "tolerance": 0,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "inclusive_200 2007 signal_negative missing",
+      "value": 0,
+      "tolerance": 0,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "inclusive_200 2007 signal_positive observed",
+      "value": 9,
+      "tolerance": 0,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "inclusive_200 2007 signal_positive positive",
+      "value": 6,
+      "tolerance": 0,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "inclusive_200 2007 signal_positive missing",
+      "value": 0,
+      "tolerance": 0,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "inclusive_200 2007 any >200 risk difference pp",
+      "value": 52.666666666666664,
+      "tolerance": 1e-09,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "inclusive_200 2012 eligible",
+      "value": 82,
+      "tolerance": 0,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "inclusive_200 2012 baseline_plots",
+      "value": 113,
+      "tolerance": 0,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "inclusive_200 2012 signal_negative observed",
+      "value": 33,
+      "tolerance": 0,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "inclusive_200 2012 signal_negative positive",
+      "value": 5,
+      "tolerance": 0,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "inclusive_200 2012 signal_negative missing",
+      "value": 9,
+      "tolerance": 0,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "inclusive_200 2012 signal_positive observed",
+      "value": 27,
+      "tolerance": 0,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "inclusive_200 2012 signal_positive positive",
+      "value": 14,
+      "tolerance": 0,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "inclusive_200 2012 signal_positive missing",
+      "value": 13,
+      "tolerance": 0,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "inclusive_200 2012 any >200 risk difference pp",
+      "value": 36.7003367003367,
+      "tolerance": 1e-09,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "allow_partial_5T 2007 eligible",
+      "value": 62,
+      "tolerance": 0,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "allow_partial_5T 2007 baseline_plots",
+      "value": 111,
+      "tolerance": 0,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "allow_partial_5T 2007 signal_negative observed",
+      "value": 53,
+      "tolerance": 0,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "allow_partial_5T 2007 signal_negative positive",
+      "value": 7,
+      "tolerance": 0,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "allow_partial_5T 2007 signal_negative missing",
+      "value": 0,
+      "tolerance": 0,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "allow_partial_5T 2007 signal_positive observed",
+      "value": 9,
+      "tolerance": 0,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "allow_partial_5T 2007 signal_positive positive",
+      "value": 6,
+      "tolerance": 0,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "allow_partial_5T 2007 signal_positive missing",
+      "value": 0,
+      "tolerance": 0,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "allow_partial_5T 2007 any >200 risk difference pp",
+      "value": 53.459119496855344,
+      "tolerance": 1e-09,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "allow_partial_5T 2012 eligible",
+      "value": 86,
+      "tolerance": 0,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "allow_partial_5T 2012 baseline_plots",
+      "value": 113,
+      "tolerance": 0,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "allow_partial_5T 2012 signal_negative observed",
+      "value": 36,
+      "tolerance": 0,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "allow_partial_5T 2012 signal_negative positive",
+      "value": 5,
+      "tolerance": 0,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "allow_partial_5T 2012 signal_negative missing",
+      "value": 10,
+      "tolerance": 0,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "allow_partial_5T 2012 signal_positive observed",
+      "value": 27,
+      "tolerance": 0,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "allow_partial_5T 2012 signal_positive positive",
+      "value": 14,
+      "tolerance": 0,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "allow_partial_5T 2012 signal_positive missing",
+      "value": 13,
+      "tolerance": 0,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "allow_partial_5T 2012 any >200 risk difference pp",
+      "value": 37.96296296296296,
+      "tolerance": 1e-09,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "use_mixed_numeric 2007 eligible",
+      "value": 59,
+      "tolerance": 0,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "use_mixed_numeric 2007 baseline_plots",
+      "value": 111,
+      "tolerance": 0,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "use_mixed_numeric 2007 signal_negative observed",
+      "value": 50,
+      "tolerance": 0,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "use_mixed_numeric 2007 signal_negative positive",
+      "value": 7,
+      "tolerance": 0,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "use_mixed_numeric 2007 signal_negative missing",
+      "value": 0,
+      "tolerance": 0,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "use_mixed_numeric 2007 signal_positive observed",
+      "value": 9,
+      "tolerance": 0,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "use_mixed_numeric 2007 signal_positive positive",
+      "value": 6,
+      "tolerance": 0,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "use_mixed_numeric 2007 signal_positive missing",
+      "value": 0,
+      "tolerance": 0,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "use_mixed_numeric 2007 any >200 risk difference pp",
+      "value": 52.666666666666664,
+      "tolerance": 1e-09,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "use_mixed_numeric 2012 eligible",
+      "value": 82,
+      "tolerance": 0,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "use_mixed_numeric 2012 baseline_plots",
+      "value": 113,
+      "tolerance": 0,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "use_mixed_numeric 2012 signal_negative observed",
+      "value": 33,
+      "tolerance": 0,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "use_mixed_numeric 2012 signal_negative positive",
+      "value": 5,
+      "tolerance": 0,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "use_mixed_numeric 2012 signal_negative missing",
+      "value": 9,
+      "tolerance": 0,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "use_mixed_numeric 2012 signal_positive observed",
+      "value": 27,
+      "tolerance": 0,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "use_mixed_numeric 2012 signal_positive positive",
+      "value": 14,
+      "tolerance": 0,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "use_mixed_numeric 2012 signal_positive missing",
+      "value": 13,
+      "tolerance": 0,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "use_mixed_numeric 2012 any >200 risk difference pp",
+      "value": 36.7003367003367,
+      "tolerance": 1e-09,
+      "output_file": "results/forecasts.json"
+    },
+    {
+      "metric": "source_rows",
+      "value": 18792,
+      "tolerance": 0,
+      "output_file": "results/independent.json"
+    },
+    {
+      "metric": "primary_stand_windows",
+      "value": 141,
+      "tolerance": 0,
+      "output_file": "results/independent.json"
+    },
+    {
+      "metric": "distinct_primary_stands",
+      "value": 101,
+      "tolerance": 0,
+      "output_file": "results/independent.json"
+    },
+    {
+      "metric": "primary_endpoints_observed",
+      "value": 119,
+      "tolerance": 0,
+      "output_file": "results/independent.json"
+    },
+    {
+      "metric": "setting_windows",
+      "value": 8,
+      "tolerance": 0,
+      "output_file": "results/independent.json"
+    },
+    {
+      "metric": "additional_endpoint_checks",
+      "value": 4,
+      "tolerance": 0,
+      "output_file": "results/independent.json"
+    },
+    {
+      "metric": "height_band_checks",
+      "value": 8,
+      "tolerance": 0,
+      "output_file": "results/independent.json"
+    }
+  ]
+}
