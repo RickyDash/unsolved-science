@@ -1,0 +1,96 @@
+{
+  "largest_difference_between_method_error_statistics": 0.0007577828058060732,
+  "mean_absolute_error_gain": 0.07838010426394605,
+  "methods": {
+    "fixed_100": {
+      "mean_absolute_error": 0.24090609482017739,
+      "mean_signed_error": -0.23552074389265779,
+      "median_absolute_error": 0.23679012345679012,
+      "root_mean_squared_error": 0.2614291270548907,
+      "within_0_10": 2,
+      "within_0_10_range_at_same_choices": [
+        2,
+        2
+      ]
+    },
+    "fixed_2": {
+      "mean_absolute_error": 0.2299910643301439,
+      "mean_signed_error": 0.22671310198241412,
+      "median_absolute_error": 0.23936503590118036,
+      "root_mean_squared_error": 0.257022749169874,
+      "within_0_10": 3,
+      "within_0_10_range_at_same_choices": [
+        2,
+        3
+      ]
+    },
+    "fixed_50": {
+      "mean_absolute_error": 0.0801108915364668,
+      "mean_signed_error": -0.05056568754701187,
+      "median_absolute_error": 0.053302192326855985,
+      "root_mean_squared_error": 0.10616620649272655,
+      "within_0_10": 9,
+      "within_0_10_range_at_same_choices": [
+        8,
+        10
+      ]
+    },
+    "median_of_other_children": {
+      "mean_absolute_error": 0.15849099580041287,
+      "mean_signed_error": -0.020556623247206196,
+      "median_absolute_error": 0.14555555555555558,
+      "root_mean_squared_error": 0.18922821998831307,
+      "within_0_10": 4,
+      "within_0_10_range_at_same_choices": [
+        4,
+        4
+      ]
+    },
+    "threshold_selected_on_other_children": {
+      "mean_absolute_error": 0.0801108915364668,
+      "mean_signed_error": -0.05056568754701187,
+      "median_absolute_error": 0.053302192326855985,
+      "root_mean_squared_error": 0.10616620649272655,
+      "within_0_10": 9,
+      "within_0_10_range_at_same_choices": [
+        8,
+        10
+      ]
+    }
+  },
+  "number_wrist_strictly_closer": 10,
+  "pixel_gain_envelope": [
+    -0.013683661808231187,
+    0.14683567454012375
+  ],
+  "refitted_bootstrap_draws": 20000,
+  "refitted_bootstrap_gain_percentile_95": [
+    -0.02431042770717856,
+    0.1840016105245005
+  ],
+  "selected_folds_by_count": {
+    "100": 0,
+    "125": 0,
+    "150": 0,
+    "2": 0,
+    "25": 0,
+    "50": 14,
+    "75": 0
+  },
+  "shared_reference_gain_envelope": [
+    0.002419890723892791,
+    0.120824911957173
+  ],
+  "signed_bias_by_count": [
+    0.22671310198241412,
+    0.07371750862209037,
+    -0.05056568754701187,
+    -0.156000551173857,
+    -0.23552074389265779,
+    -0.294349728662744,
+    -0.3325414835321756
+  ],
+  "source_people": 14,
+  "video_mean": 0.6250010676916506,
+  "video_sd": 0.1780733351697938
+}

@@ -1,0 +1,170 @@
+{
+  "additional_shared_reference_bounds": {
+    "median_minus_wrist_mae": [
+      0.001682929907560578,
+      0.12826976158933784
+    ],
+    "possible_training_choices_by_count": {
+      "100": 0,
+      "125": 0,
+      "150": 0,
+      "2": 0,
+      "25": 13,
+      "50": 14,
+      "75": 0
+    }
+  },
+  "children": 14,
+  "counts_grid": [
+    2,
+    25,
+    50,
+    75,
+    100,
+    125,
+    150
+  ],
+  "epoch_seconds": 1,
+  "from_figure": {
+    "group_signed_bias": [
+      0.22648362172813102,
+      0.07350737774406772,
+      -0.05069645031311878,
+      -0.15602685811734276,
+      -0.23537019723823177,
+      -0.2950941077569695,
+      -0.3327313524111277
+    ],
+    "video_mean": 0.625125896006671,
+    "video_sd": 0.17740142848189894
+  },
+  "geometry": {
+    "guard_ratio_units": [
+      0.01,
+      0.01
+    ],
+    "max_x_calibration_residual_pixels": 0.7351566132998641,
+    "max_y_calibration_residual_pixels": 0.6999999999999318,
+    "pediatric_panels": 14,
+    "pixels_per_ratio_unit": [
+      448.2000000000003,
+      454.0000000000005
+    ],
+    "red_one_second_markers": 98
+  },
+  "maximum_group_bias_discrepancy": 0.006492622255932279,
+  "methods": {
+    "fixed_100": {
+      "mean_absolute_error": 0.2410541684394443,
+      "mean_signed_error": -0.23537019723823177,
+      "median_absolute_error": 0.23741477248340292,
+      "root_mean_squared_error": 0.26148642490107976,
+      "within_0_10": 2
+    },
+    "fixed_2": {
+      "mean_absolute_error": 0.2296427801283332,
+      "mean_signed_error": 0.22648362172813102,
+      "median_absolute_error": 0.23866941300434286,
+      "root_mean_squared_error": 0.25661624937171823,
+      "within_0_10": 3
+    },
+    "fixed_50": {
+      "mean_absolute_error": 0.08033678049146312,
+      "mean_signed_error": -0.05069645031311878,
+      "median_absolute_error": 0.05386192574601378,
+      "root_mean_squared_error": 0.10621443293863521,
+      "within_0_10": 10
+    },
+    "median_of_other_children": {
+      "mean_absolute_error": 0.1577332129946068,
+      "mean_signed_error": -0.01998477520539908,
+      "median_absolute_error": 0.14521046615161495,
+      "root_mean_squared_error": 0.18847679344084042,
+      "within_0_10": 4
+    },
+    "threshold_selected_on_other_children": {
+      "mean_absolute_error": 0.08033678049146312,
+      "mean_signed_error": -0.05069645031311878,
+      "median_absolute_error": 0.05386192574601378,
+      "root_mean_squared_error": 0.10621443293863521,
+      "within_0_10": 10
+    }
+  },
+  "paired": {
+    "median_minus_wrist_mae": 0.07739643250314368,
+    "number_equal": 0,
+    "number_median_strictly_closer": 4,
+    "number_wrist_strictly_closer": 10,
+    "selected_folds_by_count": {
+      "100": 0,
+      "125": 0,
+      "150": 0,
+      "2": 0,
+      "25": 0,
+      "50": 14,
+      "75": 0
+    }
+  },
+  "participant_bootstrap": {
+    "draws": 20000,
+    "median_mae_percentile_95": [
+      0.09125276589336517,
+      0.25593790986325776
+    ],
+    "median_minus_wrist_mae_percentile_95": [
+      -0.02533393413645946,
+      0.18204347215432995
+    ],
+    "seed": 20772,
+    "source_people": 14,
+    "usable_draws": 20000,
+    "wrist_mae_percentile_95": [
+      0.04669877324786078,
+      0.1544627980369151
+    ]
+  },
+  "published": {
+    "group_signed_bias": [
+      0.23,
+      0.08,
+      -0.05,
+      -0.16,
+      -0.24,
+      -0.29,
+      -0.33
+    ],
+    "video_mean": 0.62,
+    "video_sd": 0.18
+  },
+  "reading_uncertainty": {
+    "median_minus_wrist_mae": [
+      -0.01426776987809067,
+      0.14583111946018798
+    ],
+    "number_wrist_strictly_closer": [
+      7,
+      14
+    ],
+    "other_children_median_mae": [
+      0.1377332129946068,
+      0.17773321299460682
+    ],
+    "possible_training_choices_by_count": {
+      "100": 0,
+      "125": 0,
+      "150": 0,
+      "2": 0,
+      "25": 14,
+      "50": 14,
+      "75": 0
+    },
+    "wrist_mae": [
+      0.031902093534418856,
+      0.15200098287269745
+    ],
+    "wrist_within_0_10": [
+      2,
+      12
+    ]
+  }
+}

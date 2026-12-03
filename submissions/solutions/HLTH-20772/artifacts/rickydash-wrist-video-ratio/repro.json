@@ -1,0 +1,157 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "HLTH-20772",
+  "title": "Child-held-out wrist movement against a therapist-coded video time ratio",
+  "entrypoint": {
+    "script": "analyze.py",
+    "command": "OPENBLAS_NUM_THREADS=1 python analyze.py --output replay.json && python verify.py --result replay.json --output checked.json && cmp result.json replay.json && cmp independent.json checked.json"
+  },
+  "environment": {
+    "python": "3.12.14",
+    "requirements": "requirements.txt",
+    "hardware": "CPU and Poppler pdfimages (tested with 25.03.0). Public HTTPS downloads or the pinned inputs via --figure, --article and --pdf."
+  },
+  "random_seed": 20772,
+  "deterministic_notes": "Leave-one-child-out selection on the fixed seven-count grid at one-second epochs. The 20,000 resamples use Python random.Random(20772) and exclude all copies of the test child from training. The publisher figure may be losslessly delivered with two encodings. sources.json records both container hashes and the identical decoded RGB digest. The article XML, PDF and embedded JPEG have pinned SHA-256 values.",
+  "datasets": [
+    {
+      "name": "Publisher Figure 3, one-second wrist ratios and therapist video lines",
+      "url": "https://mdpi-res.com/d_attachment/sensors/sensors-24-01100/article_deploy/html/images/sensors-24-01100-g003.png",
+      "version": "Publisher Figure 3, 3680 by 4416 pixels, downloaded 2026-12-03",
+      "license": "CC BY 4.0",
+      "sha256": "ea498f3309344c23c2c850eb1edca1e60b23021ce1853c27504ca85dc7925aad"
+    },
+    {
+      "name": "JATS XML with pediatric reference descriptives and comparison Table 2",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10892357.1/PMC10892357.1.xml",
+      "version": "PMC10892357.1",
+      "license": "CC BY 4.0",
+      "sha256": "0dbfdb43d886fef9a9ca1305831e55eaafc8f919bd075f7d8649d4da71730ce1"
+    },
+    {
+      "name": "PMC publisher PDF with separate rendering of Figure 3 on page 7",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10892357.1/PMC10892357.1.pdf",
+      "version": "PMC10892357.1",
+      "license": "CC BY 4.0",
+      "sha256": "236e6f7076edd86dee14ff86eb975d404754c85d759c73a7ea8b5e8b95b2b7ea"
+    }
+  ],
+  "files": [
+    {
+      "path": "REPORT.md",
+      "sha256": "f9943f49feab1e538b4b0fe6b7f395a7dbd8807228fa541193fec34eefd14d10"
+    },
+    {
+      "path": "plan.txt",
+      "sha256": "3dbc37fd6a98cf85d51ea2264ae569309afb5bae0bba468061028846c9822dc6"
+    },
+    {
+      "path": "sources.json",
+      "sha256": "b6f11c04aa28d11a8fa143e7cd5ee7dbb73052cd9aabc5877521faa3e5e1a753"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "2b549e8ae0fcb5f196bedb04c8b78c4cef8347fcb62cf04b41d462332d866d1f"
+    },
+    {
+      "path": "analyze.py",
+      "sha256": "310ab88e3b23477d38e19fb8a8890f1d67d1f5c7ceba9f860ef26620dc7a74ed"
+    },
+    {
+      "path": "validation.py",
+      "sha256": "e0355f048a0dac8204c95a36974f3353d64ab27d738d2afb5880cf21dbfd5f0f"
+    },
+    {
+      "path": "verify.py",
+      "sha256": "5661c722859b0ded3197763a9596905026465ab968b678d95c4c1c06fd44d54a"
+    },
+    {
+      "path": "result.json",
+      "sha256": "8af4426cda3c80a4e3b7c4c021c9dc83e9927024366ad6c00f137032a824949a"
+    },
+    {
+      "path": "independent.json",
+      "sha256": "c762a3164375bfdf71480c9ed5b8b36a81bc2000f6c0beceb3ff44c94fff2e41"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "Pediatric sessions",
+      "value": 14,
+      "output_file": "result.json",
+      "tolerance": 0
+    },
+    {
+      "metric": "Folds selecting 50 counts",
+      "value": 14,
+      "output_file": "result.json",
+      "tolerance": 0
+    },
+    {
+      "metric": "Wrist mean absolute error in ratio units",
+      "value": 0.08033678049146312,
+      "output_file": "result.json",
+      "tolerance": 1e-10
+    },
+    {
+      "metric": "Other-child median mean absolute error",
+      "value": 0.1577332129946068,
+      "output_file": "result.json",
+      "tolerance": 1e-10
+    },
+    {
+      "metric": "Held-out paired mean absolute error gain",
+      "value": 0.07739643250314368,
+      "output_file": "result.json",
+      "tolerance": 1e-10
+    },
+    {
+      "metric": "Children with lower wrist absolute error",
+      "value": 10,
+      "output_file": "result.json",
+      "tolerance": 0
+    },
+    {
+      "metric": "Refitted 95 percent gain lower limit",
+      "value": -0.02533393413645946,
+      "output_file": "result.json",
+      "tolerance": 1e-10
+    },
+    {
+      "metric": "Refitted 95 percent gain upper limit",
+      "value": 0.18204347215432995,
+      "output_file": "result.json",
+      "tolerance": 1e-10
+    },
+    {
+      "metric": "Supplementary shared-reference graphical lower bound",
+      "value": 0.001682929907560578,
+      "output_file": "result.json",
+      "tolerance": 1e-10
+    },
+    {
+      "metric": "Supplementary shared-reference graphical upper bound",
+      "value": 0.12826976158933784,
+      "output_file": "result.json",
+      "tolerance": 1e-10
+    },
+    {
+      "metric": "Publisher PNG wrist absolute error within 0.10",
+      "value": 10,
+      "output_file": "result.json",
+      "tolerance": 0
+    },
+    {
+      "metric": "Independent PDF wrist absolute error within 0.10",
+      "value": 9,
+      "output_file": "independent.json",
+      "tolerance": 0
+    },
+    {
+      "metric": "Independent PDF paired gain",
+      "value": 0.07838010426394605,
+      "output_file": "independent.json",
+      "tolerance": 1e-10
+    }
+  ]
+}

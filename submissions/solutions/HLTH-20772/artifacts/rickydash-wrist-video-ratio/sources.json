@@ -1,0 +1,41 @@
+{
+  "doi": "10.3390/s24041100",
+  "title": "Optimizing Epoch Length and Activity Count Threshold Parameters in Accelerometry: Enhancing Upper Extremity Use Quantification in Cerebral Palsy",
+  "license": "CC BY 4.0",
+  "figure": {
+    "name": "Publisher Figure 3, one-second wrist ratios and therapist video lines",
+    "url": "https://mdpi-res.com/d_attachment/sensors/sensors-24-01100/article_deploy/html/images/sensors-24-01100-g003.png",
+    "mirror": "https://pub.mdpi-res.com/sensors/sensors-24-01100/article_deploy/html/images/sensors-24-01100-g003.png",
+    "bytes": 1167248,
+    "sha256": "ea498f3309344c23c2c850eb1edca1e60b23021ce1853c27504ca85dc7925aad",
+    "version": "Publisher Figure 3, 3680 by 4416 pixels, downloaded 2026-12-03",
+    "rgb_sha256": "c0f68ccddb48243ce10169c9c41f386b83f549725f344a14bb01a064d10278ed",
+    "alternate_encoding": {
+      "bytes": 1010320,
+      "sha256": "28d271bf69f0e31b93b2e083c1e6d5330159da740d44800c1d8ea0a8c43724b0"
+    }
+  },
+  "article": {
+    "name": "JATS XML with pediatric reference descriptives and comparison Table 2",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10892357.1/PMC10892357.1.xml",
+    "bytes": 130334,
+    "sha256": "0dbfdb43d886fef9a9ca1305831e55eaafc8f919bd075f7d8649d4da71730ce1",
+    "version": "PMC10892357.1",
+    "alternate_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10892357/fullTextXML",
+    "alternate_sha256": "9493250fb0d2e721842d6c79468ff988e0efe4ee65f346b8e5d2fe4e7e751019"
+  },
+  "pdf": {
+    "name": "PMC publisher PDF with separate rendering of Figure 3 on page 7",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10892357.1/PMC10892357.1.pdf",
+    "bytes": 1855795,
+    "sha256": "236e6f7076edd86dee14ff86eb975d404754c85d759c73a7ea8b5e8b95b2b7ea",
+    "version": "PMC10892357.1",
+    "jpeg_sha256": "bc707a095b997b7a6989b19a598441e0960fa9ffb681e4a957f0d852c33ea51f"
+  },
+  "related": [
+    "https://doi.org/10.3390/s22031022",
+    "https://doi.org/10.1111/dmcn.15895",
+    "https://doi.org/10.1016/j.apmr.2022.03.021",
+    "https://doi.org/10.5281/zenodo.4061996"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "HLTH-20772",
+  "contribution_type": "reduction",
+  "github_handle": "RickyDash",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "summary": "In 14 children with unilateral cerebral palsy, a wrist threshold selected on the other children estimated the clinician-video movement ratio with mean absolute error 0.080 versus 0.158 for the other children's median. All folds selected 50 counts and 10 children improved. The participant-refitted 95% bootstrap interval for the 0.077 gain was −0.025 to +0.182. A separate PDF extraction gave a gain of 0.078.",
+  "date": "2026-12-03",
+  "agent": "Codex",
+  "artifact_file": "artifacts/rickydash-wrist-video-ratio/repro.json",
+  "reduction": {
+    "target": "Can bilateral wrist acceleration improve a held-out estimate of a child's video-rated relative arm movement over the other children's median?",
+    "argument": "Reduce the sensor's claim to an observable individual error contrast. In each of 14 folds, choose one of seven thresholds using only the other children's clinician-video pairs, then predict the held-out ratio from the wrist dots in Figure 3. Compare the prediction with the same training children's median measured ratio. Refit both predictors in whole-child resamples and bound loss differences under graphic reading uncertainty."
+  },
+  "novelty": {
+    "class": "special_case",
+    "searched": [
+      "All-state HLTH-20772 PRs including #2482, #3526 and #3956",
+      "Poitras 2024 Figure 3, Tables 1–3 and 2022 adult cohort",
+      "Mathew and Rast pediatric wrist/video validation studies",
+      "Claims, verified results, milestones and Graveyard",
+      "Exact DOI, fork handoff and project offline/online tools"
+    ],
+    "claim_delta": "The original paper reported full-cohort bias and ICC. This check measures held-out individual error against a reference-only prediction and propagates threshold selection and graphic uncertainty."
+  },
+  "impact": {
+    "what": "The wrist estimate was closer to video for 10 of 14 children. Mean absolute error fell from 0.158 to 0.080 ratio units. The refitted 95% interval for the gain included zero. Two figure readings identified one borderline tolerance count.",
+    "why_it_matters": "Held-out error asks whether wrist measurements add information about a particular child's arm movements beyond a group reference. It distinguishes individual measurement performance from a small average bias.",
+    "honest_size": "ant",
+    "honest_size_reason": "One 14-child cohort contributed a single supervised video session per child. Two figure renderings support the numerical result while sampling uncertainty is appreciable.",
+    "if_scaled": "Independent children with synchronized wrist data and clinician video could test transport to new activities, age groups, repeated visits and home settings.",
+    "limits": "The reference was visually detectable wrist movement during seated play. The plotted ratios cannot distinguish purposeful assistance or measure improvement with therapy. The equation and prose give opposite ratio directions. Individual raw durations are restricted."
+  },
+  "references": [
+    "https://doi.org/10.3390/s24041100",
+    "https://doi.org/10.3390/s22031022",
+    "https://doi.org/10.1111/dmcn.15895",
+    "https://doi.org/10.1016/j.apmr.2022.03.021",
+    "https://github.com/Okidoki9903/unsolved-science/pull/2482",
+    "https://github.com/Okidoki9903/unsolved-science/pull/3956"
+  ],
+  "paper": "artifacts/rickydash-wrist-video-ratio/REPORT.md"
+}
