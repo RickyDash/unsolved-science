@@ -1,0 +1,91 @@
+{
+  "endpoint": {
+    "external_active_period": {
+      "mae_c": 0.41679600000000144,
+      "mean_signed_error_c": -0.4142193333333341,
+      "people": 12,
+      "rmse_c": 0.4773970695567103,
+      "within_0_25_c": 3
+    },
+    "other_people_pre_drink": {
+      "mae_c": 0.25184182828282914,
+      "mean_signed_error_c": 0.18851522222222292,
+      "people": 12,
+      "rmse_c": 0.3180526372241936,
+      "within_0_25_c": 8
+    },
+    "own_pre_drink": {
+      "mae_c": 0.20559738888888882,
+      "mean_signed_error_c": 0.18851522222222292,
+      "people": 12,
+      "rmse_c": 0.23229259409796016,
+      "within_0_25_c": 7
+    },
+    "raw": {
+      "mae_c": 0.33179600000000126,
+      "mean_signed_error_c": -0.30421933333333406,
+      "people": 12,
+      "rmse_c": 0.3858493341811037,
+      "within_0_25_c": 4
+    }
+  },
+  "external_offset_c": 0.11,
+  "held_out_seated_minute": 120,
+  "mae_contrasts": {
+    "peer_mae_minus_personal_mae_c": {
+      "draws_undefined": 0,
+      "draws_used": 20000,
+      "estimate": 0.04624443939394033,
+      "participant_deletion_range": [
+        0.03656896363636457,
+        0.057320472727273836
+      ],
+      "refitted_percentile_95": [
+        0.005752841363637723,
+        0.11508682747474762
+      ]
+    },
+    "raw_mae_minus_external_mae_c": {
+      "draws_undefined": 0,
+      "draws_used": 20000,
+      "estimate": -0.08500000000000013,
+      "participant_deletion_range": [
+        -0.10272727272727288,
+        -0.08272727272727287
+      ],
+      "refitted_percentile_95": [
+        -0.10999999999999999,
+        -0.04166666666666694
+      ]
+    }
+  },
+  "paired_people_by_seated_minute": {
+    "0": 12,
+    "100": 12,
+    "120": 12,
+    "20": 12,
+    "40": 12,
+    "60": 12,
+    "80": 12
+  },
+  "participants_in_workbook": 12,
+  "post_baseline": {
+    "paired_visits": 72,
+    "participant_balanced_mae_c": {
+      "external_active_period": 0.4061064166666674,
+      "other_people_pre_drink": 0.28435051599326666,
+      "own_pre_drink": 0.22689764814814897,
+      "raw": 0.31508804629629744
+    },
+    "people": 12
+  },
+  "pre_drink_individual_offset_range_c": [
+    -1.0060000000000002,
+    -0.08354300000000592
+  ],
+  "pre_drink_mean_wearable_minus_pill_c": -0.49273455555555695,
+  "transfer_gain_at_rounding_endpoints_c": {
+    "0.105": -0.08083333333333347,
+    "0.115": -0.0891666666666668
+  }
+}

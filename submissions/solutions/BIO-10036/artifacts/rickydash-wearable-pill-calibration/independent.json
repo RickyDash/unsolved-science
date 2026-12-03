@@ -1,0 +1,8 @@
+{
+  "absolute_tolerance": 1e-10,
+  "aggregate_numeric_fields_checked": 55,
+  "contrasts_checked_per_resample": 2,
+  "method": "Spreadsheet XML and decimal cell differences, direct per-person refits, sorted percentile interpolation. The random draws use the same specified Python generator and seed.",
+  "participant_resamples_checked": 20000,
+  "source_sha256": "dd4e260a29f9645733a9f311538e805946249de32c7bcaaaa3e9c88c466e5299"
+}

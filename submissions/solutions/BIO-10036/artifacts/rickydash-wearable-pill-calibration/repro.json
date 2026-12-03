@@ -1,0 +1,145 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10036",
+  "title": "Transfer of a seated wearable temperature calibration against a measured gastrointestinal capsule",
+  "entrypoint": {
+    "script": "analysis.py",
+    "command": "OPENBLAS_NUM_THREADS=1 python analysis.py --output replay.json && python verify.py --result replay.json --output checked.json && cmp result.json replay.json && cmp independent.json checked.json"
+  },
+  "environment": {
+    "python": "3.12.14",
+    "requirements": "requirements.txt",
+    "hardware": "CPU, HTTPS access to the public Figshare file or the pinned workbook supplied with --workbook"
+  },
+  "random_seed": 10036,
+  "deterministic_notes": "Fixed baseline and two-hour visit. Complete participants contribute equal weight. The 20,000 Python random.Random draws resample whole people and exclude all copies of the evaluated identity from the peer offset. The active-period constant is transcribed from the primary paper and its source and direction are in sources.json. The separate standard-library implementation verifies the Excel XML and direct refits.",
+  "datasets": [
+    {
+      "name": "CORE and gastrointestinal pill during seated cold-water ingestion, individual paired workbook",
+      "url": "https://ndownloader.figshare.com/files/39663052",
+      "version": "10.6084/m9.figshare.22299121.v1 (file 39663052)",
+      "license": "CC BY 4.0",
+      "sha256": "dd4e260a29f9645733a9f311538e805946249de32c7bcaaaa3e9c88c466e5299"
+    }
+  ],
+  "files": [
+    {
+      "path": "REPORT.md",
+      "sha256": "9333319561a55edfb9bbc5a9dc395e9f36d574ad59e9c30295d1a6a72a7f4f5b"
+    },
+    {
+      "path": "plan.txt",
+      "sha256": "5359eb7af5ce5962704ee07fdbddad980be200d32d55fd5f274b7474de3c3d63"
+    },
+    {
+      "path": "sources.json",
+      "sha256": "60c9b8aa7c2465b8ac5cf244045aa1c2fec487f3a9d06564de31581a77a3fdd9"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "7e7b4c990605a5f7fe85702bf01bae0a62800c1b9b6b73c5a882fa4d1eab4f53"
+    },
+    {
+      "path": "analysis.py",
+      "sha256": "ad76671bddb8d2cb7c9b1540b8e7e28210d8cb228e99b14600e4d916204bf903"
+    },
+    {
+      "path": "verify.py",
+      "sha256": "2f53cd7f2a2a92e1c359cf86a497ca76e09c47cd2bb838c59ad2bb2c350db706"
+    },
+    {
+      "path": "result.json",
+      "sha256": "5cddb1c9488d1242592875ea5b146bf98cc3d0c76d5dd492b46013c55e57a373"
+    },
+    {
+      "path": "independent.json",
+      "sha256": "c74ca571c718f81137ed94326b398398a0f0edbf6529db9312ce9e9f3f87896f"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "Participants with a held-out 120-minute wearable and capsule pair",
+      "value": 12,
+      "output_file": "result.json",
+      "tolerance": 0
+    },
+    {
+      "metric": "raw held-out mean absolute error in degrees Celsius",
+      "value": 0.33179600000000126,
+      "output_file": "result.json",
+      "tolerance": 1e-10
+    },
+    {
+      "metric": "raw endpoints within 0.25 degrees Celsius",
+      "value": 4,
+      "output_file": "result.json",
+      "tolerance": 0
+    },
+    {
+      "metric": "other_people_pre_drink held-out mean absolute error in degrees Celsius",
+      "value": 0.25184182828282914,
+      "output_file": "result.json",
+      "tolerance": 1e-10
+    },
+    {
+      "metric": "other_people_pre_drink endpoints within 0.25 degrees Celsius",
+      "value": 8,
+      "output_file": "result.json",
+      "tolerance": 0
+    },
+    {
+      "metric": "own_pre_drink held-out mean absolute error in degrees Celsius",
+      "value": 0.20559738888888882,
+      "output_file": "result.json",
+      "tolerance": 1e-10
+    },
+    {
+      "metric": "own_pre_drink endpoints within 0.25 degrees Celsius",
+      "value": 7,
+      "output_file": "result.json",
+      "tolerance": 0
+    },
+    {
+      "metric": "external_active_period held-out mean absolute error in degrees Celsius",
+      "value": 0.41679600000000144,
+      "output_file": "result.json",
+      "tolerance": 1e-10
+    },
+    {
+      "metric": "external_active_period endpoints within 0.25 degrees Celsius",
+      "value": 3,
+      "output_file": "result.json",
+      "tolerance": 0
+    },
+    {
+      "metric": "Peer minus personal held-out MAE in degrees Celsius",
+      "value": 0.04624443939394033,
+      "output_file": "result.json",
+      "tolerance": 1e-10
+    },
+    {
+      "metric": "Lower refitted percentile limit on personal improvement",
+      "value": 0.005752841363637723,
+      "output_file": "result.json",
+      "tolerance": 1e-10
+    },
+    {
+      "metric": "Upper refitted percentile limit on personal improvement",
+      "value": 0.11508682747474762,
+      "output_file": "result.json",
+      "tolerance": 1e-10
+    },
+    {
+      "metric": "Raw minus external-offset held-out MAE in degrees Celsius",
+      "value": -0.08500000000000013,
+      "output_file": "result.json",
+      "tolerance": 1e-10
+    },
+    {
+      "metric": "Mean error after personal baseline calibration in degrees Celsius",
+      "value": 0.18851522222222292,
+      "output_file": "result.json",
+      "tolerance": 1e-10
+    }
+  ]
+}

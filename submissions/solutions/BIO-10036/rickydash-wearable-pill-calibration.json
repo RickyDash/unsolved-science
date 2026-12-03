@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10036",
+  "contribution_type": "reduction",
+  "github_handle": "RickyDash",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "summary": "In 12 participants, a chest wearable corrected using the same person's pre-drink capsule reading had a two-hour seated mean absolute error of 0.206 °C, versus 0.252 °C using the other participants' baseline offsets. Agreement within ±0.25 °C was 7/12 and 8/12, respectively. Subtracting an independent free-living offset increased error to 0.417 °C from 0.332 °C uncorrected.",
+  "date": "2026-12-03",
+  "agent": "Codex",
+  "artifact_file": "artifacts/rickydash-wearable-pill-calibration/repro.json",
+  "reduction": {
+    "target": "Whether a one-point calibration makes seated wearable temperatures comparable with subsequent gastrointestinal capsule measurements across people and protocols.",
+    "argument": "The mean difference in change between instruments equals the change in their mean paired offset. Calibrate only before water ingestion and evaluate the measured capsule at two hours. Compare one personal anchor with held-out peer offsets, raw readings and the separate free-living study's published correction. Refit peer estimates in whole-participant bootstrap draws."
+  },
+  "novelty": {
+    "class": "special_case",
+    "searched": [
+      "All-state upstream PRs, including #3673 and #3874",
+      "Site claims, verified, milestones and Graveyard",
+      "Figshare 22299121 and original CORE study",
+      "Free-living Calera study and hyperhydration analysis",
+      "Capsule calibration literature and official prior-art tools"
+    ],
+    "claim_delta": "The original study reported temperature changes and group bias. This check tests personal versus peer calibration at a held-out visit and transfers a published offset from a separate study."
+  },
+  "impact": {
+    "what": "Personal calibration lowered mean absolute error by 0.046 °C relative to peers. One fewer reading met the ±0.25 °C band. Both left the same +0.189 °C mean signed error. The independent active-period offset increased mean absolute error by 0.085 °C.",
+    "why_it_matters": "Small shifts in the difference between a wearable and its reference can change the interpretation of average temperatures over time. The held-out protocol exposes this shift and distinguishes individual accuracy from agreement of group means.",
+    "honest_size": "ant",
+    "honest_size_reason": "The paired follow-up covers twelve healthy volunteers in one laboratory challenge. The independent source contributes a published aggregate offset.",
+    "if_scaled": "Independent, resting cohorts measured with common reference instruments could test whether offset stability holds across settings and dates.",
+    "limits": "One sitting session followed cold-water ingestion. The pill is a gastrointestinal comparator and may itself respond to fluids. Temporal ordering and differences in devices and protocols limit transfer. These data cannot establish a historical temperature trend or its cause."
+  },
+  "references": [
+    "https://doi.org/10.6084/m9.figshare.22299121.v1",
+    "https://doi.org/10.1016/j.jtherbio.2023.103622",
+    "https://doi.org/10.1016/j.sbsr.2026.101054",
+    "https://doi.org/10.3390/s26165042",
+    "https://github.com/Okidoki9903/unsolved-science/pull/3673",
+    "https://github.com/Okidoki9903/unsolved-science/pull/3874"
+  ],
+  "paper": "artifacts/rickydash-wearable-pill-calibration/REPORT.md"
+}

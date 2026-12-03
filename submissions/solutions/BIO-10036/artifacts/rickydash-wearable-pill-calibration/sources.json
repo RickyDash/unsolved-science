@@ -1,0 +1,31 @@
+{
+  "workbook": {
+    "version_doi": "10.6084/m9.figshare.22299121.v1",
+    "paper_doi": "10.1016/j.jtherbio.2023.103622",
+    "url": "https://ndownloader.figshare.com/files/39663052",
+    "metadata_url": "https://api.figshare.com/v2/articles/22299121/versions/1",
+    "size_bytes": 35217,
+    "sha256": "dd4e260a29f9645733a9f311538e805946249de32c7bcaaaa3e9c88c466e5299",
+    "md5": "2fab34cd4eb25d8c6044e19f8ef0680a",
+    "license": "CC BY 4.0",
+    "sheet": "Temp resting and exercise"
+  },
+  "external": {
+    "doi": "10.1016/j.sbsr.2026.101054",
+    "source": "Data Analysis, Results and Table 1",
+    "device": "Calera Research",
+    "reference": "e-Celsius gastrointestinal capsule",
+    "difference": "Calera Research minus e-Celsius",
+    "state": "active period",
+    "participants": 9,
+    "complete_active_minutes": 6771,
+    "reported_mean_c": 0.11,
+    "reported_sd_c": 0.44,
+    "reported_limits_of_agreement_c": [
+      -0.74,
+      0.96
+    ],
+    "decimal_places": 2,
+    "scope": "Published descriptive offset for synchronized, quality-accepted observations more than six hours after ingestion. The new analysis subtracts the published mean from the separate CORE study's readings."
+  }
+}
