@@ -1,0 +1,513 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10075",
+  "title": "A post-publication field check of black-birch sapling density forecasts",
+  "entrypoint": {
+    "script": "analyze.py",
+    "command": "python analyze.py input /tmp/harvard-sapling-replay"
+  },
+  "environment": {
+    "python": "3.12.14",
+    "requirements": "requirements.txt",
+    "hardware": "CPU. PyMuPDF for primary point extraction. pdfplumber, pandas and NumPy for an independent line and field calculation."
+  },
+  "random_seed": 0,
+  "deterministic_notes": "Figure axes, colors and census years are fixed. The protocol was pushed before scoring the later counts. Exact inputs and code are archived.",
+  "datasets": [
+    {
+      "name": "hf106-05-sapling.csv",
+      "url": "https://harvardforest.fas.harvard.edu/data/p10/hf106/hf106-05-sapling.csv",
+      "sha256": "20189702726b511509ee6654274892943eddfeff6aa29a29b3bdbb77b686d853",
+      "license": "CC0-1.0",
+      "version": "knb-lter-hfr.106.36"
+    },
+    {
+      "name": "hf106-01-species-codes.csv",
+      "url": "https://harvardforest.fas.harvard.edu/data/p10/hf106/hf106-01-species-codes.csv",
+      "sha256": "81f5c38258ef68c888c518a3e85aeb776daa6d3da862921632736512d009c93e",
+      "license": "CC0-1.0",
+      "version": "knb-lter-hfr.106.36"
+    },
+    {
+      "name": "HF106 version 36 EML",
+      "url": "https://harvardforest1.fas.harvard.edu/data/eml/hf106.xml",
+      "sha256": "22b00dcad8527e19a213c8f32357e6c8eda67508e0b4c0c5e9a54454bd22a94a",
+      "license": "CC0-1.0",
+      "version": "knb-lter-hfr.106.36"
+    },
+    {
+      "name": "Case et al. 2017, Harvard Forest copy",
+      "url": "https://harvardforest1.fas.harvard.edu/publications/pdfs/Case_Ecosphere_2017.pdf",
+      "sha256": "f0bfa34547918d6135fa0856e2ad26f76cb92c4c3b675ecfc90a0cc19b93a809",
+      "license": "CC-BY-3.0",
+      "version": "Published July 2017, Ecosphere 8:e01893, Figure 4 on page 11"
+    },
+    {
+      "name": "Case et al. 2017, Auckland University of Technology copy",
+      "url": "https://openrepository.aut.ac.nz/server/api/core/bitstreams/8ffbb942-37b0-475b-aa49-3423db09de03/content",
+      "sha256": "e28db86775272c2290a1ff458871d0e6fbdc3197542bcb2fe61280b2228a1ef4",
+      "license": "CC-BY-3.0",
+      "version": "Published July 2017, Ecosphere 8:e01893, Figure 4 on page 11"
+    }
+  ],
+  "files": [
+    {
+      "path": "analyze.py",
+      "sha256": "ea25cab063bf9c19d376d7f02be8ebfa6370b7f1828321e45b8207cf62f411f6"
+    },
+    {
+      "path": "check_prospective.py",
+      "sha256": "4293bb526f4ffa67ea7c529267736bf90e72041bb63bee573acd705e50630c43"
+    },
+    {
+      "path": "independent.py",
+      "sha256": "ed1ed035682be795ef1c0d06f9b75a573e07cd57a98a38a0bfb89bb0f0b4c281"
+    },
+    {
+      "path": "input/case-figure4.pdf",
+      "sha256": "054c2c599c68a9cda2460b17aa19f8a7525a5caf20b78e23c095fc5991069521"
+    },
+    {
+      "path": "input/hf106.xml.gz",
+      "sha256": "b7c8f2f8c1919612f77c6fffdd32ad9857c07a81b01cc168b78aefd6507aaecc"
+    },
+    {
+      "path": "input/saplings.csv.gz",
+      "sha256": "8c3c1683c47123b7a579fde16cfee2d35cfc7e63df4e95e024127d436d4525c1"
+    },
+    {
+      "path": "input/species.csv.gz",
+      "sha256": "0fb6fe4f5a07145a95e829d599d6f9c6dc8986b13d29fbde6b728618312cce02"
+    },
+    {
+      "path": "prior-art.json",
+      "sha256": "f952bf5afd3be75742d2732713ff4ba7e6985e0e8c90ead12abc74998d60c571"
+    },
+    {
+      "path": "prospective.py",
+      "sha256": "0b4a956ee127900b0997b87f7bf1f2d6a8a9c60fe231317e999e54eea2ebeff7"
+    },
+    {
+      "path": "protocol.md",
+      "sha256": "f98a2bb34b6f684072a74b5545245e5c70d047e9ffc62f92b741de12409929f8"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "916d7d706dd8ed8698d993c4e2ff1911acfed78404df41cd66b0e0a2ec64143e"
+    },
+    {
+      "path": "results/figure.csv",
+      "sha256": "7f0dd765d93c031dda74b9cbf8208c5d05d802a738dc1a94619774e29898fd96"
+    },
+    {
+      "path": "results/independent.json",
+      "sha256": "69d6d28947eee59ed295b03b5ca3c9905d784c687c3f80b3be563d6772e58c72"
+    },
+    {
+      "path": "results/plot-years.csv",
+      "sha256": "58aee1e44e79c5d5eaab4ab363b6b30e50e4a31de9cbaf0039af5ad06af548b5"
+    },
+    {
+      "path": "results/scores.json",
+      "sha256": "5cb1beca5320aae9da94be4592d8c75eb475de34911bc0d35c2886725f1c0f1c"
+    },
+    {
+      "path": "sources.json",
+      "sha256": "03b7368cc68734bea17ba56a9eff5a483003b8793e525966bfb501c547bd5cfa"
+    },
+    {
+      "path": "study.md",
+      "sha256": "00fbbac01605db6accf8953bc5f8dc2b40e4635d15e6c5a8cd4adb2822f87ebe"
+    },
+    {
+      "path": "verify_sources.py",
+      "sha256": "c2231b3d8f2f85b26dcc5cdcfac51d4ef843eec2b5fd2bbece622c55dbc91b3c"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "historical_markers",
+      "value": 8,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "max_alignment_error",
+      "value": 0.6674444444452092,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "all primary n",
+      "value": 8,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "all primary ranked_first_alone",
+      "value": 8,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "all primary mae_model",
+      "value": 544.4364305555551,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "all primary mae_persistence_2013",
+      "value": 1151.3888888888891,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "all primary mae_persistence_2015",
+      "value": 1068.055555555556,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "all primary gain_vs_2013",
+      "value": 606.952458333334,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "all primary gain_vs_2015",
+      "value": 523.619125000001,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "all primary mean_signed_error",
+      "value": 432.18329166666615,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "beyond 2019 n",
+      "value": 4,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "beyond 2019 ranked_first_alone",
+      "value": 4,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "beyond 2019 mae_model",
+      "value": 591.3082222222224,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "beyond 2019 mae_persistence_2013",
+      "value": 1641.666666666667,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "beyond 2019 mae_persistence_2015",
+      "value": 1602.7777777777783,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "beyond 2019 gain_vs_2013",
+      "value": 1050.3584444444446,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "beyond 2019 gain_vs_2015",
+      "value": 1011.4695555555559,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "beyond 2019 mean_signed_error",
+      "value": 366.8019444444444,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "separate 2015 n",
+      "value": 2,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "separate 2015 ranked_first_alone",
+      "value": 2,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "separate 2015 mae_model",
+      "value": 788.821722222222,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "separate 2015 mae_persistence_2013",
+      "value": 127.77777777777737,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "separate 2015 mae_persistence_2015",
+      "value": 0.0,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "separate 2015 gain_vs_2013",
+      "value": -661.0439444444446,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "separate 2015 gain_vs_2015",
+      "value": -788.821722222222,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "separate 2015 mean_signed_error",
+      "value": 788.821722222222,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "common dates n",
+      "value": 6,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "common dates ranked_first_alone",
+      "value": 6,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "common dates mae_model",
+      "value": 406.5451851851846,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "common dates mae_persistence_2013",
+      "value": 753.703703703704,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "common dates mae_persistence_2015",
+      "value": 625.9259259259267,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "common dates gain_vs_2013",
+      "value": 347.15851851851943,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "common dates gain_vs_2015",
+      "value": 219.38074074074206,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "common dates mean_signed_error",
+      "value": 256.8743333333326,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "plot 2 n",
+      "value": 4,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "plot 2 ranked_first_alone",
+      "value": 4,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "plot 2 mae_model",
+      "value": 581.8357777777774,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "plot 2 mae_persistence_2013",
+      "value": 1669.4444444444448,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "plot 2 mae_persistence_2015",
+      "value": 1591.6666666666674,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "plot 2 gain_vs_2013",
+      "value": 1087.6086666666674,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "plot 2 gain_vs_2015",
+      "value": 1009.8308888888901,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "plot 2 mean_signed_error",
+      "value": 570.9054999999994,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "plot 4 n",
+      "value": 4,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "plot 4 ranked_first_alone",
+      "value": 4,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "plot 4 mae_model",
+      "value": 507.03708333333293,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "plot 4 mae_persistence_2013",
+      "value": 633.3333333333337,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "plot 4 mae_persistence_2015",
+      "value": 544.444444444445,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "plot 4 gain_vs_2013",
+      "value": 126.29625000000078,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "plot 4 gain_vs_2015",
+      "value": 37.407361111112095,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "plot 4 mean_signed_error",
+      "value": 293.4610833333329,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "common dates annual shift -1",
+      "value": 626.5904999999993,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "common dates annual shift 0",
+      "value": 406.5451851851846,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "common dates annual shift 1",
+      "value": 315.66633333333294,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "5 stems/ha perturbation lower",
+      "value": 539.4364305555551,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "5 stems/ha perturbation upper",
+      "value": 549.4364305555551,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "figure_points_checked",
+      "value": 48,
+      "tolerance": 0,
+      "output_file": "results/independent.json"
+    },
+    {
+      "metric": "historical_counts_checked",
+      "value": 8,
+      "tolerance": 0,
+      "output_file": "results/independent.json"
+    },
+    {
+      "metric": "plot_years_checked",
+      "value": 10,
+      "tolerance": 0,
+      "output_file": "results/independent.json"
+    },
+    {
+      "metric": "score_groups_checked",
+      "value": 6,
+      "tolerance": 0,
+      "output_file": "results/independent.json"
+    },
+    {
+      "metric": "maximum_marker_vs_line_difference",
+      "value": 0.4706,
+      "tolerance": 1e-08,
+      "output_file": "results/independent.json"
+    },
+    {
+      "metric": "maximum_historical_reconstruction_error",
+      "value": 0.415733,
+      "tolerance": 1e-08,
+      "output_file": "results/independent.json"
+    },
+    {
+      "metric": "independent_primary_mae",
+      "value": 544.478341,
+      "tolerance": 1e-08,
+      "output_file": "results/independent.json"
+    },
+    {
+      "metric": "independent_gain_vs_2013",
+      "value": 606.910547,
+      "tolerance": 1e-08,
+      "output_file": "results/independent.json"
+    },
+    {
+      "metric": "independent_gain_vs_2015",
+      "value": 523.577214,
+      "tolerance": 1e-08,
+      "output_file": "results/independent.json"
+    }
+  ]
+}

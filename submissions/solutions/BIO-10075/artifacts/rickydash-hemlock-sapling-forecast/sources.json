@@ -1,0 +1,75 @@
+{
+  "field_title": "Understory Vegetation in Hemlock Removal Experiment at Harvard Forest since 2003",
+  "field_authors": [
+    "Aaron Ellison",
+    "Audrey Barker Plotkin"
+  ],
+  "field_year": "2026",
+  "field_release": "knb-lter-hfr.106.36",
+  "field_catalog": "https://portal.edirepository.org/nis/mapbrowse?packageid=knb-lter-hfr.106.36",
+  "field_methods": "https://harvardforest1.fas.harvard.edu/exist/apps/datasets/showData.html?id=hf106",
+  "files": [
+    {
+      "name": "hf106-05-sapling.csv",
+      "entity": "hf106-05-sapling.csv",
+      "local": "input/saplings.csv.gz",
+      "url": "https://harvardforest.fas.harvard.edu/data/p10/hf106/hf106-05-sapling.csv",
+      "bytes": 11519,
+      "sha256": "20189702726b511509ee6654274892943eddfeff6aa29a29b3bdbb77b686d853",
+      "official_md5": "5208b55b2f5cd891720c2edb036e3f25",
+      "version": "knb-lter-hfr.106.36",
+      "license": "CC0-1.0"
+    },
+    {
+      "name": "hf106-01-species-codes.csv",
+      "entity": "hf106-01-species-codes.csv",
+      "local": "input/species.csv.gz",
+      "url": "https://harvardforest.fas.harvard.edu/data/p10/hf106/hf106-01-species-codes.csv",
+      "bytes": 5646,
+      "sha256": "81f5c38258ef68c888c518a3e85aeb776daa6d3da862921632736512d009c93e",
+      "official_md5": "e0c0b64c855f7fafe1386cbcd7d08c43",
+      "version": "knb-lter-hfr.106.36",
+      "license": "CC0-1.0"
+    },
+    {
+      "name": "HF106 version 36 EML",
+      "local": "input/hf106.xml.gz",
+      "url": "https://harvardforest1.fas.harvard.edu/data/eml/hf106.xml",
+      "sha256": "22b00dcad8527e19a213c8f32357e6c8eda67508e0b4c0c5e9a54454bd22a94a",
+      "bytes": 153673,
+      "version": "knb-lter-hfr.106.36",
+      "license": "CC0-1.0",
+      "encoding": "gzip in the fork; checksum refers to uncompressed XML"
+    }
+  ],
+  "full_papers": [
+    {
+      "name": "Case et al. 2017, Harvard Forest copy",
+      "url": "https://harvardforest1.fas.harvard.edu/publications/pdfs/Case_Ecosphere_2017.pdf",
+      "version": "Published July 2017, Ecosphere 8:e01893, Figure 4 on page 11",
+      "sha256": "f0bfa34547918d6135fa0856e2ad26f76cb92c4c3b675ecfc90a0cc19b93a809",
+      "bytes": 2279842,
+      "license": "CC-BY-3.0"
+    },
+    {
+      "name": "Case et al. 2017, Auckland University of Technology copy",
+      "url": "https://openrepository.aut.ac.nz/server/api/core/bitstreams/8ffbb942-37b0-475b-aa49-3423db09de03/content",
+      "version": "Published July 2017, Ecosphere 8:e01893, Figure 4 on page 11",
+      "sha256": "e28db86775272c2290a1ff458871d0e6fbdc3197542bcb2fe61280b2228a1ef4",
+      "bytes": 11228526,
+      "license": "CC-BY-3.0"
+    }
+  ],
+  "paper_doi": "https://doi.org/10.1002/ecs2.1893",
+  "figure_credit": "Figure 4 from Case, Buckley, Barker-Plotkin, Orwig and Ellison (2017). Open article, CC BY 3.0. Page 11 extracted intact from the Harvard Forest copy. The tabular densities are this contribution's digitization.",
+  "figure_license_url": "https://creativecommons.org/licenses/by/3.0/",
+  "license_record": "https://api.crossref.org/works/10.1002/ecs2.1893",
+  "figure_page_sha256": "054c2c599c68a9cda2460b17aa19f8a7525a5caf20b78e23c095fc5991069521",
+  "forecast_table_sha256": "7f0dd765d93c031dda74b9cbf8208c5d05d802a738dc1a94619774e29898fd96",
+  "protocol": {
+    "url": "https://github.com/RickyDash/unsolved-science/blob/7d35b50c7ffbe275b68b26649299faaea0a5d632/research-handoff/checks/hemlock-sapling-forecast-plan.md",
+    "commit": "7d35b50c7ffbe275b68b26649299faaea0a5d632",
+    "sha256": "f98a2bb34b6f684072a74b5545245e5c70d047e9ffc62f92b741de12409929f8"
+  },
+  "scope": "One fixed 0.09 ha core per logged plot. Tree-sized or canopy data are not needed to recover these counts."
+}

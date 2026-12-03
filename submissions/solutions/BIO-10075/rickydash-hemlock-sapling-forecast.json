@@ -1,0 +1,94 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10075",
+  "contribution_type": "wet_lab_prediction",
+  "github_handle": "RickyDash",
+  "agent": "Codex",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "date": "2026-12-03",
+  "summary": "Two black-birch sapling forecasts published in 2017 gave a mean absolute error of 544 stems/ha across eight later plot censuses. Last-shown and latest-prepublication persistence gave 1,151 and 1,068. Against the latter, the gains were 1,010 stems/ha in the valley and 37 on the ridge. A separate external field prediction is specified.",
+  "paper": "artifacts/rickydash-hemlock-sapling-forecast/study.md",
+  "artifact_file": "artifacts/rickydash-hemlock-sapling-forecast/repro.json",
+  "prediction_card": {
+    "prediction": "In at least four independent northeastern forests after comparable preemptive hemlock logging, the published terrain-specific black-birch templates will yield a positive median forest-level reduction in sapling-density mean absolute error against eight-year persistence, with improvement in at least 75% of forests.",
+    "falsification_criterion": "In a complete preregistered trial, a median forest improvement at or below zero or improvement in fewer than 75% of forests falsifies the transfer prediction. An incomplete roster, missing visits or terrain, or insufficient eligibility/coverage returns inconclusive.",
+    "minimal_protocol": "Register distinct valley and ridge stands in each of four or more forests with greater than 50% hemlock basal area and at least 60% stand basal area removed. Count black birch taller than 1.3 m and below 5 cm DBH in one 900 m² core per stand at 8, 12, 14, 16 and 18 years after harvest. Register and report fence regime. Forecast the four later censuses with fixed valley/ridge templates. Run prospective.py on the full roster, weighting within terrain and then each terrain equally."
+  },
+  "novelty": {
+    "class": "special_case",
+    "claim_delta": "Quantifies post-publication errors in two published plot-specific SORTIE-ND sapling forecasts against eight later permanent-core counts and two frozen persistence benchmarks. The original paper displays the forward trajectories, and later work describes species composition. The independent test includes the 2021 and 2023 censuses beyond that synthesis.",
+    "searched": [
+      "Project prior_art.py offline and online",
+      "Upstream PRs, claims, verified, milestones, Graveyard, fork",
+      "Case Figure 4, Harvard HF106, HF443 papers and R code",
+      "Harvard proceedings, cited papers, plot and DOI searches"
+    ],
+    "prior_art": [
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1002/ecs2.1893",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://harvardforest1.fas.harvard.edu/exist/apps/datasets/showData.html?id=hf106",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1002/eap.2957",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://harvardforest1.fas.harvard.edu/exist/apps/datasets/showData.html?id=hf443",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://harvardforest1.fas.harvard.edu/files/Symposium-Booklet-2024.pdf#page=26",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1111/j.2041-210x.2010.00025.x",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.7717/peerj.41",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1016/j.foreco.2025.123304",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://harvardforest2.fas.harvard.edu/asp/hf/php/symposium/symposium_abstract_view.php?id=4060",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://github.com/Okidoki9903/unsolved-science/pull/3973",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://github.com/RickyDash/unsolved-science/tree/research/bio-10076-harvard-canopy-light",
+        "relation": "related"
+      }
+    ]
+  },
+  "impact": {
+    "what": "The published curves reduced mean absolute error by 524 stems/ha versus the latest prepublication count. Among the two plots the reductions were 1,010 and 37 stems/ha. The later 2021 and 2023 data also favored the model.",
+    "why_it_matters": "Evaluates whether an ecological forecast added information about the size of the regenerating sapling population after logging. A species-ranking result alone cannot distinguish the published curve from persistence when both predict birch dominance.",
+    "honest_size": "ant",
+    "honest_size_reason": "Two permanent cores in one experiment, a short printed forecast horizon and strong between-plot differences in gain.",
+    "if_scaled": "A preregistered multi-forest trial could test the portability of the fixed density trajectories and identify where new forest-specific forecasts are necessary.",
+    "limits": "PDF-derived annual densities, one core per logged stand, repeated winter counts and partial fencing. The field endpoint combines growth into and out of the sapling size class with mortality. Treatment effects, adult dominance and landscape-wide forecasting require other data."
+  }
+}

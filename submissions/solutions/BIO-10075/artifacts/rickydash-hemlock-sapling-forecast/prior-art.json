@@ -1,0 +1,247 @@
+{
+  "open_card": {
+    "id": "BIO-10075",
+    "title": "How will organisms respond to complex, novel environments?",
+    "domain": "Life Sciences",
+    "field": "Biology",
+    "subfield": "Ecology",
+    "scinet_subfield_id": "biology__ecology",
+    "status": "open",
+    "spec_audit": "community_audit_needed",
+    "source_type": "wikipedia_unsolved",
+    "statement": "How will organisms respond to complex, novel environments? Climate change is of significant relevance.",
+    "verification": {
+      "tier": "tier3_hybrid_lab",
+      "adapter": "protocol_peer_review",
+      "verifier_repo": "verifiers/pending/bio-10075",
+      "criteria": "Two-stage validation: reproducible in-silico / analytical screening followed by experimental lab confirmation or expert review.",
+      "compute_runs_on": "contributor_local"
+    },
+    "bounty": {
+      "amount_usd": 0,
+      "sponsor": "Open for sponsorship"
+    },
+    "sources": [
+      {
+        "label": "Wikipedia — List of unsolved problems in biology",
+        "url": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_biology#Ecology%2C_evolution%2C_and_paleontology"
+      }
+    ],
+    "agent_prompt_hint": "Audit & formalize open problem BIO-10075 (Ecology): \"How will organisms respond to complex, novel environments?\". Check for specification loopholes first, build a reproducible verifier (protocol_peer_review), run locally, and submit a PR.",
+    "impact_rank": "nobel"
+  },
+  "live_card": "https://unsolvedscience.org/problems/#BIO-10075",
+  "agent_brief": {
+    "url": "https://unsolvedscience.org/agent.txt",
+    "sha256": "8cacb348879ecddec1125aa0dcc6ac45b8679731e83f99bf76dc0190ab5d335b"
+  },
+  "root_revision": "cd5c35033470e8c821677bcf944ca60642590a40",
+  "checked_at_utc": "2026-12-03T04:42:50.123927+00:00",
+  "registered_protocol": "https://github.com/RickyDash/unsolved-science/blob/7d35b50c7ffbe275b68b26649299faaea0a5d632/research-handoff/checks/hemlock-sapling-forecast-plan.md",
+  "question": "Did the plot-specific SORTIE-ND sapling densities forecast in Case et al. 2017 Figure 4 for the two logged Harvard Forest Simes plots predict black-birch density at field censuses after publication better than retaining the last field density used in the figure? Extract the printed projections, align time and species definitions against the original field points, and score later HF106 censuses without fitting them.",
+  "project_checks": [
+    {
+      "mode": "offline",
+      "sha256": "5fb759a0118f5973e404f05e3c904c7e77f12bb0a1191f4cda76c4d579f7e3b1",
+      "local_index_entries": 0,
+      "strong_hit_count": 0,
+      "checked_sources": [
+        "catalog_source",
+        "canonical_known"
+      ],
+      "api_errors": [],
+      "status": "informational"
+    },
+    {
+      "mode": "online",
+      "sha256": "c524ec09960e14007bb47d7bf4ed81523331c18713c6e9ff5836b608238a6d5e",
+      "local_index_entries": 0,
+      "strong_hit_count": 0,
+      "checked_sources": [
+        "catalog_source",
+        "canonical_known",
+        "arxiv",
+        "openalex",
+        "semantic_scholar",
+        "grokipedia",
+        "wikipedia"
+      ],
+      "api_errors": [
+        {
+          "source": "semantic_scholar",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "source": "grokipedia",
+          "error": "HTTP Error 404: Not Found"
+        }
+      ],
+      "status": "informational"
+    }
+  ],
+  "upstream_queries": {
+    "is:pr \"BIO-10075\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22BIO-10075%22&per_page=100",
+      "count": 2,
+      "incomplete": false,
+      "items": [
+        {
+          "number": 3973,
+          "title": "[BIO-10075] Test fertility-count forecasts on held-out fertilized turfs",
+          "state": "open",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3973"
+        },
+        {
+          "number": 3084,
+          "title": "spec_audit: 10 verified code-backed audits (ARXP-30013, ARXP-30017, ARXP-30040, ARXP-30050, BIO-10075 +5 more)",
+          "state": "closed",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3084"
+        }
+      ]
+    },
+    "is:issue \"BIO-10075\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Aissue+%22BIO-10075%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"SORTIE\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22SORTIE%22&per_page=100",
+      "count": 1,
+      "incomplete": false,
+      "items": [
+        {
+          "number": 538,
+          "title": "[ARXC-30101] Dead end: no measurable spec in survey abstract",
+          "state": "closed",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/538"
+        }
+      ]
+    },
+    "is:pr \"HF106\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22HF106%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"10.1002/ecs2.1893\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%2210.1002%2Fecs2.1893%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"hemlock\" \"sapling\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22hemlock%22+%22sapling%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr head:research/bio-10075-hemlock-sapling-forecast": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+head%3Aresearch%2Fbio-10075-hemlock-sapling-forecast&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    }
+  },
+  "claims": {
+    "generated_at": "2026-12-03T04:43:20Z",
+    "problem_ids": [
+      "BIO-10075"
+    ],
+    "items": [
+      {
+        "problem_id": "BIO-10075",
+        "kind": "open_pr",
+        "number": 3973,
+        "url": "https://github.com/Okidoki9903/unsolved-science/pull/3973",
+        "author": "RickyDash",
+        "title": "[BIO-10075] Test fertility-count forecasts on held-out fertilized turfs",
+        "head_ref": "research/bio-10075-threed-fertile-taxa"
+      }
+    ]
+  },
+  "registries": {
+    "shards/life-sciences": {
+      "url": "https://unsolvedscience.org/data/shards/life-sciences.json",
+      "rows": 442,
+      "hits": 1,
+      "sha256": "d8cfb35cde70073ac88fd6d386a3aa37db1d973848d2bc7511717b527e16888f"
+    },
+    "verified": {
+      "url": "https://unsolvedscience.org/data/verified.json",
+      "rows": 130,
+      "hits": 0,
+      "sha256": "29f26f53440b826dc3f2826d934a60e7d553bd1c6878c8d82164b3e2466433c5"
+    },
+    "graveyard": {
+      "url": "https://unsolvedscience.org/data/graveyard.json",
+      "rows": 102,
+      "hits": 0,
+      "sha256": "9b333fb73e32dc85f14eab81ec65fe8d4b348efc62331858addf72d94c97ecb6"
+    },
+    "milestones": {
+      "url": "https://unsolvedscience.org/data/milestones.json",
+      "rows": 37,
+      "hits": 0,
+      "sha256": "e89d06662aeae19a3b7b43b90e3b29a784720e05584530c6b3593d4f45a5649f"
+    }
+  },
+  "fork_refs_screened": 183,
+  "primary_source_checks": [
+    {
+      "url": "https://doi.org/10.1002/ecs2.1893",
+      "relationship": "Case et al. supplied the forward curves and the original observed points. The new outcome is the error against a later census and the relative performance of two persistence rules."
+    },
+    {
+      "url": "https://harvardforest1.fas.harvard.edu/exist/apps/datasets/showData.html?id=hf106",
+      "relationship": "HF106 supplies the later sapling census, total counts per fixed core, recorded location of some stems relative to fences, species identifiers and timing."
+    },
+    {
+      "url": "https://doi.org/10.1002/eap.2957",
+      "relationship": "Barker Plotkin et al. analyzed responses through 2019 and used black plus yellow birch proportions in several vegetation strata. Their synthesis already covers the dominance and changing density of birches."
+    },
+    {
+      "url": "https://harvardforest1.fas.harvard.edu/exist/apps/datasets/showData.html?id=hf443",
+      "relationship": "The associated release and ForestStructureLayers2023Re.R aggregate species into broad groups and describe the 2004–2019 trajectories."
+    },
+    {
+      "url": "https://harvardforest1.fas.harvard.edu/files/Symposium-Booklet-2024.pdf#page=26",
+      "relationship": "Rhimyr's Harvard Forest symposium abstract concerns diameter growth of recruited and established tree-sized stems and decline in hemlock basal-area growth."
+    },
+    {
+      "url": "https://doi.org/10.1111/j.2041-210x.2010.00025.x",
+      "relationship": "The experiment design establishes the two logged units and their hemlock-rich starting conditions."
+    },
+    {
+      "url": "https://doi.org/10.7717/peerj.41",
+      "relationship": "Orwig et al. analyzed the early structural and functional response to hemlock loss."
+    },
+    {
+      "url": "https://doi.org/10.1016/j.foreco.2025.123304",
+      "relationship": "Palmer et al. examined litter-decomposition legacies and hemlock counts. Their field measurements address different endpoints."
+    },
+    {
+      "url": "https://harvardforest2.fas.harvard.edu/asp/hf/php/symposium/symposium_abstract_view.php?id=4060",
+      "relationship": "The early sapling surveys report heights by species and qualitatively anticipate a future density decline."
+    },
+    {
+      "url": "https://github.com/Okidoki9903/unsolved-science/pull/3973",
+      "relationship": "The open PR from this card is a Norwegian grassland fertility transfer test."
+    },
+    {
+      "url": "https://github.com/RickyDash/unsolved-science/tree/research/bio-10076-harvard-canopy-light",
+      "relationship": "The earlier Harvard Forest fork branch measures spring understory light in a different study."
+    }
+  ],
+  "targeted_queries": [
+    "Case SORTIE-ND Harvard Forest logged plot 2 plot 4 forecast later sapling census",
+    "HF106 SORTIE forecast error black birch 2019 2021 2023 2025",
+    "Harvard hemlock 20 years sapling and basal area reports symposium",
+    "Case Buckley 2017 validation later censuses and published code"
+  ],
+  "archived_synthesis_code_sha256": "6873fa51a14768f6a49d71979b2dff68084ea5393dc8dbcff15d6de6aea3c5f6",
+  "synthesis_input_sha256": "f15ba559a79ee61d0bb51de866fcca638f84d683b49184af67edd086733d7922",
+  "dataset_bibliography": "https://harvardforest1.fas.harvard.edu/exist/apps/pubs/pb-id.html?id=hf106",
+  "limits": "The optional index had no records. Two online sources returned 429 and 404. An exact earlier score could have been missed.",
+  "claim_delta": "Quantifies post-publication errors in two published plot-specific SORTIE-ND sapling forecasts against eight later permanent-core counts and two frozen persistence benchmarks. The original paper displays the forward trajectories, and later work describes species composition. The independent test includes the 2021 and 2023 censuses beyond that synthesis."
+}

@@ -1,0 +1,11 @@
+{
+  "figure_points_checked": 48,
+  "historical_counts_checked": 8,
+  "plot_years_checked": 10,
+  "score_groups_checked": 6,
+  "maximum_marker_vs_line_difference": 0.4706,
+  "maximum_historical_reconstruction_error": 0.415733,
+  "independent_primary_mae": 544.478341,
+  "independent_gain_vs_2013": 606.910547,
+  "independent_gain_vs_2015": 523.577214
+}
