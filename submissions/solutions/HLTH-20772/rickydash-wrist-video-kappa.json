@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "HLTH-20772",
+  "contribution_type": "reduction",
+  "github_handle": "RickyDash",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "summary": "In 11 children with hemiplegic cerebral palsy, the published affected-wrist agreement with video was 81.8%. This implies binary PABAK 0.636 (rounding range 0.635–0.637), compared with the journal’s 0.81. Unaffected-wrist agreement implies 0.790 versus 0.89 reported. From the affected-side mean and SD, at most one child could reach 0.81 and at most six could exceed 0.70. Independent PDF decoding and balanced contingency tables reproduced the calculation.",
+  "date": "2026-12-03",
+  "agent": "Codex",
+  "artifact_file": "artifacts/rickydash-wrist-video-kappa/repro.json",
+  "reduction": {
+    "target": "Which arm-specific wrist–video agreement grades and individual cutoff counts are compatible with the journal's published mean and SD in children with hemiplegic cerebral palsy?",
+    "argument": "Reduce the sensor validity grade to binary matching proportions at the published two-second epoch threshold. Apply the prevalence-adjusted binary identity to the arm means and SDs, propagate display rounding, then bound individual counts through the least squared deviation possible for k observations above each cutoff. Check the extrema separately using order statistics and attainable moment distributions."
+  },
+  "novelty": {
+    "class": "special_case",
+    "searched": [
+      "All-state card PRs #2097, #2482, #3526 and #3956",
+      "Upstream Dawe, pzz022 and PABAK searches and fork handoff",
+      "Claims, verified, milestones, empirical track and Graveyard",
+      "Dawe 2019 and Dawe 2017 Toronto thesis Figures 9 and 10",
+      "Chen 2009 and Byrt 1993 on adjusted kappa",
+      "Crossref updates, Europe PMC and focused literature searches",
+      "Project prior_art.py offline and online"
+    ],
+    "claim_delta": "The 2017 thesis already graded agreement as good. Reconciling the 2019 journal's different arm summaries reverses the descriptive affected–typical contrast and bounds the number of affected wrists reaching the authors' cutoffs."
+  },
+  "impact": {
+    "what": "Affected-wrist PABAK is 0.636 from reported video agreement, compared with 0.81 in print. Both HCP arm means fall in the authors’ good band. At most 1 of 11 affected wrists could reach the excellent band.",
+    "why_it_matters": "Anyone using these wrist counts as a motor outcome can distinguish the measured video agreement from the reported chance adjustment and see how many children could meet an individual threshold.",
+    "honest_size": "ant",
+    "honest_size_reason": "One small supervised sample with published aggregate moments. The earlier thesis already classified its broader sample as good.",
+    "if_scaled": "Paired epoch labels and documented participant weights could locate the source of the discrepancy and support external tests during everyday movement.",
+    "limits": "Conditional on the reported binary comparison, common weighting and across-child moments. The actual child counts and error cells are unknown. The activity covered visible movement in supervised play, with no longitudinal recovery or treatment data."
+  },
+  "references": [
+    "https://doi.org/10.1093/ptj/pzz022",
+    "https://hdl.handle.net/1807/79436",
+    "https://doi.org/10.1186/1471-2288-9-5",
+    "https://pubmed.ncbi.nlm.nih.gov/8501467/",
+    "https://doi.org/10.3390/s24041100",
+    "https://github.com/Okidoki9903/unsolved-science/pull/2482",
+    "https://github.com/Okidoki9903/unsolved-science/pull/3956"
+  ],
+  "paper": "artifacts/rickydash-wrist-video-kappa/REPORT.md"
+}

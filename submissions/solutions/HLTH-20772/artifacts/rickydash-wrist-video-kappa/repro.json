@@ -1,0 +1,132 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "HLTH-20772",
+  "title": "Agreement of two-second wrist movement counts with video in hemiplegic cerebral palsy",
+  "entrypoint": {
+    "script": "analyze.py",
+    "command": "python analyze.py --output replay.json && python verify.py --result replay.json --output checked.json && cmp result.json replay.json && cmp independent.json checked.json"
+  },
+  "environment": {
+    "python": "3.12.14",
+    "requirements": "requirements.txt",
+    "hardware": "CPU, Poppler pdftotext (tested 25.03.0), HTTPS access or the two pinned PDFs supplied using --journal and --thesis."
+  },
+  "random_seed": 0,
+  "deterministic_notes": "No random sampling. Primary decimal arithmetic and closed rounding envelopes. Independent pypdf extraction, rational balanced 2x2 tables, order-statistic bounds with sample and population SD, and continuous witness constructions.",
+  "datasets": [
+    {
+      "name": "Dawe et al., Physical Therapy 99(6), pp. 721–729",
+      "url": "https://reltoronto.ca/wp-content/uploads/2019-Dawe-10_1093_ptj.pdf",
+      "sha256": "5c30306f606e9eebaadbaa7b3f7be65b3ab0cfd12f39d6ac136a3224a083866d",
+      "license": "Publicly readable copyrighted article. The PDF is linked and is not redistributed.",
+      "version": "2019 version of record, author-lab PDF with 10 January 2021 publisher stamp"
+    },
+    {
+      "name": "Jaclyn Kelly Dawe, Examining the Validity of Accelerometry for Measuring Arm Movements in Children",
+      "url": "https://utoronto.scholaris.ca/server/api/core/bitstreams/7e2b208b-edeb-4a44-bc79-f9eba51b6ec3/content",
+      "sha256": "0abf3e5e2cf3ea550fa035c4a3eec049fc76138b33c02abe250377abf193ea82",
+      "license": "Copyright Jaclyn Kelly Dawe 2017. The PDF is linked and is not redistributed.",
+      "version": "November 2017 MSc deposit, University of Toronto. PDF pages 57–58, Figures 9–10"
+    }
+  ],
+  "files": [
+    {
+      "path": "REPORT.md",
+      "sha256": "c1b785d78863d16405a64ad6a4751c84cc599550859a67ad069be3ba3811df02"
+    },
+    {
+      "path": "plan.txt",
+      "sha256": "29ec403346cbffe43dddf5bffdfc63c8de89c9475ced948df1b9f0d850f68181"
+    },
+    {
+      "path": "sources.json",
+      "sha256": "f7c113d979b72b23357baa10227a1d23fc602166182666a136808c020f5e4827"
+    },
+    {
+      "path": "sources.py",
+      "sha256": "5846c2389032078fc75b5927493718ca22f25d4869509218c633f1cb820dc29f"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "6b9d3af92e9bdb2317e9ac845c8349f4b6a44b7d05e628ea717938589b583fc2"
+    },
+    {
+      "path": "analyze.py",
+      "sha256": "2b72fa3db27e64738d24cf3bf86e8c37fad132eaf5c7f309362deeb4c1227988"
+    },
+    {
+      "path": "verify.py",
+      "sha256": "06bf62438fec8e40ddb2d0e89a37b65a69b812cf26ffb9bc5aa20c6b8a58c41c"
+    },
+    {
+      "path": "result.json",
+      "sha256": "44e50418a61abfb955916e9224aeb807e5a3e488c9182bccd56c6a4a02d9f7ee"
+    },
+    {
+      "path": "independent.json",
+      "sha256": "10b04b087910e74a999d00f01c1cd1e1db08f65a778d2d63829c77880fd2a10c"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "Participants with HCP",
+      "value": 11,
+      "output_file": "result.json",
+      "tolerance": 0
+    },
+    {
+      "metric": "Affected wrist agreement, percent",
+      "value": 81.8,
+      "output_file": "result.json",
+      "tolerance": 0
+    },
+    {
+      "metric": "Affected wrist PABAK printed in journal",
+      "value": 0.81,
+      "output_file": "result.json",
+      "tolerance": 0
+    },
+    {
+      "metric": "Affected wrist PABAK implied by observed agreement",
+      "value": 0.636,
+      "output_file": "result.json",
+      "tolerance": 0
+    },
+    {
+      "metric": "Affected wrist implied PABAK SD",
+      "value": 0.076,
+      "output_file": "result.json",
+      "tolerance": 0
+    },
+    {
+      "metric": "Unaffected wrist PABAK implied by observed agreement",
+      "value": 0.79,
+      "output_file": "result.json",
+      "tolerance": 0
+    },
+    {
+      "metric": "Implied affected minus typically developing nondominant PABAK",
+      "value": -0.048,
+      "output_file": "result.json",
+      "tolerance": 0
+    },
+    {
+      "metric": "Maximum affected wrists above 0.70",
+      "value": 6,
+      "output_file": "result.json",
+      "tolerance": 0
+    },
+    {
+      "metric": "Maximum affected wrists at or above 0.81",
+      "value": 1,
+      "output_file": "result.json",
+      "tolerance": 0
+    },
+    {
+      "metric": "Independent affected wrist PABAK from balanced 2x2 table",
+      "value": 0.636,
+      "output_file": "independent.json",
+      "tolerance": 0
+    }
+  ]
+}

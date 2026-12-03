@@ -1,0 +1,136 @@
+{
+  "journal": {
+    "typical": {
+      "n": 27,
+      "arms": {
+        "dominant": {
+          "agreement_percent": 87.9,
+          "agreement_sd_percent": 4.3,
+          "reported_pabak": 0.76,
+          "reported_pabak_sd": 0.09,
+          "implied_pabak": 0.758,
+          "implied_pabak_sd": 0.086,
+          "mean_rounding_envelope": [
+            0.757,
+            0.759
+          ],
+          "sd_rounding_envelope": [
+            0.085,
+            0.087
+          ],
+          "reported_minus_implied_pabak": 0.002,
+          "agreement_percent_required_by_reported_pabak": 88.0,
+          "mean_rounding_envelopes_intersect": true,
+          "sd_rounding_envelopes_intersect": true
+        },
+        "nondominant": {
+          "agreement_percent": 84.2,
+          "agreement_sd_percent": 4.3,
+          "reported_pabak": 0.69,
+          "reported_pabak_sd": 0.09,
+          "implied_pabak": 0.684,
+          "implied_pabak_sd": 0.086,
+          "mean_rounding_envelope": [
+            0.683,
+            0.685
+          ],
+          "sd_rounding_envelope": [
+            0.085,
+            0.087
+          ],
+          "reported_minus_implied_pabak": 0.006,
+          "agreement_percent_required_by_reported_pabak": 84.5,
+          "mean_rounding_envelopes_intersect": true,
+          "sd_rounding_envelopes_intersect": true
+        }
+      },
+      "both_arms_agreement_percent": 86.1,
+      "both_arms_implied_pabak": 0.722
+    },
+    "hcp": {
+      "n": 11,
+      "arms": {
+        "dominant": {
+          "agreement_percent": 89.5,
+          "agreement_sd_percent": 4.1,
+          "reported_pabak": 0.89,
+          "reported_pabak_sd": 0.04,
+          "implied_pabak": 0.79,
+          "implied_pabak_sd": 0.082,
+          "mean_rounding_envelope": [
+            0.789,
+            0.791
+          ],
+          "sd_rounding_envelope": [
+            0.081,
+            0.083
+          ],
+          "reported_minus_implied_pabak": 0.1,
+          "agreement_percent_required_by_reported_pabak": 94.5,
+          "mean_rounding_envelopes_intersect": false,
+          "sd_rounding_envelopes_intersect": false
+        },
+        "hemiparetic": {
+          "agreement_percent": 81.8,
+          "agreement_sd_percent": 3.8,
+          "reported_pabak": 0.81,
+          "reported_pabak_sd": 0.04,
+          "implied_pabak": 0.636,
+          "implied_pabak_sd": 0.076,
+          "mean_rounding_envelope": [
+            0.635,
+            0.637
+          ],
+          "sd_rounding_envelope": [
+            0.075,
+            0.077
+          ],
+          "reported_minus_implied_pabak": 0.174,
+          "agreement_percent_required_by_reported_pabak": 90.5,
+          "mean_rounding_envelopes_intersect": false,
+          "sd_rounding_envelopes_intersect": false
+        }
+      },
+      "both_arms_agreement_percent": 85.6,
+      "both_arms_implied_pabak": 0.712
+    }
+  },
+  "hemiparetic_minus_typical_nondominant": {
+    "reported_pabak_gap": 0.12,
+    "implied_pabak_gap": -0.048,
+    "implied_gap_rounding_envelope": [
+      -0.05,
+      -0.046
+    ]
+  },
+  "hcp_hemiparetic_count_bounds": {
+    "above_0.70": {
+      "agreement_cutoff": 0.85,
+      "count_upper_by_sd_divisor": {
+        "sample": 6,
+        "population": 6
+      },
+      "minimum_count_failing": 5
+    },
+    "at_least_0.81": {
+      "agreement_cutoff": 0.905,
+      "count_upper_by_sd_divisor": {
+        "sample": 1,
+        "population": 1
+      },
+      "minimum_count_failing": 10
+    }
+  },
+  "thesis_2_count_historical_comparison": {
+    "dominant": {
+      "agreement_percent": 88.75,
+      "reported_pabak": 0.775,
+      "implied_pabak": 0.775
+    },
+    "hemiparetic": {
+      "agreement_percent": 81.03,
+      "reported_pabak": 0.621,
+      "implied_pabak": 0.6206
+    }
+  }
+}

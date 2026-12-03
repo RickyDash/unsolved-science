@@ -1,0 +1,87 @@
+{
+  "journal_arms_independently_read": 4,
+  "thesis_arms_independently_read": 2,
+  "hcp_hemiparetic_pabak_from_balanced_table": 0.636,
+  "hcp_hemiparetic_count_bounds": {
+    "above_0.70": {
+      "sample": {
+        "maximum": 6,
+        "minimum": 0,
+        "upper_limit_for_next_order_statistic": 0.846248874,
+        "continuous_moment_witnesses": {
+          "0": {
+            "higher_n": 10,
+            "higher_agreement": 0.829457431,
+            "lower_n": 1,
+            "lower_agreement": 0.703425689
+          },
+          "6": {
+            "higher_n": 6,
+            "higher_agreement": 0.851074755,
+            "lower_n": 5,
+            "lower_agreement": 0.778310294
+          }
+        }
+      },
+      "population": {
+        "maximum": 6,
+        "minimum": 0,
+        "upper_limit_for_next_order_statistic": 0.847603264,
+        "continuous_moment_witnesses": {
+          "0": {
+            "higher_n": 10,
+            "higher_agreement": 0.830016655,
+            "lower_n": 1,
+            "lower_agreement": 0.697833449
+          },
+          "6": {
+            "higher_n": 6,
+            "higher_agreement": 0.852689095,
+            "lower_n": 5,
+            "lower_agreement": 0.776373086
+          }
+        }
+      }
+    },
+    "at_least_0.81": {
+      "sample": {
+        "maximum": 1,
+        "minimum": 0,
+        "upper_limit_for_next_order_statistic": 0.896370084,
+        "continuous_moment_witnesses": {
+          "0": {
+            "higher_n": 10,
+            "higher_agreement": 0.829457431,
+            "lower_n": 1,
+            "lower_agreement": 0.703425689
+          },
+          "1": {
+            "higher_n": 1,
+            "higher_agreement": 0.932574311,
+            "lower_n": 10,
+            "lower_agreement": 0.806542569
+          }
+        }
+      },
+      "population": {
+        "maximum": 1,
+        "minimum": 0,
+        "upper_limit_for_next_order_statistic": 0.900170833,
+        "continuous_moment_witnesses": {
+          "0": {
+            "higher_n": 10,
+            "higher_agreement": 0.830016655,
+            "lower_n": 1,
+            "lower_agreement": 0.697833449
+          },
+          "1": {
+            "higher_n": 1,
+            "higher_agreement": 0.938166551,
+            "lower_n": 10,
+            "lower_agreement": 0.805983345
+          }
+        }
+      }
+    }
+  }
+}

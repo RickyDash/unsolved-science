@@ -1,0 +1,18 @@
+{
+  "journal": {
+    "name": "Dawe et al., Physical Therapy 99(6), pp. 721–729",
+    "url": "https://reltoronto.ca/wp-content/uploads/2019-Dawe-10_1093_ptj.pdf",
+    "record": "https://doi.org/10.1093/ptj/pzz022",
+    "version": "2019 published article, author-lab copy with publisher download stamp of 10 January 2021. PDF pages 4–5 contain methods, n and agreement.",
+    "license": "Publicly readable copyrighted article. The PDF is linked and is not redistributed.",
+    "sha256": "5c30306f606e9eebaadbaa7b3f7be65b3ab0cfd12f39d6ac136a3224a083866d"
+  },
+  "thesis": {
+    "name": "Jaclyn Kelly Dawe, Examining the Validity of Accelerometry for Measuring Arm Movements in Children",
+    "url": "https://utoronto.scholaris.ca/server/api/core/bitstreams/7e2b208b-edeb-4a44-bc79-f9eba51b6ec3/content",
+    "record": "https://hdl.handle.net/1807/79436",
+    "version": "University of Toronto MSc thesis, November 2017. PDF pages 57–58, Figures 9 and 10, VM threshold 2.0.",
+    "license": "Copyright Jaclyn Kelly Dawe 2017. The PDF is linked and is not redistributed.",
+    "sha256": "0abf3e5e2cf3ea550fa035c4a3eec049fc76138b33c02abe250377abf193ea82"
+  }
+}
