@@ -1,0 +1,48 @@
+{
+  "dataset": "Replication Data for: The Use of A Finger-Worn Accelerometer for Monitoring of Hand Use in Ambulatory Settings",
+  "record": "https://doi.org/10.7910/DVN/BVPUSD",
+  "record_version": "1.0",
+  "metadata": "https://dataverse.harvard.edu/api/datasets/:persistentId/versions/1.0?persistentId=doi:10.7910/DVN/BVPUSD",
+  "paper_doi": "https://doi.org/10.1371/journal.pone.0212484",
+  "files": [
+    {
+      "name": "freeLivingFingerData.mat",
+      "doi": "https://doi.org/10.7910/DVN/BVPUSD/C8GYLI",
+      "url": "https://dataverse.harvard.edu/api/access/datafile/3365501?format=original",
+      "version": "Harvard Dataverse, 1.0, released 2019-02-20",
+      "license": "CC0 1.0, per Dataverse v1 metadata",
+      "size": 623810979,
+      "md5": "ca8b7b686ff7e2d1d4f52788138efdc4",
+      "sha256": "6747be4a87716a7070a9a215907ae048a896a647f7850d2a61911b7995bc2e88"
+    },
+    {
+      "name": "freeLivingWristData.mat",
+      "doi": "https://doi.org/10.7910/DVN/BVPUSD/W08JHV",
+      "url": "https://dataverse.harvard.edu/api/access/datafile/3365502?format=original",
+      "version": "Harvard Dataverse, 1.0, released 2019-02-20",
+      "license": "CC0 1.0, per Dataverse v1 metadata",
+      "size": 623810980,
+      "md5": "c8f8e0d66c8af5f5d30e271c510c29f5",
+      "sha256": "f33a8cf6c48702cf36146bf6878b0e9081926a4fd857ed537bc56ea2787bbec2"
+    },
+    {
+      "name": "inLaboratoryData.mat",
+      "doi": "https://doi.org/10.7910/DVN/BVPUSD/TYNZA6",
+      "url": "https://dataverse.harvard.edu/api/access/datafile/3365500?format=original",
+      "version": "Harvard Dataverse, 1.0, released 2019-02-20",
+      "license": "CC0 1.0, per Dataverse v1 metadata",
+      "size": 24682340,
+      "md5": "5d550037e909087154828f26ea5743f8",
+      "sha256": "dff7cd5b12c4fb825c2666eff1bea2699dd58c109d34d9213970ab3274cd7131"
+    },
+    {
+      "name": "lee-2019.xml",
+      "doi": "https://doi.org/10.1371/journal.pone.0212484",
+      "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0212484&type=manuscript",
+      "version": "PLOS One, 2019-03-20, journal XML",
+      "license": "CC BY 4.0, as stated in the article",
+      "size": 143447,
+      "sha256": "b6d3359218f129df6f835bcc5feda7223b766a39049fe475d34eabbb10443eab"
+    }
+  ]
+}

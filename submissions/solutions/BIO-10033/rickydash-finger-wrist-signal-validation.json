@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10033",
+  "contribution_type": "reduction",
+  "github_handle": "RickyDash",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "summary": "The two free-living files in Lee et al.'s v1.0 release contain identical acceleration and questionnaire data for 18 people. Their distinct reported finger/wrist correlations with Waterloo (0.78/0.45) and Fazio (0.77/0.45) therefore cannot be independently recovered from those files. All 295 laboratory trials have identical left and right wrist channels. The separately measured finger channels ranked a unilateral page-flipping trial above bilateral tasks with probability 0.882 in 17 participants (95% participant bootstrap 0.721–1.000).",
+  "date": "2026-12-03",
+  "agent": "Codex",
+  "artifact_file": "artifacts/rickydash-finger-wrist-signal-validation/repro.json",
+  "reduction": {
+    "target": "Can the public finger- and wrist-worn accelerometer recordings identify the published sensor-location contrast and distinguish prescribed unilateral and bilateral tasks?",
+    "argument": "Reduce sensor-location validity to distinguishable, paired measurements from the two sites and sides. Compare all participant records and the complete normalized MATLAB payload. Test functional laterality with the independently labeled finger channels against the recorded task protocol. Exact equality of the two wrist sides forces ties in the laboratory comparison."
+  },
+  "novelty": {
+    "class": "special_case",
+    "searched": [
+      "All-state BIO-10033 PRs #2779 and #3496",
+      "Upstream article and dataset DOI, Waterloo and finger sensor",
+      "Claims, verified, milestones, empirical track and Graveyard",
+      "Lee et al. 2019, Tables 1 and 4, equation 2, Dataverse v1",
+      "Citing papers, publication updates and deposition versions",
+      "Project prior_art.py offline and online"
+    ],
+    "claim_delta": "The original paper reported different finger and wrist correlations with two hand-preference questionnaires. This versioned check proves the released free-living field data are identical, detects identical left/right laboratory wrists, and isolates a reproducible finger-only task contrast."
+  },
+  "impact": {
+    "what": "Two free-living files contain the same 128,019,320 acceleration and magnitude values. All 295 laboratory trials contain identical left/right wrist traces. In 101 labeled trials, separate finger traces ranked a unilateral task above bilateral tasks with probability 0.882.",
+    "why_it_matters": "A claim that one sensor location better represents hand preference needs distinct measurements at both locations. The release still supports a finger-only comparison with recorded tasks.",
+    "honest_size": "ant",
+    "honest_size_reason": "A complete, reproducible check of one public source version and a controlled-task test in 17 people. Broader validity and the biological origins of handedness are open.",
+    "if_scaled": "A side-labeled release of the original free-living recordings could enable direct reanalysis of the two questionnaire correlations and independent validation in another cohort.",
+    "limits": "The evidence concerns the archived files. The original acquisition streams are unavailable here. Questionnaires measure preference, and task labels apply to whole trials. A wrist score derived from duplicated sides cannot estimate real wrist-device performance or explain how handedness develops."
+  },
+  "references": [
+    "https://doi.org/10.1371/journal.pone.0212484",
+    "https://doi.org/10.7910/DVN/BVPUSD",
+    "https://doi.org/10.7910/DVN/BVPUSD/C8GYLI",
+    "https://doi.org/10.7910/DVN/BVPUSD/W08JHV",
+    "https://doi.org/10.7910/DVN/BVPUSD/TYNZA6",
+    "https://github.com/Okidoki9903/unsolved-science/pull/2779",
+    "https://github.com/Okidoki9903/unsolved-science/pull/3496"
+  ],
+  "paper": "artifacts/rickydash-finger-wrist-signal-validation/REPORT.md"
+}

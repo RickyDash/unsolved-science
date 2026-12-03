@@ -1,0 +1,176 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10033",
+  "title": "Handedness measurement with finger and wrist data from version 1.0 of the Lee et al. deposit",
+  "entrypoint": {
+    "script": "analyze.py",
+    "command": "python analyze.py --output replay.json && python verify.py --result replay.json --output checked.json && cmp result.json replay.json && cmp independent.json checked.json"
+  },
+  "environment": {
+    "python": "3.12.14",
+    "requirements": "requirements.txt",
+    "hardware": "CPU, about 1.27 GB input cache and 1.03 GB temporary space. HTTPS or versioned local source files."
+  },
+  "random_seed": 33043,
+  "deterministic_notes": "Exact input hashes, paired 18-person checks, all 295 laboratory records. The reference task ranking uses equal participant and bilateral-task weights and 20,000 seeded participant resamples.",
+  "datasets": [
+    {
+      "name": "freeLivingFingerData.mat",
+      "url": "https://dataverse.harvard.edu/api/access/datafile/3365501?format=original",
+      "version": "Harvard Dataverse, 1.0, released 2019-02-20",
+      "license": "CC0 1.0, per Dataverse v1 metadata",
+      "sha256": "6747be4a87716a7070a9a215907ae048a896a647f7850d2a61911b7995bc2e88"
+    },
+    {
+      "name": "freeLivingWristData.mat",
+      "url": "https://dataverse.harvard.edu/api/access/datafile/3365502?format=original",
+      "version": "Harvard Dataverse, 1.0, released 2019-02-20",
+      "license": "CC0 1.0, per Dataverse v1 metadata",
+      "sha256": "f33a8cf6c48702cf36146bf6878b0e9081926a4fd857ed537bc56ea2787bbec2"
+    },
+    {
+      "name": "inLaboratoryData.mat",
+      "url": "https://dataverse.harvard.edu/api/access/datafile/3365500?format=original",
+      "version": "Harvard Dataverse, 1.0, released 2019-02-20",
+      "license": "CC0 1.0, per Dataverse v1 metadata",
+      "sha256": "dff7cd5b12c4fb825c2666eff1bea2699dd58c109d34d9213970ab3274cd7131"
+    },
+    {
+      "name": "lee-2019.xml",
+      "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0212484&type=manuscript",
+      "version": "PLOS One, 2019-03-20, journal XML",
+      "license": "CC BY 4.0, as stated in the article",
+      "sha256": "b6d3359218f129df6f835bcc5feda7223b766a39049fe475d34eabbb10443eab"
+    }
+  ],
+  "files": [
+    {
+      "path": "REPORT.md",
+      "sha256": "3182b033f73f01cef712942e405def1b58ac5abe75f8ee795cf040fbfa630319"
+    },
+    {
+      "path": "plan.txt",
+      "sha256": "a4315feb89de73adf29457da19e8f93e0663fe4b18697bcf0650ac4b49a29e9b"
+    },
+    {
+      "path": "analyze.py",
+      "sha256": "393f25d64f9c82a4b59bdf2aa851f918b4dfd31e9c025cc8531247752b1bc149"
+    },
+    {
+      "path": "verify.py",
+      "sha256": "8d24d945de417e8c8d9076bd2a0c48b5c90ab1de73a493a387f0dec79cbf7d7d"
+    },
+    {
+      "path": "inputs.py",
+      "sha256": "344b4f47fb4462b0147a608578e5ee5012af58f819da478fa0efbcc4b7f1ba04"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "1668a3152e33680d94637b13421c15e68bd97cd8701f7f555c691f5bc5c0b9f3"
+    },
+    {
+      "path": "sources.json",
+      "sha256": "244eb351083fc28b086a37f609a6738300e5a9643d66215702d389e78275d705"
+    },
+    {
+      "path": "result.json",
+      "sha256": "f8e4dbba4320ee45fb188ce5a1bd7c76c10157d831206e4eccf3e0baa10bd2dd"
+    },
+    {
+      "path": "independent.json",
+      "sha256": "4f389557f442d3aaeae39dee168f05f57fb10c82b83141d13f5049a8de3a1528"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "Free-living people with matched records",
+      "value": 18,
+      "tolerance": 1e-08,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Matched acceleration and magnitude values per file",
+      "value": 128019320,
+      "tolerance": 1e-08,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Correlation between the two measured questionnaires",
+      "value": 0.966514144,
+      "tolerance": 1e-08,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Published Waterloo finger minus wrist correlation",
+      "value": 0.33,
+      "tolerance": 1e-08,
+      "output_file": "independent.json"
+    },
+    {
+      "metric": "Published Fazio finger minus wrist correlation",
+      "value": 0.32,
+      "tolerance": 1e-08,
+      "output_file": "independent.json"
+    },
+    {
+      "metric": "Identical decompressed MATLAB field-data bytes",
+      "value": 1024161752,
+      "tolerance": 1e-08,
+      "output_file": "independent.json"
+    },
+    {
+      "metric": "Trials with identical left and right wrist on all axes",
+      "value": 295,
+      "tolerance": 1e-08,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Trials with identical left and right finger on all axes",
+      "value": 0,
+      "tolerance": 1e-08,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Laboratory trials in the task comparison",
+      "value": 101,
+      "tolerance": 1e-08,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "People with all three tasks",
+      "value": 17,
+      "tolerance": 1e-08,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Finger within-person task ranking probability",
+      "value": 0.882352941,
+      "tolerance": 1e-08,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Lower participant bootstrap bound for finger ranking",
+      "value": 0.720588235,
+      "tolerance": 1e-08,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Upper participant bootstrap bound for finger ranking",
+      "value": 1.0,
+      "tolerance": 1e-08,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Rank probability forced by tied wrist measurements",
+      "value": 0.5,
+      "tolerance": 1e-08,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Finger rank probability after 134-sample end trims",
+      "value": 0.941176471,
+      "tolerance": 1e-08,
+      "output_file": "result.json"
+    }
+  ]
+}
