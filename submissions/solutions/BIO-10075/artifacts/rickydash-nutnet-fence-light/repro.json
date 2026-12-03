@@ -1,0 +1,351 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10075",
+  "title": "Incremental forecast value of early light for fifth-year grassland richness",
+  "entrypoint": {
+    "script": "analyze.py",
+    "command": "python analyze.py input/pairs.csv /tmp/nutnet-light-scores"
+  },
+  "environment": {
+    "python": "3.12.14",
+    "requirements": "requirements.txt",
+    "hardware": "CPU. NumPy for least squares. Independent SQL joins, decimal arithmetic and the future field scorer use the standard library."
+  },
+  "random_seed": 0,
+  "deterministic_notes": "Deterministic whole-site and earlier-calendar training folds. Both forecasts use the same eligible pairs. The independent implementation solves decimal normal equations without NumPy.",
+  "datasets": [
+    {
+      "name": "final_full_data.csv",
+      "url": "https://ndownloader.figshare.com/files/69387693",
+      "version": "Figshare 34005066 v1, 2026-09-28",
+      "sha256": "bd8e4f57374e6b06cb26f39d84d87b216288ee63e8faf41d477378de59216601",
+      "license": "CC BY 4.0"
+    }
+  ],
+  "files": [
+    {
+      "path": "analyze.py",
+      "sha256": "6492bf130f9c94169a19547d46186af8f2b98394070ff0f53e07b70180899db0"
+    },
+    {
+      "path": "extract.py",
+      "sha256": "c0ebace89a1e88557f87980622d908791f088ebf88f2710064e764132aa15df2"
+    },
+    {
+      "path": "input/coverage.json",
+      "sha256": "bb37928d6c087b36392a4617cf2c761ede7da93b20be97e66d3fdee3aee7ce5f"
+    },
+    {
+      "path": "input/pairs.csv",
+      "sha256": "a3c53a45d25fadfb1781e4e67122ecfe512845187a0c8f2286e64cd651cf4228"
+    },
+    {
+      "path": "prior-art.json",
+      "sha256": "5c04b35168f1dd3f3a23bad6f6d19d6293f55d4ac86711921490de842ac0cd7d"
+    },
+    {
+      "path": "prospective.py",
+      "sha256": "21bd0e12d62ba8d3013d582cc76a7f3f39f0060491b67c89c30d1afe9f31323b"
+    },
+    {
+      "path": "protocol.md",
+      "sha256": "1f85622f62032b4c6e8e3e165b3efd62b3616f9ac53eb0413dec280aabc51055"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "7bd6b8946940b79948c548c8048e545684b91c8edc9444d8dfc0c8f76a97c0a7"
+    },
+    {
+      "path": "results/forecasts.csv",
+      "sha256": "68114bcf3417fb03c797986e848015c1dd1872795bcb1572fc402dc7ff05b108"
+    },
+    {
+      "path": "results/independent.json",
+      "sha256": "8ba615b3027b2f6dabab51418801ad5cc6e6b724d0e98fdf861bd7900748f932"
+    },
+    {
+      "path": "results/scores.json",
+      "sha256": "c41a6db4c8ae77a8fd71ee9f24c2db25075dfc9add853091270a5e7a6ce77cf6"
+    },
+    {
+      "path": "results/site_errors.csv",
+      "sha256": "f96d80a2c47784a12c96bac46153a974965e6c68c5b08d7c9f474fdac403e626"
+    },
+    {
+      "path": "sources.json",
+      "sha256": "874bf250e0107b605a2237ea87336244bcd5863ff47be7f17e747da444e58f42"
+    },
+    {
+      "path": "study.md",
+      "sha256": "53f6a1c46c1e39b0372e108acb334c5413d0d6e04c18ba9dc83cb35ac541ab10"
+    },
+    {
+      "path": "test_prospective.py",
+      "sha256": "c6f1f24a8a291b6ad9475cff531a53caabc72054ad190f9c3a58031a0b871f2e"
+    },
+    {
+      "path": "verify.py",
+      "sha256": "76bfa4707eeafe1b28414b32e73158d860b12f5c18faeab96bb062325c4558f0"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "year5 site-weighted MAE zero",
+      "value": 2.6625,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "year5 site-weighted MAE year_one",
+      "value": 3.3383333333333334,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "year5 site-weighted MAE richness",
+      "value": 2.6742633255362724,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "year5 site-weighted MAE richness_light",
+      "value": 2.6845033799013356,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "year5 sites",
+      "value": 40,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "year5 blocks",
+      "value": 125,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "year5 richness_minus_richness_light_mae",
+      "value": -0.010240054365062975,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "year5 sites_favoring_light",
+      "value": 20,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "year5 equal_site_observed_gap",
+      "value": -1.0450000000000002,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "year3 site-weighted MAE zero",
+      "value": 3.102136752136752,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "year3 site-weighted MAE year_one",
+      "value": 3.0961538461538463,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "year3 site-weighted MAE richness",
+      "value": 2.9723622530235625,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "year3 site-weighted MAE richness_light",
+      "value": 2.9634799097741538,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "year3 sites",
+      "value": 39,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "year3 blocks",
+      "value": 122,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "year3 richness_minus_richness_light_mae",
+      "value": 0.008882343249408505,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "year3 sites_favoring_light",
+      "value": 22,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "year3 equal_site_observed_gap",
+      "value": -0.6944444444444445,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "year7 site-weighted MAE zero",
+      "value": 2.3487654320987654,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "year7 site-weighted MAE year_one",
+      "value": 3.3487654320987654,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "year7 site-weighted MAE richness",
+      "value": 2.518784241589729,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "year7 site-weighted MAE richness_light",
+      "value": 2.4366965244681515,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "year7 sites",
+      "value": 27,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "year7 blocks",
+      "value": 83,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "year7 richness_minus_richness_light_mae",
+      "value": 0.08208771712157745,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "year7 sites_favoring_light",
+      "value": 13,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "year7 equal_site_observed_gap",
+      "value": -0.9845679012345678,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "later_starts_year5 site-weighted MAE zero",
+      "value": 3.8950000000000005,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "later_starts_year5 site-weighted MAE year_one",
+      "value": 3.6783333333333332,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "later_starts_year5 site-weighted MAE richness",
+      "value": 3.4672491579399134,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "later_starts_year5 site-weighted MAE richness_light",
+      "value": 3.5367144166492124,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "later_starts_year5 sites",
+      "value": 10,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "later_starts_year5 blocks",
+      "value": 33,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "later_starts_year5 richness_minus_richness_light_mae",
+      "value": -0.0694652587092989,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "later_starts_year5 sites_favoring_light",
+      "value": 5,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "later_starts_year5 equal_site_observed_gap",
+      "value": -2.495,
+      "tolerance": 1e-08,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "matched_block_horizon_rows",
+      "value": 330,
+      "tolerance": 0,
+      "output_file": "results/independent.json"
+    },
+    {
+      "metric": "block_scenario_rows",
+      "value": 363,
+      "tolerance": 0,
+      "output_file": "results/independent.json"
+    },
+    {
+      "metric": "block_model_predictions",
+      "value": 1452,
+      "tolerance": 0,
+      "output_file": "results/independent.json"
+    },
+    {
+      "metric": "site_scenario_rows",
+      "value": 116,
+      "tolerance": 0,
+      "output_file": "results/independent.json"
+    },
+    {
+      "metric": "site_model_errors",
+      "value": 464,
+      "tolerance": 0,
+      "output_file": "results/independent.json"
+    },
+    {
+      "metric": "frozen_coefficients",
+      "value": 7,
+      "tolerance": 0,
+      "output_file": "results/independent.json"
+    },
+    {
+      "metric": "maximum_absolute_numeric_difference",
+      "value": 8.551e-15,
+      "tolerance": 1e-08,
+      "output_file": "results/independent.json"
+    }
+  ]
+}

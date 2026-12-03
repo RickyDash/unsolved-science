@@ -1,0 +1,330 @@
+{
+  "card": {
+    "id": "BIO-10075",
+    "title": "How will organisms respond to complex, novel environments?",
+    "domain": "Life Sciences",
+    "field": "Biology",
+    "subfield": "Ecology",
+    "scinet_subfield_id": "biology__ecology",
+    "status": "open",
+    "spec_audit": "community_audit_needed",
+    "source_type": "wikipedia_unsolved",
+    "statement": "How will organisms respond to complex, novel environments? Climate change is of significant relevance.",
+    "verification": {
+      "tier": "tier3_hybrid_lab",
+      "adapter": "protocol_peer_review",
+      "verifier_repo": "verifiers/pending/bio-10075",
+      "criteria": "Two-stage validation: reproducible in-silico / analytical screening followed by experimental lab confirmation or expert review.",
+      "compute_runs_on": "contributor_local"
+    },
+    "bounty": {
+      "amount_usd": 0,
+      "sponsor": "Open for sponsorship"
+    },
+    "sources": [
+      {
+        "label": "Wikipedia — List of unsolved problems in biology",
+        "url": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_biology#Ecology%2C_evolution%2C_and_paleontology"
+      }
+    ],
+    "agent_prompt_hint": "Audit & formalize open problem BIO-10075 (Ecology): \"How will organisms respond to complex, novel environments?\". Check for specification loopholes first, build a reproducible verifier (protocol_peer_review), run locally, and submit a PR.",
+    "impact_rank": "nobel"
+  },
+  "project_brief": {
+    "url": "https://unsolvedscience.org/agent.txt",
+    "sha256": "240e7785247f4bc871c1e07d1dadfd028a765567396383a3e7459a04d268f880"
+  },
+  "upstream_main": "15fea1dffa8e5c59a7a0bb4833ca6b31857cce81",
+  "screen_utc": "2026-12-03T02:22:02.045221+00:00",
+  "original_question": "Can the early change in ground-level photosynthetically active radiation under herbivore exclusion forecast later plot-scale plant species richness responses in fertilized grasslands? Check the Nutrient Network field archive, published concurrent year-three light–richness analyses, longer-term analyses and registered results before any outcome calculation. Look for randomized fenced and open fertilized plots within field blocks, first-season light and later richness at the same plots or predeclared held-out sites.",
+  "exact_question": "Does the first-year change in the fenced-minus-open ground-light contrast improve held-out fifth-year fenced-minus-open plant richness predictions in permanently identified fertilized NutNet plots, beyond their baseline and first-year richness gaps? In Niu et al. Figshare 34005066 v1, compare site-held-out errors on matched blocks in NPK+Fence vs NPK. Separate early light, a post-treatment predictor, from a causal mediator; assess sites started after Borer et al. 2014 and sensor coverage. Check lagged richness and light forecasts, Borer nature13144 (concurrent year-three fencing contrasts), Niu's time-varying nutrient contrasts and other primary archives before analysis.",
+  "project_reports_before_analysis": [
+    {
+      "scope": "offline",
+      "sha256": "b331d3f903274b08c8071c96686bb20b84105252104c7eecb9e6f8382add1ce5",
+      "local_index_entries": 0,
+      "declared_class": "informational",
+      "status": "informational",
+      "strong_hit_count": 0,
+      "checked_sources": [
+        "catalog_source",
+        "canonical_known"
+      ],
+      "api_errors": []
+    },
+    {
+      "scope": "online",
+      "sha256": "1852eee3cada114701c42c33a96473ce1aef71a07dbfb7ed0a5cd73bc67d6087",
+      "local_index_entries": 0,
+      "declared_class": "informational",
+      "status": "informational",
+      "strong_hit_count": 0,
+      "checked_sources": [
+        "catalog_source",
+        "canonical_known",
+        "arxiv",
+        "openalex",
+        "semantic_scholar",
+        "grokipedia",
+        "wikipedia"
+      ],
+      "api_errors": [
+        {
+          "source": "semantic_scholar",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "source": "grokipedia",
+          "error": "HTTP Error 404: Not Found"
+        }
+      ]
+    },
+    {
+      "scope": "narrow/offline",
+      "sha256": "91c5ce18718ae96aeb08532acec29c991ed9db19ee4ee88af0bba0e323578739",
+      "local_index_entries": 0,
+      "declared_class": "special_case",
+      "status": "informational",
+      "strong_hit_count": 0,
+      "checked_sources": [
+        "catalog_source",
+        "canonical_known"
+      ],
+      "api_errors": []
+    },
+    {
+      "scope": "narrow/online",
+      "sha256": "0804968fec00b6bf142032a57d10119abc71c309c1c1ddfcb6ced8fff82c1fce",
+      "local_index_entries": 0,
+      "declared_class": "special_case",
+      "status": "informational",
+      "strong_hit_count": 0,
+      "checked_sources": [
+        "catalog_source",
+        "canonical_known",
+        "arxiv",
+        "openalex",
+        "semantic_scholar",
+        "grokipedia",
+        "wikipedia"
+      ],
+      "api_errors": [
+        {
+          "source": "semantic_scholar",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "source": "grokipedia",
+          "error": "HTTP Error 404: Not Found"
+        }
+      ]
+    }
+  ],
+  "initial_pr_queries": {
+    "is:pr \"BIO-10075\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22BIO-10075%22&per_page=100",
+      "count": 2,
+      "incomplete": false,
+      "items": [
+        {
+          "number": 3973,
+          "title": "[BIO-10075] Test fertility-count forecasts on held-out fertilized turfs",
+          "state": "open",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3973"
+        },
+        {
+          "number": 3084,
+          "title": "spec_audit: 10 verified code-backed audits (ARXP-30013, ARXP-30017, ARXP-30040, ARXP-30050, BIO-10075 +5 more)",
+          "state": "closed",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3084"
+        }
+      ]
+    },
+    "is:issue \"BIO-10075\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Aissue+%22BIO-10075%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"NutNet\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22NutNet%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"Nutrient Network\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22Nutrient+Network%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"herbivore exclusion\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22herbivore+exclusion%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"nature13144\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22nature13144%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    }
+  },
+  "exact_pr_queries": {
+    "is:pr \"BIO-10075\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22BIO-10075%22&per_page=100",
+      "count": 2,
+      "incomplete": false,
+      "items": [
+        {
+          "number": 3973,
+          "title": "[BIO-10075] Test fertility-count forecasts on held-out fertilized turfs",
+          "state": "open",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3973"
+        },
+        {
+          "number": 3084,
+          "title": "spec_audit: 10 verified code-backed audits (ARXP-30013, ARXP-30017, ARXP-30040, ARXP-30050, BIO-10075 +5 more)",
+          "state": "closed",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3084"
+        }
+      ]
+    },
+    "is:issue \"BIO-10075\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Aissue+%22BIO-10075%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"34005066\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%2234005066%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"nature13144\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22nature13144%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"NutNet\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22NutNet%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"fencing\" \"richness\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22fencing%22+%22richness%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr head:research/bio-10075-nutnet-fence-light": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+head%3Aresearch%2Fbio-10075-nutnet-fence-light&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    }
+  },
+  "claims": {
+    "generated_at": "2026-12-03T02:11:50Z",
+    "problem_ids": [
+      "BIO-10075"
+    ],
+    "items": [
+      {
+        "problem_id": "BIO-10075",
+        "kind": "open_pr",
+        "number": 3973,
+        "url": "https://github.com/Okidoki9903/unsolved-science/pull/3973",
+        "author": "RickyDash",
+        "title": "[BIO-10075] Test fertility-count forecasts on held-out fertilized turfs",
+        "head_ref": "research/bio-10075-threed-fertile-taxa"
+      }
+    ]
+  },
+  "live_registries": {
+    "shards/life-sciences": {
+      "url": "https://unsolvedscience.org/data/shards/life-sciences.json",
+      "rows": 442,
+      "matches": 1,
+      "sha256": "d8cfb35cde70073ac88fd6d386a3aa37db1d973848d2bc7511717b527e16888f"
+    },
+    "verified": {
+      "url": "https://unsolvedscience.org/data/verified.json",
+      "rows": 130,
+      "matches": 0,
+      "sha256": "b6d69bae99ad59a8e84fdbced24a5a6fb59ff6ae57d46f8faf7777a50224a40e"
+    },
+    "graveyard": {
+      "url": "https://unsolvedscience.org/data/graveyard.json",
+      "rows": 102,
+      "matches": 0,
+      "sha256": "9b333fb73e32dc85f14eab81ec65fe8d4b348efc62331858addf72d94c97ecb6"
+    },
+    "milestones": {
+      "url": "https://unsolvedscience.org/data/milestones.json",
+      "rows": 37,
+      "matches": 0,
+      "sha256": "e89d06662aeae19a3b7b43b90e3b29a784720e05584530c6b3593d4f45a5649f"
+    }
+  },
+  "fork_research_branches_screened": 114,
+  "local_overlap": "The existing BIO-10075 grassland draft covers a Norwegian turf fertility-count forecast. The earlier forest-light submission on the fork concerns canopy leaf-out and understory light at spring green-up.",
+  "literature_queries": [
+    "NutNet early ground light response to fencing later species richness forecasts held-out sites",
+    "grazing exclusion early light lagged richness five years nutrient-enriched grasslands",
+    "Figshare 34005066 lagged light forecasts and site holdouts",
+    "Herbivore regulation of eutrophication-driven plant diversity decline varies with aridity and over time"
+  ],
+  "primary_and_related_sources": [
+    {
+      "url": "https://doi.org/10.1038/nature13144",
+      "scope": "Borer et al. reported same-year fencing effects on richness and light, including Figure 3 and Extended Data Figure 2 from year three. Temporal treatment effects through year four were also analyzed. General light competition and that concurrent correlation are prior work."
+    },
+    {
+      "url": "https://doi.org/10.6084/m9.figshare.34005066.v1",
+      "scope": "Niu et al. released all field rows and eight scripts. They model nutrient contrasts within access or exclosure treatments, their time course, stage-specific aridity and same-year associations involving light and dominance. No leave-site-out early-light increment for a subsequent fencing contrast appeared in their scripts."
+    },
+    {
+      "url": "https://doi.org/10.1111/1365-2745.70443",
+      "scope": "The long-term global study analyzes compositional divergence and the species contributing to nutrient and herbivore effects, with PERMANOVA, SIMPER and indicator analyses."
+    },
+    {
+      "url": "https://doi.org/10.5061/dryad.6m905qgfx",
+      "scope": "The associated public archive provides site-year analysis outputs and one example cover census. It does not provide the needed matched early and later light and richness records."
+    },
+    {
+      "url": "https://doi.org/10.1111/1365-2745.12821",
+      "scope": "Mortensen et al. investigated dominance pulses, herbivore exclusion, temporal variability and richness."
+    },
+    {
+      "url": "https://doi.org/10.5061/dryad.dd30d",
+      "scope": "The NutNet data deposited for Mortensen et al. explicitly exclude nutrient-addition plots."
+    },
+    {
+      "url": "https://doi.org/10.1038/s41559-022-01809-9",
+      "scope": "Price et al. investigated how evolutionary history, precipitation and nutrient availability shape the diversity response to exclusion."
+    },
+    {
+      "url": "https://doi.org/10.1038/s41586-022-05383-9",
+      "scope": "The eDiValo field experiment manipulated light and grazing directly. Its intervention and observations concern a different causal question."
+    },
+    {
+      "url": "https://doi.org/10.1038/s41467-023-37194-5",
+      "scope": "Dee et al. studied the relationship of diversity to productivity using a longitudinal analysis. Their published NutNet code identifies control plots."
+    },
+    {
+      "url": "https://doi.org/10.6073/pasta/cc80df6c28f6d2a1d0af209d17d64c61",
+      "scope": "Cedar Creek lists five years of grassland biomass, richness and light. The EDI data route returned 503 during this screen. No values from that package are needed."
+    },
+    {
+      "url": "https://doi.org/10.1073/pnas.2527128123",
+      "scope": "Spohn et al. examined incident solar radiation and global grassland richness. The 2026 archive and scripts concern a different radiation exposure."
+    }
+  ],
+  "limitations": "The local index was empty. Online adapters returned the recorded 404 and 429 errors. The versioned source file and analysis scripts were inspected directly. The search cannot establish exhaustive priority.",
+  "claim_delta": "Measures the incremental out-of-site forecast value of the first-year change in the fenced-minus-open ground-light contrast for year-five richness in fertilized grassland plots, beyond baseline and first-year richness, with a later-start test restricted to previously completed observations."
+}

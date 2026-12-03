@@ -1,0 +1,132 @@
+{
+  "year5": {
+    "sites": 40,
+    "blocks": 125,
+    "training_sites_range": [
+      39,
+      39
+    ],
+    "equal_site_observed_gap": -1.0450000000000002,
+    "equal_site_mae": {
+      "zero": 2.6625,
+      "year_one": 3.3383333333333334,
+      "richness": 2.6742633255362724,
+      "richness_light": 2.6845033799013356
+    },
+    "equal_block_mae": {
+      "zero": 2.616,
+      "year_one": 3.512,
+      "richness": 2.697076444482751,
+      "richness_light": 2.7017137363354364
+    },
+    "richness_minus_richness_light_mae": -0.010240054365062975,
+    "site_gain_quartiles": [
+      -0.1235039841046981,
+      0.013228764218896405,
+      0.18469715505958628
+    ],
+    "sites_favoring_light": 20,
+    "sites_tied": 0
+  },
+  "year3": {
+    "sites": 39,
+    "blocks": 122,
+    "training_sites_range": [
+      38,
+      38
+    ],
+    "equal_site_observed_gap": -0.6944444444444445,
+    "equal_site_mae": {
+      "zero": 3.102136752136752,
+      "year_one": 3.0961538461538463,
+      "richness": 2.9723622530235625,
+      "richness_light": 2.9634799097741538
+    },
+    "equal_block_mae": {
+      "zero": 3.1147540983606556,
+      "year_one": 3.319672131147541,
+      "richness": 3.039231145881739,
+      "richness_light": 2.985996028986498
+    },
+    "richness_minus_richness_light_mae": 0.008882343249408505,
+    "site_gain_quartiles": [
+      -0.2693554732900889,
+      0.04234938498708751,
+      0.36576577000393184
+    ],
+    "sites_favoring_light": 22,
+    "sites_tied": 0
+  },
+  "year7": {
+    "sites": 27,
+    "blocks": 83,
+    "training_sites_range": [
+      26,
+      26
+    ],
+    "equal_site_observed_gap": -0.9845679012345678,
+    "equal_site_mae": {
+      "zero": 2.3487654320987654,
+      "year_one": 3.3487654320987654,
+      "richness": 2.518784241589729,
+      "richness_light": 2.4366965244681515
+    },
+    "equal_block_mae": {
+      "zero": 2.433734939759036,
+      "year_one": 3.36144578313253,
+      "richness": 2.54355686513362,
+      "richness_light": 2.4438230837264974
+    },
+    "richness_minus_richness_light_mae": 0.08208771712157745,
+    "site_gain_quartiles": [
+      -0.1558781939929087,
+      -0.011983724177666133,
+      0.3547531451515631
+    ],
+    "sites_favoring_light": 13,
+    "sites_tied": 0
+  },
+  "later_starts_year5": {
+    "sites": 10,
+    "blocks": 33,
+    "training_sites_range": [
+      22,
+      30
+    ],
+    "equal_site_observed_gap": -2.495,
+    "equal_site_mae": {
+      "zero": 3.8950000000000005,
+      "year_one": 3.6783333333333332,
+      "richness": 3.4672491579399134,
+      "richness_light": 3.5367144166492124
+    },
+    "equal_block_mae": {
+      "zero": 3.878787878787879,
+      "year_one": 3.787878787878788,
+      "richness": 3.473027166823897,
+      "richness_light": 3.553339220741369
+    },
+    "richness_minus_richness_light_mae": -0.0694652587092989,
+    "site_gain_quartiles": [
+      -0.30593924697977426,
+      -0.039136993479796656,
+      0.1189884760844237
+    ],
+    "sites_favoring_light": 5,
+    "sites_tied": 0
+  },
+  "frozen": {
+    "richness": {
+      "intercept": -0.9769026232320129,
+      "rich_gap_0": -0.17097422823756905,
+      "rich_gap_1": 0.2258009757023204
+    },
+    "richness_light": {
+      "intercept": -0.9095473616308036,
+      "rich_gap_0": -0.17602356496919347,
+      "rich_gap_1": 0.22998414850637233,
+      "light_change_pp": 0.0168626545464086
+    }
+  },
+  "species_per_10pp_in_historical_fit": 0.168626545464086
+}

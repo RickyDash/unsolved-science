@@ -1,0 +1,161 @@
+{
+  "authors": [
+    "Yujie Niu",
+    "Lars A. Brudvig",
+    "Marc W. Cadotte",
+    "Jonathan D. Bakker",
+    "Zhuangsheng Tang",
+    "Ian Donohue",
+    "Yann Hautier",
+    "Elizabeth T. Borer",
+    "Glenda M Wardle",
+    "Peter B Adler",
+    "Johannes M. H. Knops",
+    "Suzanne M. Prober",
+    "Eric W Seabloom",
+    "Jason P. Martina",
+    "Tyson Terry",
+    "Nico Eisenhauer",
+    "Carly J. Stevens",
+    "Sally A Power",
+    "Sumanta Bagchi",
+    "Jane A. Catford",
+    "Pablo L. Peri",
+    "Andrew S. MacDougall",
+    "Nicole Hagenah",
+    "Christiane Roscher",
+    "Anita C. Risch",
+    "Catalina Estrada",
+    "Christopher R Dickman",
+    "Petr Macek",
+    "Saheed O. Jimoh",
+    "Sylvia Haider",
+    "Yvonne M. Buckley",
+    "Rebecca L. McCulley",
+    "Anu Eskelinen",
+    "Carla M. D’Antonio",
+    "Elisabeth S. Bakker",
+    "Miguel N. Bugalho",
+    "Pengfei Zhang",
+    "Harry Olde Venterink",
+    "Ramesh Laungani",
+    "Clinton Carbutt",
+    "Maria C. Caldeira",
+    "Zhengwei Ren",
+    "Limin Hua",
+    "Anke Jentsch"
+  ],
+  "title": "Herbivore regulation of eutrophication-driven plant diversity decline varies with aridity and over time in global grasslands",
+  "doi": "https://doi.org/10.6084/m9.figshare.34005066.v1",
+  "license": {
+    "value": 1,
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "archive_release_date": "2026-09-28T10:29:54Z",
+  "source_files_read": [
+    {
+      "name": "1_prepare data with site-specific distribution.R",
+      "url": "https://ndownloader.figshare.com/files/69387651",
+      "sha256": "6c35f7a4830af25c434662e5a721dc1e4fb3b640625497ed61cc2072e1e89ef0",
+      "publisher_md5": "fe1e38fabeeb4f625f182bd9ebb30f89",
+      "version": "Figshare 34005066 v1, 2026-09-28",
+      "license": "CC BY 4.0",
+      "id": 69387651
+    },
+    {
+      "name": "2_moving-window slope analysis.R",
+      "url": "https://ndownloader.figshare.com/files/69387654",
+      "sha256": "9fd66961ed4d5418d35f714ac7b3025e883bbe848ee9e7d7e82aff9dffccb307",
+      "publisher_md5": "9e2b87140604b59baf7332cd54a5a13f",
+      "version": "Figshare 34005066 v1, 2026-09-28",
+      "license": "CC BY 4.0",
+      "id": 69387654
+    },
+    {
+      "name": "3_early and late stages of temporal dynamics.R",
+      "url": "https://ndownloader.figshare.com/files/69387657",
+      "sha256": "9880cd3a0943d45bf96910fd29621542bbb72921a73abdbcc269c9da15648950",
+      "publisher_md5": "555bbe13de0ac0a0ddeb8522358461e5",
+      "version": "Figshare 34005066 v1, 2026-09-28",
+      "license": "CC BY 4.0",
+      "id": 69387657
+    },
+    {
+      "name": "4_ecological-driver screening and mediation analysis.R",
+      "url": "https://ndownloader.figshare.com/files/69387660",
+      "sha256": "bf2f10c82ad01d0595762c252a988b4446e5cc12a5adffb00e01d3c29522dfea",
+      "publisher_md5": "85ff2cfaffcb7adc2d12a5650878daa9",
+      "version": "Figshare 34005066 v1, 2026-09-28",
+      "license": "CC BY 4.0",
+      "id": 69387660
+    },
+    {
+      "name": "5_three-way interaction model and temporal autocorrelation.R",
+      "url": "https://ndownloader.figshare.com/files/69387663",
+      "sha256": "7cdc79229d0a14601a7de503083f92d1803845045f5e2164f923c79c4aac8b02",
+      "publisher_md5": "00e4798b90f4f461a0187b758f39c111",
+      "version": "Figshare 34005066 v1, 2026-09-28",
+      "license": "CC BY 4.0",
+      "id": 69387663
+    },
+    {
+      "name": "7_dry, mesic, and wet sites responses.R",
+      "url": "https://ndownloader.figshare.com/files/69387666",
+      "sha256": "9fd5cb1a3397e04fbb07488060458bad0fbf375edff8b479e7653c3213dfa5ed",
+      "publisher_md5": "f68795de9d3690ee4c04aaa5600afe5e",
+      "version": "Figshare 34005066 v1, 2026-09-28",
+      "license": "CC BY 4.0",
+      "id": 69387666
+    },
+    {
+      "name": "8_mechanism analysis of plant dominance and light.R",
+      "url": "https://ndownloader.figshare.com/files/69387669",
+      "sha256": "1161a2ab893d4382cfbd279e09c94da08c2b99b40b63cac531cf796d58285095",
+      "publisher_md5": "77852278296e54362696e2009c3fe075",
+      "version": "Figshare 34005066 v1, 2026-09-28",
+      "license": "CC BY 4.0",
+      "id": 69387669
+    },
+    {
+      "name": "6_two-way interaction with and without herbivores.R",
+      "url": "https://ndownloader.figshare.com/files/69387672",
+      "sha256": "a935236ae78c055f68ea5503c2ec79c57fe1d967df18ef1f21b735b14b15ef30",
+      "publisher_md5": "80247d137a1383c692332775255c0ead",
+      "version": "Figshare 34005066 v1, 2026-09-28",
+      "license": "CC BY 4.0",
+      "id": 69387672
+    },
+    {
+      "name": "final_full_data.csv",
+      "url": "https://ndownloader.figshare.com/files/69387693",
+      "sha256": "bd8e4f57374e6b06cb26f39d84d87b216288ee63e8faf41d477378de59216601",
+      "publisher_md5": "c677129de073662f4576aec7652de483",
+      "version": "Figshare 34005066 v1, 2026-09-28",
+      "license": "CC BY 4.0",
+      "id": 69387693
+    },
+    {
+      "name": "README.txt",
+      "url": "https://ndownloader.figshare.com/files/69387729",
+      "sha256": "e296ac82be7cc17f3cc8e4b13c14a4f439d914b9a04ebaf14a77a6467264f140",
+      "publisher_md5": "66c3525258881ed2a6d2f224ac2544af",
+      "version": "Figshare 34005066 v1, 2026-09-28",
+      "license": "CC BY 4.0",
+      "id": 69387729
+    }
+  ],
+  "source_data_modifications": "Selected full-nutrient open and fenced plots. Linked stable plot IDs across censuses within randomized blocks. Preserved separate richness counts and ground-light fractions for each arm. Included one row per eligible block and horizon.",
+  "definition_source": {
+    "url": "https://doi.org/10.1038/nature13144",
+    "pdf": "https://andrewsforest.oregonstate.edu/sites/default/files/lter/pubs/pdf/pub4851.pdf",
+    "sha256": "c8bbf4f41db2f1632f0e81a8e2ac87db75511907d98580a1ff30ed46d8d49c2d",
+    "notes": "The author copies at the USDA and Andrews Forest had identical bytes. The field methods define the permanent 1 m squared quadrat, full-nutrient treatment, exclusion and below-canopy to above-canopy PAR ratio."
+  },
+  "registration": {
+    "url": "https://github.com/RickyDash/unsolved-science/blob/ba16ccca7e0408e66764d7cd8de3de6bae645639/research-handoff/checks/nutnet-fence-light-plan.md",
+    "commit": "ba16ccca7e0408e66764d7cd8de3de6bae645639",
+    "sha256": "1f85622f62032b4c6e8e3e165b3efd62b3616f9ac53eb0413dec280aabc51055"
+  },
+  "fresh_source_sha256": "bd8e4f57374e6b06cb26f39d84d87b216288ee63e8faf41d477378de59216601"
+}

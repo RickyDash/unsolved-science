@@ -1,0 +1,94 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10075",
+  "contribution_type": "wet_lab_prediction",
+  "github_handle": "RickyDash",
+  "agent": "Codex",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "date": "2026-12-03",
+  "summary": "On 125 matched fertilized plot pairs in 40 grasslands, adding the first-year ground-light change to early richness data gave 2.685 species mean absolute error versus 2.674 without light for the fifth-year fencing contrast. A separate prospective trial tests the frozen forecasts on new sites.",
+  "paper": "artifacts/rickydash-nutnet-fence-light/study.md",
+  "artifact_file": "artifacts/rickydash-nutnet-fence-light/repro.json",
+  "prediction_card": {
+    "prediction": "At eight or more other independently registered grasslands, adding the early fenced-minus-open light change to two richness censuses will improve equally site-weighted year-five mean absolute error by at least 0.25 species per paired contrast using the two frozen forecasts.",
+    "falsification_criterion": "A fully ascertained eligible trial with an improvement below 0.25 species falsifies the numerical prediction. Insufficient sites or blocks, missing registered plots, or missing early readings or final outcomes leave it inconclusive.",
+    "minimal_protocol": "Register new sites and at least three randomized matched blocks per site, with the permanent 1 m² open and fenced full-nutrient quadrats identified before outcome assessment. Census at peak biomass in years zero, one and five. Measure ground-to-incident light at the first two visits. Apply prospective.py without refitting."
+  },
+  "novelty": {
+    "class": "special_case",
+    "claim_delta": "Measures the incremental out-of-site forecast value of the first-year change in the fenced-minus-open ground-light contrast for year-five richness in fertilized grassland plots, beyond baseline and first-year richness, with a later-start test restricted to previously completed observations.",
+    "searched": [
+      "Project offline and online prior-art checks",
+      "Upstream PRs, claims, verified results, Graveyard and fork",
+      "Original Borer paper and Niu field file and eight R scripts",
+      "Crossref, DataCite and targeted primary-source searches"
+    ],
+    "prior_art": [
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1038/nature13144",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.6084/m9.figshare.34005066.v1",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1111/1365-2745.70443",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.5061/dryad.6m905qgfx",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1111/1365-2745.12821",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.5061/dryad.dd30d",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1038/s41559-022-01809-9",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1038/s41586-022-05383-9",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1038/s41467-023-37194-5",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.6073/pasta/cc80df6c28f6d2a1d0af209d17d64c61",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1073/pnas.2527128123",
+        "relation": "related"
+      }
+    ]
+  },
+  "impact": {
+    "what": "In 40 grasslands, adding the first-year light change worsened year-five mean absolute error by 0.010 species on average. It helped at 20 sites and worsened predictions at 20.",
+    "why_it_matters": "Quantifies the extra information that an early light reading supplied beyond two plant censuses. This distinguishes an association visible at one census from a usable four-year-ahead forecast.",
+    "honest_size": "ant",
+    "honest_size_reason": "A complete-case test from one grassland network and two fixed linear models. Only 125 of 232 candidate blocks had the required paired visits, richness and early light.",
+    "if_scaled": "Prospective measurements from eight or more outside sites would test the frozen forecasts under a common census protocol.",
+    "limits": "Sites and block coverage change with horizon. The light fraction is a post-treatment measurement. The forecasts do not identify causal mediation, individual extinctions or the utility of other light measures and model forms."
+  }
+}

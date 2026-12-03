@@ -1,0 +1,9 @@
+{
+  "matched_block_horizon_rows": 330,
+  "block_scenario_rows": 363,
+  "block_model_predictions": 1452,
+  "site_scenario_rows": 116,
+  "site_model_errors": 464,
+  "frozen_coefficients": 7,
+  "maximum_absolute_numeric_difference": 8.551e-15
+}
