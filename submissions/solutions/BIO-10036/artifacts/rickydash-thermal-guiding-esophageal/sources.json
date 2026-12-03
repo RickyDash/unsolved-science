@@ -1,0 +1,26 @@
+{
+  "workbook": {
+    "name": "Du et al. thermal guiding sensor, Source Data.xlsx, Fig. 7d and Fig. 7e",
+    "record": "https://doi.org/10.5281/zenodo.21705927",
+    "url": "https://zenodo.org/api/records/21705927/files/Source%20Data.xlsx/content",
+    "record_download_url": "https://zenodo.org/records/21705927/files/Source%20Data.xlsx?download=1",
+    "version": "Zenodo v3.0, record 21705927, 2026-07-30",
+    "license": "CC BY 4.0, per the Zenodo v3.0 record",
+    "sha256": "d1800c86c66c2ccc04ea67e73ec5843af3e2179ad8a656e31da223f056f95320",
+    "md5": "17375752890eb26546ba87975f8e4b47",
+    "bytes": 2984369
+  },
+  "paper": {
+    "doi": "https://doi.org/10.1038/s41467-026-77154-3",
+    "authors": "Yanbo Du, Xiang Li, Chuanli Zhou, Xin Wang, Yanhui Feng, Yongzheng Han and Lin Qiu",
+    "separate_perfusion_model_record": "https://doi.org/10.5281/zenodo.21712414",
+    "figure": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41467-026-77154-3/MediaObjects/41467_2026_77154_Fig7_HTML.png",
+    "figure_sha256": "a961d1408f7ad61ecffe07929da2429a4094005ab7345c938e8716e3b15376b8",
+    "supplement": "https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs41467-026-77154-3/MediaObjects/41467_2026_77154_MOESM1_ESM.pdf",
+    "supplement_sha256": "26ed0777d701f2d071e89af16c35341fe6a730ef05e5bc27d3693f8ae364c2dc",
+    "review": "https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs41467-026-77154-3/MediaObjects/41467_2026_77154_MOESM5_ESM.pdf",
+    "review_sha256": "7c2f8ac9809f0486c32067772f0cab5678dea842cc765d80165a55d1262f845f"
+  },
+  "threshold": "https://www.nice.org.uk/guidance/cg65/chapter/Recommendations",
+  "historical_card_source": "https://doi.org/10.7554/eLife.49555"
+}

@@ -1,0 +1,161 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10036",
+  "title": "Usable-time agreement of a thermal-guiding forearm sensor with two surgical esophageal recordings",
+  "entrypoint": {
+    "script": "analyze.py",
+    "command": "python analyze.py --output replay.json && python verify.py --result replay.json --output checked.json && cmp result.json replay.json && cmp independent.json checked.json"
+  },
+  "environment": {
+    "python": "3.12.14",
+    "requirements": "requirements.txt",
+    "hardware": "CPU. HTTPS or a local copy of the pinned 2.98 MB workbook."
+  },
+  "random_seed": 0,
+  "deterministic_notes": "Fixed windows, checksum-pinned worksheets, deterministic reference-independent heater localization and a second XML parser using decimal arithmetic. No random resampling.",
+  "datasets": [
+    {
+      "name": "Du et al. thermal guiding sensor, Source Data.xlsx, Fig. 7d and Fig. 7e",
+      "url": "https://zenodo.org/api/records/21705927/files/Source%20Data.xlsx/content",
+      "version": "Zenodo v3.0, record 21705927, 2026-07-30",
+      "license": "CC BY 4.0, per the Zenodo v3.0 record",
+      "sha256": "d1800c86c66c2ccc04ea67e73ec5843af3e2179ad8a656e31da223f056f95320"
+    }
+  ],
+  "files": [
+    {
+      "path": "REPORT.md",
+      "sha256": "c0e82de158a52fa7a266a159139d193f06ac6f85e5569e8ffe8b701a6b23d2d4"
+    },
+    {
+      "path": "analyze.py",
+      "sha256": "0636c5c10928be0461bc0ab57aebb5d616e1b6bd2fbf5d27a138cd88d758fd52"
+    },
+    {
+      "path": "verify.py",
+      "sha256": "8a6bd46b7f61c3a56318f1cb7878c21aed7cccfea98531ab6204004c01237a70"
+    },
+    {
+      "path": "inputs.py",
+      "sha256": "12780110acbe6446e43fc4da069f924dd6aa4fc9ea4484ed33876c088df3e523"
+    },
+    {
+      "path": "plan.txt",
+      "sha256": "969248f8c0605257a4a963ab9070f4228c6fb3cb6d86b104cfa97c0fe06c84f1"
+    },
+    {
+      "path": "sources.json",
+      "sha256": "b0b21e95db648bf5f9640ab89c6e733b279ce9fac5faa597cfeb3552595255e0"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "5ab8a239c1418483ead11ccd73008173fdd3af6ae97f912357ede24da823b30a"
+    },
+    {
+      "path": "result.json",
+      "sha256": "4818bf552e2fa1b90925653d21ac2cf03106ef0f6ea78124af98d630997ef81c"
+    },
+    {
+      "path": "independent.json",
+      "sha256": "d915bba91ce442e464f7210b649cf34976c364271e19569bfc1a56665e578322"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "Fig. 7d paired seconds",
+      "value": 8283,
+      "tolerance": 1e-08,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Fig. 7d retained seconds",
+      "value": 6191,
+      "tolerance": 1e-08,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Fig. 7d within 0.1 C, seconds",
+      "value": 2288,
+      "tolerance": 1e-08,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Fig. 7d mean device minus esophagus, C",
+      "value": -0.166352323,
+      "tolerance": 1e-08,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Fig. 7d mean absolute error, C",
+      "value": 0.194084098,
+      "tolerance": 1e-08,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Fig. 7d seconds showing below 36 C on device only",
+      "value": 3458,
+      "tolerance": 1e-08,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Fig. 7d percent within 0.1 C by independent XML read",
+      "value": 36.956873,
+      "tolerance": 1e-08,
+      "output_file": "independent.json"
+    },
+    {
+      "metric": "Fig. 7d maximum possible percent at actual coverage",
+      "value": 46.212244,
+      "tolerance": 1e-08,
+      "output_file": "independent.json"
+    },
+    {
+      "metric": "Fig. 7e paired seconds",
+      "value": 15048,
+      "tolerance": 1e-08,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Fig. 7e retained seconds",
+      "value": 11044,
+      "tolerance": 1e-08,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Fig. 7e within 0.1 C, seconds",
+      "value": 1095,
+      "tolerance": 1e-08,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Fig. 7e mean device minus esophagus, C",
+      "value": -0.501416844,
+      "tolerance": 1e-08,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Fig. 7e mean absolute error, C",
+      "value": 0.509817093,
+      "tolerance": 1e-08,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Fig. 7e seconds showing below 36 C on device only",
+      "value": 3240,
+      "tolerance": 1e-08,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Fig. 7e percent within 0.1 C by independent XML read",
+      "value": 9.914886,
+      "tolerance": 1e-08,
+      "output_file": "independent.json"
+    },
+    {
+      "metric": "Fig. 7e maximum possible percent at actual coverage",
+      "value": 14.722926,
+      "tolerance": 1e-08,
+      "output_file": "independent.json"
+    }
+  ]
+}

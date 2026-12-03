@@ -1,0 +1,138 @@
+{
+  "records": {
+    "Fig. 7d": {
+      "automatically_detected_peak_s": [
+        1479,
+        3206,
+        4937,
+        6663
+      ],
+      "windows": {
+        "primary": {
+          "paired_seconds_retained": 6191,
+          "within_band_seconds": 2288,
+          "within_band_percent": 36.956873,
+          "best_possible_percent_at_same_coverage": 46.212244,
+          "device_only_below_36_s": 3458,
+          "reference_only_below_36_s": 198
+        },
+        "after_30_min": {
+          "paired_seconds_retained": 5313,
+          "within_band_seconds": 2288,
+          "within_band_percent": 43.064182,
+          "best_possible_percent_at_same_coverage": 53.472614,
+          "device_only_below_36_s": 2766,
+          "reference_only_below_36_s": 198
+        },
+        "after_60_min": {
+          "paired_seconds_retained": 3903,
+          "within_band_seconds": 2236,
+          "within_band_percent": 57.289265,
+          "best_possible_percent_at_same_coverage": 67.255957,
+          "device_only_below_36_s": 1736,
+          "reference_only_below_36_s": 198
+        },
+        "last_60_min": {
+          "paired_seconds_retained": 2820,
+          "within_band_seconds": 1375,
+          "within_band_percent": 48.758865,
+          "best_possible_percent_at_same_coverage": 62.553191,
+          "device_only_below_36_s": 1691,
+          "reference_only_below_36_s": 198
+        },
+        "double_heater_margins": {
+          "paired_seconds_retained": 4631,
+          "within_band_seconds": 1624,
+          "within_band_percent": 35.06802,
+          "best_possible_percent_at_same_coverage": 61.779313,
+          "device_only_below_36_s": 2638,
+          "reference_only_below_36_s": 198
+        }
+      },
+      "exploratory_device_plateaus": {
+        "0.05": {
+          "endpoints_s": 0,
+          "within_0_1_s": 0
+        },
+        "0.10": {
+          "endpoints_s": 0,
+          "within_0_1_s": 0
+        },
+        "0.20": {
+          "endpoints_s": 1991,
+          "within_0_1_s": 598
+        }
+      }
+    },
+    "Fig. 7e": {
+      "automatically_detected_peak_s": [
+        615,
+        2344,
+        4071,
+        5799,
+        7525,
+        9254,
+        10981,
+        12709,
+        14439
+      ],
+      "windows": {
+        "primary": {
+          "paired_seconds_retained": 11044,
+          "within_band_seconds": 1095,
+          "within_band_percent": 9.914886,
+          "best_possible_percent_at_same_coverage": 14.722926,
+          "device_only_below_36_s": 3240,
+          "reference_only_below_36_s": 0
+        },
+        "after_30_min": {
+          "paired_seconds_retained": 10128,
+          "within_band_seconds": 1095,
+          "within_band_percent": 10.811611,
+          "best_possible_percent_at_same_coverage": 15.955766,
+          "device_only_below_36_s": 2324,
+          "reference_only_below_36_s": 0
+        },
+        "after_60_min": {
+          "paired_seconds_retained": 8718,
+          "within_band_seconds": 1095,
+          "within_band_percent": 12.56022,
+          "best_possible_percent_at_same_coverage": 18.329892,
+          "device_only_below_36_s": 1561,
+          "reference_only_below_36_s": 0
+        },
+        "last_60_min": {
+          "paired_seconds_retained": 2820,
+          "within_band_seconds": 1012,
+          "within_band_percent": 35.886525,
+          "best_possible_percent_at_same_coverage": 43.22695,
+          "device_only_below_36_s": 0,
+          "reference_only_below_36_s": 0
+        },
+        "double_heater_margins": {
+          "paired_seconds_retained": 7654,
+          "within_band_seconds": 357,
+          "within_band_percent": 4.664228,
+          "best_possible_percent_at_same_coverage": 21.243794,
+          "device_only_below_36_s": 2576,
+          "reference_only_below_36_s": 0
+        }
+      },
+      "exploratory_device_plateaus": {
+        "0.05": {
+          "endpoints_s": 1547,
+          "within_0_1_s": 5
+        },
+        "0.10": {
+          "endpoints_s": 6108,
+          "within_0_1_s": 265
+        },
+        "0.20": {
+          "endpoints_s": 8129,
+          "within_0_1_s": 381
+        }
+      }
+    }
+  },
+  "all_counts_and_means_matched": true
+}

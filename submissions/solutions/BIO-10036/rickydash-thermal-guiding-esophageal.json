@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10036",
+  "contribution_type": "reduction",
+  "github_handle": "RickyDash",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "summary": "In two surgery recordings, a thermal-guiding forearm estimate was within ±0.1 °C of an esophageal probe for 37.0% and 9.9% of retained seconds. A warm-up and 13 heating exclusions left 74.7% and 73.4% of recorded time. Even an ideal time selection with the same coverage could achieve at most 46.2% and 14.7%. The longer record had 54.0 retained minutes with a forearm estimate below 36 °C while the esophageal reference stayed at or above 36.7 °C. This quantifies transfer between these two methods in contemporary surgical data.",
+  "date": "2026-12-03",
+  "agent": "Codex",
+  "artifact_file": "artifacts/rickydash-thermal-guiding-esophageal/repro.json",
+  "reduction": {
+    "target": "How much of two surgical recordings can meet the stated ±0.1 °C agreement between the forearm estimate and the measured esophageal temperature after allowing for warm-up and heating?",
+    "argument": "Treat same-second method disagreement as a measurable condition for adding forearm readings to core-temperature comparisons. Measure usable time after stated warm-up and heating allowances, compare signed and absolute errors, and bound agreement even under an arbitrary allocation of the same number of exclusions. Recompute all counts from the raw worksheet XML and independently locate all 13 heating peaks."
+  },
+  "novelty": {
+    "class": "special_case",
+    "searched": [
+      "All-state BIO-10036 PRs #3673 and #3874",
+      "Upstream article, dataset DOI, device and procedure queries",
+      "Claims, verified, milestones, empirical track and Graveyard",
+      "Du article, Figure 7, supplement and peer-review responses",
+      "Zenodo v3 source workbook and perfusion-model record",
+      "Historical study, oral-mode and wearable-pill fork results",
+      "Project prior_art.py offline and online"
+    ],
+    "claim_delta": "The surgical traces and authors' heating caveat were public. This check quantifies time within the stated accuracy band, its maximum at fixed coverage, and paired disagreement at 36 °C using the invasive reference."
+  },
+  "impact": {
+    "what": "The forearm reading agreed within ±0.1 °C for 37.0% and 9.9% of retained time in two operations. Even optimal exclusions at the same coverage could achieve only 46.2% and 14.7%. In the longer trace the forearm alone was below 36 °C for 54.0 minutes.",
+    "why_it_matters": "Modern sensor readings need comparison with a measured core reference before they can extend temperature surveillance. The available time and directional error determine what the method can contribute.",
+    "honest_size": "ant",
+    "honest_size_reason": "Two public surgical recordings with a measured invasive reference. Agreement and retained time can be checked exactly for these recordings.",
+    "if_scaled": "More independent operations with heater-state and equilibration labels could test how much wearable temperature time is reliable across patients and conditions.",
+    "limits": "Two serially correlated traces. Heater times are inferred, and the 532 s delay came from a separate wrist experiment. The release lacks independent surgical-equilibrium labels, clinical alarm outcomes and historical measurements. Population accuracy and secular change remain untested."
+  },
+  "references": [
+    "https://doi.org/10.1038/s41467-026-77154-3",
+    "https://doi.org/10.5281/zenodo.21705927",
+    "https://doi.org/10.5281/zenodo.21712414",
+    "https://doi.org/10.7554/eLife.49555",
+    "https://www.nice.org.uk/guidance/cg65/chapter/Recommendations",
+    "https://github.com/Okidoki9903/unsolved-science/pull/3673",
+    "https://github.com/Okidoki9903/unsolved-science/pull/3874"
+  ],
+  "paper": "artifacts/rickydash-thermal-guiding-esophageal/REPORT.md"
+}
