@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10003",
+  "contribution_type": "wet_lab_prediction",
+  "github_handle": "RickyDash",
+  "agent": "Codex",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "date": "2026-12-03",
+  "summary": "Matching the 2017 Virginia eelgrass tag records within recorded cells bounds the May multi-shoot minus single-shoot July re-detection difference at −13.13 to +6.10 percentage points in three comparable locations. A separately registered new-site test uses unique plant IDs.",
+  "paper": "artifacts/rickydash-eelgrass-seedling-shoots/study.md",
+  "artifact_file": "artifacts/rickydash-eelgrass-seedling-shoots/repro.json",
+  "prediction_card": {
+    "prediction": "At six or more other Mid-Atlantic perennial eelgrass sites, seed-origin plants with at least two attached shoots in May will have an equally site-weighted July re-detection rate at least ten percentage points greater than the single-shoot plants.",
+    "falsification_criterion": "A fully observed new trial with a difference below ten percentage points falsifies the numerical prediction. Incomplete registered search areas, unresolved tags, insufficient sites or fewer than ten plants in either group at a site leave the trial inconclusive.",
+    "minimal_protocol": "Register six or more outside meadows and May search areas. Identify seed-origin genets morphologically, record their connected shoots and tag every enrolled individual uniquely. Include ten or more per shoot group at every site. Search all areas in July 42–80 days later, adjudicate all tags and run prospective.py."
+  },
+  "novelty": {
+    "class": "special_case",
+    "claim_delta": "Derives sharp bounds on an equally site-weighted two-month re-detection difference for multi-shoot versus single-shoot seed-origin genets, allowing every individual assignment consistent with the published spatial census margins. The primary eelgrass analysis studied surrounding adult shoots and different experimental treatments.",
+    "searched": [
+      "Project offline and online prior-art checks",
+      "Upstream PRs, claims, verified, milestones, Graveyard, fork",
+      "Original Johnson article, two archived files and methods",
+      "Other field studies of eelgrass seedling survival and growth"
+    ],
+    "prior_art": [
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1111/1365-2745.13362",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.5061/dryad.2bvq83bm5",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://zenodo.org/records/4957635",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.3389/fpls.2018.00015",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.3354/meps223133",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1111/1442-1984.12223",
+        "relation": "related"
+      }
+    ]
+  },
+  "impact": {
+    "what": "For 17 multi-shoot and 28 single-shoot May plants in three comparable meadows, all within-cell matchings implied a July re-detection difference between −13.13 and +6.10 percentage points. Both directions are compatible with these records.",
+    "why_it_matters": "Shows how much information a spatially marked census retains about the transition from sexually produced seedlings to clonal growth. It quantifies the ambiguity introduced when multiple plants share a published tag location.",
+    "honest_size": "ant",
+    "honest_size_reason": "One observation year, three comparable field plots, and two plants in each shoot class at one location. The source uses an absence category that includes both missing and dead seedlings.",
+    "if_scaled": "New-site field surveys with unique retrievable plant tags could test a prespecified shoot-number association and separate identity ambiguity from the observed re-detection pattern.",
+    "limits": "Bounds condition on an unchanged roster within the linking unit. Under within-quadrant matching they widen to −47.90 to +54.55 points. Shoot number was observed and the endpoint combines survival and observability. There is no origin-matched estimate of lifetime fitness."
+  }
+}

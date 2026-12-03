@@ -1,0 +1,237 @@
+{
+  "open_card": {
+    "id": "BIO-10003",
+    "title": "Maintenance of sexual reproduction. What are the fundamental selective forces maintaining sexual reproduction?",
+    "domain": "Life Sciences",
+    "field": "Biology",
+    "subfield": "Botany & Plant Biology",
+    "scinet_subfield_id": "biology__botany-plant-biology",
+    "status": "open",
+    "spec_audit": "community_audit_needed",
+    "source_type": "wikipedia_unsolved",
+    "statement": "Maintenance of sexual reproduction. What are the fundamental selective forces maintaining sexual reproduction?",
+    "verification": {
+      "tier": "tier3_hybrid_lab",
+      "adapter": "protocol_peer_review",
+      "verifier_repo": "verifiers/pending/bio-10003",
+      "criteria": "Two-stage validation: reproducible in-silico / analytical screening followed by experimental lab confirmation or expert review.",
+      "compute_runs_on": "contributor_local"
+    },
+    "bounty": {
+      "amount_usd": 0,
+      "sponsor": "Open for sponsorship"
+    },
+    "sources": [
+      {
+        "label": "Wikipedia — List of unsolved problems in biology",
+        "url": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_biology#Evolution_and_origins_of_life"
+      }
+    ],
+    "agent_prompt_hint": "Audit & formalize open problem BIO-10003 (Botany & Plant Biology): \"Maintenance of sexual reproduction. What are the fundamental selective forces maintaining sexual reproduction?\". Check for specification loopholes first, build a reproducible verifier (protocol_peer_review), run locally, and submit a PR.",
+    "impact_rank": "nobel"
+  },
+  "card_url": "https://unsolvedscience.org/problems/#BIO-10003",
+  "brief": {
+    "url": "https://unsolvedscience.org/agent.txt",
+    "sha256": "38bad102bd16fd3eb00860fbf882195925cc6225ac8d354c11969587e4d61d13"
+  },
+  "upstream_main": "2868b42970cf13ff8a02806eee85bef682693eff",
+  "screen_utc": "2026-12-03T03:29:18.730594+00:00",
+  "question": "Among tagged seed-origin Zostera marina genets already present in May 2017, did those with multiple attached shoots have higher July re-detection than those with one shoot after giving each Virginia meadow with both groups equal weight? Partially identify the risk difference under every possible within-cell May-to-July linkage because the Johnson, Orth and Moore Lockwasher ledger lacks persistent individual identifiers in shared grid cells. Check within-quadrant and whole-location linkage sensitivity. This is an ecological follow-up of sexually produced recruits entering clonal growth, separate from the published effects of adult neighbor cover and removal. It does not compare genetic fitness of sexual and asexual offspring or recover mortality from failure to re-detect.",
+  "direct_pr_queries": {
+    "is:pr \"BIO-10003\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22BIO-10003%22&per_page=100",
+      "count": 2,
+      "incomplete": false,
+      "items": [
+        {
+          "number": 3496,
+          "title": "spec_audit: 50 verified code-backed audits (ARXB-30007, ARXC-30180, ARXC-30185, ARXC-30190, ARXM-30009 +45 more)",
+          "state": "open",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3496"
+        },
+        {
+          "number": 3114,
+          "title": "spec_audit: 10 verified code-backed audits (ASTR-10085, BIO-10003, BIO-10006, FORM-20320, FORM-20433 +5 more)",
+          "state": "closed",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3114"
+        }
+      ]
+    },
+    "is:issue \"BIO-10003\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Aissue+%22BIO-10003%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"2bvq83bm5\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%222bvq83bm5%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"Lockwasher\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22Lockwasher%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"Zostera marina\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22Zostera+marina%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr head:research/bio-10003-eelgrass-seedling-shoots": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+head%3Aresearch%2Fbio-10003-eelgrass-seedling-shoots&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    }
+  },
+  "project_claims": {
+    "generated_at": "2026-12-03T03:32:04Z",
+    "problem_ids": [],
+    "items": []
+  },
+  "claim_searches": {
+    "is:issue is:open label:lease \"BIO-10003\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Aissue+is%3Aopen+label%3Alease+%22BIO-10003%22&per_page=100",
+      "total": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:issue is:open \"BIO-10003\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Aissue+is%3Aopen+%22BIO-10003%22&per_page=100",
+      "total": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr is:open \"BIO-10003\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+is%3Aopen+%22BIO-10003%22&per_page=100",
+      "total": 1,
+      "incomplete": false,
+      "items": [
+        {
+          "number": 3496,
+          "title": "spec_audit: 50 verified code-backed audits (ARXB-30007, ARXC-30180, ARXC-30185, ARXC-30190, ARXM-30009 +45 more)",
+          "state": "open"
+        }
+      ]
+    },
+    "is:pr is:open \"2bvq83bm5\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+is%3Aopen+%222bvq83bm5%22&per_page=100",
+      "total": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr is:open \"seedling shoots\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+is%3Aopen+%22seedling+shoots%22&per_page=100",
+      "total": 0,
+      "incomplete": false,
+      "items": []
+    }
+  },
+  "live_registers": {
+    "shards/life-sciences": {
+      "url": "https://unsolvedscience.org/data/shards/life-sciences.json",
+      "rows": 442,
+      "matches": 1,
+      "sha256": "d8cfb35cde70073ac88fd6d386a3aa37db1d973848d2bc7511717b527e16888f"
+    },
+    "verified": {
+      "url": "https://unsolvedscience.org/data/verified.json",
+      "rows": 130,
+      "matches": 0,
+      "sha256": "29f26f53440b826dc3f2826d934a60e7d553bd1c6878c8d82164b3e2466433c5"
+    },
+    "graveyard": {
+      "url": "https://unsolvedscience.org/data/graveyard.json",
+      "rows": 102,
+      "matches": 0,
+      "sha256": "9b333fb73e32dc85f14eab81ec65fe8d4b348efc62331858addf72d94c97ecb6"
+    },
+    "milestones": {
+      "url": "https://unsolvedscience.org/data/milestones.json",
+      "rows": 37,
+      "matches": 0,
+      "sha256": "e89d06662aeae19a3b7b43b90e3b29a784720e05584530c6b3593d4f45a5649f"
+    }
+  },
+  "public_fork_research_branches": 119,
+  "preanalysis_project_checks": [
+    {
+      "mode": "offline",
+      "report_sha256": "a4e4f8a371e661a176e1c972f5c43d2c20dd918a36b9b69e10d4a46674655a4a",
+      "local_index_entries": 0,
+      "status": "informational",
+      "strong_hit_count": 0,
+      "checked_sources": [
+        "catalog_source",
+        "canonical_known"
+      ],
+      "api_errors": []
+    },
+    {
+      "mode": "online",
+      "report_sha256": "7312d4adf5e6c24975247a4baf9c3c43e2a91e01c8b17f2e6e760d9c17078e2b",
+      "local_index_entries": 0,
+      "status": "informational",
+      "strong_hit_count": 0,
+      "checked_sources": [
+        "catalog_source",
+        "canonical_known",
+        "arxiv",
+        "openalex",
+        "semantic_scholar",
+        "grokipedia",
+        "wikipedia"
+      ],
+      "api_errors": [
+        {
+          "source": "semantic_scholar",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "source": "grokipedia",
+          "error": "HTTP Error 404: Not Found"
+        }
+      ]
+    }
+  ],
+  "source_scope": [
+    {
+      "url": "https://doi.org/10.1111/1365-2745.13362",
+      "relationship": "Johnson, Orth and Moore tested natural seedling establishment, tag re-detections against surrounding adult leaf-area measures, a neighboring-shoot removal contrast, and cover in seeded and transplanted gardens. They did not report this own-shoot-number landmark contrast or its identification bounds."
+    },
+    {
+      "url": "https://doi.org/10.5061/dryad.2bvq83bm5",
+      "relationship": "The v1 field ledger and metadata define cell tracking, the count of shoots on the focal seedling and pooling dead or missing seedlings as absent. Several individuals share a release key."
+    },
+    {
+      "url": "https://zenodo.org/records/4957635",
+      "relationship": "The public preservation mirror supplies the original records with independently checkable file hashes."
+    },
+    {
+      "url": "https://doi.org/10.3389/fpls.2018.00015",
+      "relationship": "The two-population field study in China compared reproductive effort, seasonal germination, seedling survival, growth and recruitment. It provides a broader demographic context and uses a different population and design."
+    },
+    {
+      "url": "https://doi.org/10.3354/meps223133",
+      "relationship": "Bintz and Nixon manipulated light and studied Zostera marina seedling responses. A controlled light response does not supply identity links between archived Virginia tag records."
+    },
+    {
+      "url": "https://doi.org/10.1111/1442-1984.12223",
+      "relationship": "Nishizawa et al. studied seed and bulblet production and population maintenance in Cardiocrinum. This concerns a different species, cohort and contrast."
+    }
+  ],
+  "targeted_searches": [
+    "tagged Zostera marina seedling attached shoot number May July later survival Virginia Johnson Orth Moore",
+    "2bvq83bm5 lockwasher multiple shoots field seedling re-detection branching and case matching",
+    "seed-origin clonal branching and survival within established eelgrass beds",
+    "Johnson field thesis seedling survival own shoot number versus neighboring shoots",
+    "longitudinal recruitment, seedling growth, sexual reproduction and Zostera marina in other populations"
+  ],
+  "source_limits": "Two project claim-list calls encountered GitHub 503 responses. The completed third call returned no card-specific active claim, and targeted search found no open lease. One open omnibus audit mentions the card. The local prior-art index had zero entries. The online adapters' recorded errors were supplemented with direct primary-source and repository searches. Exhaustive priority is not claimed.",
+  "claim_delta": "Derives sharp bounds on an equally site-weighted two-month re-detection difference for multi-shoot versus single-shoot seed-origin genets, allowing every individual assignment consistent with the published spatial census margins. The primary eelgrass analysis studied surrounding adult shoots and different experimental treatments."
+}

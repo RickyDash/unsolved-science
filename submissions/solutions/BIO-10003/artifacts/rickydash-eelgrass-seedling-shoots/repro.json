@@ -1,0 +1,360 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10003",
+  "title": "May shoot multiplication and July re-detection of seed-origin eelgrass",
+  "entrypoint": {
+    "script": "analyze.py",
+    "command": "python analyze.py input/Adult_Shoot_Neighbors_and_Seedling_Survival_Lockwasher_MASTER.csv.gz /tmp/eelgrass-shoot-bounds"
+  },
+  "environment": {
+    "python": "3.12.14",
+    "requirements": "requirements.txt",
+    "hardware": "CPU. Python standard library, NumPy 2.3.5 for the separate input parser, and SQLite."
+  },
+  "random_seed": 0,
+  "deterministic_notes": "Sharp marginal bounds use exact fractions. The independent verifier enumerates all feasible integer count allocations within each spatial stratum; no random assignment is assumed.",
+  "datasets": [
+    {
+      "name": "Adult_Shoot_Neighbors_and_Seedling_Survival_Lockwasher_MASTER.csv",
+      "url": "https://zenodo.org/api/records/4957635/files/Adult_Shoot_Neighbors_and_Seedling_Survival_Lockwasher_MASTER.csv/content",
+      "version": "Dryad v1 (50250), 2020-01-23. Zenodo mirror 4957635.",
+      "sha256": "bae201c4c6986232e6b851500d217d06bdc69b194bc5c08575852fb9358d18ac",
+      "license": "CC0-1.0"
+    },
+    {
+      "name": "Adult_Shoot_Neighbors_and_Seedling_Survival_Metadata_Sheet.xlsx",
+      "url": "https://zenodo.org/api/records/4957635/files/Adult_Shoot_Neighbors_and_Seedling_Survival_Metadata_Sheet.xlsx/content",
+      "version": "Dryad v1 (50250), 2020-01-23. Zenodo mirror 4957635.",
+      "sha256": "6ea0f6bd6f4821793e11436244309fa18a9245ff8c7583ac36a04bec0f2b289d",
+      "license": "CC0-1.0"
+    }
+  ],
+  "files": [
+    {
+      "path": "analyze.py",
+      "sha256": "f70532444c4ef32cc42214495ecf8c799afb29d9b354f3d8331ff7931fc10e9f"
+    },
+    {
+      "path": "input/Adult_Shoot_Neighbors_and_Seedling_Survival_Lockwasher_MASTER.csv.gz",
+      "sha256": "867031746ff6244196a080d784aeb62e42ea545277678a8a298614c2cf08fd9e"
+    },
+    {
+      "path": "input/Adult_Shoot_Neighbors_and_Seedling_Survival_Metadata_Sheet.xlsx",
+      "sha256": "6ea0f6bd6f4821793e11436244309fa18a9245ff8c7583ac36a04bec0f2b289d"
+    },
+    {
+      "path": "prior-art.json",
+      "sha256": "3efa11e8bbfa6ae24d192ab0e50b4b188e7e66075cc7c0b70c959ffc04ff4959"
+    },
+    {
+      "path": "prospective.py",
+      "sha256": "3244eaa58e5514923010e4fd9ad4d2f593b621dca149e696eda17606b9db589e"
+    },
+    {
+      "path": "protocol.md",
+      "sha256": "685f637cb6facebdc1856426e11bdcf23a1af4af7aab8b50ef500209db358a55"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "d7a6407d4edfe5f49631c3d8d8f3de57fbab54622c1fb4c1cf98efcade737384"
+    },
+    {
+      "path": "results/assignment_bounds.csv",
+      "sha256": "bc5f6066159d4660eb5cc346b82963c05216900bdaf7c3737378e6d7ef80b5ca"
+    },
+    {
+      "path": "results/bounds.json",
+      "sha256": "ba07e5a5f33faa90b74bc8403f8d06271d335c294704b8819c72dddb33d14b79"
+    },
+    {
+      "path": "results/independent.json",
+      "sha256": "100179432a2abcecb755faa7656188b0cc76779c972da991dbead0eae28e00ac"
+    },
+    {
+      "path": "results/location_bounds.csv",
+      "sha256": "8daaf5459f6a73db243d7d37c558302adb50456a2fe50120c588b00e720a5b77"
+    },
+    {
+      "path": "sources.json",
+      "sha256": "df0aaa339c5d1599815197c85f0966da73367709e6539c70d7310269b28d95a1"
+    },
+    {
+      "path": "study.md",
+      "sha256": "2a39a39d18e9872b55c3fadf83c6dec30b6dc6ae0f20562ef7d01937476556cf"
+    },
+    {
+      "path": "test_prospective.py",
+      "sha256": "6050af19b57ac50ed94ed23c371350a12fee909e6d5287390a8ae7a007df4f90"
+    },
+    {
+      "path": "verify.py",
+      "sha256": "9ebf7c353a26fd80069f305619a04e95c6cd499b53bdb1cf43ed619ea9b2bbbb"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "source_rows",
+      "value": 494,
+      "tolerance": 0,
+      "output_file": "results/bounds.json"
+    },
+    {
+      "metric": "may_roster_rows",
+      "value": 71,
+      "tolerance": 0,
+      "output_file": "results/bounds.json"
+    },
+    {
+      "metric": "july_cell multi",
+      "value": 17,
+      "tolerance": 0,
+      "output_file": "results/bounds.json"
+    },
+    {
+      "metric": "july_cell single",
+      "value": 28,
+      "tolerance": 0,
+      "output_file": "results/bounds.json"
+    },
+    {
+      "metric": "july_cell lower_pp",
+      "value": -13.131313131313131,
+      "tolerance": 1e-10,
+      "output_file": "results/bounds.json"
+    },
+    {
+      "metric": "july_cell upper_pp",
+      "value": 6.102693602693603,
+      "tolerance": 1e-10,
+      "output_file": "results/bounds.json"
+    },
+    {
+      "metric": "july_quadrant multi",
+      "value": 17,
+      "tolerance": 0,
+      "output_file": "results/bounds.json"
+    },
+    {
+      "metric": "july_quadrant single",
+      "value": 28,
+      "tolerance": 0,
+      "output_file": "results/bounds.json"
+    },
+    {
+      "metric": "july_quadrant lower_pp",
+      "value": -47.89562289562289,
+      "tolerance": 1e-10,
+      "output_file": "results/bounds.json"
+    },
+    {
+      "metric": "july_quadrant upper_pp",
+      "value": 54.54545454545455,
+      "tolerance": 1e-10,
+      "output_file": "results/bounds.json"
+    },
+    {
+      "metric": "july_location multi",
+      "value": 17,
+      "tolerance": 0,
+      "output_file": "results/bounds.json"
+    },
+    {
+      "metric": "july_location single",
+      "value": 28,
+      "tolerance": 0,
+      "output_file": "results/bounds.json"
+    },
+    {
+      "metric": "july_location lower_pp",
+      "value": -88.42592592592592,
+      "tolerance": 1e-10,
+      "output_file": "results/bounds.json"
+    },
+    {
+      "metric": "july_location upper_pp",
+      "value": 71.21212121212122,
+      "tolerance": 1e-10,
+      "output_file": "results/bounds.json"
+    },
+    {
+      "metric": "july_singleton_cells multi",
+      "value": 12,
+      "tolerance": 0,
+      "output_file": "results/bounds.json"
+    },
+    {
+      "metric": "july_singleton_cells single",
+      "value": 13,
+      "tolerance": 0,
+      "output_file": "results/bounds.json"
+    },
+    {
+      "metric": "july_singleton_cells lower_pp",
+      "value": -27.857142857142858,
+      "tolerance": 1e-10,
+      "output_file": "results/bounds.json"
+    },
+    {
+      "metric": "july_singleton_cells upper_pp",
+      "value": -27.857142857142858,
+      "tolerance": 1e-10,
+      "output_file": "results/bounds.json"
+    },
+    {
+      "metric": "june_cell multi",
+      "value": 17,
+      "tolerance": 0,
+      "output_file": "results/bounds.json"
+    },
+    {
+      "metric": "june_cell single",
+      "value": 28,
+      "tolerance": 0,
+      "output_file": "results/bounds.json"
+    },
+    {
+      "metric": "june_cell lower_pp",
+      "value": -20.91750841750842,
+      "tolerance": 1e-10,
+      "output_file": "results/bounds.json"
+    },
+    {
+      "metric": "june_cell upper_pp",
+      "value": -1.6835016835016836,
+      "tolerance": 1e-10,
+      "output_file": "results/bounds.json"
+    },
+    {
+      "metric": "august_cell multi",
+      "value": 17,
+      "tolerance": 0,
+      "output_file": "results/bounds.json"
+    },
+    {
+      "metric": "august_cell single",
+      "value": 28,
+      "tolerance": 0,
+      "output_file": "results/bounds.json"
+    },
+    {
+      "metric": "august_cell lower_pp",
+      "value": -2.7356902356902357,
+      "tolerance": 1e-10,
+      "output_file": "results/bounds.json"
+    },
+    {
+      "metric": "august_cell upper_pp",
+      "value": 9.301346801346801,
+      "tolerance": 1e-10,
+      "output_file": "results/bounds.json"
+    },
+    {
+      "metric": "july_cell roster_rows",
+      "value": 59,
+      "tolerance": 0,
+      "output_file": "results/bounds.json"
+    },
+    {
+      "metric": "july_cell strata",
+      "value": 44,
+      "tolerance": 0,
+      "output_file": "results/bounds.json"
+    },
+    {
+      "metric": "july_cell shared_strata",
+      "value": 8,
+      "tolerance": 0,
+      "output_file": "results/bounds.json"
+    },
+    {
+      "metric": "july_cell other",
+      "value": 14,
+      "tolerance": 0,
+      "output_file": "results/bounds.json"
+    },
+    {
+      "metric": "july_cell endpoint_present",
+      "value": 23,
+      "tolerance": 0,
+      "output_file": "results/bounds.json"
+    },
+    {
+      "metric": "july_cell omit Allens lower_pp",
+      "value": -8.333333333333334,
+      "tolerance": 1e-10,
+      "output_file": "results/bounds.json"
+    },
+    {
+      "metric": "july_cell omit Allens upper_pp",
+      "value": 9.722222222222221,
+      "tolerance": 1e-10,
+      "output_file": "results/bounds.json"
+    },
+    {
+      "metric": "july_cell omit Goodwin Island lower_pp",
+      "value": -11.363636363636363,
+      "tolerance": 1e-10,
+      "output_file": "results/bounds.json"
+    },
+    {
+      "metric": "july_cell omit Goodwin Island upper_pp",
+      "value": -0.5681818181818182,
+      "tolerance": 1e-10,
+      "output_file": "results/bounds.json"
+    },
+    {
+      "metric": "july_cell omit My House lower_pp",
+      "value": -19.696969696969695,
+      "tolerance": 1e-10,
+      "output_file": "results/bounds.json"
+    },
+    {
+      "metric": "july_cell omit My House upper_pp",
+      "value": 9.154040404040405,
+      "tolerance": 1e-10,
+      "output_file": "results/bounds.json"
+    },
+    {
+      "metric": "source_rows_checked",
+      "value": 494,
+      "tolerance": 0,
+      "output_file": "results/independent.json"
+    },
+    {
+      "metric": "matching_strata_checked",
+      "value": 230,
+      "tolerance": 0,
+      "output_file": "results/independent.json"
+    },
+    {
+      "metric": "stratum_extreme_witnesses_checked",
+      "value": 460,
+      "tolerance": 0,
+      "output_file": "results/independent.json"
+    },
+    {
+      "metric": "feasible_count_allocations_examined",
+      "value": 299,
+      "tolerance": 0,
+      "output_file": "results/independent.json"
+    },
+    {
+      "metric": "location_panel_records_checked",
+      "value": 24,
+      "tolerance": 0,
+      "output_file": "results/independent.json"
+    },
+    {
+      "metric": "comparisons_checked",
+      "value": 6,
+      "tolerance": 0,
+      "output_file": "results/independent.json"
+    },
+    {
+      "metric": "primary_leave_one_location_endpoints_checked",
+      "value": 6,
+      "tolerance": 0,
+      "output_file": "results/independent.json"
+    }
+  ]
+}

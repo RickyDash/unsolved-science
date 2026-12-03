@@ -1,0 +1,49 @@
+{
+  "authors": [
+    "Andrew J. Johnson",
+    "Robert J. Orth",
+    "Kenneth A. Moore"
+  ],
+  "title": "The role of sexual reproduction in the maintenance of established Zostera marina meadows",
+  "dryad": "https://doi.org/10.5061/dryad.2bvq83bm5",
+  "dryad_data_id": 40835,
+  "dryad_version": 1,
+  "dryad_version_id": 50250,
+  "published": "2020-01-23",
+  "publisher_file_list": "https://datadryad.org/api/v2/versions/50250/files",
+  "mirror": "https://zenodo.org/records/4957635",
+  "license": "https://spdx.org/licenses/CC0-1.0.html",
+  "input_files": [
+    {
+      "name": "Adult_Shoot_Neighbors_and_Seedling_Survival_Lockwasher_MASTER.csv",
+      "url": "https://zenodo.org/api/records/4957635/files/Adult_Shoot_Neighbors_and_Seedling_Survival_Lockwasher_MASTER.csv/content",
+      "version": "Dryad v1 (50250), 2020-01-23. Zenodo mirror 4957635.",
+      "sha256": "bae201c4c6986232e6b851500d217d06bdc69b194bc5c08575852fb9358d18ac",
+      "license": "CC0-1.0",
+      "zenodo_md5": "md5:6e09440eaa875076b30a9e130716b1b9",
+      "bytes": 21363,
+      "dryad_file_url": "/api/v2/files/232945"
+    },
+    {
+      "name": "Adult_Shoot_Neighbors_and_Seedling_Survival_Metadata_Sheet.xlsx",
+      "url": "https://zenodo.org/api/records/4957635/files/Adult_Shoot_Neighbors_and_Seedling_Survival_Metadata_Sheet.xlsx/content",
+      "version": "Dryad v1 (50250), 2020-01-23. Zenodo mirror 4957635.",
+      "sha256": "6ea0f6bd6f4821793e11436244309fa18a9245ff8c7583ac36a04bec0f2b289d",
+      "license": "CC0-1.0",
+      "zenodo_md5": "md5:df6fb803fa20787258d036e9f10007f2",
+      "bytes": 11334,
+      "dryad_file_url": "/api/v2/files/232956"
+    }
+  ],
+  "copies_and_derivation": "The source CSV is losslessly gzip-compressed. The authors' metadata workbook is unmodified. New tables group the source rows by May shoot class, terminal status and the registered spatial unit. No invented individual IDs are used.",
+  "paper": {
+    "doi": "https://doi.org/10.1111/1365-2745.13362",
+    "institutional_pdf": "https://repository.library.noaa.gov/view/noaa/37489/noaa_37489_DS1.pdf",
+    "sha256": "8dc36f4afa7b3f666e42e0985346043284ed011d835fb91157cb7a7cb24323b4"
+  },
+  "registration": {
+    "url": "https://github.com/RickyDash/unsolved-science/blob/5ae5adb75087dcfc714008a3e0c58a82b635ecd4/research-handoff/checks/eelgrass-seedling-shoots-plan.md",
+    "commit": "5ae5adb75087dcfc714008a3e0c58a82b635ecd4",
+    "sha256": "685f637cb6facebdc1856426e11bdcf23a1af4af7aab8b50ef500209db358a55"
+  }
+}

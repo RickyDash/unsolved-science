@@ -1,0 +1,152 @@
+{
+  "source_rows": 494,
+  "may_roster_rows": 71,
+  "panels": {
+    "july_cell": {
+      "month": "July",
+      "matching": "cell",
+      "singleton_cells_only": false,
+      "eligible_locations": [
+        "Allens",
+        "Goodwin Island",
+        "My House"
+      ],
+      "omitted_locations": [
+        "Sandy Point"
+      ],
+      "roster_rows": 59,
+      "strata": 44,
+      "shared_strata": 8,
+      "multi": 17,
+      "single": 28,
+      "other": 14,
+      "endpoint_present": 23,
+      "lower_pp": -13.131313131313131,
+      "upper_pp": 6.102693602693603,
+      "leave_one_location_out": {
+        "Allens": {
+          "lower_pp": -8.333333333333334,
+          "upper_pp": 9.722222222222221
+        },
+        "Goodwin Island": {
+          "lower_pp": -11.363636363636363,
+          "upper_pp": -0.5681818181818182
+        },
+        "My House": {
+          "lower_pp": -19.696969696969695,
+          "upper_pp": 9.154040404040405
+        }
+      }
+    },
+    "july_quadrant": {
+      "month": "July",
+      "matching": "quadrant",
+      "singleton_cells_only": false,
+      "eligible_locations": [
+        "Allens",
+        "Goodwin Island",
+        "My House"
+      ],
+      "omitted_locations": [
+        "Sandy Point"
+      ],
+      "roster_rows": 59,
+      "strata": 11,
+      "shared_strata": 10,
+      "multi": 17,
+      "single": 28,
+      "other": 14,
+      "endpoint_present": 23,
+      "lower_pp": -47.89562289562289,
+      "upper_pp": 54.54545454545455
+    },
+    "july_location": {
+      "month": "July",
+      "matching": "location",
+      "singleton_cells_only": false,
+      "eligible_locations": [
+        "Allens",
+        "Goodwin Island",
+        "My House"
+      ],
+      "omitted_locations": [
+        "Sandy Point"
+      ],
+      "roster_rows": 59,
+      "strata": 3,
+      "shared_strata": 3,
+      "multi": 17,
+      "single": 28,
+      "other": 14,
+      "endpoint_present": 23,
+      "lower_pp": -88.42592592592592,
+      "upper_pp": 71.21212121212122
+    },
+    "july_singleton_cells": {
+      "month": "July",
+      "matching": "cell",
+      "singleton_cells_only": true,
+      "eligible_locations": [
+        "Allens",
+        "Goodwin Island"
+      ],
+      "omitted_locations": [
+        "My House",
+        "Sandy Point"
+      ],
+      "roster_rows": 30,
+      "strata": 30,
+      "shared_strata": 0,
+      "multi": 12,
+      "single": 13,
+      "other": 5,
+      "endpoint_present": 13,
+      "lower_pp": -27.857142857142858,
+      "upper_pp": -27.857142857142858
+    },
+    "june_cell": {
+      "month": "June",
+      "matching": "cell",
+      "singleton_cells_only": false,
+      "eligible_locations": [
+        "Allens",
+        "Goodwin Island",
+        "My House"
+      ],
+      "omitted_locations": [
+        "Sandy Point"
+      ],
+      "roster_rows": 59,
+      "strata": 44,
+      "shared_strata": 8,
+      "multi": 17,
+      "single": 28,
+      "other": 14,
+      "endpoint_present": 34,
+      "lower_pp": -20.91750841750842,
+      "upper_pp": -1.6835016835016836
+    },
+    "august_cell": {
+      "month": "August",
+      "matching": "cell",
+      "singleton_cells_only": false,
+      "eligible_locations": [
+        "Allens",
+        "Goodwin Island",
+        "My House"
+      ],
+      "omitted_locations": [
+        "Sandy Point"
+      ],
+      "roster_rows": 59,
+      "strata": 44,
+      "shared_strata": 8,
+      "multi": 17,
+      "single": 28,
+      "other": 14,
+      "endpoint_present": 16,
+      "lower_pp": -2.7356902356902357,
+      "upper_pp": 9.301346801346801
+    }
+  }
+}
