@@ -1,0 +1,54 @@
+{
+  "children": 10,
+  "published_rf_loso": {
+    "mape_percent": 42.48,
+    "r": 0.534
+  },
+  "other_child_baselines": {
+    "median": {
+      "mae_percentage_points": 12.103,
+      "mape_percent": 38.26051912,
+      "bias_prediction_minus_video_points": 0.535
+    },
+    "mean": {
+      "mae_percentage_points": 10.54777778,
+      "mape_percent": 33.66555138,
+      "bias_prediction_minus_video_points": -0.0
+    },
+    "mape_optimal": {
+      "mae_percentage_points": 10.357,
+      "mape_percent": 30.58146654,
+      "bias_prediction_minus_video_points": -2.939
+    }
+  },
+  "published_rf_minus_median_mape_points": 4.21948088,
+  "table_rounding_range_for_mape_gap": [
+    4.18074786,
+    4.25820584
+  ],
+  "maximum_discrepancy_between_complementary_video_columns_points": 0.02,
+  "figure3_rf_loso": {
+    "mae_percentage_points": 15.99222512,
+    "mape_percent": 42.34599849,
+    "bias_prediction_minus_video_points": -11.45808108,
+    "correlation_with_video": 0.53392869
+  },
+  "figure3_rf_minus_median_mae_points": 3.88922512,
+  "figure3_sensor_closer_children": 4,
+  "graph_reading_sensitivity": {
+    "admissible_pairings": 2,
+    "combined_pixel_allowance": 2.5,
+    "sensor_minus_median_mae_points": [
+      3.20295803,
+      4.57549221
+    ],
+    "children_with_lower_sensor_error": [
+      4,
+      4
+    ]
+  },
+  "delete_one_fixed_rf_refitted_median_mae_gap_points": [
+    2.91056089,
+    8.16627889
+  ]
+}

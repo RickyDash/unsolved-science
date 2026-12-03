@@ -1,0 +1,131 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "HLTH-20772",
+  "title": "Held-out functional hand use from bilateral wrist acceleration versus other children's video measurements",
+  "entrypoint": {
+    "script": "analyze.py",
+    "command": "python analyze.py --output replay.json && python verify.py --result replay.json --output checked.json && cmp result.json replay.json && cmp independent.json checked.json"
+  },
+  "environment": {
+    "python": "3.12.14",
+    "requirements": "requirements.txt",
+    "hardware": "CPU, Poppler pdftotext and pdftoppm (tested 25.03.0). HTTPS or the pinned PDF with --thesis."
+  },
+  "random_seed": 0,
+  "deterministic_notes": "No random resampling. Ten pre-existing held-out forest predictions, leave-one-child-out reference-only training baselines, and deterministic pixel and table rounding sensitivity. Two separate figure encodings of the same session predictions.",
+  "datasets": [
+    {
+      "name": "Sunaal Philip Mathew, Predicting Functional Use of the Non-Dominant Hand using Machine Learning and Wearable Accelerometers",
+      "url": "https://utoronto.scholaris.ca/server/api/core/bitstreams/4a51216e-0afa-4cbe-8e4a-3af5bb64b6a6/content",
+      "version": "University of Toronto MASc thesis, November 2022. Printed pp. 23–28, Tables 3–4 and Figures 3–4.",
+      "sha256": "9e95a366de0b843337455d9bd94f633ffaa1c13478e4ae42180f223d096cac8b",
+      "license": "Copyright Sunaal Philip Mathew 2022. Public thesis, linked here."
+    }
+  ],
+  "files": [
+    {
+      "path": "REPORT.md",
+      "sha256": "4a1ccb17e04c7b086a7e17ae30d528d083b4f7740fed5572e45ff09083dc10cd"
+    },
+    {
+      "path": "plan.txt",
+      "sha256": "865c44d7510cc23a30e098aefd676a46552416193f504fa7efafff70e150fd8b"
+    },
+    {
+      "path": "sources.json",
+      "sha256": "e09f2252f75bc8d1b91c1e278d3aab9d5859bd1aacc68f88ba5d6b38cebbb82f"
+    },
+    {
+      "path": "inputs.py",
+      "sha256": "a6aefc1d3e37c0d6573585852bb2d6ae0e0db5e92c2c90ae03f37656aa06c1af"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "206e3fb227eb5151b4461a24c67520860dc290e74994da5e0481f416fbff6fbd"
+    },
+    {
+      "path": "analyze.py",
+      "sha256": "df5d171a12fb40c3d9d5858664eb89f52551f66d0c231f5024893cbec507c6a5"
+    },
+    {
+      "path": "verify.py",
+      "sha256": "dcf0a84212d118827640a2cc8e6d7798b3d58d937f1ea1a105b8a6c7879c9525"
+    },
+    {
+      "path": "result.json",
+      "sha256": "b4383797020b075972bcc9a7fd307e0c0e5265ea7c7f7b71f990b3fd167a5d4e"
+    },
+    {
+      "path": "independent.json",
+      "sha256": "958cfb889bf0f69eb6c1229e39206d768a5bfb8f801743184fd72aadc79218b5"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "Participants with unilateral CP",
+      "value": 10,
+      "tolerance": 1e-07,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Published forest MAPE, percent",
+      "value": 42.48,
+      "tolerance": 1e-07,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Other-child median MAPE, percent",
+      "value": 38.26051912,
+      "tolerance": 1e-07,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Forest minus median MAPE, percentage points",
+      "value": 4.21948088,
+      "tolerance": 1e-07,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Other-child median mean absolute error, functional-use points",
+      "value": 12.103,
+      "tolerance": 1e-07,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Figure 3 forest mean absolute error, functional-use points",
+      "value": 15.99222512,
+      "tolerance": 1e-07,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Children with lower wrist prediction error",
+      "value": 4,
+      "tolerance": 1e-07,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Graphic sensitivity lower limit on excess forest error",
+      "value": 3.20295803,
+      "tolerance": 1e-07,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Graphic sensitivity upper limit on excess forest error",
+      "value": 4.57549221,
+      "tolerance": 1e-07,
+      "output_file": "result.json"
+    },
+    {
+      "metric": "Figure 4 forest mean absolute error, functional-use points",
+      "value": 15.96962779,
+      "tolerance": 1e-07,
+      "output_file": "independent.json"
+    },
+    {
+      "metric": "Figure 4 children with lower wrist prediction error",
+      "value": 4,
+      "tolerance": 1e-07,
+      "output_file": "independent.json"
+    }
+  ]
+}

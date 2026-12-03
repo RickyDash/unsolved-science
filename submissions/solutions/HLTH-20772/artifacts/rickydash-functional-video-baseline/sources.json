@@ -1,0 +1,17 @@
+{
+  "thesis": {
+    "name": "Sunaal Philip Mathew, Predicting Functional Use of the Non-Dominant Hand using Machine Learning and Wearable Accelerometers",
+    "record": "https://hdl.handle.net/1807/124944",
+    "url": "https://utoronto.scholaris.ca/server/api/core/bitstreams/4a51216e-0afa-4cbe-8e4a-3af5bb64b6a6/content",
+    "version": "University of Toronto MASc thesis, November 2022. Printed pp. 23–28, Tables 3–4 and Figures 3–4.",
+    "license": "Copyright Sunaal Philip Mathew 2022. Public thesis, linked here.",
+    "sha256": "9e95a366de0b843337455d9bd94f633ffaa1c13478e4ae42180f223d096cac8b"
+  },
+  "journal": {
+    "name": "Mathew et al., Measuring functional hand use in children with unilateral cerebral palsy using accelerometry and machine learning",
+    "record": "https://doi.org/10.1111/dmcn.15895",
+    "publisher": "https://onlinelibrary.wiley.com/doi/full/10.1111/dmcn.15895",
+    "version": "Developmental Medicine & Child Neurology 66, 1380–1389 (2024), Table 2 and data availability statement",
+    "note": "Table 2 gives r=0.534 and mean absolute percentage error 42.48% for the ten held-out random-forest folds. The archived thesis supplies the runnable inputs. Raw recordings require a request to the study team."
+  }
+}

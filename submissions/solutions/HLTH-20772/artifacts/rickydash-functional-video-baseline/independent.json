@@ -1,0 +1,12 @@
+{
+  "children": 10,
+  "table_rounding_corners_checked": 1024,
+  "published_rf_minus_median_mape_points": 4.21948088,
+  "figure4_max_inverted_reference_discrepancy_points": 0.29708428,
+  "figure4_rf_mae_points": 15.96962779,
+  "figure4_rf_mape_percent": 42.25794845,
+  "figure4_rf_bias_prediction_minus_video_points": -11.43975752,
+  "figure4_rf_correlation": 0.53607391,
+  "figure4_rf_minus_median_mae_points": 3.86662779,
+  "figure4_children_with_lower_rf_error": 4
+}

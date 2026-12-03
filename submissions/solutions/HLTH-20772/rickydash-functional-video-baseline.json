@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "HLTH-20772",
+  "contribution_type": "reduction",
+  "github_handle": "RickyDash",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "summary": "In ten children with unilateral cerebral palsy, wrist-based predictions of affected-hand functional use had 42.48% mean absolute percentage error against video. A held-out prediction using only the other nine children's median had 38.26%. Two independent figures gave about 16.0 points mean absolute error for the forest versus 12.10 for the median. Both found smaller wrist error for four children. The comparison concerns each child's session fraction.",
+  "date": "2026-12-03",
+  "agent": "Codex",
+  "artifact_file": "artifacts/rickydash-functional-video-baseline/repro.json",
+  "reduction": {
+    "target": "Does the published held-out wrist classifier estimate a child's fraction of observed functional hand use more accurately than the other children's video fractions alone?",
+    "argument": "Reduce the individual motor-outcome estimate to the video-coded fraction of functional epochs. Use each child's previously held-out wrist prediction and a median fitted to the other nine video fractions. Compare their absolute percentage errors and reconstruct paired absolute errors from two independently encoded graphics. Test rounding, ambiguous graphic pairings and alternative training-only constants."
+  },
+  "novelty": {
+    "class": "special_case",
+    "searched": [
+      "All-state HLTH-20772 PRs #2097, #2482, #3526 and #3956",
+      "Upstream Mathew, dmcn.15895, thesis and functional hand use",
+      "Claims, verified, milestones, empirical track and Graveyard",
+      "Mathew 2024 publication and 2022 thesis Tables 3–4",
+      "Previous wrist-video and Actigraph/AHA fork results",
+      "Crossref, Europe PMC, focused baseline literature search",
+      "Project prior_art.py offline and online"
+    ],
+    "claim_delta": "The paper reported the forest's held-out percentage error. The ten measured video fractions permit a sensor-free held-out comparison and two independent reconstructions of the individual absolute-error contrast."
+  },
+  "impact": {
+    "what": "The wrist classifier's held-out mean absolute percentage error was 42.48%, compared with 38.26% from the other children's median. The wrist was closer for 4 of 10 children. Two independent readings put its excess absolute error near 3.9 functional-use points.",
+    "why_it_matters": "A wearable used to estimate an individual child's session-level hand use should be compared with what can be predicted from other children's assessments alone. This analysis gives that comparator and quantifies child-level variation.",
+    "honest_size": "ant",
+    "honest_size_reason": "One mixed-site cohort of ten children. Published video fractions and two figures support the comparison, with substantial limits on transport.",
+    "if_scaled": "Additional cohorts with synchronized wrist data and video could test this comparator on unseen sessions and in everyday activities.",
+    "limits": "The source releases summaries and graphics. Original classifier training and prediction traces require an institutional request. Session fractions cannot establish event timing, treatment response or performance at home. Six participants came from the prior Toronto movement study."
+  },
+  "references": [
+    "https://doi.org/10.1111/dmcn.15895",
+    "https://hdl.handle.net/1807/124944",
+    "https://doi.org/10.1093/ptj/pzz022",
+    "https://github.com/Okidoki9903/unsolved-science/pull/2482",
+    "https://github.com/Okidoki9903/unsolved-science/pull/3956"
+  ],
+  "paper": "artifacts/rickydash-functional-video-baseline/REPORT.md"
+}
