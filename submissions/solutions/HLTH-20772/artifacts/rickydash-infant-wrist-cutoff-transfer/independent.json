@@ -1,0 +1,372 @@
+{
+  "poppler_table2_positive_negative": [
+    [
+      8,
+      28
+    ],
+    [
+      5,
+      12
+    ],
+    [
+      10,
+      19
+    ]
+  ],
+  "poppler_table3_n_auc_cutoff": [
+    [
+      35,
+      0.96,
+      28
+    ],
+    [
+      15,
+      0.93,
+      35
+    ],
+    [
+      29,
+      0.88,
+      15
+    ]
+  ],
+  "scatter_template_read": {
+    "3-5": {
+      "squares": 8,
+      "circle_witnesses": 13,
+      "cutoffs_by_error_points": {
+        "1": {
+          "15": {
+            "true_positives": [
+              8,
+              8
+            ],
+            "false_positives": [
+              4,
+              20
+            ]
+          },
+          "28": {
+            "true_positives": [
+              7,
+              8
+            ],
+            "false_positives": [
+              1,
+              17
+            ]
+          },
+          "35": {
+            "true_positives": [
+              6,
+              6
+            ],
+            "false_positives": [
+              1,
+              16
+            ]
+          }
+        },
+        "2": {
+          "15": {
+            "true_positives": [
+              8,
+              8
+            ],
+            "false_positives": [
+              4,
+              21
+            ]
+          },
+          "28": {
+            "true_positives": [
+              6,
+              8
+            ],
+            "false_positives": [
+              1,
+              17
+            ]
+          },
+          "35": {
+            "true_positives": [
+              6,
+              6
+            ],
+            "false_positives": [
+              1,
+              16
+            ]
+          }
+        }
+      }
+    },
+    "5-7.5": {
+      "squares": 5,
+      "circle_witnesses": 5,
+      "cutoffs_by_error_points": {
+        "1": {
+          "15": {
+            "true_positives": [
+              4,
+              4
+            ],
+            "false_positives": [
+              2,
+              9
+            ]
+          },
+          "28": {
+            "true_positives": [
+              4,
+              4
+            ],
+            "false_positives": [
+              0,
+              8
+            ]
+          },
+          "35": {
+            "true_positives": [
+              4,
+              4
+            ],
+            "false_positives": [
+              0,
+              7
+            ]
+          }
+        },
+        "2": {
+          "15": {
+            "true_positives": [
+              4,
+              4
+            ],
+            "false_positives": [
+              2,
+              9
+            ]
+          },
+          "28": {
+            "true_positives": [
+              4,
+              4
+            ],
+            "false_positives": [
+              0,
+              8
+            ]
+          },
+          "35": {
+            "true_positives": [
+              4,
+              4
+            ],
+            "false_positives": [
+              0,
+              7
+            ]
+          }
+        }
+      }
+    },
+    "7.5-12": {
+      "squares": 10,
+      "circle_witnesses": 4,
+      "cutoffs_by_error_points": {
+        "1": {
+          "15": {
+            "true_positives": [
+              9,
+              9
+            ],
+            "false_positives": [
+              2,
+              17
+            ]
+          },
+          "28": {
+            "true_positives": [
+              7,
+              7
+            ],
+            "false_positives": [
+              0,
+              16
+            ]
+          },
+          "35": {
+            "true_positives": [
+              6,
+              7
+            ],
+            "false_positives": [
+              0,
+              15
+            ]
+          }
+        },
+        "2": {
+          "15": {
+            "true_positives": [
+              8,
+              9
+            ],
+            "false_positives": [
+              2,
+              17
+            ]
+          },
+          "28": {
+            "true_positives": [
+              7,
+              7
+            ],
+            "false_positives": [
+              0,
+              16
+            ]
+          },
+          "35": {
+            "true_positives": [
+              6,
+              7
+            ],
+            "false_positives": [
+              0,
+              15
+            ]
+          }
+        }
+      }
+    }
+  },
+  "supplement": {
+    "column_heights_in_true_positives": [
+      [
+        0,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      [
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      [
+        7,
+        8,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ]
+    ],
+    "rank_numerators": [
+      216,
+      56,
+      168
+    ],
+    "exact_auc_using_table2_counts": [
+      "27/28",
+      "14/15",
+      "84/95"
+    ],
+    "published_auc": [
+      0.96,
+      0.93,
+      0.88
+    ],
+    "early_and_middle_roc_denominator_check": [
+      {
+        "visible_corner_false_positive_fraction": 0.036304,
+        "visible_corner_true_positive_fraction": 1.0,
+        "possible_positive_negative_counts_by_total": {
+          "35": [
+            [
+              7,
+              28
+            ],
+            [
+              8,
+              27
+            ]
+          ],
+          "36": [
+            [
+              8,
+              28
+            ]
+          ]
+        }
+      },
+      {
+        "visible_corner_false_positive_fraction": 0.334437,
+        "visible_corner_true_positive_fraction": 0.801325,
+        "possible_positive_negative_counts_by_total": {
+          "15": [],
+          "17": [
+            [
+              5,
+              12
+            ]
+          ]
+        }
+      }
+    ],
+    "oldest_max_youden_true_positives": 9,
+    "oldest_max_youden_false_positives": 2,
+    "oldest_28_percent_false_positive_bounds": [
+      0,
+      1
+    ]
+  }
+}

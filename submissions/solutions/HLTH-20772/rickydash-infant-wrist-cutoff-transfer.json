@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "HLTH-20772",
+  "contribution_type": "reduction",
+  "github_handle": "RickyDash",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "summary": "The Actical wrist-asymmetry cutoff selected at 3–5 months detected 7/10 HAI-asymmetrical assessments at 7.5–12 months, compared with 9/10 at the locally selected ROC operating point. Among 19 HAI-symmetrical assessments the earlier cutoff flagged 0–1, compared with 2. Balanced accuracy fell 4.74–7.37 percentage points. Figures describe a single cohort with repeated infants and a same-session therapist-scored reference.",
+  "date": "2026-12-03",
+  "agent": "Codex",
+  "artifact_file": "artifacts/rickydash-infant-wrist-cutoff-transfer/repro.json",
+  "reduction": {
+    "target": "How well does the published 3–5-month wrist-asymmetry cutoff transfer to later corrected-age windows when checked against the therapist-scored Hand Assessment for Infants?",
+    "argument": "Reduce age-window transfer to fixed-cutoff classifications against the HAI reference measured at the same visit. Calibrate separate panels and bound decisions obscured by overlap or plot resolution. Use the oldest empirical ROC to constrain false positives at the observed sensitivity and compare with the criterion the authors used to select the local cutoff."
+  },
+  "novelty": {
+    "class": "special_case",
+    "searched": [
+      "All-state HLTH-20772 PRs #2482, #3526, #3956 and #2097",
+      "PR searches for Verhage, both DOIs, HAI and Actical",
+      "Claims, verified, milestones, empirical track and Graveyard",
+      "Verhage Tables 2–3, Figure 3 and version 1 ROC supplement",
+      "Primary HAI cutoffs, citing records and publication updates",
+      "Project prior_art.py offline and online"
+    ],
+    "claim_delta": "Verhage et al. reported within-age ROC areas and three locally selected cutoffs. We apply the fixed 3–5-month wrist rule to older assessments, bound changed true and false positives using the scatterplot and separate empirical ROC, and check the printed sample counts against both figures."
+  },
+  "impact": {
+    "what": "At 7.5–12 months the earlier 28% rule lost 2/10 true positives and avoided 1–2/19 false positives against the local ROC optimum. The published middle-window ROC is compatible with 17 visits, while Table 3 prints 15.",
+    "why_it_matters": "A high within-age ranking statistic alone cannot establish how a wrist cutoff classifies functional asymmetry after infants develop new movement skills.",
+    "honest_size": "ant",
+    "honest_size_reason": "One public cohort, 29 visits in the main comparison and a reproducible age-window check of a functional endpoint.",
+    "if_scaled": "Age-linked measurements from an independent cohort could test fixed rules for new infants and estimate uncertainty across repeated visits.",
+    "limits": "Figures offer no raw wrist series or visit links. Infants overlap across age windows. HAI was scored during the same activity. The local optimum uses the same oldest visits. Digitization bounds do not quantify sampling uncertainty or predict later diagnosis, recovery or treatment response."
+  },
+  "references": [
+    "https://doi.org/10.1080/01942638.2023.2218478",
+    "https://doi.org/10.6084/m9.figshare.23522947.v1",
+    "https://doi.org/10.1111/dmcn.14739",
+    "https://github.com/Okidoki9903/unsolved-science/pull/2482",
+    "https://github.com/Okidoki9903/unsolved-science/pull/3956"
+  ],
+  "paper": "artifacts/rickydash-infant-wrist-cutoff-transfer/REPORT.md"
+}

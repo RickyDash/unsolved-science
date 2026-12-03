@@ -1,0 +1,661 @@
+{
+  "table2_assessments": [
+    36,
+    17,
+    29
+  ],
+  "table3_roc_n": [
+    35,
+    15,
+    29
+  ],
+  "table3_roc_auc": [
+    0.96,
+    0.93,
+    0.88
+  ],
+  "table3_local_cutoffs": [
+    28,
+    35,
+    15
+  ],
+  "unique_infants": 50,
+  "minimum_infants_in_both_youngest_and_oldest": 15,
+  "panels": {
+    "3-5": {
+      "hai_positive": 8,
+      "hai_negative": 28,
+      "squares_resolved": 8,
+      "separated_filled_markers_used": 12,
+      "calibration": {
+        "vertical_zero_pixels": 209.45,
+        "pixels_per_index_point": 1.563,
+        "max_tick_residual_pixels": 0.2
+      },
+      "error_points": {
+        "1": {
+          "cutoffs": {
+            "15": {
+              "true_positives": [
+                8,
+                8
+              ],
+              "false_positives": [
+                5,
+                21
+              ],
+              "sensitivity": [
+                1.0,
+                1.0
+              ],
+              "specificity": [
+                0.25,
+                0.821429
+              ]
+            },
+            "28": {
+              "true_positives": [
+                7,
+                8
+              ],
+              "false_positives": [
+                1,
+                18
+              ],
+              "sensitivity": [
+                0.875,
+                1.0
+              ],
+              "specificity": [
+                0.357143,
+                0.964286
+              ]
+            },
+            "35": {
+              "true_positives": [
+                6,
+                6
+              ],
+              "false_positives": [
+                1,
+                17
+              ],
+              "sensitivity": [
+                0.75,
+                0.75
+              ],
+              "specificity": [
+                0.392857,
+                0.964286
+              ]
+            }
+          },
+          "raising_cutoff": {
+            "15_to_28": {
+              "true_positives_lost": [
+                0,
+                1
+              ],
+              "false_positives_avoided": [
+                3,
+                20
+              ]
+            },
+            "28_to_35": {
+              "true_positives_lost": [
+                1,
+                2
+              ],
+              "false_positives_avoided": [
+                0,
+                17
+              ]
+            },
+            "15_to_35": {
+              "true_positives_lost": [
+                2,
+                2
+              ],
+              "false_positives_avoided": [
+                4,
+                20
+              ]
+            }
+          }
+        },
+        "2": {
+          "cutoffs": {
+            "15": {
+              "true_positives": [
+                8,
+                8
+              ],
+              "false_positives": [
+                4,
+                22
+              ],
+              "sensitivity": [
+                1.0,
+                1.0
+              ],
+              "specificity": [
+                0.214286,
+                0.857143
+              ]
+            },
+            "28": {
+              "true_positives": [
+                6,
+                8
+              ],
+              "false_positives": [
+                1,
+                18
+              ],
+              "sensitivity": [
+                0.75,
+                1.0
+              ],
+              "specificity": [
+                0.357143,
+                0.964286
+              ]
+            },
+            "35": {
+              "true_positives": [
+                6,
+                6
+              ],
+              "false_positives": [
+                1,
+                17
+              ],
+              "sensitivity": [
+                0.75,
+                0.75
+              ],
+              "specificity": [
+                0.392857,
+                0.964286
+              ]
+            }
+          },
+          "raising_cutoff": {
+            "15_to_28": {
+              "true_positives_lost": [
+                0,
+                2
+              ],
+              "false_positives_avoided": [
+                2,
+                21
+              ]
+            },
+            "28_to_35": {
+              "true_positives_lost": [
+                0,
+                2
+              ],
+              "false_positives_avoided": [
+                0,
+                17
+              ]
+            },
+            "15_to_35": {
+              "true_positives_lost": [
+                2,
+                2
+              ],
+              "false_positives_avoided": [
+                3,
+                21
+              ]
+            }
+          }
+        }
+      }
+    },
+    "5-7.5": {
+      "hai_positive": 5,
+      "hai_negative": 12,
+      "squares_resolved": 5,
+      "separated_filled_markers_used": 5,
+      "calibration": {
+        "vertical_zero_pixels": 209.2,
+        "pixels_per_index_point": 1.553,
+        "max_tick_residual_pixels": 0.2
+      },
+      "error_points": {
+        "1": {
+          "cutoffs": {
+            "15": {
+              "true_positives": [
+                4,
+                4
+              ],
+              "false_positives": [
+                2,
+                9
+              ],
+              "sensitivity": [
+                0.8,
+                0.8
+              ],
+              "specificity": [
+                0.25,
+                0.833333
+              ]
+            },
+            "28": {
+              "true_positives": [
+                4,
+                4
+              ],
+              "false_positives": [
+                0,
+                8
+              ],
+              "sensitivity": [
+                0.8,
+                0.8
+              ],
+              "specificity": [
+                0.333333,
+                1.0
+              ]
+            },
+            "35": {
+              "true_positives": [
+                4,
+                4
+              ],
+              "false_positives": [
+                0,
+                7
+              ],
+              "sensitivity": [
+                0.8,
+                0.8
+              ],
+              "specificity": [
+                0.416667,
+                1.0
+              ]
+            }
+          },
+          "raising_cutoff": {
+            "15_to_28": {
+              "true_positives_lost": [
+                0,
+                0
+              ],
+              "false_positives_avoided": [
+                1,
+                9
+              ]
+            },
+            "28_to_35": {
+              "true_positives_lost": [
+                0,
+                0
+              ],
+              "false_positives_avoided": [
+                0,
+                8
+              ]
+            },
+            "15_to_35": {
+              "true_positives_lost": [
+                0,
+                0
+              ],
+              "false_positives_avoided": [
+                2,
+                9
+              ]
+            }
+          }
+        },
+        "2": {
+          "cutoffs": {
+            "15": {
+              "true_positives": [
+                4,
+                4
+              ],
+              "false_positives": [
+                2,
+                9
+              ],
+              "sensitivity": [
+                0.8,
+                0.8
+              ],
+              "specificity": [
+                0.25,
+                0.833333
+              ]
+            },
+            "28": {
+              "true_positives": [
+                4,
+                4
+              ],
+              "false_positives": [
+                0,
+                8
+              ],
+              "sensitivity": [
+                0.8,
+                0.8
+              ],
+              "specificity": [
+                0.333333,
+                1.0
+              ]
+            },
+            "35": {
+              "true_positives": [
+                4,
+                4
+              ],
+              "false_positives": [
+                0,
+                7
+              ],
+              "sensitivity": [
+                0.8,
+                0.8
+              ],
+              "specificity": [
+                0.416667,
+                1.0
+              ]
+            }
+          },
+          "raising_cutoff": {
+            "15_to_28": {
+              "true_positives_lost": [
+                0,
+                0
+              ],
+              "false_positives_avoided": [
+                1,
+                9
+              ]
+            },
+            "28_to_35": {
+              "true_positives_lost": [
+                0,
+                0
+              ],
+              "false_positives_avoided": [
+                0,
+                8
+              ]
+            },
+            "15_to_35": {
+              "true_positives_lost": [
+                0,
+                0
+              ],
+              "false_positives_avoided": [
+                2,
+                9
+              ]
+            }
+          }
+        }
+      }
+    },
+    "7.5-12": {
+      "hai_positive": 10,
+      "hai_negative": 19,
+      "squares_resolved": 10,
+      "separated_filled_markers_used": 4,
+      "calibration": {
+        "vertical_zero_pixels": 209.5,
+        "pixels_per_index_point": 1.57,
+        "max_tick_residual_pixels": 0.0
+      },
+      "error_points": {
+        "1": {
+          "cutoffs": {
+            "15": {
+              "true_positives": [
+                9,
+                9
+              ],
+              "false_positives": [
+                2,
+                17
+              ],
+              "sensitivity": [
+                0.9,
+                0.9
+              ],
+              "specificity": [
+                0.105263,
+                0.894737
+              ]
+            },
+            "28": {
+              "true_positives": [
+                7,
+                7
+              ],
+              "false_positives": [
+                0,
+                16
+              ],
+              "sensitivity": [
+                0.7,
+                0.7
+              ],
+              "specificity": [
+                0.157895,
+                1.0
+              ]
+            },
+            "35": {
+              "true_positives": [
+                6,
+                7
+              ],
+              "false_positives": [
+                0,
+                15
+              ],
+              "sensitivity": [
+                0.6,
+                0.7
+              ],
+              "specificity": [
+                0.210526,
+                1.0
+              ]
+            }
+          },
+          "raising_cutoff": {
+            "15_to_28": {
+              "true_positives_lost": [
+                2,
+                2
+              ],
+              "false_positives_avoided": [
+                1,
+                17
+              ]
+            },
+            "28_to_35": {
+              "true_positives_lost": [
+                0,
+                1
+              ],
+              "false_positives_avoided": [
+                0,
+                16
+              ]
+            },
+            "15_to_35": {
+              "true_positives_lost": [
+                2,
+                3
+              ],
+              "false_positives_avoided": [
+                2,
+                17
+              ]
+            }
+          }
+        },
+        "2": {
+          "cutoffs": {
+            "15": {
+              "true_positives": [
+                8,
+                9
+              ],
+              "false_positives": [
+                2,
+                17
+              ],
+              "sensitivity": [
+                0.8,
+                0.9
+              ],
+              "specificity": [
+                0.105263,
+                0.894737
+              ]
+            },
+            "28": {
+              "true_positives": [
+                7,
+                7
+              ],
+              "false_positives": [
+                0,
+                16
+              ],
+              "sensitivity": [
+                0.7,
+                0.7
+              ],
+              "specificity": [
+                0.157895,
+                1.0
+              ]
+            },
+            "35": {
+              "true_positives": [
+                6,
+                7
+              ],
+              "false_positives": [
+                0,
+                15
+              ],
+              "sensitivity": [
+                0.6,
+                0.7
+              ],
+              "specificity": [
+                0.210526,
+                1.0
+              ]
+            }
+          },
+          "raising_cutoff": {
+            "15_to_28": {
+              "true_positives_lost": [
+                1,
+                2
+              ],
+              "false_positives_avoided": [
+                1,
+                17
+              ]
+            },
+            "28_to_35": {
+              "true_positives_lost": [
+                0,
+                1
+              ],
+              "false_positives_avoided": [
+                0,
+                16
+              ]
+            },
+            "15_to_35": {
+              "true_positives_lost": [
+                1,
+                3
+              ],
+              "false_positives_avoided": [
+                2,
+                17
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "oldest_supplement_roc": {
+    "horizontal_runs_fp_from_to_tp": [
+      [
+        0,
+        1,
+        7
+      ],
+      [
+        1,
+        2,
+        8
+      ],
+      [
+        2,
+        19,
+        9
+      ]
+    ],
+    "auc_fraction": "84/95",
+    "auc": 0.884211,
+    "max_youden_fp_tp": [
+      2,
+      9
+    ]
+  },
+  "oldest_transfer": {
+    "cutoff_percent": 28,
+    "true_positives": 7,
+    "false_positive_bounds": [
+      0,
+      1
+    ],
+    "local_max_youden_tp_fp": [
+      9,
+      2
+    ],
+    "true_positives_lost": 2,
+    "sensitivity_loss_percentage_points": 20.0,
+    "false_positives_avoided_bounds": [
+      1,
+      2
+    ],
+    "specificity_gain_percentage_points": [
+      5.263158,
+      10.526316
+    ],
+    "local_balanced_accuracy": 0.897368,
+    "transferred_balanced_accuracy": [
+      0.823684,
+      0.85
+    ],
+    "balanced_accuracy_loss_percentage_points": [
+      4.736842,
+      7.368421
+    ]
+  }
+}

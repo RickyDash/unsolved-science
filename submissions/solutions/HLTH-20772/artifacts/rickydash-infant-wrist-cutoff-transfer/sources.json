@@ -1,0 +1,27 @@
+{
+  "article_doi": "https://doi.org/10.1080/01942638.2023.2218478",
+  "supplement_doi": "https://doi.org/10.6084/m9.figshare.23522947.v1",
+  "reference_method": "https://doi.org/10.1111/dmcn.14739",
+  "files": [
+    {
+      "name": "verhage.pdf",
+      "url": "https://dspace.library.uu.nl/bitstreams/1d704971-4fd3-4d31-b0c5-02822c7fdf4e/download",
+      "version": "Publisher PDF, 2023, Utrecht repository bitstream 1d704971-4fd3-4d31-b0c5-02822c7fdf4e",
+      "license": "CC BY-NC-ND 4.0, as printed in the article",
+      "size": 2697681,
+      "sha256": "e8deba0741ac2a90679bffde6a7091e09d2c9c73905820ec3fc8d71903874944"
+    },
+    {
+      "name": "infant-supp.tif",
+      "url": "https://ndownloader.figshare.com/files/41253043",
+      "version": "Figure S1, Figshare version 1, 2023-06-15, file 41253043",
+      "license": "CC BY 4.0, Figshare version 1",
+      "size": 183642,
+      "sha256": "c4f2f01369bcc0f57b87e7876fcde5d369a272646f8c58d2835c3352492bcc0c",
+      "md5": "68f3171de95e1ba82f8751ef2b9f1340"
+    }
+  ],
+  "figure3_jpeg_sha256": "ada39cd548df471f440fc257e9dc73c8ae5d3b70cadccb1f938445ea3438782a",
+  "figure3_pdf_page": 11,
+  "figure3_object": "/Im3"
+}

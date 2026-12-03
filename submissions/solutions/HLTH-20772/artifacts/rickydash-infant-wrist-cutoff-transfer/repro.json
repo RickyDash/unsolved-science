@@ -1,0 +1,150 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "HLTH-20772",
+  "title": "Age-window transfer of a wrist-asymmetry cutoff against the Hand Assessment for Infants",
+  "entrypoint": {
+    "script": "analyze.py",
+    "command": "python analyze.py --output replay.json && python verify.py --result replay.json --output checked.json && cmp result.json replay.json && cmp independent.json checked.json"
+  },
+  "environment": {
+    "python": "3.12.14",
+    "requirements": "requirements.txt",
+    "hardware": "CPU, 3 MB source cache, Poppler pdfimages and pdftotext 25.03.0. No GPU required."
+  },
+  "random_seed": 0,
+  "deterministic_notes": "Fixed printed cutoffs, fixed public image versions, deterministic pixel counts and exact ROC fractions. No random sampling.",
+  "datasets": [
+    {
+      "name": "verhage.pdf",
+      "url": "https://dspace.library.uu.nl/bitstreams/1d704971-4fd3-4d31-b0c5-02822c7fdf4e/download",
+      "version": "Publisher PDF, 2023, Utrecht repository bitstream 1d704971-4fd3-4d31-b0c5-02822c7fdf4e",
+      "license": "CC BY-NC-ND 4.0, as printed in the article",
+      "sha256": "e8deba0741ac2a90679bffde6a7091e09d2c9c73905820ec3fc8d71903874944"
+    },
+    {
+      "name": "infant-supp.tif",
+      "url": "https://ndownloader.figshare.com/files/41253043",
+      "version": "Figure S1, Figshare version 1, 2023-06-15, file 41253043",
+      "license": "CC BY 4.0, Figshare version 1",
+      "sha256": "c4f2f01369bcc0f57b87e7876fcde5d369a272646f8c58d2835c3352492bcc0c"
+    }
+  ],
+  "files": [
+    {
+      "path": "REPORT.md",
+      "sha256": "cc8d7c2d65d3506d8f58d231386c1094f331a73b4e8a72bc820fdd6bcb9f306f"
+    },
+    {
+      "path": "plan.txt",
+      "sha256": "fa475471b9304f6adb6f02876e8addb6d5ac0ce7b75b92f1d643e927e9868e48"
+    },
+    {
+      "path": "analyze.py",
+      "sha256": "995d9265d9709af4e06e48ea29a89ec1057f68e6debe855eff892947ea9ab869"
+    },
+    {
+      "path": "verify.py",
+      "sha256": "65bda6c5ece1ba6b498209abb28b9e803e866eb746fdb13df10e3089872a2c13"
+    },
+    {
+      "path": "inputs.py",
+      "sha256": "865b14291c325f937ba3385c0b43b6cf0fdac6afaac143956549760db19a5927"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "206e3fb227eb5151b4461a24c67520860dc290e74994da5e0481f416fbff6fbd"
+    },
+    {
+      "path": "sources.json",
+      "sha256": "20a6b5c7306854c46b73db94e0eb4e6d625e2b8289c29b4e28d6a735a9febce9"
+    },
+    {
+      "path": "result.json",
+      "sha256": "0e2760da2e8dbdf919db88dec27fba1c46e89683fc4c2461b27b911a2b2bbdd8"
+    },
+    {
+      "path": "independent.json",
+      "sha256": "abf78c2656232455daee6d2ee24566a2c5ba2ebbc7400b1821774b3842be112f"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "Infants contributing visits",
+      "value": 50,
+      "output_file": "result.json",
+      "tolerance": 1e-06
+    },
+    {
+      "metric": "Minimum shared infants in the youngest and oldest Table 2 groups",
+      "value": 15,
+      "output_file": "result.json",
+      "tolerance": 1e-06
+    },
+    {
+      "metric": "Oldest HAI-positive assessments",
+      "value": 10,
+      "output_file": "result.json",
+      "tolerance": 1e-06
+    },
+    {
+      "metric": "Oldest HAI-negative assessments",
+      "value": 19,
+      "output_file": "result.json",
+      "tolerance": 1e-06
+    },
+    {
+      "metric": "Oldest true positives at the transferred 28 percent wrist cutoff",
+      "value": 7,
+      "output_file": "result.json",
+      "tolerance": 1e-06
+    },
+    {
+      "metric": "Oldest true positives at local Youden maximum",
+      "value": 9,
+      "output_file": "independent.json",
+      "tolerance": 1e-06
+    },
+    {
+      "metric": "Oldest false positives at local Youden maximum",
+      "value": 2,
+      "output_file": "independent.json",
+      "tolerance": 1e-06
+    },
+    {
+      "metric": "Upper bound on oldest false positives at transferred cutoff",
+      "value": 1,
+      "output_file": "result.json",
+      "tolerance": 1e-06
+    },
+    {
+      "metric": "Sensitivity loss in percentage points in the oldest group",
+      "value": 20.0,
+      "output_file": "result.json",
+      "tolerance": 1e-06
+    },
+    {
+      "metric": "Lower bound on balanced accuracy loss in percentage points",
+      "value": 4.736842,
+      "output_file": "result.json",
+      "tolerance": 1e-06
+    },
+    {
+      "metric": "Upper bound on balanced accuracy loss in percentage points",
+      "value": 7.368421,
+      "output_file": "result.json",
+      "tolerance": 1e-06
+    },
+    {
+      "metric": "Oldest ROC area",
+      "value": 0.884211,
+      "output_file": "result.json",
+      "tolerance": 1e-06
+    },
+    {
+      "metric": "Rank statistic reproduced by ROC columns for the middle window",
+      "value": 56,
+      "output_file": "independent.json",
+      "tolerance": 1e-06
+    }
+  ]
+}
