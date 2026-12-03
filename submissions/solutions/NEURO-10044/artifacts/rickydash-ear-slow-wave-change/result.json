@@ -1,0 +1,150 @@
+{
+  "alternating_ranks": {
+    "estimable": true,
+    "heldout_always_decline_accuracy": 1.0,
+    "heldout_calibrated_bias_predicted_minus_scalp": 1.1111964980422027,
+    "heldout_calibrated_rmse": 1.369096225331366,
+    "heldout_direction_agreement": 1.0,
+    "heldout_fixed_mean_rmse": 1.3277337379472842,
+    "heldout_median_person_geometric_late_early_ratio": [
+      0.7623621766899663,
+      0.5541766350828259
+    ],
+    "heldout_rmse_reduction": -0.04136248738408188,
+    "heldout_uncalibrated_bias_ear_minus_scalp": 0.7868255712287036,
+    "heldout_uncalibrated_rmse": 1.218843297956842,
+    "intercept": -0.016715088728711747,
+    "refitted_participant_bootstrap95": [
+      -2.946766821041062,
+      0.39826807622991656
+    ],
+    "slope": 0.2900822188537813,
+    "test_nights": 3,
+    "test_people": 3,
+    "train_nights": 6,
+    "train_people": 6,
+    "training_mean_scalp": -0.17109721128209607
+  },
+  "ear_against_F4_M1_on_three_derivation_support": {
+    "estimable": true,
+    "heldout_always_decline_accuracy": 1.0,
+    "heldout_calibrated_bias_predicted_minus_scalp": 0.3842191577633045,
+    "heldout_calibrated_rmse": 0.41307640274872853,
+    "heldout_direction_agreement": 1.0,
+    "heldout_fixed_mean_rmse": 0.7821571693798051,
+    "heldout_median_person_geometric_late_early_ratio": [
+      0.4798471735400768,
+      0.38473229732608594
+    ],
+    "heldout_rmse_reduction": 0.36908076663107653,
+    "heldout_uncalibrated_bias_ear_minus_scalp": 0.31872004984115176,
+    "heldout_uncalibrated_rmse": 0.37632264680810695,
+    "intercept": -0.23001700499545424,
+    "refitted_participant_bootstrap95": [
+      -0.07543605606700944,
+      0.7735876268518607
+    ],
+    "slope": 0.721040970175767,
+    "test_nights": 2,
+    "test_people": 2,
+    "train_nights": 8,
+    "train_people": 7,
+    "training_mean_scalp": -0.5963671087979867
+  },
+  "flow": {
+    "EESM19": {
+      "accepted_joint_windows_by_third": [
+        54,
+        60
+      ],
+      "accepted_people": 8,
+      "night_status": {
+        "accepted": 10,
+        "incomplete_waveform": 1,
+        "insufficient_paired_signal": 24,
+        "no_stable_ear": 5
+      },
+      "people_screened": 20,
+      "people_with_two_accepted_nights": 2,
+      "scheduled_windows_after_clock_gate": 640,
+      "scheduled_windows_overlapping_logged_ear_failures": 0,
+      "screened_nights": 40,
+      "windows_on_readable_recordings_before_signal_qc": 624,
+      "windows_overlapping_ear_failures": 0
+    },
+    "EESM23": {
+      "accepted_joint_windows_by_third": [
+        18,
+        21
+      ],
+      "accepted_people": 3,
+      "night_status": {
+        "accepted": 3,
+        "alignment": 5,
+        "incomplete_waveform": 1,
+        "insufficient_paired_signal": 11
+      },
+      "people_screened": 10,
+      "people_with_two_accepted_nights": 0,
+      "scheduled_windows_after_clock_gate": 240,
+      "scheduled_windows_overlapping_logged_ear_failures": 11,
+      "screened_nights": 20,
+      "windows_on_readable_recordings_before_signal_qc": 224,
+      "windows_overlapping_ear_failures": 11
+    }
+  },
+  "frontal_comparison": {
+    "F4_M1_vs_F3_M2_uncalibrated_rmse": 0.2608466186835217,
+    "nights": 2,
+    "people": 2
+  },
+  "night_feature_sha256_at_1e_6": "c7ff1caa0232016fe409d5c399d3484190d0709ca6b07e17b3fad94098005d89",
+  "primary": {
+    "estimable": true,
+    "heldout_always_decline_accuracy": 1.0,
+    "heldout_calibrated_bias_predicted_minus_scalp": 0.4342117388064094,
+    "heldout_calibrated_rmse": 0.5146622287939185,
+    "heldout_direction_agreement": 1.0,
+    "heldout_fixed_mean_rmse": 0.4564068206721092,
+    "heldout_median_person_geometric_late_early_ratio": [
+      0.425466538141622,
+      0.46459287495818724
+    ],
+    "heldout_rmse_reduction": -0.05825540812180935,
+    "heldout_uncalibrated_bias_ear_minus_scalp": 0.10669821531500334,
+    "heldout_uncalibrated_rmse": 0.328410143639953,
+    "intercept": -0.656573126386792,
+    "refitted_participant_bootstrap95": [
+      -0.4539356906399826,
+      0.2760815252947159
+    ],
+    "slope": -0.12391557559425564,
+    "test_nights": 3,
+    "test_people": 3,
+    "train_nights": 10,
+    "train_people": 8,
+    "training_mean_scalp": -0.5781771410494526
+  },
+  "sources": {
+    "metadata_files_checked": 187,
+    "partial_source_objects": 109,
+    "range_bytes": 422134208,
+    "ranges": 1262
+  },
+  "supplementary_withheld_trigger_errors": {
+    "all_matched_nights": {
+      "interior_landmarks": 38,
+      "largest_absolute_seconds": 22.68015824912266,
+      "median_nightly_maximum_absolute_seconds": 0.32084903938780246,
+      "nights": 19,
+      "nights_exceeding_nine_seconds": 3
+    },
+    "passed_primary_alignment": {
+      "interior_landmarks": 30,
+      "largest_absolute_seconds": 1.808246103269629,
+      "median_nightly_maximum_absolute_seconds": 0.3053556082249696,
+      "nights": 15,
+      "nights_exceeding_nine_seconds": 0
+    }
+  }
+}

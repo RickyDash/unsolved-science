@@ -1,0 +1,7 @@
+Supplementary check of recorder alignment
+
+The paired EEG analysis already selected its sample windows and specified the five-second clock gate. Five exclusions and the count of windows intersecting logged failures were known when this supplementary check was specified. No error from withholding an individual marker had been calculated.
+
+For each EESM23 night with at least three ordered trigger pairs, remove each interior pair once. Use the two adjacent remaining pairs to map its PSG sample time to an ear-recorder time. Compare the prediction with the actual withheld ear trigger. This checks sensitivity to paired event timing at observable landmarks. It cannot validate the recorder mapping throughout gaps with no markers.
+
+Summarize the number of interior landmarks and nights, the median of night-specific maximum absolute errors, the overall maximum absolute error and the count of nights where at least one error exceeded the nine-second edge margin. Report all matched nights and the subset retained by the original alignment rule. The original rule used the full trigger sequence, so the retained subset is conditional on those same measurements. Keep this check separate from model fitting, primary exclusions and hypotheses about the physiological endpoint.

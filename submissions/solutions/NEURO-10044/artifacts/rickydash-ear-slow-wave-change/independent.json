@@ -1,0 +1,11 @@
+{
+  "estimable_models_verified": 3,
+  "fragment_hashes_checked": 1262,
+  "matching_feature_sha256_at_1e_6": "c7ff1caa0232016fe409d5c399d3484190d0709ca6b07e17b3fad94098005d89",
+  "model_tolerance_absolute": 1e-08,
+  "nights_checked": 60,
+  "participant_bootstrap_refits_checked": 30000,
+  "recording_layouts_checked_with_scipy_loadmat": 3,
+  "shared_component": "Both implementations use the same versioned byte reader. They reconstruct scoring, alignment, spectra and regression independently. SciPy also checks the three representative header layouts.",
+  "withheld_trigger_landmarks_checked": 38
+}

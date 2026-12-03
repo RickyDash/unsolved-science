@@ -1,0 +1,1990 @@
+{
+  "EESM19": {
+    "dataset": "ds005185",
+    "files": {
+      "acq-PSG_channels.tsv": {
+        "bytes": 524,
+        "path": "acq-PSG_channels.tsv",
+        "sha256": "02dae542d43bf99b560169a28d749a04b07533a03e69456657e3f3c4c24c1e74",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/acq-PSG_channels.tsv"
+      },
+      "sub-001/ses-001/PSG_eeg.fdt": {
+        "bytes": 1425556000,
+        "path": "sub-001/ses-001/eeg/sub-001_ses-001_task-sleep_acq-PSG_eeg.fdt",
+        "sha256": "0dd4c9df8b3a7123f28ed393d8243bf072a3b030140a621f548aeaeba2ad455d",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-001/ses-001/eeg/sub-001_ses-001_task-sleep_acq-PSG_eeg.fdt?versionId=H46vNTmIPtN9kokDM8KHx3mS4doBwnq4"
+      },
+      "sub-001/ses-001/PSG_eeg.set": {
+        "bytes": 399175848,
+        "path": "sub-001/ses-001/eeg/sub-001_ses-001_task-sleep_acq-PSG_eeg.set",
+        "sha256": "90b5e3c4aa652644c885ca0fe0383df7cd75430522ea26a3362f7c5d1eb3d3fb",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-001/ses-001/eeg/sub-001_ses-001_task-sleep_acq-PSG_eeg.set?versionId=usNpUmr2CUSd7KinJwo0tk.387H0syWj"
+      },
+      "sub-001/ses-001/scoring1_events.tsv": {
+        "bytes": 21515,
+        "path": "sub-001/ses-001/eeg/sub-001_ses-001_task-sleep_acq-scoring1_events.tsv",
+        "sha256": "07e77b906615a8cd3e69f63590a41b43f3e94873a28fd6ca4bde9a2a44ac62aa",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/sub-001/ses-001/eeg/sub-001_ses-001_task-sleep_acq-scoring1_events.tsv"
+      },
+      "sub-001/ses-001/scoring2_events.tsv": {
+        "bytes": 23427,
+        "path": "sub-001/ses-001/eeg/sub-001_ses-001_task-sleep_acq-scoring2_events.tsv",
+        "sha256": "bb5519ab9422043838d293f7acb513d77bd1145c8a7a660306028abb9a5a55ed",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/sub-001/ses-001/eeg/sub-001_ses-001_task-sleep_acq-scoring2_events.tsv"
+      },
+      "sub-001/ses-002/PSG_eeg.fdt": {
+        "bytes": 1169465000,
+        "path": "sub-001/ses-002/eeg/sub-001_ses-002_task-sleep_acq-PSG_eeg.fdt",
+        "sha256": "fcdfa3b341abeb53c5c72d44b9c9aa7ceaabfaf28521049efde44efe3e01db82",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-001/ses-002/eeg/sub-001_ses-002_task-sleep_acq-PSG_eeg.fdt?versionId=6MYC_0S_wZmcaByt9x56bL5dIbSUA6Ai"
+      },
+      "sub-001/ses-002/PSG_eeg.set": {
+        "bytes": 327470368,
+        "path": "sub-001/ses-002/eeg/sub-001_ses-002_task-sleep_acq-PSG_eeg.set",
+        "sha256": "b0363030b6dbd32e581804e31e322ea1bd8f8107e05803c26c11e2bc75872dda",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-001/ses-002/eeg/sub-001_ses-002_task-sleep_acq-PSG_eeg.set?versionId=Pun14zg0wy84lschh3b7TvAh54fS1v.n"
+      },
+      "sub-001/ses-002/scoring1_events.tsv": {
+        "bytes": 17919,
+        "path": "sub-001/ses-002/eeg/sub-001_ses-002_task-sleep_acq-scoring1_events.tsv",
+        "sha256": "af9ed85151298fc19a01c346821959afc564dc1112c513cdba6252fb69ad79d8",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/sub-001/ses-002/eeg/sub-001_ses-002_task-sleep_acq-scoring1_events.tsv"
+      },
+      "sub-001/ses-002/scoring2_events.tsv": {
+        "bytes": 19487,
+        "path": "sub-001/ses-002/eeg/sub-001_ses-002_task-sleep_acq-scoring2_events.tsv",
+        "sha256": "9a267d61d53ab0ae92f944e9e11d8b44908e6d3b61f048e6623787c3c9a97422",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/sub-001/ses-002/eeg/sub-001_ses-002_task-sleep_acq-scoring2_events.tsv"
+      },
+      "sub-002/ses-001/PSG_eeg.fdt": {
+        "bytes": 1503469000,
+        "path": "sub-002/ses-001/eeg/sub-002_ses-001_task-sleep_acq-PSG_eeg.fdt",
+        "sha256": "bea66ba586afa100f677ce9e0dabfde7a576943baac393f2fc9ed24c0147a024",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-002/ses-001/eeg/sub-002_ses-001_task-sleep_acq-PSG_eeg.fdt?versionId=m.S7yX7iB8mrQDmyjFx5s0A3EniyR5U4"
+      },
+      "sub-002/ses-001/PSG_eeg.set": {
+        "bytes": 150367072,
+        "path": "sub-002/ses-001/eeg/sub-002_ses-001_task-sleep_acq-PSG_eeg.set",
+        "sha256": "c0b0bbe3872222d077b44db35a22811718fa6a826285d5df19e15056d7505220",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-002/ses-001/eeg/sub-002_ses-001_task-sleep_acq-PSG_eeg.set?versionId=049fULL9j_hnXWa24ing9yq9difYUY6P"
+      },
+      "sub-002/ses-001/scoring1_events.tsv": {
+        "bytes": 23071,
+        "path": "sub-002/ses-001/eeg/sub-002_ses-001_task-sleep_acq-scoring1_events.tsv",
+        "sha256": "99ff1ff9a19af112bc89cb8ae92b415294ad8825f8832cca98cedffb67a0b622",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/sub-002/ses-001/eeg/sub-002_ses-001_task-sleep_acq-scoring1_events.tsv"
+      },
+      "sub-002/ses-001/scoring2_events.tsv": {
+        "bytes": 25087,
+        "path": "sub-002/ses-001/eeg/sub-002_ses-001_task-sleep_acq-scoring2_events.tsv",
+        "sha256": "97ea8d0b5983767d4c27b28e0b4ae3cee33aee4996b90b53d3faaa1931f947ef",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/sub-002/ses-001/eeg/sub-002_ses-001_task-sleep_acq-scoring2_events.tsv"
+      },
+      "sub-002/ses-002/PSG_eeg.fdt": {
+        "bytes": 1544510000,
+        "path": "sub-002/ses-002/eeg/sub-002_ses-002_task-sleep_acq-PSG_eeg.fdt",
+        "sha256": "24fdf619cf8fdb100067184696da029f3966b06c2811351acc4885cf28f7d791",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-002/ses-002/eeg/sub-002_ses-002_task-sleep_acq-PSG_eeg.fdt?versionId=qMwH3mz5SbH0IM.SUIepJo4XdFuR_nGQ"
+      },
+      "sub-002/ses-002/PSG_eeg.set": {
+        "bytes": 432482968,
+        "path": "sub-002/ses-002/eeg/sub-002_ses-002_task-sleep_acq-PSG_eeg.set",
+        "sha256": "02fc762cab86b2937c1e9a5948f790713fe2105595f7428c46e295c9fb05114c",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-002/ses-002/eeg/sub-002_ses-002_task-sleep_acq-PSG_eeg.set?versionId=j6o99WWyF8sTl5PvNymG4k2oACcYO6ul"
+      },
+      "sub-002/ses-002/scoring1_events.tsv": {
+        "bytes": 23646,
+        "path": "sub-002/ses-002/eeg/sub-002_ses-002_task-sleep_acq-scoring1_events.tsv",
+        "sha256": "c2bf7539094c3fcd3a0ab8562f34172dd9afdca0ffaea4d22b48de5b68a4078a",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/sub-002/ses-002/eeg/sub-002_ses-002_task-sleep_acq-scoring1_events.tsv"
+      },
+      "sub-002/ses-002/scoring2_events.tsv": {
+        "bytes": 25737,
+        "path": "sub-002/ses-002/eeg/sub-002_ses-002_task-sleep_acq-scoring2_events.tsv",
+        "sha256": "b8cbe86f67688090dc171305466b6d17868bb51841114a2f5bf5909b7a984d7f",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/sub-002/ses-002/eeg/sub-002_ses-002_task-sleep_acq-scoring2_events.tsv"
+      },
+      "sub-003/ses-001/PSG_eeg.fdt": {
+        "bytes": 1604878000,
+        "path": "sub-003/ses-001/eeg/sub-003_ses-001_task-sleep_acq-PSG_eeg.fdt",
+        "sha256": "422e1df78ba553ab69082215e5181cde16141497e9b7691d1d4e069edafad76f",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-003/ses-001/eeg/sub-003_ses-001_task-sleep_acq-PSG_eeg.fdt?versionId=JyKE2go_f3R9mgn.F1yE5.8s42PaMU1y"
+      },
+      "sub-003/ses-001/PSG_eeg.set": {
+        "bytes": 449386008,
+        "path": "sub-003/ses-001/eeg/sub-003_ses-001_task-sleep_acq-PSG_eeg.set",
+        "sha256": "7c0faa012185299b320a674b5a24e2518048bd00b2988aad68123a0b2716b6a5",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-003/ses-001/eeg/sub-003_ses-001_task-sleep_acq-PSG_eeg.set?versionId=KCqHBYDAZ1sm0Pw3ygfFlXFQxEh9kGIq"
+      },
+      "sub-003/ses-001/scoring1_events.tsv": {
+        "bytes": 24589,
+        "path": "sub-003/ses-001/eeg/sub-003_ses-001_task-sleep_acq-scoring1_events.tsv",
+        "sha256": "80dd54c108f9146921df2f72c60be760a2103ad25fa1a224ec5f8c625f994095",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/sub-003/ses-001/eeg/sub-003_ses-001_task-sleep_acq-scoring1_events.tsv"
+      },
+      "sub-003/ses-001/scoring2_events.tsv": {
+        "bytes": 26737,
+        "path": "sub-003/ses-001/eeg/sub-003_ses-001_task-sleep_acq-scoring2_events.tsv",
+        "sha256": "f71ee12ab891141241d72fcf1e4a52f69a62142bdb7c12b859e60d482f2fa3e5",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/sub-003/ses-001/eeg/sub-003_ses-001_task-sleep_acq-scoring2_events.tsv"
+      },
+      "sub-003/ses-002/PSG_eeg.fdt": {
+        "bytes": 1471019000,
+        "path": "sub-003/ses-002/eeg/sub-003_ses-002_task-sleep_acq-PSG_eeg.fdt",
+        "sha256": "0d9a7978edaa697883a88d709c7f5f9880349e8bc49fda9bf24a202124fa1805",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-003/ses-002/eeg/sub-003_ses-002_task-sleep_acq-PSG_eeg.fdt?versionId=jHx8s91mgW67KEzNyDJPQKVDWkIh_2Rj"
+      },
+      "sub-003/ses-002/PSG_eeg.set": {
+        "bytes": 411905488,
+        "path": "sub-003/ses-002/eeg/sub-003_ses-002_task-sleep_acq-PSG_eeg.set",
+        "sha256": "44a1568ad9fb28d668823339235a6b5bbb1a6bafc6fea396a828c047e6326c9b",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-003/ses-002/eeg/sub-003_ses-002_task-sleep_acq-PSG_eeg.set?versionId=dTE4QfsEPbQPkpsvE2F268U8S4QWdPDm"
+      },
+      "sub-003/ses-002/scoring1_events.tsv": {
+        "bytes": 22182,
+        "path": "sub-003/ses-002/eeg/sub-003_ses-002_task-sleep_acq-scoring1_events.tsv",
+        "sha256": "6758dc1a5c0ffb062bcd3c9c66976cfb1efa5cd47ce97dd2b2230c7f807a3cce",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/sub-003/ses-002/eeg/sub-003_ses-002_task-sleep_acq-scoring1_events.tsv"
+      },
+      "sub-003/ses-002/scoring2_events.tsv": {
+        "bytes": 24152,
+        "path": "sub-003/ses-002/eeg/sub-003_ses-002_task-sleep_acq-scoring2_events.tsv",
+        "sha256": "bbab21bdb3af50e06180a94117a818cd477bbacf57bdb24b15020196cae4437a",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/sub-003/ses-002/eeg/sub-003_ses-002_task-sleep_acq-scoring2_events.tsv"
+      },
+      "sub-004/ses-001/PSG_eeg.fdt": {
+        "bytes": 1515195000,
+        "path": "sub-004/ses-001/eeg/sub-004_ses-001_task-sleep_acq-PSG_eeg.fdt",
+        "sha256": "c5c432d4f3ae927c06a42ac220f3ef250db38aad9c91653af7f1ca27152581dc",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-004/ses-001/eeg/sub-004_ses-001_task-sleep_acq-PSG_eeg.fdt?versionId=APQFbBlrJV0w.fxKoDzXMX5m1pRat3yO"
+      },
+      "sub-004/ses-001/PSG_eeg.set": {
+        "bytes": 424274768,
+        "path": "sub-004/ses-001/eeg/sub-004_ses-001_task-sleep_acq-PSG_eeg.set",
+        "sha256": "a3d4aa1cc05e7a1f03cb5aef1ea5f660b34e67422f72a28694ed507577f2a655",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-004/ses-001/eeg/sub-004_ses-001_task-sleep_acq-PSG_eeg.set?versionId=8u1xO3vMpcIsbdFFSc2lmGn_bhXG6B9O"
+      },
+      "sub-004/ses-001/scoring1_events.tsv": {
+        "bytes": 23256,
+        "path": "sub-004/ses-001/eeg/sub-004_ses-001_task-sleep_acq-scoring1_events.tsv",
+        "sha256": "7ed82bff53c454ac8fca29ef85ecfbecd8c28a13eb06c54613ce491dbb30f8fc",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/sub-004/ses-001/eeg/sub-004_ses-001_task-sleep_acq-scoring1_events.tsv"
+      },
+      "sub-004/ses-001/scoring2_events.tsv": {
+        "bytes": 25288,
+        "path": "sub-004/ses-001/eeg/sub-004_ses-001_task-sleep_acq-scoring2_events.tsv",
+        "sha256": "c2e0d31f60616c326c59c0384fe8ab1314db5a430c327ee0bec16d68330031c9",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/sub-004/ses-001/eeg/sub-004_ses-001_task-sleep_acq-scoring2_events.tsv"
+      },
+      "sub-004/ses-002/PSG_eeg.fdt": {
+        "bytes": 1656589000,
+        "path": "sub-004/ses-002/eeg/sub-004_ses-002_task-sleep_acq-PSG_eeg.fdt",
+        "sha256": "e963ffcb27629a75c18136bc67fde1bb0b4c805ab74f5653fb644278a50c3701",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-004/ses-002/eeg/sub-004_ses-002_task-sleep_acq-PSG_eeg.fdt?versionId=qLooDScOEv4u0EhxjiS6TGqLVGEQ4Zf8"
+      },
+      "sub-004/ses-002/PSG_eeg.set": {
+        "bytes": 463865088,
+        "path": "sub-004/ses-002/eeg/sub-004_ses-002_task-sleep_acq-PSG_eeg.set",
+        "sha256": "72505780871466b743cd217b91d9cb641b80031a4a776a9f57b7bc41eaeb6d3a",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-004/ses-002/eeg/sub-004_ses-002_task-sleep_acq-PSG_eeg.set?versionId=wy4iGK10AjAUzZ3P8CPSSqUUZ2ApOUzm"
+      },
+      "sub-004/ses-002/scoring1_events.tsv": {
+        "bytes": 25441,
+        "path": "sub-004/ses-002/eeg/sub-004_ses-002_task-sleep_acq-scoring1_events.tsv",
+        "sha256": "a4d4ac4e0ef8947022084c829607d60ee27e341b641d9855311cad67927d9186",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/sub-004/ses-002/eeg/sub-004_ses-002_task-sleep_acq-scoring1_events.tsv"
+      },
+      "sub-004/ses-002/scoring2_events.tsv": {
+        "bytes": 27713,
+        "path": "sub-004/ses-002/eeg/sub-004_ses-002_task-sleep_acq-scoring2_events.tsv",
+        "sha256": "8526a8a2b9011c2e35e93165a69d0c535fec542e032aa27ce705cc8acc3e95e5",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/sub-004/ses-002/eeg/sub-004_ses-002_task-sleep_acq-scoring2_events.tsv"
+      },
+      "sub-005/ses-001/PSG_eeg.fdt": {
+        "bytes": 1594054000,
+        "path": "sub-005/ses-001/eeg/sub-005_ses-001_task-sleep_acq-PSG_eeg.fdt",
+        "sha256": "56a7bb833bf5257938a59ac1979997311816c72ff3fabed0d549b9d6e966342b",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-005/ses-001/eeg/sub-005_ses-001_task-sleep_acq-PSG_eeg.fdt?versionId=cdbKggTstxaH23rKtGuCCeF3Ufqao8K9"
+      },
+      "sub-005/ses-001/PSG_eeg.set": {
+        "bytes": 446355320,
+        "path": "sub-005/ses-001/eeg/sub-005_ses-001_task-sleep_acq-PSG_eeg.set",
+        "sha256": "25ca656d7fa903385a8a907f6a2e1039e9ae45aa789bd0102d9b0f0930f2f4d1",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-005/ses-001/eeg/sub-005_ses-001_task-sleep_acq-PSG_eeg.set?versionId=CDL4r205N2XlakJG2nBMt00kSK4K0_St"
+      },
+      "sub-005/ses-001/scoring1_events.tsv": {
+        "bytes": 24428,
+        "path": "sub-005/ses-001/eeg/sub-005_ses-001_task-sleep_acq-scoring1_events.tsv",
+        "sha256": "dc24d93716caa9073cb681768fbd67147018df26cbc8f143ce8be89d091817ea",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/sub-005/ses-001/eeg/sub-005_ses-001_task-sleep_acq-scoring1_events.tsv"
+      },
+      "sub-005/ses-001/scoring2_events.tsv": {
+        "bytes": 26562,
+        "path": "sub-005/ses-001/eeg/sub-005_ses-001_task-sleep_acq-scoring2_events.tsv",
+        "sha256": "9cd93a6c3384cf1aac77365f679dffc3d40bcdde67ae8d346f1c949a26b0b33a",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/sub-005/ses-001/eeg/sub-005_ses-001_task-sleep_acq-scoring2_events.tsv"
+      },
+      "sub-005/ses-002/PSG_eeg.fdt": {
+        "bytes": 1638076000,
+        "path": "sub-005/ses-002/eeg/sub-005_ses-002_task-sleep_acq-PSG_eeg.fdt",
+        "sha256": "b6a9aab0bbcc442d83beeafaf119185ff1e7219ef61cec70a2a3bbe15ee6e2d6",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-005/ses-002/eeg/sub-005_ses-002_task-sleep_acq-PSG_eeg.fdt?versionId=1vteas96Yo4oomsXnQNFhtqwxvso.eHv"
+      },
+      "sub-005/ses-002/PSG_eeg.set": {
+        "bytes": 458681448,
+        "path": "sub-005/ses-002/eeg/sub-005_ses-002_task-sleep_acq-PSG_eeg.set",
+        "sha256": "3aa08c258681e153856d301b25b7cfe1d5debb5ea452472f2fd0849f09f90fa3",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-005/ses-002/eeg/sub-005_ses-002_task-sleep_acq-PSG_eeg.set?versionId=X3mkh.acE5uobDNa57iF2gQbDgsUe2Xs"
+      },
+      "sub-005/ses-002/scoring1_events.tsv": {
+        "bytes": 25141,
+        "path": "sub-005/ses-002/eeg/sub-005_ses-002_task-sleep_acq-scoring1_events.tsv",
+        "sha256": "c385f96d04bf9e3c2ef34081329fbdbf7084436460931531b97c2db8879fe05f",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/sub-005/ses-002/eeg/sub-005_ses-002_task-sleep_acq-scoring1_events.tsv"
+      },
+      "sub-005/ses-002/scoring2_events.tsv": {
+        "bytes": 27337,
+        "path": "sub-005/ses-002/eeg/sub-005_ses-002_task-sleep_acq-scoring2_events.tsv",
+        "sha256": "8b84631eb58dc22c43f017a77a1f1ac64c7c371a93075e4b6e3c119f178233a3",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/sub-005/ses-002/eeg/sub-005_ses-002_task-sleep_acq-scoring2_events.tsv"
+      },
+      "sub-006/ses-001/PSG_eeg.fdt": {
+        "bytes": 1450570000,
+        "path": "sub-006/ses-001/eeg/sub-006_ses-001_task-sleep_acq-PSG_eeg.fdt",
+        "sha256": "d03f45455fdbeacde721a29864796a579e39497b9cf38c93ef995eef386ba70c",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-006/ses-001/eeg/sub-006_ses-001_task-sleep_acq-PSG_eeg.fdt?versionId=EbbYmB6eXkeen6mNY0rfDamrILmDsIru"
+      },
+      "sub-006/ses-001/PSG_eeg.set": {
+        "bytes": 145077168,
+        "path": "sub-006/ses-001/eeg/sub-006_ses-001_task-sleep_acq-PSG_eeg.set",
+        "sha256": "229b57c66c1e801e20cfed70214b7b39703a35260e5909d6110b426c3e8b054d",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-006/ses-001/eeg/sub-006_ses-001_task-sleep_acq-PSG_eeg.set?versionId=LlKY0Kp7BoR1l8B7KJG9_MAjUeOH0S1X"
+      },
+      "sub-006/ses-001/scoring1_events.tsv": {
+        "bytes": 22266,
+        "path": "sub-006/ses-001/eeg/sub-006_ses-001_task-sleep_acq-scoring1_events.tsv",
+        "sha256": "ae54374f765fc96f8695912f7a07904e67086351cbe474faf5ebbf2eec601ba3",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/sub-006/ses-001/eeg/sub-006_ses-001_task-sleep_acq-scoring1_events.tsv"
+      },
+      "sub-006/ses-001/scoring2_events.tsv": {
+        "bytes": 24212,
+        "path": "sub-006/ses-001/eeg/sub-006_ses-001_task-sleep_acq-scoring2_events.tsv",
+        "sha256": "b2058e09b2df2a1073dcab101b728158a80570ccaa66d64e0a456391be161faf",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/sub-006/ses-001/eeg/sub-006_ses-001_task-sleep_acq-scoring2_events.tsv"
+      },
+      "sub-006/ses-002/PSG_eeg.fdt": {
+        "bytes": 1358049000,
+        "path": "sub-006/ses-002/eeg/sub-006_ses-002_task-sleep_acq-PSG_eeg.fdt",
+        "sha256": "c80ebb9322d3f4db5518153a6f58d7d06ffcb57ba7fd2cc93e4004bb099c127a",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-006/ses-002/eeg/sub-006_ses-002_task-sleep_acq-PSG_eeg.fdt?versionId=d74BQA5Tyw9DeJ736hXaMNrjFNupdmSf"
+      },
+      "sub-006/ses-002/PSG_eeg.set": {
+        "bytes": 380273888,
+        "path": "sub-006/ses-002/eeg/sub-006_ses-002_task-sleep_acq-PSG_eeg.set",
+        "sha256": "f73576dfeeb7413ff4242459c8e0325be9fb92189ad37a4e1065cda939598021",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-006/ses-002/eeg/sub-006_ses-002_task-sleep_acq-PSG_eeg.set?versionId=tABf1D0FD3I81D8P8yZ.9OEhxXYiXBDi"
+      },
+      "sub-006/ses-002/scoring1_events.tsv": {
+        "bytes": 20817,
+        "path": "sub-006/ses-002/eeg/sub-006_ses-002_task-sleep_acq-scoring1_events.tsv",
+        "sha256": "328f7d00f6341fb783178db2cf5abf7246fc451d9eadd2e97b851f179fe4b921",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/sub-006/ses-002/eeg/sub-006_ses-002_task-sleep_acq-scoring1_events.tsv"
+      },
+      "sub-006/ses-002/scoring2_events.tsv": {
+        "bytes": 22637,
+        "path": "sub-006/ses-002/eeg/sub-006_ses-002_task-sleep_acq-scoring2_events.tsv",
+        "sha256": "f60503eed5a1f2bf0145d119836a67b18445f5d8a51cea35f7e23eaac0a8be5a",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/sub-006/ses-002/eeg/sub-006_ses-002_task-sleep_acq-scoring2_events.tsv"
+      },
+      "sub-007/ses-001/PSG_eeg.fdt": {
+        "bytes": 1561252000,
+        "path": "sub-007/ses-001/eeg/sub-007_ses-001_task-sleep_acq-PSG_eeg.fdt",
+        "sha256": "22f1ac407b9791d49433c940b4a8904bbf59ef175b7da2f9dd22d62f025e15c8",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-007/ses-001/eeg/sub-007_ses-001_task-sleep_acq-PSG_eeg.fdt?versionId=kkag8VoFyI0M6ujURWWsUvs9ZQlopTMn"
+      },
+      "sub-007/ses-001/PSG_eeg.set": {
+        "bytes": 156145368,
+        "path": "sub-007/ses-001/eeg/sub-007_ses-001_task-sleep_acq-PSG_eeg.set",
+        "sha256": "2b9d8dc9227a7093e8fdbce5d7ad26fd10a066389845f5882a28138c45642efc",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-007/ses-001/eeg/sub-007_ses-001_task-sleep_acq-PSG_eeg.set?versionId=AfUNThCL5Qh7K70cbHWC6lNBAaDPJeMf"
+      },
+      "sub-007/ses-001/scoring1_events.tsv": {
+        "bytes": 22507,
+        "path": "sub-007/ses-001/eeg/sub-007_ses-001_task-sleep_acq-scoring1_events.tsv",
+        "sha256": "118822a38685f9f880b19d789cd47fdaf37e95aa30e9f04dbc02a7483c095e01",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/sub-007/ses-001/eeg/sub-007_ses-001_task-sleep_acq-scoring1_events.tsv"
+      },
+      "sub-007/ses-001/scoring2_events.tsv": {
+        "bytes": 24597,
+        "path": "sub-007/ses-001/eeg/sub-007_ses-001_task-sleep_acq-scoring2_events.tsv",
+        "sha256": "3f1613774de5feedbe2355b815f91ca9a9eb5f10f3a5b3c1e003816619001d69",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/sub-007/ses-001/eeg/sub-007_ses-001_task-sleep_acq-scoring2_events.tsv"
+      },
+      "sub-007/ses-002/PSG_eeg.fdt": {
+        "bytes": 1499377000,
+        "path": "sub-007/ses-002/eeg/sub-007_ses-002_task-sleep_acq-PSG_eeg.fdt",
+        "sha256": "267cf134ff9257ec1d6e12bd07aaadf8c9f16c6181f8669007688508d763c5d8",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-007/ses-002/eeg/sub-007_ses-002_task-sleep_acq-PSG_eeg.fdt?versionId=KpRQgT605Cjep6g5r3jHVJP56chbqYKh"
+      },
+      "sub-007/ses-002/PSG_eeg.set": {
+        "bytes": 419845728,
+        "path": "sub-007/ses-002/eeg/sub-007_ses-002_task-sleep_acq-PSG_eeg.set",
+        "sha256": "10963dd28e27619148f9af4443d9bf1cb9e0879c11dce081041c1db7415416e9",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-007/ses-002/eeg/sub-007_ses-002_task-sleep_acq-PSG_eeg.set?versionId=KbSVwlNMRe1bj0RcCv1RfGyQuf8ElXaJ"
+      },
+      "sub-007/ses-002/scoring1_events.tsv": {
+        "bytes": 22956,
+        "path": "sub-007/ses-002/eeg/sub-007_ses-002_task-sleep_acq-scoring1_events.tsv",
+        "sha256": "cc17b868f8385c3311c7f1596a177eb4d34641b40c73048e1932226de95ddbd6",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/sub-007/ses-002/eeg/sub-007_ses-002_task-sleep_acq-scoring1_events.tsv"
+      },
+      "sub-007/ses-002/scoring2_events.tsv": {
+        "bytes": 24962,
+        "path": "sub-007/ses-002/eeg/sub-007_ses-002_task-sleep_acq-scoring2_events.tsv",
+        "sha256": "eee57cd686186c9579ef268c9ee82d07a2a1c8a3f10d5ce7c05bff453aaad4a4",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/sub-007/ses-002/eeg/sub-007_ses-002_task-sleep_acq-scoring2_events.tsv"
+      },
+      "sub-008/ses-001/PSG_eeg.fdt": {
+        "bytes": 1527581000,
+        "path": "sub-008/ses-001/eeg/sub-008_ses-001_task-sleep_acq-PSG_eeg.fdt",
+        "sha256": "529700c47471217a388a841d1cf62a8ee1dc5044ccb1ab4e79bc129a28ebdb35",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-008/ses-001/eeg/sub-008_ses-001_task-sleep_acq-PSG_eeg.fdt?versionId=iqLwGlsDTTxCulJHcZ1o1aqvJJMkJA_G"
+      },
+      "sub-008/ses-001/PSG_eeg.set": {
+        "bytes": 152778272,
+        "path": "sub-008/ses-001/eeg/sub-008_ses-001_task-sleep_acq-PSG_eeg.set",
+        "sha256": "d06bd1dfbce299259b06c8aa6abe884b27a997fd501ff567e15354ec0b10a4b0",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-008/ses-001/eeg/sub-008_ses-001_task-sleep_acq-PSG_eeg.set?versionId=DrZOyd_9dfiplekJHL1VnjYfodgxsh6t"
+      },
+      "sub-008/ses-001/scoring1_events.tsv": {
+        "bytes": 23386,
+        "path": "sub-008/ses-001/eeg/sub-008_ses-001_task-sleep_acq-scoring1_events.tsv",
+        "sha256": "c137bd7bf439f0fc8c9832ea8f3ec6aec72a503d49944c2131bd969a9a0d2e3f",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/sub-008/ses-001/eeg/sub-008_ses-001_task-sleep_acq-scoring1_events.tsv"
+      },
+      "sub-008/ses-001/scoring2_events.tsv": {
+        "bytes": 25432,
+        "path": "sub-008/ses-001/eeg/sub-008_ses-001_task-sleep_acq-scoring2_events.tsv",
+        "sha256": "f38a1f3cdcca7280e8f876752559021c25847397ffbbb7cdd1e83d2a669f330e",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/sub-008/ses-001/eeg/sub-008_ses-001_task-sleep_acq-scoring2_events.tsv"
+      },
+      "sub-008/ses-002/PSG_eeg.fdt": {
+        "bytes": 1292225000,
+        "path": "sub-008/ses-002/eeg/sub-008_ses-002_task-sleep_acq-PSG_eeg.fdt",
+        "sha256": "15cdccb44c69c2d75261c98b62a4a9760c993b73f65f959a088cfa9e6e9c89b3",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-008/ses-002/eeg/sub-008_ses-002_task-sleep_acq-PSG_eeg.fdt?versionId=8owSLr.n8JTjhBId1ecYdSLWl8aCzdUp"
+      },
+      "sub-008/ses-002/PSG_eeg.set": {
+        "bytes": 129242672,
+        "path": "sub-008/ses-002/eeg/sub-008_ses-002_task-sleep_acq-PSG_eeg.set",
+        "sha256": "7c75ea9b4ae923a552c9e7051950f93c6a893933da59404c64d676c40c36c978",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-008/ses-002/eeg/sub-008_ses-002_task-sleep_acq-PSG_eeg.set?versionId=0C3fVwIBh3e7P8vTnQKgz95TtWFWkjGz"
+      },
+      "sub-008/ses-002/scoring1_events.tsv": {
+        "bytes": 21730,
+        "path": "sub-008/ses-002/eeg/sub-008_ses-002_task-sleep_acq-scoring1_events.tsv",
+        "sha256": "22c36b5aec0ce1583774d802bebeefa900e8d851f436066cc831791033ba8172",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/sub-008/ses-002/eeg/sub-008_ses-002_task-sleep_acq-scoring1_events.tsv"
+      },
+      "sub-008/ses-002/scoring2_events.tsv": {
+        "bytes": 23657,
+        "path": "sub-008/ses-002/eeg/sub-008_ses-002_task-sleep_acq-scoring2_events.tsv",
+        "sha256": "ac4bde2a67ff947873cb57a65adbdb34afad77197d0453259ca71ab5b5c93401",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/sub-008/ses-002/eeg/sub-008_ses-002_task-sleep_acq-scoring2_events.tsv"
+      },
+      "sub-009/ses-001/PSG_eeg.fdt": {
+        "bytes": 1574067000,
+        "path": "sub-009/ses-001/eeg/sub-009_ses-001_task-sleep_acq-PSG_eeg.fdt",
+        "sha256": "a03a841fb7d0a5e26b54314df7e4941bbb1bc5d12492e6ff46c0ec86a399f2ec",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-009/ses-001/eeg/sub-009_ses-001_task-sleep_acq-PSG_eeg.fdt?versionId=8Cdu5WqstsUi6nUXwW7AiDyn892PxYif"
+      },
+      "sub-009/ses-001/PSG_eeg.set": {
+        "bytes": 157426872,
+        "path": "sub-009/ses-001/eeg/sub-009_ses-001_task-sleep_acq-PSG_eeg.set",
+        "sha256": "20888c5143aea322977a5b7249f82e3bf15cda116b7020ee6e259b5f171f25a0",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-009/ses-001/eeg/sub-009_ses-001_task-sleep_acq-PSG_eeg.set?versionId=I54oqbFlzCfzer18iFMiH.CawgYywvXm"
+      },
+      "sub-009/ses-001/scoring1_events.tsv": {
+        "bytes": 24129,
+        "path": "sub-009/ses-001/eeg/sub-009_ses-001_task-sleep_acq-scoring1_events.tsv",
+        "sha256": "d9822653b1d44dafb87e14aa33b3116ed602bea1309c534daa07fefdb78dc051",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/sub-009/ses-001/eeg/sub-009_ses-001_task-sleep_acq-scoring1_events.tsv"
+      },
+      "sub-009/ses-001/scoring2_events.tsv": {
+        "bytes": 26262,
+        "path": "sub-009/ses-001/eeg/sub-009_ses-001_task-sleep_acq-scoring2_events.tsv",
+        "sha256": "5381cfc9cc36f2edd897667198402de3e2e008e6c2b0fb3377ba4fa777fe70aa",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/sub-009/ses-001/eeg/sub-009_ses-001_task-sleep_acq-scoring2_events.tsv"
+      },
+      "sub-009/ses-002/PSG_eeg.fdt": {
+        "bytes": 1535809000,
+        "path": "sub-009/ses-002/eeg/sub-009_ses-002_task-sleep_acq-PSG_eeg.fdt",
+        "sha256": "0a4c907e28f5bf9ba19b1c192983f99ef9aa2d52c881723b1748e8c0735a3220",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-009/ses-002/eeg/sub-009_ses-002_task-sleep_acq-PSG_eeg.fdt?versionId=zAUU9uYFrJznYgFZQzgwPsIiN3hccIvV"
+      },
+      "sub-009/ses-002/PSG_eeg.set": {
+        "bytes": 153601072,
+        "path": "sub-009/ses-002/eeg/sub-009_ses-002_task-sleep_acq-PSG_eeg.set",
+        "sha256": "67462a3bd106471023cea0f6b1035483f57d3439eead076c4c8882a57a8ebeea",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-009/ses-002/eeg/sub-009_ses-002_task-sleep_acq-PSG_eeg.set?versionId=jtyotbUi3_sttC2mOkcsTWUoC2p5DL2m"
+      },
+      "sub-009/ses-002/scoring1_events.tsv": {
+        "bytes": 23508,
+        "path": "sub-009/ses-002/eeg/sub-009_ses-002_task-sleep_acq-scoring1_events.tsv",
+        "sha256": "37d299c788ad981572163e65bc76a3cd6b5fb7786827c4602efc80c82a2c2762",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/sub-009/ses-002/eeg/sub-009_ses-002_task-sleep_acq-scoring1_events.tsv"
+      },
+      "sub-009/ses-002/scoring2_events.tsv": {
+        "bytes": 25562,
+        "path": "sub-009/ses-002/eeg/sub-009_ses-002_task-sleep_acq-scoring2_events.tsv",
+        "sha256": "78bbb95f6e369d48da9da74c817a26599193214d4d9bd003d0035670695bb737",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/sub-009/ses-002/eeg/sub-009_ses-002_task-sleep_acq-scoring2_events.tsv"
+      },
+      "sub-010/ses-001/PSG_eeg.fdt": {
+        "bytes": 1503359000,
+        "path": "sub-010/ses-001/eeg/sub-010_ses-001_task-sleep_acq-PSG_eeg.fdt",
+        "sha256": "500f7d40f2088103b2f580c6fc14242ba4fe3346ebd9da4230c0806db370c9ae",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-010/ses-001/eeg/sub-010_ses-001_task-sleep_acq-PSG_eeg.fdt?versionId=R3HmM.qOc44a1Htc4mWhH8q7Ds76BjpW"
+      },
+      "sub-010/ses-001/PSG_eeg.set": {
+        "bytes": 420960688,
+        "path": "sub-010/ses-001/eeg/sub-010_ses-001_task-sleep_acq-PSG_eeg.set",
+        "sha256": "729392b556d57b6fdd5b3e7f7ef55848032958aa305332be0d4761741e23c884",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-010/ses-001/eeg/sub-010_ses-001_task-sleep_acq-PSG_eeg.set?versionId=uByCm5Cs6MeEDrft49jwIwUrahIeT4XN"
+      },
+      "sub-010/ses-001/scoring1_events.tsv": {
+        "bytes": 23071,
+        "path": "sub-010/ses-001/eeg/sub-010_ses-001_task-sleep_acq-scoring1_events.tsv",
+        "sha256": "c507ec8142d5959881ae9f6c209674d2e203a765789162f0ac80f231a52f96b4",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/sub-010/ses-001/eeg/sub-010_ses-001_task-sleep_acq-scoring1_events.tsv"
+      },
+      "sub-010/ses-001/scoring2_events.tsv": {
+        "bytes": 25112,
+        "path": "sub-010/ses-001/eeg/sub-010_ses-001_task-sleep_acq-scoring2_events.tsv",
+        "sha256": "a4752c39fed1bfd0156a18cf4979bba729f1f3361c210a8c084060a65aef2471",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/sub-010/ses-001/eeg/sub-010_ses-001_task-sleep_acq-scoring2_events.tsv"
+      },
+      "sub-010/ses-002/PSG_eeg.fdt": {
+        "bytes": 1751046000,
+        "path": "sub-010/ses-002/eeg/sub-010_ses-002_task-sleep_acq-PSG_eeg.fdt",
+        "sha256": "6bb14951deba606d6e9bfd40a0c7c0602660bf058425ac0717db0a6c31f3a83c",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-010/ses-002/eeg/sub-010_ses-002_task-sleep_acq-PSG_eeg.fdt?versionId=UvTXXHzfyKSBIP4F8J14q_zAAKw92Idy"
+      },
+      "sub-010/ses-002/PSG_eeg.set": {
+        "bytes": 490313048,
+        "path": "sub-010/ses-002/eeg/sub-010_ses-002_task-sleep_acq-PSG_eeg.set",
+        "sha256": "ab07d630279c5cf5ad43c6799853799a5378353da61779ed6b485a1351b2f944",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-010/ses-002/eeg/sub-010_ses-002_task-sleep_acq-PSG_eeg.set?versionId=_RjLb76NUVgSs5t0Qeje539cUpBSZdkn"
+      },
+      "sub-010/ses-002/scoring1_events.tsv": {
+        "bytes": 26817,
+        "path": "sub-010/ses-002/eeg/sub-010_ses-002_task-sleep_acq-scoring1_events.tsv",
+        "sha256": "58f2cfb8e0edc867c14fbe0ab2c457800384674285e7850139e17447ba29e3dd",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/sub-010/ses-002/eeg/sub-010_ses-002_task-sleep_acq-scoring1_events.tsv"
+      },
+      "sub-010/ses-002/scoring2_events.tsv": {
+        "bytes": 16016,
+        "path": "sub-010/ses-002/eeg/sub-010_ses-002_task-sleep_acq-scoring2_events.tsv",
+        "sha256": "0d9338e6684c5c11388101fb79eecc4f487ca50b6b8341b659802cbe6de0e2cd",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/sub-010/ses-002/eeg/sub-010_ses-002_task-sleep_acq-scoring2_events.tsv"
+      },
+      "sub-011/ses-001/PSG_eeg.fdt": {
+        "bytes": 1760627000,
+        "path": "sub-011/ses-001/eeg/sub-011_ses-001_task-sleep_acq-PSG_eeg.fdt",
+        "sha256": "d844af31beb2a3f2eceebec7e0628137ebc1661458ccfa4b1e60d078b9ea2465",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-011/ses-001/eeg/sub-011_ses-001_task-sleep_acq-PSG_eeg.fdt?versionId=jO9n2wcJo7wQbVEYB4cFnG35_5yuAyXG"
+      },
+      "sub-011/ses-001/PSG_eeg.set": {
+        "bytes": 492995728,
+        "path": "sub-011/ses-001/eeg/sub-011_ses-001_task-sleep_acq-PSG_eeg.set",
+        "sha256": "aa1c2e8d016f71c5b3eab3933a1eee9e13bfbabe416d2e15357cbbfb99a192f0",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-011/ses-001/eeg/sub-011_ses-001_task-sleep_acq-PSG_eeg.set?versionId=DifvTR0IVMZm2xhPJ80c2ZOzXBsFrGAF"
+      },
+      "sub-011/ses-001/scoring1_events.tsv": {
+        "bytes": 26981,
+        "path": "sub-011/ses-001/eeg/sub-011_ses-001_task-sleep_acq-scoring1_events.tsv",
+        "sha256": "ad0bbb67475c201f527ccf55abf36023e136d3c8adb860b51be628012975cfaf",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/sub-011/ses-001/eeg/sub-011_ses-001_task-sleep_acq-scoring1_events.tsv"
+      },
+      "sub-011/ses-001/scoring2_events.tsv": {
+        "bytes": 29412,
+        "path": "sub-011/ses-001/eeg/sub-011_ses-001_task-sleep_acq-scoring2_events.tsv",
+        "sha256": "8ff0982f842a5d541e0819fe630b83074ee68cad3dd851894dd2c18710e03c77",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/sub-011/ses-001/eeg/sub-011_ses-001_task-sleep_acq-scoring2_events.tsv"
+      },
+      "sub-011/ses-002/PSG_eeg.fdt": {
+        "bytes": 1380445000,
+        "path": "sub-011/ses-002/eeg/sub-011_ses-002_task-sleep_acq-PSG_eeg.fdt",
+        "sha256": "7177dbba196da016e43eff169cda0e0dc04cc62b444ba26084b96c7d7a4ddca8",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-011/ses-002/eeg/sub-011_ses-002_task-sleep_acq-PSG_eeg.fdt?versionId=GEKncnwMMsAspddaoocRfKSXTgPuf8v."
+      },
+      "sub-011/ses-002/PSG_eeg.set": {
+        "bytes": 386544768,
+        "path": "sub-011/ses-002/eeg/sub-011_ses-002_task-sleep_acq-PSG_eeg.set",
+        "sha256": "f8358da5bbf9f24fbb164bc453b1bc8f58c8742b14cfdc0a52d4e1bd34422787",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-011/ses-002/eeg/sub-011_ses-002_task-sleep_acq-PSG_eeg.set?versionId=5fmDHXdK4EbJafyBYsQqyqPYtOBhwURq"
+      },
+      "sub-011/ses-002/scoring1_events.tsv": {
+        "bytes": 24406,
+        "path": "sub-011/ses-002/eeg/sub-011_ses-002_task-sleep_acq-scoring1_events.tsv",
+        "sha256": "9f7247eee385a07937067cf0b11dc27a251978af68f75865c6d367a4d1dd7132",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/sub-011/ses-002/eeg/sub-011_ses-002_task-sleep_acq-scoring1_events.tsv"
+      },
+      "sub-011/ses-002/scoring2_events.tsv": {
+        "bytes": 26563,
+        "path": "sub-011/ses-002/eeg/sub-011_ses-002_task-sleep_acq-scoring2_events.tsv",
+        "sha256": "3d8e7e958c0a0647d04f3f8b3ae53c178dd35519cef14f8ac2c5254f7aa0cef2",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/sub-011/ses-002/eeg/sub-011_ses-002_task-sleep_acq-scoring2_events.tsv"
+      },
+      "sub-012/ses-001/PSG_eeg.fdt": {
+        "bytes": 1565795000,
+        "path": "sub-012/ses-001/eeg/sub-012_ses-001_task-sleep_acq-PSG_eeg.fdt",
+        "sha256": "9541629f7ffd79e6db2b87dc225a5544c65df9e7257fd8bd72bfe9e0cf865348",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-012/ses-001/eeg/sub-012_ses-001_task-sleep_acq-PSG_eeg.fdt?versionId=gQVJru7S0EecPzw_s.8WZxXDN3su8gxl"
+      },
+      "sub-012/ses-001/PSG_eeg.set": {
+        "bytes": 438442768,
+        "path": "sub-012/ses-001/eeg/sub-012_ses-001_task-sleep_acq-PSG_eeg.set",
+        "sha256": "aa200fa1461927550081ea0598324423dd50a63bb524707e279b645e538eabd4",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-012/ses-001/eeg/sub-012_ses-001_task-sleep_acq-PSG_eeg.set?versionId=dJBOQtSIxlvSV3si2Bx9e4wbuwizZR0s"
+      },
+      "sub-012/ses-001/scoring1_events.tsv": {
+        "bytes": 23991,
+        "path": "sub-012/ses-001/eeg/sub-012_ses-001_task-sleep_acq-scoring1_events.tsv",
+        "sha256": "babf2ac5d80f10432994ebbac483023036f8104da5fc6e3a8b4791adf3767381",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/sub-012/ses-001/eeg/sub-012_ses-001_task-sleep_acq-scoring1_events.tsv"
+      },
+      "sub-012/ses-001/scoring2_events.tsv": {
+        "bytes": 26137,
+        "path": "sub-012/ses-001/eeg/sub-012_ses-001_task-sleep_acq-scoring2_events.tsv",
+        "sha256": "7406e1e546233416237a10353fe68a065a1bf04513d37bb3be56da3df677908a",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/sub-012/ses-001/eeg/sub-012_ses-001_task-sleep_acq-scoring2_events.tsv"
+      },
+      "sub-012/ses-002/PSG_eeg.fdt": {
+        "bytes": 1432519000,
+        "path": "sub-012/ses-002/eeg/sub-012_ses-002_task-sleep_acq-PSG_eeg.fdt",
+        "sha256": "5674655377b314d08dae627079ba38fb71034e76b819bebd8d74f386fe246ccd",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-012/ses-002/eeg/sub-012_ses-002_task-sleep_acq-PSG_eeg.fdt?versionId=TXPhi9uQEKe1MRknVABb4smKZLa60_8_"
+      },
+      "sub-012/ses-002/PSG_eeg.set": {
+        "bytes": 401125488,
+        "path": "sub-012/ses-002/eeg/sub-012_ses-002_task-sleep_acq-PSG_eeg.set",
+        "sha256": "72382aed9723ff32aba29dd30e53de961bdfea811cdec3ed72eac5193677e676",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-012/ses-002/eeg/sub-012_ses-002_task-sleep_acq-PSG_eeg.set?versionId=NvT_p0wxQYt.XRRVzRs8cIPXALzTrPYP"
+      },
+      "sub-012/ses-002/scoring1_events.tsv": {
+        "bytes": 21347,
+        "path": "sub-012/ses-002/eeg/sub-012_ses-002_task-sleep_acq-scoring1_events.tsv",
+        "sha256": "5a9501ef0ff0e6a68edb1eac2c94d1589f3dc9ecdbd551401988eef575332c64",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/sub-012/ses-002/eeg/sub-012_ses-002_task-sleep_acq-scoring1_events.tsv"
+      },
+      "sub-012/ses-002/scoring2_events.tsv": {
+        "bytes": 23267,
+        "path": "sub-012/ses-002/eeg/sub-012_ses-002_task-sleep_acq-scoring2_events.tsv",
+        "sha256": "597ed74b1bd1caa7d69f0e2ee892bd90f8b897dacd379a727890d7badd75edce",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/sub-012/ses-002/eeg/sub-012_ses-002_task-sleep_acq-scoring2_events.tsv"
+      },
+      "sub-013/ses-001/PSG_eeg.fdt": {
+        "bytes": 909459242,
+        "path": "sub-013/ses-001/eeg/sub-013_ses-001_task-sleep_acq-PSG_eeg.fdt",
+        "sha256": "cba5f0722bb66dca7a92f022cd82045d73e56e90336d992796c155481ca7bdef",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-013/ses-001/eeg/sub-013_ses-001_task-sleep_acq-PSG_eeg.fdt?versionId=KMYivHRECsp22v7ZmecHTil6UdHZZuRr"
+      },
+      "sub-013/ses-001/PSG_eeg.set": {
+        "bytes": 406441568,
+        "path": "sub-013/ses-001/eeg/sub-013_ses-001_task-sleep_acq-PSG_eeg.set",
+        "sha256": "7bdca1cc60920749909f362c863fb5639f895dc87b129f41e35f9ee163606d40",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-013/ses-001/eeg/sub-013_ses-001_task-sleep_acq-PSG_eeg.set?versionId=fyAsOLUqU4VcPMbfa9ZpNqlg1h88fQus"
+      },
+      "sub-013/ses-001/scoring1_events.tsv": {
+        "bytes": 22243,
+        "path": "sub-013/ses-001/eeg/sub-013_ses-001_task-sleep_acq-scoring1_events.tsv",
+        "sha256": "a6fe87ef6745f2c65764e5ce2d68d32ff83a02660cabdde180c66f4968724756",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/sub-013/ses-001/eeg/sub-013_ses-001_task-sleep_acq-scoring1_events.tsv"
+      },
+      "sub-013/ses-001/scoring2_events.tsv": {
+        "bytes": 24187,
+        "path": "sub-013/ses-001/eeg/sub-013_ses-001_task-sleep_acq-scoring2_events.tsv",
+        "sha256": "aa767ca798e8d38094e74e72c42a7a2869900956e5e2f396fe7779ad38df3bd3",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/sub-013/ses-001/eeg/sub-013_ses-001_task-sleep_acq-scoring2_events.tsv"
+      },
+      "sub-013/ses-002/PSG_eeg.fdt": {
+        "bytes": 1488531000,
+        "path": "sub-013/ses-002/eeg/sub-013_ses-002_task-sleep_acq-PSG_eeg.fdt",
+        "sha256": "a3d4e355b400a754a746865b74ce8fde6a3f87db86f641398328e7ddea2fe9be",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-013/ses-002/eeg/sub-013_ses-002_task-sleep_acq-PSG_eeg.fdt?versionId=DVOYtcLxqNs8Vj6b.1QUqkmfmB0zwpDf"
+      },
+      "sub-013/ses-002/PSG_eeg.set": {
+        "bytes": 416808848,
+        "path": "sub-013/ses-002/eeg/sub-013_ses-002_task-sleep_acq-PSG_eeg.set",
+        "sha256": "9f69ad435238832c5c2636932bfef608d21e5aa146d192098cc114165d92e7fe",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-013/ses-002/eeg/sub-013_ses-002_task-sleep_acq-PSG_eeg.set?versionId=11RV68FdZ3ZE_ed5RUWCilesLvDsur7I"
+      },
+      "sub-013/ses-002/scoring1_events.tsv": {
+        "bytes": 22841,
+        "path": "sub-013/ses-002/eeg/sub-013_ses-002_task-sleep_acq-scoring1_events.tsv",
+        "sha256": "d0fab7b3e97b38b1bbedb3dde18cc313348c192b6c493ca3802f6d5dfa96e4a8",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/sub-013/ses-002/eeg/sub-013_ses-002_task-sleep_acq-scoring1_events.tsv"
+      },
+      "sub-013/ses-002/scoring2_events.tsv": {
+        "bytes": 24837,
+        "path": "sub-013/ses-002/eeg/sub-013_ses-002_task-sleep_acq-scoring2_events.tsv",
+        "sha256": "a1f304b68f81385360eabc672968db6715781efd2a9fbba56cd26f0b2fee878e",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/sub-013/ses-002/eeg/sub-013_ses-002_task-sleep_acq-scoring2_events.tsv"
+      },
+      "sub-014/ses-001/PSG_eeg.fdt": {
+        "bytes": 1478565000,
+        "path": "sub-014/ses-001/eeg/sub-014_ses-001_task-sleep_acq-PSG_eeg.fdt",
+        "sha256": "777c5fd4e9f762ce35dd2f1a6266f46bbd001f80ca539722f0e2085cf3a67e44",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-014/ses-001/eeg/sub-014_ses-001_task-sleep_acq-PSG_eeg.fdt?versionId=ucQBkmpaX43Q5O4e9J.cU8rwVM2tuukz"
+      },
+      "sub-014/ses-001/PSG_eeg.set": {
+        "bytes": 414018368,
+        "path": "sub-014/ses-001/eeg/sub-014_ses-001_task-sleep_acq-PSG_eeg.set",
+        "sha256": "2ed2b990ad7b669ef69f71f9f4cbc91bdf43e85cbc67cb79db101e34e20df955",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-014/ses-001/eeg/sub-014_ses-001_task-sleep_acq-PSG_eeg.set?versionId=1fe4uuaINm8nO0NFxS7m7r6EXIuYTBLg"
+      },
+      "sub-014/ses-001/scoring1_events.tsv": {
+        "bytes": 22298,
+        "path": "sub-014/ses-001/eeg/sub-014_ses-001_task-sleep_acq-scoring1_events.tsv",
+        "sha256": "c266559566da8f5ac2cb6cd92802a0319e91a7ef69faec9737dae200f5d6114e",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/sub-014/ses-001/eeg/sub-014_ses-001_task-sleep_acq-scoring1_events.tsv"
+      },
+      "sub-014/ses-001/scoring2_events.tsv": {
+        "bytes": 24278,
+        "path": "sub-014/ses-001/eeg/sub-014_ses-001_task-sleep_acq-scoring2_events.tsv",
+        "sha256": "65796d28794c2f634fba98fbc92d7797c73df228e7a1df80e2a99ba7d9ce0c2d",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/sub-014/ses-001/eeg/sub-014_ses-001_task-sleep_acq-scoring2_events.tsv"
+      },
+      "sub-014/ses-002/PSG_eeg.fdt": {
+        "bytes": 1519870000,
+        "path": "sub-014/ses-002/eeg/sub-014_ses-002_task-sleep_acq-PSG_eeg.fdt",
+        "sha256": "25302de2db16aeef8b1ab512746a0fe869caed63bae2277572f55b548facb5a8",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-014/ses-002/eeg/sub-014_ses-002_task-sleep_acq-PSG_eeg.fdt?versionId=wUstCy83JikNPe_FO0GjV3tNze4Yx0e1"
+      },
+      "sub-014/ses-002/PSG_eeg.set": {
+        "bytes": 425583768,
+        "path": "sub-014/ses-002/eeg/sub-014_ses-002_task-sleep_acq-PSG_eeg.set",
+        "sha256": "8e4ed9393fa68f54a4597ac7608f93d57dfef204c313ae46f7ca3c908c3372dc",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-014/ses-002/eeg/sub-014_ses-002_task-sleep_acq-PSG_eeg.set?versionId=5n.8qzlL.n.VyMYPwQjfOxfgBw0ANSCj"
+      },
+      "sub-014/ses-002/scoring1_events.tsv": {
+        "bytes": 23301,
+        "path": "sub-014/ses-002/eeg/sub-014_ses-002_task-sleep_acq-scoring1_events.tsv",
+        "sha256": "d2583f6dc88cc505ff8e05bc6f2a5f4344d3237e49183b3ce4405d6cfc1e62a4",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/sub-014/ses-002/eeg/sub-014_ses-002_task-sleep_acq-scoring1_events.tsv"
+      },
+      "sub-014/ses-002/scoring2_events.tsv": {
+        "bytes": 25337,
+        "path": "sub-014/ses-002/eeg/sub-014_ses-002_task-sleep_acq-scoring2_events.tsv",
+        "sha256": "e1c809d9d93306b6ac7fbc5a8d75e5ed2b80759e8706e3c67b4114441abdc7eb",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/sub-014/ses-002/eeg/sub-014_ses-002_task-sleep_acq-scoring2_events.tsv"
+      },
+      "sub-015/ses-001/PSG_eeg.fdt": {
+        "bytes": 1477366000,
+        "path": "sub-015/ses-001/eeg/sub-015_ses-001_task-sleep_acq-PSG_eeg.fdt",
+        "sha256": "b1848391e26957f5d140f4e9df069be4a338c634f79bc252bf6995a88e76e6fe",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-015/ses-001/eeg/sub-015_ses-001_task-sleep_acq-PSG_eeg.fdt?versionId=Cy4AdQte5bjscXswlzHxw5sfHiJbFRHW"
+      },
+      "sub-015/ses-001/PSG_eeg.set": {
+        "bytes": 413682648,
+        "path": "sub-015/ses-001/eeg/sub-015_ses-001_task-sleep_acq-PSG_eeg.set",
+        "sha256": "d8543e9b004c5e860fa705640ab1b6744cd8bf5c026a0ea7d5cfe4a9a2021c6e",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-015/ses-001/eeg/sub-015_ses-001_task-sleep_acq-PSG_eeg.set?versionId=lke86uSQluAAjN5tzaMcLzgnxBtIqYs_"
+      },
+      "sub-015/ses-001/scoring1_events.tsv": {
+        "bytes": 21331,
+        "path": "sub-015/ses-001/eeg/sub-015_ses-001_task-sleep_acq-scoring1_events.tsv",
+        "sha256": "420184d4558ce9d9c8f1be6a3db3acb7f9277a9eef794e0e5bc5724e655dbffe",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/sub-015/ses-001/eeg/sub-015_ses-001_task-sleep_acq-scoring1_events.tsv"
+      },
+      "sub-015/ses-001/scoring2_events.tsv": {
+        "bytes": 23309,
+        "path": "sub-015/ses-001/eeg/sub-015_ses-001_task-sleep_acq-scoring2_events.tsv",
+        "sha256": "56887294e5be1266d8eb406f629e4f0ea683632813ecda79b49262b49db8cba8",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/sub-015/ses-001/eeg/sub-015_ses-001_task-sleep_acq-scoring2_events.tsv"
+      },
+      "sub-015/ses-002/PSG_eeg.fdt": {
+        "bytes": 1553398000,
+        "path": "sub-015/ses-002/eeg/sub-015_ses-002_task-sleep_acq-PSG_eeg.fdt",
+        "sha256": "06a165fce6ffdcf2465ebda5de7aa0ee03654748359ab5b71f46c33f1309960d",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-015/ses-002/eeg/sub-015_ses-002_task-sleep_acq-PSG_eeg.fdt?versionId=kU4RKlshy3_61KnfRX2VKng2UVV_FTFb"
+      },
+      "sub-015/ses-002/PSG_eeg.set": {
+        "bytes": 434971608,
+        "path": "sub-015/ses-002/eeg/sub-015_ses-002_task-sleep_acq-PSG_eeg.set",
+        "sha256": "159e0178f25b9374ace162bab38fd9eb1af3c822aef9b927335d84d86a3d53e8",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-015/ses-002/eeg/sub-015_ses-002_task-sleep_acq-PSG_eeg.set?versionId=Lk5y3uOgQcZoTjxkk88Lsfxryi9IC7vs"
+      },
+      "sub-015/ses-002/scoring1_events.tsv": {
+        "bytes": 23784,
+        "path": "sub-015/ses-002/eeg/sub-015_ses-002_task-sleep_acq-scoring1_events.tsv",
+        "sha256": "ea85c57e9437f98febc68696fb4b8f7e814ad6e0215faf870bd9b9629342690b",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/sub-015/ses-002/eeg/sub-015_ses-002_task-sleep_acq-scoring1_events.tsv"
+      },
+      "sub-015/ses-002/scoring2_events.tsv": {
+        "bytes": 25887,
+        "path": "sub-015/ses-002/eeg/sub-015_ses-002_task-sleep_acq-scoring2_events.tsv",
+        "sha256": "6685acb63f7325a4e5c2ce0d5fc0cf0fc395ed7cfba9264aa1067700747836ec",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/sub-015/ses-002/eeg/sub-015_ses-002_task-sleep_acq-scoring2_events.tsv"
+      },
+      "sub-016/ses-001/PSG_eeg.fdt": {
+        "bytes": 1054614000,
+        "path": "sub-016/ses-001/eeg/sub-016_ses-001_task-sleep_acq-PSG_eeg.fdt",
+        "sha256": "9b367e185b38fafdd3b1e614620d057dad0133a9871fe50f5bf523c02f7855df",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-016/ses-001/eeg/sub-016_ses-001_task-sleep_acq-PSG_eeg.fdt?versionId=6wpwtxLOyYnJftTh7xb1cke0J7n5Wroe"
+      },
+      "sub-016/ses-001/PSG_eeg.set": {
+        "bytes": 105481568,
+        "path": "sub-016/ses-001/eeg/sub-016_ses-001_task-sleep_acq-PSG_eeg.set",
+        "sha256": "de7d390ca460d9fe39360968c5e582f03c8c207514d4d6cfe1991797fffda5df",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-016/ses-001/eeg/sub-016_ses-001_task-sleep_acq-PSG_eeg.set?versionId=FDLG1wysAFgaWZVw5Q3wZTmj2yVvdHHA"
+      },
+      "sub-016/ses-001/scoring1_events.tsv": {
+        "bytes": 16148,
+        "path": "sub-016/ses-001/eeg/sub-016_ses-001_task-sleep_acq-scoring1_events.tsv",
+        "sha256": "cf644434b8a2d063ce413301f4984e895840678608740d63cc2d1c17314c9f60",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/sub-016/ses-001/eeg/sub-016_ses-001_task-sleep_acq-scoring1_events.tsv"
+      },
+      "sub-016/ses-001/scoring2_events.tsv": {
+        "bytes": 17562,
+        "path": "sub-016/ses-001/eeg/sub-016_ses-001_task-sleep_acq-scoring2_events.tsv",
+        "sha256": "df05317e9cfbeb4ad6adf45e122bf8e5cfeae66ba2bd63f977fa0d2108130544",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/sub-016/ses-001/eeg/sub-016_ses-001_task-sleep_acq-scoring2_events.tsv"
+      },
+      "sub-016/ses-002/PSG_eeg.fdt": {
+        "bytes": 1079232000,
+        "path": "sub-016/ses-002/eeg/sub-016_ses-002_task-sleep_acq-PSG_eeg.fdt",
+        "sha256": "b0c7d3d575243a6816b5c0a4c5f6158e9ce667e3a00cf269f2bcf144edfbafdf",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-016/ses-002/eeg/sub-016_ses-002_task-sleep_acq-PSG_eeg.fdt?versionId=datLAzJolFpLtR37gJ2G25H8r8N3rMzv"
+      },
+      "sub-016/ses-002/PSG_eeg.set": {
+        "bytes": 107943368,
+        "path": "sub-016/ses-002/eeg/sub-016_ses-002_task-sleep_acq-PSG_eeg.set",
+        "sha256": "38f9f0a7050554f351d3582dde4c0c13077d9871e49d679dd6253310465c6a22",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-016/ses-002/eeg/sub-016_ses-002_task-sleep_acq-PSG_eeg.set?versionId=cpMEKCch70DGnISixHaAeVmksGjFmZzM"
+      },
+      "sub-016/ses-002/scoring1_events.tsv": {
+        "bytes": 16539,
+        "path": "sub-016/ses-002/eeg/sub-016_ses-002_task-sleep_acq-scoring1_events.tsv",
+        "sha256": "3e5d90fc19a9fbcbfb6b797e37d2cbb024331665857d0a68f94d10081ab3f0d5",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/sub-016/ses-002/eeg/sub-016_ses-002_task-sleep_acq-scoring1_events.tsv"
+      },
+      "sub-016/ses-002/scoring2_events.tsv": {
+        "bytes": 17987,
+        "path": "sub-016/ses-002/eeg/sub-016_ses-002_task-sleep_acq-scoring2_events.tsv",
+        "sha256": "f59ec93edd1c28b7fc534c89bddad1448d48949630ca4b01f7b1af25414e1bbf",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/sub-016/ses-002/eeg/sub-016_ses-002_task-sleep_acq-scoring2_events.tsv"
+      },
+      "sub-017/ses-001/PSG_eeg.fdt": {
+        "bytes": 1227842000,
+        "path": "sub-017/ses-001/eeg/sub-017_ses-001_task-sleep_acq-PSG_eeg.fdt",
+        "sha256": "57a09456ef7b1249c1e4ab3cff5c3a0f1898d47a23bd16210988bd167ea9cac2",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-017/ses-001/eeg/sub-017_ses-001_task-sleep_acq-PSG_eeg.fdt?versionId=bQp6VMXryztS4MjxkbRnsX_iOzBeM.Ix"
+      },
+      "sub-017/ses-001/PSG_eeg.set": {
+        "bytes": 343815928,
+        "path": "sub-017/ses-001/eeg/sub-017_ses-001_task-sleep_acq-PSG_eeg.set",
+        "sha256": "bc0b8beabf2f984e06eb1af4f8f2bfa677a3dad8dee2357bd33a76bd2abe7359",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-017/ses-001/eeg/sub-017_ses-001_task-sleep_acq-PSG_eeg.set?versionId=L3VJX6RO3sYZCQGSJgvNVR4yRvXemDDz"
+      },
+      "sub-017/ses-001/scoring1_events.tsv": {
+        "bytes": 18839,
+        "path": "sub-017/ses-001/eeg/sub-017_ses-001_task-sleep_acq-scoring1_events.tsv",
+        "sha256": "e6bec4505ae1d3089af503cae05e322a3f9b0e6ae1a26c745471d85daa552055",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/sub-017/ses-001/eeg/sub-017_ses-001_task-sleep_acq-scoring1_events.tsv"
+      },
+      "sub-017/ses-001/scoring2_events.tsv": {
+        "bytes": 20487,
+        "path": "sub-017/ses-001/eeg/sub-017_ses-001_task-sleep_acq-scoring2_events.tsv",
+        "sha256": "1657ebad2b1ffb5a11214d07e0b81427231d1e298265fbf492c46216584e8f59",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/sub-017/ses-001/eeg/sub-017_ses-001_task-sleep_acq-scoring2_events.tsv"
+      },
+      "sub-017/ses-002/PSG_eeg.fdt": {
+        "bytes": 1473098000,
+        "path": "sub-017/ses-002/eeg/sub-017_ses-002_task-sleep_acq-PSG_eeg.fdt",
+        "sha256": "7d1d2483e37245b44e12e278c92cbd07469949057d649f00c1ab92d56d59e5dd",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-017/ses-002/eeg/sub-017_ses-002_task-sleep_acq-PSG_eeg.fdt?versionId=qnVzSRbUm7N_Xlm61lmoK_m1sD3KYV2P"
+      },
+      "sub-017/ses-002/PSG_eeg.set": {
+        "bytes": 147329968,
+        "path": "sub-017/ses-002/eeg/sub-017_ses-002_task-sleep_acq-PSG_eeg.set",
+        "sha256": "67724fe99102cbd30dd11ff2c99b111e92ef08c4ea840f72d2a92b3cf896075c",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-017/ses-002/eeg/sub-017_ses-002_task-sleep_acq-PSG_eeg.set?versionId=AP3JMuBV.AbwAQmu8aJbnOKttIs72Vz1"
+      },
+      "sub-017/ses-002/scoring1_events.tsv": {
+        "bytes": 22558,
+        "path": "sub-017/ses-002/eeg/sub-017_ses-002_task-sleep_acq-scoring1_events.tsv",
+        "sha256": "b43d3e94ab1806cdd8caafadfe452f10313364b98f15977e505c9f6d01134db7",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/sub-017/ses-002/eeg/sub-017_ses-002_task-sleep_acq-scoring1_events.tsv"
+      },
+      "sub-017/ses-002/scoring2_events.tsv": {
+        "bytes": 24532,
+        "path": "sub-017/ses-002/eeg/sub-017_ses-002_task-sleep_acq-scoring2_events.tsv",
+        "sha256": "1586b08b62793c9f55f34cf33a90cdf68691ab297f06a1fd98453c4d84fd303d",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/sub-017/ses-002/eeg/sub-017_ses-002_task-sleep_acq-scoring2_events.tsv"
+      },
+      "sub-018/ses-001/PSG_eeg.fdt": {
+        "bytes": 1567885000,
+        "path": "sub-018/ses-001/eeg/sub-018_ses-001_task-sleep_acq-PSG_eeg.fdt",
+        "sha256": "8469013c82511973783063d7e2727cb2bf65cee87470d49f49201f617614f0e7",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-018/ses-001/eeg/sub-018_ses-001_task-sleep_acq-PSG_eeg.fdt?versionId=WvWuNygrjn.Csk9fFtejokIKXwJPSQUf"
+      },
+      "sub-018/ses-001/PSG_eeg.set": {
+        "bytes": 439027968,
+        "path": "sub-018/ses-001/eeg/sub-018_ses-001_task-sleep_acq-PSG_eeg.set",
+        "sha256": "c662467886c0924e7811f15d375545a2332582a81bfd30d664dd3b99ebee341e",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-018/ses-001/eeg/sub-018_ses-001_task-sleep_acq-PSG_eeg.set?versionId=eu2wogPQV4EYq5LRkGyZx_rV7u.MJR4t"
+      },
+      "sub-018/ses-001/scoring1_events.tsv": {
+        "bytes": 24034,
+        "path": "sub-018/ses-001/eeg/sub-018_ses-001_task-sleep_acq-scoring1_events.tsv",
+        "sha256": "bfbd67ed4da440a11672ebf593345825e081be1bfbfff04d461d8bf893d9a136",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/sub-018/ses-001/eeg/sub-018_ses-001_task-sleep_acq-scoring1_events.tsv"
+      },
+      "sub-018/ses-001/scoring2_events.tsv": {
+        "bytes": 26134,
+        "path": "sub-018/ses-001/eeg/sub-018_ses-001_task-sleep_acq-scoring2_events.tsv",
+        "sha256": "8d14805aa58e1af8cb2ce4191ab105ccc9776d235442994048783e83e6e7338c",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/sub-018/ses-001/eeg/sub-018_ses-001_task-sleep_acq-scoring2_events.tsv"
+      },
+      "sub-018/ses-002/PSG_eeg.fdt": {
+        "bytes": 1242417000,
+        "path": "sub-018/ses-002/eeg/sub-018_ses-002_task-sleep_acq-PSG_eeg.fdt",
+        "sha256": "68851c7f28cca879d92d3b23f3e17c668e0ee711e8ca14f73c62d77701290095",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-018/ses-002/eeg/sub-018_ses-002_task-sleep_acq-PSG_eeg.fdt?versionId=.tJXHwAYW2ofGgUFqEjCstMJ4CvoXp3r"
+      },
+      "sub-018/ses-002/PSG_eeg.set": {
+        "bytes": 347896928,
+        "path": "sub-018/ses-002/eeg/sub-018_ses-002_task-sleep_acq-PSG_eeg.set",
+        "sha256": "2b1b7ee12f908fded670d98c43dba02d10e92fd714a2c14529a4882ad8583f16",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-018/ses-002/eeg/sub-018_ses-002_task-sleep_acq-PSG_eeg.set?versionId=fHZVxfEjOVOZVWShUUlenHiEDmsQ0gMt"
+      },
+      "sub-018/ses-002/scoring1_events.tsv": {
+        "bytes": 18709,
+        "path": "sub-018/ses-002/eeg/sub-018_ses-002_task-sleep_acq-scoring1_events.tsv",
+        "sha256": "85c5b0dc99c745e49a6368c9319ae1995f20d5de3bbb708acedb5e5d04708869",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/sub-018/ses-002/eeg/sub-018_ses-002_task-sleep_acq-scoring1_events.tsv"
+      },
+      "sub-018/ses-002/scoring2_events.tsv": {
+        "bytes": 20377,
+        "path": "sub-018/ses-002/eeg/sub-018_ses-002_task-sleep_acq-scoring2_events.tsv",
+        "sha256": "cf0d57cb2e47981d7968bb08c36bb89c29dd97d4bfcd204d4712cf185731a38c",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/sub-018/ses-002/eeg/sub-018_ses-002_task-sleep_acq-scoring2_events.tsv"
+      },
+      "sub-019/ses-001/PSG_eeg.fdt": {
+        "bytes": 1348545000,
+        "path": "sub-019/ses-001/eeg/sub-019_ses-001_task-sleep_acq-PSG_eeg.fdt",
+        "sha256": "911998de9d8ab5f7a8bab62ff3703d07182b6f5f037c28ae8070132af3251257",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-019/ses-001/eeg/sub-019_ses-001_task-sleep_acq-PSG_eeg.fdt?versionId=jFznnu0q9mVY1065TJJFIXR7IazPDqo7"
+      },
+      "sub-019/ses-001/PSG_eeg.set": {
+        "bytes": 377612768,
+        "path": "sub-019/ses-001/eeg/sub-019_ses-001_task-sleep_acq-PSG_eeg.set",
+        "sha256": "8df51ebe4894925b62e9013d563ec6b97270c93dec446b708ea43405d6a32812",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-019/ses-001/eeg/sub-019_ses-001_task-sleep_acq-PSG_eeg.set?versionId=IsPUk8WW1kk2p.lyE.XpKHzdLmPDayBI"
+      },
+      "sub-019/ses-001/scoring1_events.tsv": {
+        "bytes": 20679,
+        "path": "sub-019/ses-001/eeg/sub-019_ses-001_task-sleep_acq-scoring1_events.tsv",
+        "sha256": "82f47565dea24817a0774180570430f9124781d2f25eefa876f0b2df87ab3dd5",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/sub-019/ses-001/eeg/sub-019_ses-001_task-sleep_acq-scoring1_events.tsv"
+      },
+      "sub-019/ses-001/scoring2_events.tsv": {
+        "bytes": 22487,
+        "path": "sub-019/ses-001/eeg/sub-019_ses-001_task-sleep_acq-scoring2_events.tsv",
+        "sha256": "de4cfcba1cf3ebcf1094d0f852748a5779248abc0839529e8a7e57b1f34fca0c",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/sub-019/ses-001/eeg/sub-019_ses-001_task-sleep_acq-scoring2_events.tsv"
+      },
+      "sub-019/ses-002/PSG_eeg.fdt": {
+        "bytes": 1246751000,
+        "path": "sub-019/ses-002/eeg/sub-019_ses-002_task-sleep_acq-PSG_eeg.fdt",
+        "sha256": "c1f56975d948a0853a86cdf89dfae3cea604c52e503dbc4c4e31587ac2a97fbd",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-019/ses-002/eeg/sub-019_ses-002_task-sleep_acq-PSG_eeg.fdt?versionId=TRjS1u5cYwG3xXYhB1k96Kq39LXDmj.n"
+      },
+      "sub-019/ses-002/PSG_eeg.set": {
+        "bytes": 349110448,
+        "path": "sub-019/ses-002/eeg/sub-019_ses-002_task-sleep_acq-PSG_eeg.set",
+        "sha256": "ad5ede54fa02e248ffaebf296666c5a9f68fa8b334788f7f4e9234e50343d104",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-019/ses-002/eeg/sub-019_ses-002_task-sleep_acq-PSG_eeg.set?versionId=b0.gleKI2HhLwo.pqCdzZC4Ctm8TQaPh"
+      },
+      "sub-019/ses-002/scoring1_events.tsv": {
+        "bytes": 19112,
+        "path": "sub-019/ses-002/eeg/sub-019_ses-002_task-sleep_acq-scoring1_events.tsv",
+        "sha256": "120fdd396833c5458ee4b7763ee14d779e4f7ea0e419a1f8bef2ad60bf8b7d70",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/sub-019/ses-002/eeg/sub-019_ses-002_task-sleep_acq-scoring1_events.tsv"
+      },
+      "sub-019/ses-002/scoring2_events.tsv": {
+        "bytes": 20784,
+        "path": "sub-019/ses-002/eeg/sub-019_ses-002_task-sleep_acq-scoring2_events.tsv",
+        "sha256": "8b05c91980f70fcad1ba1d1f592383596e9845ddb0ae167bd5a66a7c6c6f6459",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/sub-019/ses-002/eeg/sub-019_ses-002_task-sleep_acq-scoring2_events.tsv"
+      },
+      "sub-020/ses-001/PSG_eeg.fdt": {
+        "bytes": 1466487000,
+        "path": "sub-020/ses-001/eeg/sub-020_ses-001_task-sleep_acq-PSG_eeg.fdt",
+        "sha256": "4887e691c443b835da7baf500b7d5400b14f4ac51ce17a68b8e3ebb16bd271a9",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-020/ses-001/eeg/sub-020_ses-001_task-sleep_acq-PSG_eeg.fdt?versionId=D6TaI.cYMzld1MkNB9nzKa0DbeBu_6jm"
+      },
+      "sub-020/ses-001/PSG_eeg.set": {
+        "bytes": 410636528,
+        "path": "sub-020/ses-001/eeg/sub-020_ses-001_task-sleep_acq-PSG_eeg.set",
+        "sha256": "9e3e43d47b3ef12766f163e71673e249b00c25f3f50c9aaff0809a75c2ef332f",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-020/ses-001/eeg/sub-020_ses-001_task-sleep_acq-PSG_eeg.set?versionId=eZ8GG3sd2VIyuVdxpowjadqtJh3JNmk3"
+      },
+      "sub-020/ses-001/scoring1_events.tsv": {
+        "bytes": 22450,
+        "path": "sub-020/ses-001/eeg/sub-020_ses-001_task-sleep_acq-scoring1_events.tsv",
+        "sha256": "195bb134e69e13f072a1eb5916c8c75a8c69f6d432d4b11a3363ddf877c307ba",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/sub-020/ses-001/eeg/sub-020_ses-001_task-sleep_acq-scoring1_events.tsv"
+      },
+      "sub-020/ses-001/scoring2_events.tsv": {
+        "bytes": 24412,
+        "path": "sub-020/ses-001/eeg/sub-020_ses-001_task-sleep_acq-scoring2_events.tsv",
+        "sha256": "fd648d019e75479be273377e98a3ba82fa415f6c3352285da7441d51c0a4721a",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/sub-020/ses-001/eeg/sub-020_ses-001_task-sleep_acq-scoring2_events.tsv"
+      },
+      "sub-020/ses-002/PSG_eeg.fdt": {
+        "bytes": 1799314000,
+        "path": "sub-020/ses-002/eeg/sub-020_ses-002_task-sleep_acq-PSG_eeg.fdt",
+        "sha256": "409e4dda0fb9e644d31961b1fe4378a1ee8251aab167b795a729c5a1c5245a3a",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-020/ses-002/eeg/sub-020_ses-002_task-sleep_acq-PSG_eeg.fdt?versionId=9N5wY3Ho3YFDaumbipF.ie8HMnGm3Hpk"
+      },
+      "sub-020/ses-002/PSG_eeg.set": {
+        "bytes": 503828088,
+        "path": "sub-020/ses-002/eeg/sub-020_ses-002_task-sleep_acq-PSG_eeg.set",
+        "sha256": "7146541217b92c2909fd6099365f5e57334d2bbb875f9dab8d373710c0d80ab3",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-020/ses-002/eeg/sub-020_ses-002_task-sleep_acq-PSG_eeg.set?versionId=BXLPTvT_.tZY2myHkNdsBoiYq9mi1VEp"
+      },
+      "sub-020/ses-002/scoring1_events.tsv": {
+        "bytes": 27579,
+        "path": "sub-020/ses-002/eeg/sub-020_ses-002_task-sleep_acq-scoring1_events.tsv",
+        "sha256": "a24dab853bd062e73bedfe0ca927741fb1362621594136b449ebb836752cd168",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/sub-020/ses-002/eeg/sub-020_ses-002_task-sleep_acq-scoring1_events.tsv"
+      },
+      "sub-020/ses-002/scoring2_events.tsv": {
+        "bytes": 29987,
+        "path": "sub-020/ses-002/eeg/sub-020_ses-002_task-sleep_acq-scoring2_events.tsv",
+        "sha256": "cde80cdb2e38ccf1f50a274385a298dd7d71069b8265c60bbc5f959657d4deaa",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/sub-020/ses-002/eeg/sub-020_ses-002_task-sleep_acq-scoring2_events.tsv"
+      },
+      "task-sleep_events.json": {
+        "bytes": 973,
+        "path": "task-sleep_events.json",
+        "sha256": "4724052f56b395159cf27e6a16fbcd27e8d884fba9550d1e3489ff29236b8efc",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/task-sleep_events.json"
+      }
+    },
+    "git_commit": "0857858f7a2ba1582930f23eca3ec56f90a96da9",
+    "license": "CC0",
+    "subjects": [
+      "sub-001",
+      "sub-002",
+      "sub-003",
+      "sub-004",
+      "sub-005",
+      "sub-006",
+      "sub-007",
+      "sub-008",
+      "sub-009",
+      "sub-010",
+      "sub-011",
+      "sub-012",
+      "sub-013",
+      "sub-014",
+      "sub-015",
+      "sub-016",
+      "sub-017",
+      "sub-018",
+      "sub-019",
+      "sub-020"
+    ],
+    "version": "1.0.2"
+  },
+  "EESM23": {
+    "dataset": "ds005178",
+    "files": {
+      "sub-001/ses-001/PSG_channels.tsv": {
+        "bytes": 170,
+        "path": "sub-001/ses-001/eeg/sub-001_ses-001_task-sleep_acq-PSG_channels.tsv",
+        "sha256": "bc58772879a1c034fd8938d7f6e9695b64f64ffbbf11ab5be6308255217d60ba",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-001/ses-001/eeg/sub-001_ses-001_task-sleep_acq-PSG_channels.tsv"
+      },
+      "sub-001/ses-001/PSG_eeg.set": {
+        "bytes": 492848432,
+        "path": "sub-001/ses-001/eeg/sub-001_ses-001_task-sleep_acq-PSG_eeg.set",
+        "sha256": "70c5b00300a186fcd46ce538d10d5524786fbee5fc75bd706ec0d5971c9ca3b2",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005178/sub-001/ses-001/eeg/sub-001_ses-001_task-sleep_acq-PSG_eeg.set?versionId=x.flT63bwsemLrriFwVUt0QEvkbiNnGe"
+      },
+      "sub-001/ses-001/PSGtrigger_events.tsv": {
+        "bytes": 56,
+        "path": "sub-001/ses-001/eeg/sub-001_ses-001_task-sleep_acq-PSGtrigger_events.tsv",
+        "sha256": "0d95e370c818866a9eb5a44fca4fd936c99499e8704a4d30fc42486b91ff42f2",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-001/ses-001/eeg/sub-001_ses-001_task-sleep_acq-PSGtrigger_events.tsv"
+      },
+      "sub-001/ses-001/earEEGRecordingFailures_events.tsv": {
+        "bytes": 2380,
+        "path": "sub-001/ses-001/eeg/sub-001_ses-001_task-sleep_acq-earEEGRecordingFailures_events.tsv",
+        "sha256": "0955c3d6de0d8003ca40b693fc067d307f877ac8c82acdcba6d3b5c7fbe2384f",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-001/ses-001/eeg/sub-001_ses-001_task-sleep_acq-earEEGRecordingFailures_events.tsv"
+      },
+      "sub-001/ses-001/earEEG_channels.tsv": {
+        "bytes": 61,
+        "path": "sub-001/ses-001/eeg/sub-001_ses-001_task-sleep_acq-earEEG_channels.tsv",
+        "sha256": "ea1f6b7548595e0d604c7ec9737fcd10eb4c81292fc4cf19e4ec5a9fe46b49cf",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-001/ses-001/eeg/sub-001_ses-001_task-sleep_acq-earEEG_channels.tsv"
+      },
+      "sub-001/ses-001/earEEG_eeg.set": {
+        "bytes": 145983904,
+        "path": "sub-001/ses-001/eeg/sub-001_ses-001_task-sleep_acq-earEEG_eeg.set",
+        "sha256": "4a48c81877a7ffffa1ccd090cfb2d9f3dfcfac478fff52640b16b9a7aef90efe",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005178/sub-001/ses-001/eeg/sub-001_ses-001_task-sleep_acq-earEEG_eeg.set?versionId=2V7NnnGY5.sNCeROUVSx_XhPkxnYydXX"
+      },
+      "sub-001/ses-001/earEEGtrigger_events.tsv": {
+        "bytes": 54,
+        "path": "sub-001/ses-001/eeg/sub-001_ses-001_task-sleep_acq-earEEGtrigger_events.tsv",
+        "sha256": "126b1bdb8b301e703ea0061233c622968689de33edd452f3e4109dd708163b7c",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-001/ses-001/eeg/sub-001_ses-001_task-sleep_acq-earEEGtrigger_events.tsv"
+      },
+      "sub-001/ses-001/scoring_events.tsv": {
+        "bytes": 15016,
+        "path": "sub-001/ses-001/eeg/sub-001_ses-001_task-sleep_acq-scoring_events.tsv",
+        "sha256": "76694ed361582d626e92362be92e5f308a3f9d47bad554cce221554b91b4d34a",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-001/ses-001/eeg/sub-001_ses-001_task-sleep_acq-scoring_events.tsv"
+      },
+      "sub-001/ses-002/PSG_channels.tsv": {
+        "bytes": 170,
+        "path": "sub-001/ses-002/eeg/sub-001_ses-002_task-sleep_acq-PSG_channels.tsv",
+        "sha256": "bc58772879a1c034fd8938d7f6e9695b64f64ffbbf11ab5be6308255217d60ba",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-001/ses-002/eeg/sub-001_ses-002_task-sleep_acq-PSG_channels.tsv"
+      },
+      "sub-001/ses-002/PSG_eeg.set": {
+        "bytes": 490395568,
+        "path": "sub-001/ses-002/eeg/sub-001_ses-002_task-sleep_acq-PSG_eeg.set",
+        "sha256": "2afa550c6857afc9ebd9a9178b79b77a86cd53e7027bcec488230afa9a3af174",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005178/sub-001/ses-002/eeg/sub-001_ses-002_task-sleep_acq-PSG_eeg.set?versionId=N85oyJgmyYQEuA5hswfTvv1XR06bKMAr"
+      },
+      "sub-001/ses-002/PSGtrigger_events.tsv": {
+        "bytes": 54,
+        "path": "sub-001/ses-002/eeg/sub-001_ses-002_task-sleep_acq-PSGtrigger_events.tsv",
+        "sha256": "ec4739f7c03a366f4d8dc70b90f18fc2229131cacf1628021f00dd6a89078289",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-001/ses-002/eeg/sub-001_ses-002_task-sleep_acq-PSGtrigger_events.tsv"
+      },
+      "sub-001/ses-002/earEEGRecordingFailures_events.tsv": {
+        "bytes": 2296,
+        "path": "sub-001/ses-002/eeg/sub-001_ses-002_task-sleep_acq-earEEGRecordingFailures_events.tsv",
+        "sha256": "ef60e83a819b107eb7b5ae5f5d2455501e65ca13fd5e3d24adf8f190a49c2959",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-001/ses-002/eeg/sub-001_ses-002_task-sleep_acq-earEEGRecordingFailures_events.tsv"
+      },
+      "sub-001/ses-002/earEEG_channels.tsv": {
+        "bytes": 61,
+        "path": "sub-001/ses-002/eeg/sub-001_ses-002_task-sleep_acq-earEEG_channels.tsv",
+        "sha256": "ea1f6b7548595e0d604c7ec9737fcd10eb4c81292fc4cf19e4ec5a9fe46b49cf",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-001/ses-002/eeg/sub-001_ses-002_task-sleep_acq-earEEG_channels.tsv"
+      },
+      "sub-001/ses-002/earEEG_eeg.set": {
+        "bytes": 145421824,
+        "path": "sub-001/ses-002/eeg/sub-001_ses-002_task-sleep_acq-earEEG_eeg.set",
+        "sha256": "382e4ef4b6667071b7a371129cf7aa08031b1a963b9414938c688d4c0be5aca4",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005178/sub-001/ses-002/eeg/sub-001_ses-002_task-sleep_acq-earEEG_eeg.set?versionId=avjMeyswbR7fgmMWsX8jgpcSLgMwB7UI"
+      },
+      "sub-001/ses-002/earEEGtrigger_events.tsv": {
+        "bytes": 54,
+        "path": "sub-001/ses-002/eeg/sub-001_ses-002_task-sleep_acq-earEEGtrigger_events.tsv",
+        "sha256": "1b4123439a4b93bded1c543c3047121fc41d12d17118b75835eacc48dc68d287",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-001/ses-002/eeg/sub-001_ses-002_task-sleep_acq-earEEGtrigger_events.tsv"
+      },
+      "sub-001/ses-002/scoring_events.tsv": {
+        "bytes": 15052,
+        "path": "sub-001/ses-002/eeg/sub-001_ses-002_task-sleep_acq-scoring_events.tsv",
+        "sha256": "c73b13b7e609d8c085c76f587455df85d6550669c7dd5cdf8076a8942a88a332",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-001/ses-002/eeg/sub-001_ses-002_task-sleep_acq-scoring_events.tsv"
+      },
+      "sub-002/ses-001/PSG_channels.tsv": {
+        "bytes": 170,
+        "path": "sub-002/ses-001/eeg/sub-002_ses-001_task-sleep_acq-PSG_channels.tsv",
+        "sha256": "bc58772879a1c034fd8938d7f6e9695b64f64ffbbf11ab5be6308255217d60ba",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-002/ses-001/eeg/sub-002_ses-001_task-sleep_acq-PSG_channels.tsv"
+      },
+      "sub-002/ses-001/PSG_eeg.set": {
+        "bytes": 479284232,
+        "path": "sub-002/ses-001/eeg/sub-002_ses-001_task-sleep_acq-PSG_eeg.set",
+        "sha256": "83757ae6953678deb2193ffcc4eb5e81fce8b706c14b38273faffc343ade9f5b",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005178/sub-002/ses-001/eeg/sub-002_ses-001_task-sleep_acq-PSG_eeg.set?versionId=wNWI3HeQwftdJZNEj6FqHKZdHBPfVlwS"
+      },
+      "sub-002/ses-001/PSGtrigger_events.tsv": {
+        "bytes": 55,
+        "path": "sub-002/ses-001/eeg/sub-002_ses-001_task-sleep_acq-PSGtrigger_events.tsv",
+        "sha256": "52d6ffd0e19986bdd7f57ac648e1687e27996cf0249dc49a901a728a9c708cd6",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-002/ses-001/eeg/sub-002_ses-001_task-sleep_acq-PSGtrigger_events.tsv"
+      },
+      "sub-002/ses-001/earEEGRecordingFailures_events.tsv": {
+        "bytes": 171,
+        "path": "sub-002/ses-001/eeg/sub-002_ses-001_task-sleep_acq-earEEGRecordingFailures_events.tsv",
+        "sha256": "eae4f770c368d9ebd28a0ac59fdf91b7518aa42c7c3297adfe8b8bccd1a88c7c",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-002/ses-001/eeg/sub-002_ses-001_task-sleep_acq-earEEGRecordingFailures_events.tsv"
+      },
+      "sub-002/ses-001/earEEG_channels.tsv": {
+        "bytes": 61,
+        "path": "sub-002/ses-001/eeg/sub-002_ses-001_task-sleep_acq-earEEG_channels.tsv",
+        "sha256": "ea1f6b7548595e0d604c7ec9737fcd10eb4c81292fc4cf19e4ec5a9fe46b49cf",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-002/ses-001/eeg/sub-002_ses-001_task-sleep_acq-earEEG_channels.tsv"
+      },
+      "sub-002/ses-001/earEEG_eeg.set": {
+        "bytes": 169546416,
+        "path": "sub-002/ses-001/eeg/sub-002_ses-001_task-sleep_acq-earEEG_eeg.set",
+        "sha256": "bc459c3d7073db20c090103124af119ebccb7f8347b8eb303eb6c0c15717287a",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005178/sub-002/ses-001/eeg/sub-002_ses-001_task-sleep_acq-earEEG_eeg.set?versionId=JvlzhGrD2qrKzNHt0K._Oy3f7qk9B9WP"
+      },
+      "sub-002/ses-001/earEEGtrigger_events.tsv": {
+        "bytes": 55,
+        "path": "sub-002/ses-001/eeg/sub-002_ses-001_task-sleep_acq-earEEGtrigger_events.tsv",
+        "sha256": "9a70f183db047dbfd9af5e14bbc095832bc7d31b2f026571189b701ba40d4fb5",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-002/ses-001/eeg/sub-002_ses-001_task-sleep_acq-earEEGtrigger_events.tsv"
+      },
+      "sub-002/ses-001/scoring_events.tsv": {
+        "bytes": 17541,
+        "path": "sub-002/ses-001/eeg/sub-002_ses-001_task-sleep_acq-scoring_events.tsv",
+        "sha256": "53285e67b36af06b2a6ba59ddcbc406fbe52e0ef501ea37811aca1e92fff8643",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-002/ses-001/eeg/sub-002_ses-001_task-sleep_acq-scoring_events.tsv"
+      },
+      "sub-002/ses-002/PSG_channels.tsv": {
+        "bytes": 170,
+        "path": "sub-002/ses-002/eeg/sub-002_ses-002_task-sleep_acq-PSG_channels.tsv",
+        "sha256": "bc58772879a1c034fd8938d7f6e9695b64f64ffbbf11ab5be6308255217d60ba",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-002/ses-002/eeg/sub-002_ses-002_task-sleep_acq-PSG_channels.tsv"
+      },
+      "sub-002/ses-002/PSG_eeg.set": {
+        "bytes": 409277616,
+        "path": "sub-002/ses-002/eeg/sub-002_ses-002_task-sleep_acq-PSG_eeg.set",
+        "sha256": "1f5f8a3145991a55a6d276938da080acd4d665db3919a7cdc0949f14e0e39ba9",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005178/sub-002/ses-002/eeg/sub-002_ses-002_task-sleep_acq-PSG_eeg.set?versionId=NDUE4zPkSyfnpSsd0jzgOy4EazWg6SJn"
+      },
+      "sub-002/ses-002/PSGtrigger_events.tsv": {
+        "bytes": 56,
+        "path": "sub-002/ses-002/eeg/sub-002_ses-002_task-sleep_acq-PSGtrigger_events.tsv",
+        "sha256": "a15dc331e0a842f23a7dbb1f1233676178175c79ec2072ed2101f922a047e2d7",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-002/ses-002/eeg/sub-002_ses-002_task-sleep_acq-PSGtrigger_events.tsv"
+      },
+      "sub-002/ses-002/earEEGRecordingFailures_events.tsv": {
+        "bytes": 2584,
+        "path": "sub-002/ses-002/eeg/sub-002_ses-002_task-sleep_acq-earEEGRecordingFailures_events.tsv",
+        "sha256": "041494bbe3f8aaf4d76ef9d6d36defb8d5c7fc6cf5f83f89f38e379877c6356a",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-002/ses-002/eeg/sub-002_ses-002_task-sleep_acq-earEEGRecordingFailures_events.tsv"
+      },
+      "sub-002/ses-002/earEEG_channels.tsv": {
+        "bytes": 61,
+        "path": "sub-002/ses-002/eeg/sub-002_ses-002_task-sleep_acq-earEEG_channels.tsv",
+        "sha256": "ea1f6b7548595e0d604c7ec9737fcd10eb4c81292fc4cf19e4ec5a9fe46b49cf",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-002/ses-002/eeg/sub-002_ses-002_task-sleep_acq-earEEG_channels.tsv"
+      },
+      "sub-002/ses-002/earEEG_eeg.set": {
+        "bytes": 155993536,
+        "path": "sub-002/ses-002/eeg/sub-002_ses-002_task-sleep_acq-earEEG_eeg.set",
+        "sha256": "6db2252503fbc623a1a6d2bc847100d49ec68b6969974ec509e0729ae976758b",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005178/sub-002/ses-002/eeg/sub-002_ses-002_task-sleep_acq-earEEG_eeg.set?versionId=JUOLtsdXrsjOephGI8jkwA_M_6_okvuG"
+      },
+      "sub-002/ses-002/earEEGtrigger_events.tsv": {
+        "bytes": 54,
+        "path": "sub-002/ses-002/eeg/sub-002_ses-002_task-sleep_acq-earEEGtrigger_events.tsv",
+        "sha256": "76327010509aa704101ef7058af1196abb73fee3f680a137a1e356acc8289303",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-002/ses-002/eeg/sub-002_ses-002_task-sleep_acq-earEEGtrigger_events.tsv"
+      },
+      "sub-002/ses-002/scoring_events.tsv": {
+        "bytes": 16309,
+        "path": "sub-002/ses-002/eeg/sub-002_ses-002_task-sleep_acq-scoring_events.tsv",
+        "sha256": "56169740719ad5023bd7d91fb66e0ebba6ba63586f026d4938dd7284dafee9b8",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-002/ses-002/eeg/sub-002_ses-002_task-sleep_acq-scoring_events.tsv"
+      },
+      "sub-003/ses-001/PSG_channels.tsv": {
+        "bytes": 170,
+        "path": "sub-003/ses-001/eeg/sub-003_ses-001_task-sleep_acq-PSG_channels.tsv",
+        "sha256": "bc58772879a1c034fd8938d7f6e9695b64f64ffbbf11ab5be6308255217d60ba",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-003/ses-001/eeg/sub-003_ses-001_task-sleep_acq-PSG_channels.tsv"
+      },
+      "sub-003/ses-001/PSG_eeg.set": {
+        "bytes": 296699760,
+        "path": "sub-003/ses-001/eeg/sub-003_ses-001_task-sleep_acq-PSG_eeg.set",
+        "sha256": "8a4efaaa00a27b9088994bff4a230df79fd6b6bd96335633b520f89f931e7ea3",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005178/sub-003/ses-001/eeg/sub-003_ses-001_task-sleep_acq-PSG_eeg.set?versionId=y7u5h56f_kD1Gii78LTrg7sLen_aeCvy"
+      },
+      "sub-003/ses-001/PSGtrigger_events.tsv": {
+        "bytes": 57,
+        "path": "sub-003/ses-001/eeg/sub-003_ses-001_task-sleep_acq-PSGtrigger_events.tsv",
+        "sha256": "5d7daf13366bd3bce6731ba21a71af0926d694fc745d8558ed6ed7a979684f28",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-003/ses-001/eeg/sub-003_ses-001_task-sleep_acq-PSGtrigger_events.tsv"
+      },
+      "sub-003/ses-001/earEEGRecordingFailures_events.tsv": {
+        "bytes": 1813,
+        "path": "sub-003/ses-001/eeg/sub-003_ses-001_task-sleep_acq-earEEGRecordingFailures_events.tsv",
+        "sha256": "9b3026e0eebc196c24cdf6426ad5bb22ffffdb318ccbde15a8637da7e3e5a68a",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-003/ses-001/eeg/sub-003_ses-001_task-sleep_acq-earEEGRecordingFailures_events.tsv"
+      },
+      "sub-003/ses-001/earEEG_channels.tsv": {
+        "bytes": 61,
+        "path": "sub-003/ses-001/eeg/sub-003_ses-001_task-sleep_acq-earEEG_channels.tsv",
+        "sha256": "ea1f6b7548595e0d604c7ec9737fcd10eb4c81292fc4cf19e4ec5a9fe46b49cf",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-003/ses-001/eeg/sub-003_ses-001_task-sleep_acq-earEEG_channels.tsv"
+      },
+      "sub-003/ses-001/earEEG_eeg.set": {
+        "bytes": 113000784,
+        "path": "sub-003/ses-001/eeg/sub-003_ses-001_task-sleep_acq-earEEG_eeg.set",
+        "sha256": "076e478bfc223c0f81105ac31ee2ec13307298945ce40e5172bea7a3ca30a968",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005178/sub-003/ses-001/eeg/sub-003_ses-001_task-sleep_acq-earEEG_eeg.set?versionId=2.FBHDfQtg26Z0XRNI.uqgGAfb0JKSiW"
+      },
+      "sub-003/ses-001/earEEGtrigger_events.tsv": {
+        "bytes": 55,
+        "path": "sub-003/ses-001/eeg/sub-003_ses-001_task-sleep_acq-earEEGtrigger_events.tsv",
+        "sha256": "e82ff307bdb2d9fc2e3db55fd1c3e57def46e662663d641fa4a3f5b89d7d8518",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-003/ses-001/eeg/sub-003_ses-001_task-sleep_acq-earEEGtrigger_events.tsv"
+      },
+      "sub-003/ses-001/scoring_events.tsv": {
+        "bytes": 11858,
+        "path": "sub-003/ses-001/eeg/sub-003_ses-001_task-sleep_acq-scoring_events.tsv",
+        "sha256": "d4bc0944d313d7d1680f101c020460f8daf88366745e2ec7b302b433d54c59c7",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-003/ses-001/eeg/sub-003_ses-001_task-sleep_acq-scoring_events.tsv"
+      },
+      "sub-003/ses-002/PSG_channels.tsv": {
+        "bytes": 170,
+        "path": "sub-003/ses-002/eeg/sub-003_ses-002_task-sleep_acq-PSG_channels.tsv",
+        "sha256": "bc58772879a1c034fd8938d7f6e9695b64f64ffbbf11ab5be6308255217d60ba",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-003/ses-002/eeg/sub-003_ses-002_task-sleep_acq-PSG_channels.tsv"
+      },
+      "sub-003/ses-002/PSG_eeg.set": {
+        "bytes": 319582616,
+        "path": "sub-003/ses-002/eeg/sub-003_ses-002_task-sleep_acq-PSG_eeg.set",
+        "sha256": "8a7eb72715e4992bcfe0426d3c5cde3571c58610a508da00459f106b8b03e651",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005178/sub-003/ses-002/eeg/sub-003_ses-002_task-sleep_acq-PSG_eeg.set?versionId=i3GaFP5mHUjNdsYhzW.FLIQgdc2YoAwA"
+      },
+      "sub-003/ses-002/PSGtrigger_events.tsv": {
+        "bytes": 56,
+        "path": "sub-003/ses-002/eeg/sub-003_ses-002_task-sleep_acq-PSGtrigger_events.tsv",
+        "sha256": "7907db3de68203ead403c0b45213908530305d14cde16f2dfe14479886808ca6",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-003/ses-002/eeg/sub-003_ses-002_task-sleep_acq-PSGtrigger_events.tsv"
+      },
+      "sub-003/ses-002/earEEGRecordingFailures_events.tsv": {
+        "bytes": 1919,
+        "path": "sub-003/ses-002/eeg/sub-003_ses-002_task-sleep_acq-earEEGRecordingFailures_events.tsv",
+        "sha256": "69e7f036d090b936dda3a34c89509a503b221060db39955c6b4fcb7b3ddd7902",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-003/ses-002/eeg/sub-003_ses-002_task-sleep_acq-earEEGRecordingFailures_events.tsv"
+      },
+      "sub-003/ses-002/earEEG_channels.tsv": {
+        "bytes": 61,
+        "path": "sub-003/ses-002/eeg/sub-003_ses-002_task-sleep_acq-earEEG_channels.tsv",
+        "sha256": "ea1f6b7548595e0d604c7ec9737fcd10eb4c81292fc4cf19e4ec5a9fe46b49cf",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-003/ses-002/eeg/sub-003_ses-002_task-sleep_acq-earEEG_channels.tsv"
+      },
+      "sub-003/ses-002/earEEG_eeg.set": {
+        "bytes": 121799584,
+        "path": "sub-003/ses-002/eeg/sub-003_ses-002_task-sleep_acq-earEEG_eeg.set",
+        "sha256": "299b93354588e12e3738fd2dab3882a3f966313a644a4430273da87af5a8139e",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005178/sub-003/ses-002/eeg/sub-003_ses-002_task-sleep_acq-earEEG_eeg.set?versionId=gIQxo_LlXkUtQlXmPP8_IpeFZJkD0lTM"
+      },
+      "sub-003/ses-002/earEEGtrigger_events.tsv": {
+        "bytes": 54,
+        "path": "sub-003/ses-002/eeg/sub-003_ses-002_task-sleep_acq-earEEGtrigger_events.tsv",
+        "sha256": "a3d24912aee74807bacff9e25833baefc088a4d802f1ad4061b284fa73261b8d",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-003/ses-002/eeg/sub-003_ses-002_task-sleep_acq-earEEGtrigger_events.tsv"
+      },
+      "sub-003/ses-002/scoring_events.tsv": {
+        "bytes": 12541,
+        "path": "sub-003/ses-002/eeg/sub-003_ses-002_task-sleep_acq-scoring_events.tsv",
+        "sha256": "5a9123852b3ea01e8abe55bf161ca793aeb8098cf9941041619368c04076128b",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-003/ses-002/eeg/sub-003_ses-002_task-sleep_acq-scoring_events.tsv"
+      },
+      "sub-004/ses-001/PSG_channels.tsv": {
+        "bytes": 170,
+        "path": "sub-004/ses-001/eeg/sub-004_ses-001_task-sleep_acq-PSG_channels.tsv",
+        "sha256": "bc58772879a1c034fd8938d7f6e9695b64f64ffbbf11ab5be6308255217d60ba",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-004/ses-001/eeg/sub-004_ses-001_task-sleep_acq-PSG_channels.tsv"
+      },
+      "sub-004/ses-001/PSG_eeg.set": {
+        "bytes": 658717472,
+        "path": "sub-004/ses-001/eeg/sub-004_ses-001_task-sleep_acq-PSG_eeg.set",
+        "sha256": "8de0e74bf05b412bbcb7577638bababc91eba054d8431277121ccc0b89d1e8a6",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005178/sub-004/ses-001/eeg/sub-004_ses-001_task-sleep_acq-PSG_eeg.set?versionId=5AxK_fg6TUWNO5j2EnmnuvBQFsb_42kJ"
+      },
+      "sub-004/ses-001/PSGtrigger_events.tsv": {
+        "bytes": 59,
+        "path": "sub-004/ses-001/eeg/sub-004_ses-001_task-sleep_acq-PSGtrigger_events.tsv",
+        "sha256": "eefbf6b3502dada8b7d80a1ef5418f38a64448ca85e090cd36ecbf65bc5d7edd",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-004/ses-001/eeg/sub-004_ses-001_task-sleep_acq-PSGtrigger_events.tsv"
+      },
+      "sub-004/ses-001/earEEGRecordingFailures_events.tsv": {
+        "bytes": 3386,
+        "path": "sub-004/ses-001/eeg/sub-004_ses-001_task-sleep_acq-earEEGRecordingFailures_events.tsv",
+        "sha256": "0c21e26166b6bd05d7b14e65f1e2d925e65eff50520bd93eaaaf6d5e703ece2d",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-004/ses-001/eeg/sub-004_ses-001_task-sleep_acq-earEEGRecordingFailures_events.tsv"
+      },
+      "sub-004/ses-001/earEEG_channels.tsv": {
+        "bytes": 61,
+        "path": "sub-004/ses-001/eeg/sub-004_ses-001_task-sleep_acq-earEEG_channels.tsv",
+        "sha256": "ea1f6b7548595e0d604c7ec9737fcd10eb4c81292fc4cf19e4ec5a9fe46b49cf",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-004/ses-001/eeg/sub-004_ses-001_task-sleep_acq-earEEG_channels.tsv"
+      },
+      "sub-004/ses-001/earEEG_eeg.set": {
+        "bytes": 195154144,
+        "path": "sub-004/ses-001/eeg/sub-004_ses-001_task-sleep_acq-earEEG_eeg.set",
+        "sha256": "42943e46ec611cac3a3dbcecfd92912f35e092c573b23f35d2c447b5c66c187a",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005178/sub-004/ses-001/eeg/sub-004_ses-001_task-sleep_acq-earEEG_eeg.set?versionId=O511RlnftzZU00YXi.3SAwcHXhNwqUxI"
+      },
+      "sub-004/ses-001/earEEGtrigger_events.tsv": {
+        "bytes": 57,
+        "path": "sub-004/ses-001/eeg/sub-004_ses-001_task-sleep_acq-earEEGtrigger_events.tsv",
+        "sha256": "c4e5c38d5cae692a03ff2c560406e0633b410ca31613e092a744bbbd14e97371",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-004/ses-001/eeg/sub-004_ses-001_task-sleep_acq-earEEGtrigger_events.tsv"
+      },
+      "sub-004/ses-001/scoring_events.tsv": {
+        "bytes": 17334,
+        "path": "sub-004/ses-001/eeg/sub-004_ses-001_task-sleep_acq-scoring_events.tsv",
+        "sha256": "e09acb1b75dae218cb9ea4034654180087bcf6b3d0988a01d313829665081ab4",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-004/ses-001/eeg/sub-004_ses-001_task-sleep_acq-scoring_events.tsv"
+      },
+      "sub-004/ses-002/PSG_channels.tsv": {
+        "bytes": 170,
+        "path": "sub-004/ses-002/eeg/sub-004_ses-002_task-sleep_acq-PSG_channels.tsv",
+        "sha256": "bc58772879a1c034fd8938d7f6e9695b64f64ffbbf11ab5be6308255217d60ba",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-004/ses-002/eeg/sub-004_ses-002_task-sleep_acq-PSG_channels.tsv"
+      },
+      "sub-004/ses-002/PSG_eeg.set": {
+        "bytes": 502542992,
+        "path": "sub-004/ses-002/eeg/sub-004_ses-002_task-sleep_acq-PSG_eeg.set",
+        "sha256": "5c1b54a89ca59dfb371319e5be1406c50a84107b38e46769c42d40b2914e3888",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005178/sub-004/ses-002/eeg/sub-004_ses-002_task-sleep_acq-PSG_eeg.set?versionId=yEZg6_vdrSIDD26_QOY3EpH3vnZa8p2w"
+      },
+      "sub-004/ses-002/PSGtrigger_events.tsv": {
+        "bytes": 60,
+        "path": "sub-004/ses-002/eeg/sub-004_ses-002_task-sleep_acq-PSGtrigger_events.tsv",
+        "sha256": "141abe5d55549a950dc520c95c001f23c6f9e1e2bd64b154b1defa0c95f812e6",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-004/ses-002/eeg/sub-004_ses-002_task-sleep_acq-PSGtrigger_events.tsv"
+      },
+      "sub-004/ses-002/earEEGRecordingFailures_events.tsv": {
+        "bytes": 2966,
+        "path": "sub-004/ses-002/eeg/sub-004_ses-002_task-sleep_acq-earEEGRecordingFailures_events.tsv",
+        "sha256": "8085b1634ef5fc67f7e3c26ba822889df0a82ef21c77429219186478b2c54eea",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-004/ses-002/eeg/sub-004_ses-002_task-sleep_acq-earEEGRecordingFailures_events.tsv"
+      },
+      "sub-004/ses-002/earEEG_channels.tsv": {
+        "bytes": 61,
+        "path": "sub-004/ses-002/eeg/sub-004_ses-002_task-sleep_acq-earEEG_channels.tsv",
+        "sha256": "ea1f6b7548595e0d604c7ec9737fcd10eb4c81292fc4cf19e4ec5a9fe46b49cf",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-004/ses-002/eeg/sub-004_ses-002_task-sleep_acq-earEEG_channels.tsv"
+      },
+      "sub-004/ses-002/earEEG_eeg.set": {
+        "bytes": 191484576,
+        "path": "sub-004/ses-002/eeg/sub-004_ses-002_task-sleep_acq-earEEG_eeg.set",
+        "sha256": "adecd20dca40ac42a25c304884410600d1adb8314281a4f68d8c9af1ef078dc9",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005178/sub-004/ses-002/eeg/sub-004_ses-002_task-sleep_acq-earEEG_eeg.set?versionId=voLvJG66PiR5uQ14LZ0pnAZmaEw_jwrQ"
+      },
+      "sub-004/ses-002/earEEGtrigger_events.tsv": {
+        "bytes": 58,
+        "path": "sub-004/ses-002/eeg/sub-004_ses-002_task-sleep_acq-earEEGtrigger_events.tsv",
+        "sha256": "b5ce01bee93c37d88113790b908f073237e4ba9353fa24a0370790699f01d610",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-004/ses-002/eeg/sub-004_ses-002_task-sleep_acq-earEEGtrigger_events.tsv"
+      },
+      "sub-004/ses-002/scoring_events.tsv": {
+        "bytes": 16280,
+        "path": "sub-004/ses-002/eeg/sub-004_ses-002_task-sleep_acq-scoring_events.tsv",
+        "sha256": "f941918532dab2c2aa5f1b3ac31f9b43e74984e7fe592e48e12acdd0dd5f15a7",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-004/ses-002/eeg/sub-004_ses-002_task-sleep_acq-scoring_events.tsv"
+      },
+      "sub-005/ses-001/PSG_channels.tsv": {
+        "bytes": 170,
+        "path": "sub-005/ses-001/eeg/sub-005_ses-001_task-sleep_acq-PSG_channels.tsv",
+        "sha256": "bc58772879a1c034fd8938d7f6e9695b64f64ffbbf11ab5be6308255217d60ba",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-005/ses-001/eeg/sub-005_ses-001_task-sleep_acq-PSG_channels.tsv"
+      },
+      "sub-005/ses-001/PSG_eeg.set": {
+        "bytes": 346333152,
+        "path": "sub-005/ses-001/eeg/sub-005_ses-001_task-sleep_acq-PSG_eeg.set",
+        "sha256": "bee80969470a2d58cc36271981d183908ecc449489bad557f84b5c01e750e69e",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005178/sub-005/ses-001/eeg/sub-005_ses-001_task-sleep_acq-PSG_eeg.set?versionId=uK9.Rbb.yanb9XPiSzUONrTvXS1TSaVz"
+      },
+      "sub-005/ses-001/PSGtrigger_events.tsv": {
+        "bytes": 56,
+        "path": "sub-005/ses-001/eeg/sub-005_ses-001_task-sleep_acq-PSGtrigger_events.tsv",
+        "sha256": "1022f109f77954379daf1c95bf067c5caac6f3265f22a4c7dc170be50b0ebf51",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-005/ses-001/eeg/sub-005_ses-001_task-sleep_acq-PSGtrigger_events.tsv"
+      },
+      "sub-005/ses-001/earEEGRecordingFailures_events.tsv": {
+        "bytes": 2111,
+        "path": "sub-005/ses-001/eeg/sub-005_ses-001_task-sleep_acq-earEEGRecordingFailures_events.tsv",
+        "sha256": "c1c6076f7ce82689d6ef2f6887e0a78383794a428b255b7e0efa44f40878ecd5",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-005/ses-001/eeg/sub-005_ses-001_task-sleep_acq-earEEGRecordingFailures_events.tsv"
+      },
+      "sub-005/ses-001/earEEG_channels.tsv": {
+        "bytes": 61,
+        "path": "sub-005/ses-001/eeg/sub-005_ses-001_task-sleep_acq-earEEG_channels.tsv",
+        "sha256": "ea1f6b7548595e0d604c7ec9737fcd10eb4c81292fc4cf19e4ec5a9fe46b49cf",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-005/ses-001/eeg/sub-005_ses-001_task-sleep_acq-earEEG_channels.tsv"
+      },
+      "sub-005/ses-001/earEEG_eeg.set": {
+        "bytes": 131825776,
+        "path": "sub-005/ses-001/eeg/sub-005_ses-001_task-sleep_acq-earEEG_eeg.set",
+        "sha256": "fb84f5e4354e9a08db8bebd215b8f13b3f8a884b09846e1f4dae788e5c0b38a4",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005178/sub-005/ses-001/eeg/sub-005_ses-001_task-sleep_acq-earEEG_eeg.set?versionId=hMiTvoYDG6tRw.r1i3bRaleKtYB_v3mb"
+      },
+      "sub-005/ses-001/earEEGtrigger_events.tsv": {
+        "bytes": 54,
+        "path": "sub-005/ses-001/eeg/sub-005_ses-001_task-sleep_acq-earEEGtrigger_events.tsv",
+        "sha256": "cfdaac747dc6c1cc3ffdad1737607abbb70f1b6d2ea87da4bf215553af529827",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-005/ses-001/eeg/sub-005_ses-001_task-sleep_acq-earEEGtrigger_events.tsv"
+      },
+      "sub-005/ses-001/scoring_events.tsv": {
+        "bytes": 12181,
+        "path": "sub-005/ses-001/eeg/sub-005_ses-001_task-sleep_acq-scoring_events.tsv",
+        "sha256": "a40d8a65d0213313b67f399ba38efe396f33396ac46633ba98c09d5904e2ab1d",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-005/ses-001/eeg/sub-005_ses-001_task-sleep_acq-scoring_events.tsv"
+      },
+      "sub-005/ses-002/PSG_channels.tsv": {
+        "bytes": 170,
+        "path": "sub-005/ses-002/eeg/sub-005_ses-002_task-sleep_acq-PSG_channels.tsv",
+        "sha256": "bc58772879a1c034fd8938d7f6e9695b64f64ffbbf11ab5be6308255217d60ba",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-005/ses-002/eeg/sub-005_ses-002_task-sleep_acq-PSG_channels.tsv"
+      },
+      "sub-005/ses-002/PSG_eeg.set": {
+        "bytes": 426699632,
+        "path": "sub-005/ses-002/eeg/sub-005_ses-002_task-sleep_acq-PSG_eeg.set",
+        "sha256": "a4a8d07daeed0517a4ed8220736aa4a55bab1c12ea9d900766523da637340203",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005178/sub-005/ses-002/eeg/sub-005_ses-002_task-sleep_acq-PSG_eeg.set?versionId=aOdXK1COvMiYeEX9oS1La9bQBspWJEgW"
+      },
+      "sub-005/ses-002/PSGtrigger_events.tsv": {
+        "bytes": 56,
+        "path": "sub-005/ses-002/eeg/sub-005_ses-002_task-sleep_acq-PSGtrigger_events.tsv",
+        "sha256": "03a11a5b80222f98a0b57476e6afdc03c1ee93322fad846871bf2097af4134ba",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-005/ses-002/eeg/sub-005_ses-002_task-sleep_acq-PSGtrigger_events.tsv"
+      },
+      "sub-005/ses-002/earEEGRecordingFailures_events.tsv": {
+        "bytes": 2805,
+        "path": "sub-005/ses-002/eeg/sub-005_ses-002_task-sleep_acq-earEEGRecordingFailures_events.tsv",
+        "sha256": "e76f0378cf9bd9a8a8da020e7e2509928873b3838f08ac41ae76f2fce4fa406d",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-005/ses-002/eeg/sub-005_ses-002_task-sleep_acq-earEEGRecordingFailures_events.tsv"
+      },
+      "sub-005/ses-002/earEEG_channels.tsv": {
+        "bytes": 61,
+        "path": "sub-005/ses-002/eeg/sub-005_ses-002_task-sleep_acq-earEEG_channels.tsv",
+        "sha256": "ea1f6b7548595e0d604c7ec9737fcd10eb4c81292fc4cf19e4ec5a9fe46b49cf",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-005/ses-002/eeg/sub-005_ses-002_task-sleep_acq-earEEG_channels.tsv"
+      },
+      "sub-005/ses-002/earEEG_eeg.set": {
+        "bytes": 162004720,
+        "path": "sub-005/ses-002/eeg/sub-005_ses-002_task-sleep_acq-earEEG_eeg.set",
+        "sha256": "c2177909cb2d825e0dae42b9860c6e8897981f310f902d1cda967118d20384b6",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005178/sub-005/ses-002/eeg/sub-005_ses-002_task-sleep_acq-earEEG_eeg.set?versionId=rrF7nQIL5J_P1mp4..I6Tv4lCDZj6OJE"
+      },
+      "sub-005/ses-002/earEEGtrigger_events.tsv": {
+        "bytes": 54,
+        "path": "sub-005/ses-002/eeg/sub-005_ses-002_task-sleep_acq-earEEGtrigger_events.tsv",
+        "sha256": "f534a9f7f3b1a12e4af261451a3069c706474fb2e4b55ece4ebf735a64de703e",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-005/ses-002/eeg/sub-005_ses-002_task-sleep_acq-earEEGtrigger_events.tsv"
+      },
+      "sub-005/ses-002/scoring_events.tsv": {
+        "bytes": 15034,
+        "path": "sub-005/ses-002/eeg/sub-005_ses-002_task-sleep_acq-scoring_events.tsv",
+        "sha256": "285ddeae953b34c4a703ffba45cc6acbf8a072d3a7b781a46b9a8232e885f494",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-005/ses-002/eeg/sub-005_ses-002_task-sleep_acq-scoring_events.tsv"
+      },
+      "sub-006/ses-001/PSG_channels.tsv": {
+        "bytes": 170,
+        "path": "sub-006/ses-001/eeg/sub-006_ses-001_task-sleep_acq-PSG_channels.tsv",
+        "sha256": "bc58772879a1c034fd8938d7f6e9695b64f64ffbbf11ab5be6308255217d60ba",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-006/ses-001/eeg/sub-006_ses-001_task-sleep_acq-PSG_channels.tsv"
+      },
+      "sub-006/ses-001/PSG_eeg.set": {
+        "bytes": 380872976,
+        "path": "sub-006/ses-001/eeg/sub-006_ses-001_task-sleep_acq-PSG_eeg.set",
+        "sha256": "d65d7896567daa547b276790a8af3fda81a1da8f82ef69b45bd2758cbfd41ba3",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005178/sub-006/ses-001/eeg/sub-006_ses-001_task-sleep_acq-PSG_eeg.set?versionId=BUAoZbqDuzUirV5eNhpLLNuPlmgbNQHh"
+      },
+      "sub-006/ses-001/PSGtrigger_events.tsv": {
+        "bytes": 57,
+        "path": "sub-006/ses-001/eeg/sub-006_ses-001_task-sleep_acq-PSGtrigger_events.tsv",
+        "sha256": "4475e6d1ba60aab218f8f7aa5d27f1b474cbe46bfff47621fd5290cc0e6f6b8d",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-006/ses-001/eeg/sub-006_ses-001_task-sleep_acq-PSGtrigger_events.tsv"
+      },
+      "sub-006/ses-001/earEEGRecordingFailures_events.tsv": {
+        "bytes": 2432,
+        "path": "sub-006/ses-001/eeg/sub-006_ses-001_task-sleep_acq-earEEGRecordingFailures_events.tsv",
+        "sha256": "53d06560e9884db27368e473b033a7d2eaeae154ccbfb0f9e745094a483d2461",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-006/ses-001/eeg/sub-006_ses-001_task-sleep_acq-earEEGRecordingFailures_events.tsv"
+      },
+      "sub-006/ses-001/earEEG_channels.tsv": {
+        "bytes": 61,
+        "path": "sub-006/ses-001/eeg/sub-006_ses-001_task-sleep_acq-earEEG_channels.tsv",
+        "sha256": "ea1f6b7548595e0d604c7ec9737fcd10eb4c81292fc4cf19e4ec5a9fe46b49cf",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-006/ses-001/eeg/sub-006_ses-001_task-sleep_acq-earEEG_channels.tsv"
+      },
+      "sub-006/ses-001/earEEG_eeg.set": {
+        "bytes": 145291152,
+        "path": "sub-006/ses-001/eeg/sub-006_ses-001_task-sleep_acq-earEEG_eeg.set",
+        "sha256": "5db81e10f81b9b67d9c3bfe876b754d7645ce5f3bb2a95df7e9b3e289179d132",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005178/sub-006/ses-001/eeg/sub-006_ses-001_task-sleep_acq-earEEG_eeg.set?versionId=hJd4F6knTirtzVFXzHAvfGrjREJzXYEH"
+      },
+      "sub-006/ses-001/earEEGtrigger_events.tsv": {
+        "bytes": 55,
+        "path": "sub-006/ses-001/eeg/sub-006_ses-001_task-sleep_acq-earEEGtrigger_events.tsv",
+        "sha256": "f6dbf5483cc21178411c76f31bdd054b72a5d20ea7994f1a683d7971aa841655",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-006/ses-001/eeg/sub-006_ses-001_task-sleep_acq-earEEGtrigger_events.tsv"
+      },
+      "sub-006/ses-001/scoring_events.tsv": {
+        "bytes": 14143,
+        "path": "sub-006/ses-001/eeg/sub-006_ses-001_task-sleep_acq-scoring_events.tsv",
+        "sha256": "bc1d91d3c2fa0bf6ada80aeefa6a122aed70d18e72dbe5287112ad567ad62259",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-006/ses-001/eeg/sub-006_ses-001_task-sleep_acq-scoring_events.tsv"
+      },
+      "sub-006/ses-002/PSG_channels.tsv": {
+        "bytes": 170,
+        "path": "sub-006/ses-002/eeg/sub-006_ses-002_task-sleep_acq-PSG_channels.tsv",
+        "sha256": "bc58772879a1c034fd8938d7f6e9695b64f64ffbbf11ab5be6308255217d60ba",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-006/ses-002/eeg/sub-006_ses-002_task-sleep_acq-PSG_channels.tsv"
+      },
+      "sub-006/ses-002/PSG_eeg.set": {
+        "bytes": 72836892,
+        "path": "sub-006/ses-002/eeg/sub-006_ses-002_task-sleep_acq-PSG_eeg.set",
+        "sha256": "4a2273ea6ae8a225f1952a35aa956cf47228163b2481f28f716c0176b84e02f7",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005178/sub-006/ses-002/eeg/sub-006_ses-002_task-sleep_acq-PSG_eeg.set?versionId=hPGZNf_2uRYzqAGJ9YUnEvGv_zecqTEh"
+      },
+      "sub-006/ses-002/PSGtrigger_events.tsv": {
+        "bytes": 55,
+        "path": "sub-006/ses-002/eeg/sub-006_ses-002_task-sleep_acq-PSGtrigger_events.tsv",
+        "sha256": "b3b322158de8be0cc5da5d293517e7ce5f2b4d099f114ff9ea0cea7dfec3d6cb",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-006/ses-002/eeg/sub-006_ses-002_task-sleep_acq-PSGtrigger_events.tsv"
+      },
+      "sub-006/ses-002/earEEGRecordingFailures_events.tsv": {
+        "bytes": 3221,
+        "path": "sub-006/ses-002/eeg/sub-006_ses-002_task-sleep_acq-earEEGRecordingFailures_events.tsv",
+        "sha256": "50224aaa8b04c06ccf9e6a5811a403f1cff7ba1f17e6c3b59db73096a484e3e9",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-006/ses-002/eeg/sub-006_ses-002_task-sleep_acq-earEEGRecordingFailures_events.tsv"
+      },
+      "sub-006/ses-002/earEEG_channels.tsv": {
+        "bytes": 61,
+        "path": "sub-006/ses-002/eeg/sub-006_ses-002_task-sleep_acq-earEEG_channels.tsv",
+        "sha256": "ea1f6b7548595e0d604c7ec9737fcd10eb4c81292fc4cf19e4ec5a9fe46b49cf",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-006/ses-002/eeg/sub-006_ses-002_task-sleep_acq-earEEG_channels.tsv"
+      },
+      "sub-006/ses-002/earEEG_eeg.set": {
+        "bytes": 188492352,
+        "path": "sub-006/ses-002/eeg/sub-006_ses-002_task-sleep_acq-earEEG_eeg.set",
+        "sha256": "0e833ec23daa5dd246eaeecc1f589bacbe5faad614d544f54e62be338cdf8b8e",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005178/sub-006/ses-002/eeg/sub-006_ses-002_task-sleep_acq-earEEG_eeg.set?versionId=Lm4iC66dMDv_NGgFhkRxKWb5cKeR3qAV"
+      },
+      "sub-006/ses-002/earEEGtrigger_events.tsv": {
+        "bytes": 55,
+        "path": "sub-006/ses-002/eeg/sub-006_ses-002_task-sleep_acq-earEEGtrigger_events.tsv",
+        "sha256": "b5e863c8706e6de3326f9da96efbf9c3578376bb09b8261364dd7260efc685e8",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-006/ses-002/eeg/sub-006_ses-002_task-sleep_acq-earEEGtrigger_events.tsv"
+      },
+      "sub-006/ses-002/scoring_events.tsv": {
+        "bytes": 19733,
+        "path": "sub-006/ses-002/eeg/sub-006_ses-002_task-sleep_acq-scoring_events.tsv",
+        "sha256": "0580951e9bad98bc763950ab01f865b3cf042673137f047d20a9721c2b40cc30",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-006/ses-002/eeg/sub-006_ses-002_task-sleep_acq-scoring_events.tsv"
+      },
+      "sub-007/ses-001/PSG_channels.tsv": {
+        "bytes": 170,
+        "path": "sub-007/ses-001/eeg/sub-007_ses-001_task-sleep_acq-PSG_channels.tsv",
+        "sha256": "bc58772879a1c034fd8938d7f6e9695b64f64ffbbf11ab5be6308255217d60ba",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-007/ses-001/eeg/sub-007_ses-001_task-sleep_acq-PSG_channels.tsv"
+      },
+      "sub-007/ses-001/PSG_eeg.set": {
+        "bytes": 484832720,
+        "path": "sub-007/ses-001/eeg/sub-007_ses-001_task-sleep_acq-PSG_eeg.set",
+        "sha256": "762c84b8b4ceecfd10d07b85842668ccd1df79184dadf23eac693f129c2f7f56",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005178/sub-007/ses-001/eeg/sub-007_ses-001_task-sleep_acq-PSG_eeg.set?versionId=5EEGH0gI83MC8XG5_77iHpduAjoyDl7O"
+      },
+      "sub-007/ses-001/PSGtrigger_events.tsv": {
+        "bytes": 54,
+        "path": "sub-007/ses-001/eeg/sub-007_ses-001_task-sleep_acq-PSGtrigger_events.tsv",
+        "sha256": "91d9fa38d2480088c9f484ae1e62063821187468488600a1ce1b9359bd268895",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-007/ses-001/eeg/sub-007_ses-001_task-sleep_acq-PSGtrigger_events.tsv"
+      },
+      "sub-007/ses-001/earEEGRecordingFailures_events.tsv": {
+        "bytes": 3172,
+        "path": "sub-007/ses-001/eeg/sub-007_ses-001_task-sleep_acq-earEEGRecordingFailures_events.tsv",
+        "sha256": "ffc2b49868669072df5cba6ac3cfebcfa7cffe9def881bf22b99739d6c2013a7",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-007/ses-001/eeg/sub-007_ses-001_task-sleep_acq-earEEGRecordingFailures_events.tsv"
+      },
+      "sub-007/ses-001/earEEG_channels.tsv": {
+        "bytes": 61,
+        "path": "sub-007/ses-001/eeg/sub-007_ses-001_task-sleep_acq-earEEG_channels.tsv",
+        "sha256": "ea1f6b7548595e0d604c7ec9737fcd10eb4c81292fc4cf19e4ec5a9fe46b49cf",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-007/ses-001/eeg/sub-007_ses-001_task-sleep_acq-earEEG_channels.tsv"
+      },
+      "sub-007/ses-001/earEEG_eeg.set": {
+        "bytes": 184541856,
+        "path": "sub-007/ses-001/eeg/sub-007_ses-001_task-sleep_acq-earEEG_eeg.set",
+        "sha256": "c68011c4aede441e5ccfb8e9ae9d33e07d03e51c50503f9e1534b6f506cec911",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005178/sub-007/ses-001/eeg/sub-007_ses-001_task-sleep_acq-earEEG_eeg.set?versionId=2RzFxLfY6uyQQ6ID.lyzbB1Sr3ID3tij"
+      },
+      "sub-007/ses-001/earEEGtrigger_events.tsv": {
+        "bytes": 51,
+        "path": "sub-007/ses-001/eeg/sub-007_ses-001_task-sleep_acq-earEEGtrigger_events.tsv",
+        "sha256": "4b68f20dec49501ab13f15eea209f9e00bf1f768fba510ffc2d36072dca8cba9",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-007/ses-001/eeg/sub-007_ses-001_task-sleep_acq-earEEGtrigger_events.tsv"
+      },
+      "sub-007/ses-001/scoring_events.tsv": {
+        "bytes": 18629,
+        "path": "sub-007/ses-001/eeg/sub-007_ses-001_task-sleep_acq-scoring_events.tsv",
+        "sha256": "444d99d0377775209c59fd0e3eafbcfc80f3bdd2f78809133f9ff323cb9ab244",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-007/ses-001/eeg/sub-007_ses-001_task-sleep_acq-scoring_events.tsv"
+      },
+      "sub-007/ses-002/PSG_channels.tsv": {
+        "bytes": 170,
+        "path": "sub-007/ses-002/eeg/sub-007_ses-002_task-sleep_acq-PSG_channels.tsv",
+        "sha256": "bc58772879a1c034fd8938d7f6e9695b64f64ffbbf11ab5be6308255217d60ba",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-007/ses-002/eeg/sub-007_ses-002_task-sleep_acq-PSG_channels.tsv"
+      },
+      "sub-007/ses-002/PSG_eeg.set": {
+        "bytes": 550330816,
+        "path": "sub-007/ses-002/eeg/sub-007_ses-002_task-sleep_acq-PSG_eeg.set",
+        "sha256": "6621d4be4a9c0ecc427fc6f8e3fa053599e288e83064e61f0145f1e37537cc54",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005178/sub-007/ses-002/eeg/sub-007_ses-002_task-sleep_acq-PSG_eeg.set?versionId=JQcAtJWHJ.xFpzYvNDJkLsoJAuktTf9K"
+      },
+      "sub-007/ses-002/PSGtrigger_events.tsv": {
+        "bytes": 51,
+        "path": "sub-007/ses-002/eeg/sub-007_ses-002_task-sleep_acq-PSGtrigger_events.tsv",
+        "sha256": "06504c3e3ba211e72ed7265f2e4634b362b5265b2983e920800c3ee86173d53e",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-007/ses-002/eeg/sub-007_ses-002_task-sleep_acq-PSGtrigger_events.tsv"
+      },
+      "sub-007/ses-002/earEEGRecordingFailures_events.tsv": {
+        "bytes": 3442,
+        "path": "sub-007/ses-002/eeg/sub-007_ses-002_task-sleep_acq-earEEGRecordingFailures_events.tsv",
+        "sha256": "bf33335d57a5b2262b025d10719f1a17362f864d3ec9a1615a92f05a6e218a5d",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-007/ses-002/eeg/sub-007_ses-002_task-sleep_acq-earEEGRecordingFailures_events.tsv"
+      },
+      "sub-007/ses-002/earEEG_channels.tsv": {
+        "bytes": 61,
+        "path": "sub-007/ses-002/eeg/sub-007_ses-002_task-sleep_acq-earEEG_channels.tsv",
+        "sha256": "ea1f6b7548595e0d604c7ec9737fcd10eb4c81292fc4cf19e4ec5a9fe46b49cf",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-007/ses-002/eeg/sub-007_ses-002_task-sleep_acq-earEEG_channels.tsv"
+      },
+      "sub-007/ses-002/earEEG_eeg.set": {
+        "bytes": 230041504,
+        "path": "sub-007/ses-002/eeg/sub-007_ses-002_task-sleep_acq-earEEG_eeg.set",
+        "sha256": "a64a10451aa9e4c282ba23daabcfc0c1ae5869b92df8b237d54bd6864428849d",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005178/sub-007/ses-002/eeg/sub-007_ses-002_task-sleep_acq-earEEG_eeg.set?versionId=CMzdhrt_XsgfO6rL12lfKTPlKrBcNVW9"
+      },
+      "sub-007/ses-002/earEEGtrigger_events.tsv": {
+        "bytes": 54,
+        "path": "sub-007/ses-002/eeg/sub-007_ses-002_task-sleep_acq-earEEGtrigger_events.tsv",
+        "sha256": "d724a354af4f885db492d6adcdc0cd010d7feaa774d4df765c9bf3618bfd96a2",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-007/ses-002/eeg/sub-007_ses-002_task-sleep_acq-earEEGtrigger_events.tsv"
+      },
+      "sub-007/ses-002/scoring_events.tsv": {
+        "bytes": 17538,
+        "path": "sub-007/ses-002/eeg/sub-007_ses-002_task-sleep_acq-scoring_events.tsv",
+        "sha256": "632b121e0abd4db5b477862670016382fd61ead39b3b2afdb87e4224a27a1a65",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-007/ses-002/eeg/sub-007_ses-002_task-sleep_acq-scoring_events.tsv"
+      },
+      "sub-008/ses-001/PSG_channels.tsv": {
+        "bytes": 170,
+        "path": "sub-008/ses-001/eeg/sub-008_ses-001_task-sleep_acq-PSG_channels.tsv",
+        "sha256": "bc58772879a1c034fd8938d7f6e9695b64f64ffbbf11ab5be6308255217d60ba",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-008/ses-001/eeg/sub-008_ses-001_task-sleep_acq-PSG_channels.tsv"
+      },
+      "sub-008/ses-001/PSG_eeg.set": {
+        "bytes": 576476896,
+        "path": "sub-008/ses-001/eeg/sub-008_ses-001_task-sleep_acq-PSG_eeg.set",
+        "sha256": "adf676f00741bae3cc11c8b8d79a13bd8e696508ab835d927f17562f548c15b1",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005178/sub-008/ses-001/eeg/sub-008_ses-001_task-sleep_acq-PSG_eeg.set?versionId=1MPH6UXtQnDFas98AyMcaH2OJK7.Pvfm"
+      },
+      "sub-008/ses-001/PSGtrigger_events.tsv": {
+        "bytes": 56,
+        "path": "sub-008/ses-001/eeg/sub-008_ses-001_task-sleep_acq-PSGtrigger_events.tsv",
+        "sha256": "11793f25eb2ee78857ec0d815d18293a50969be3b143df687ef4990faaaa69a6",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-008/ses-001/eeg/sub-008_ses-001_task-sleep_acq-PSGtrigger_events.tsv"
+      },
+      "sub-008/ses-001/earEEGRecordingFailures_events.tsv": {
+        "bytes": 3066,
+        "path": "sub-008/ses-001/eeg/sub-008_ses-001_task-sleep_acq-earEEGRecordingFailures_events.tsv",
+        "sha256": "17e19ac72e3190bb48cd8d7977a1c8ef1768a56175b44e708dc0acdbd68eb4d6",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-008/ses-001/eeg/sub-008_ses-001_task-sleep_acq-earEEGRecordingFailures_events.tsv"
+      },
+      "sub-008/ses-001/earEEG_channels.tsv": {
+        "bytes": 61,
+        "path": "sub-008/ses-001/eeg/sub-008_ses-001_task-sleep_acq-earEEG_channels.tsv",
+        "sha256": "ea1f6b7548595e0d604c7ec9737fcd10eb4c81292fc4cf19e4ec5a9fe46b49cf",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-008/ses-001/eeg/sub-008_ses-001_task-sleep_acq-earEEG_channels.tsv"
+      },
+      "sub-008/ses-001/earEEG_eeg.set": {
+        "bytes": 170831760,
+        "path": "sub-008/ses-001/eeg/sub-008_ses-001_task-sleep_acq-earEEG_eeg.set",
+        "sha256": "fd979142c4428ba3d0fd3ef448667e592d0d54b4f6fc9bf3426a69b89bd874fb",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005178/sub-008/ses-001/eeg/sub-008_ses-001_task-sleep_acq-earEEG_eeg.set?versionId=JzIcCdklwzsoMoIWrb0AOeuL9HM4fRsi"
+      },
+      "sub-008/ses-001/earEEGtrigger_events.tsv": {
+        "bytes": 54,
+        "path": "sub-008/ses-001/eeg/sub-008_ses-001_task-sleep_acq-earEEGtrigger_events.tsv",
+        "sha256": "8739bbb460792eb2df5c06ea4d2de12acf5c2a403e3d8c43f43f7826c6b84d24",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-008/ses-001/eeg/sub-008_ses-001_task-sleep_acq-earEEGtrigger_events.tsv"
+      },
+      "sub-008/ses-001/scoring_events.tsv": {
+        "bytes": 17513,
+        "path": "sub-008/ses-001/eeg/sub-008_ses-001_task-sleep_acq-scoring_events.tsv",
+        "sha256": "5c14e7f0b48f0a0853110a669a840e55c2b0c99d237902f2963aeb66e7e1c9ac",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-008/ses-001/eeg/sub-008_ses-001_task-sleep_acq-scoring_events.tsv"
+      },
+      "sub-008/ses-002/PSG_channels.tsv": {
+        "bytes": 170,
+        "path": "sub-008/ses-002/eeg/sub-008_ses-002_task-sleep_acq-PSG_channels.tsv",
+        "sha256": "bc58772879a1c034fd8938d7f6e9695b64f64ffbbf11ab5be6308255217d60ba",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-008/ses-002/eeg/sub-008_ses-002_task-sleep_acq-PSG_channels.tsv"
+      },
+      "sub-008/ses-002/PSG_eeg.set": {
+        "bytes": 454172552,
+        "path": "sub-008/ses-002/eeg/sub-008_ses-002_task-sleep_acq-PSG_eeg.set",
+        "sha256": "146af5ef4ebb2a5988e05fbb93990a632414ff52c924ebf032052e214772a3b1",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005178/sub-008/ses-002/eeg/sub-008_ses-002_task-sleep_acq-PSG_eeg.set?versionId=dzhx1N4iTc_0Q4YPKDIAoSQv4H5qWV5x"
+      },
+      "sub-008/ses-002/PSGtrigger_events.tsv": {
+        "bytes": 57,
+        "path": "sub-008/ses-002/eeg/sub-008_ses-002_task-sleep_acq-PSGtrigger_events.tsv",
+        "sha256": "538eadc6b7b601427f947ae6d8b2842f3c9b0d461606fab903e5fb018c2262bc",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-008/ses-002/eeg/sub-008_ses-002_task-sleep_acq-PSGtrigger_events.tsv"
+      },
+      "sub-008/ses-002/earEEGRecordingFailures_events.tsv": {
+        "bytes": 2331,
+        "path": "sub-008/ses-002/eeg/sub-008_ses-002_task-sleep_acq-earEEGRecordingFailures_events.tsv",
+        "sha256": "9980cc61fc04d22e45c84a30ef3425ed58211adde080308295eae1b83894dbcc",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-008/ses-002/eeg/sub-008_ses-002_task-sleep_acq-earEEGRecordingFailures_events.tsv"
+      },
+      "sub-008/ses-002/earEEG_channels.tsv": {
+        "bytes": 61,
+        "path": "sub-008/ses-002/eeg/sub-008_ses-002_task-sleep_acq-earEEG_channels.tsv",
+        "sha256": "ea1f6b7548595e0d604c7ec9737fcd10eb4c81292fc4cf19e4ec5a9fe46b49cf",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-008/ses-002/eeg/sub-008_ses-002_task-sleep_acq-earEEG_channels.tsv"
+      },
+      "sub-008/ses-002/earEEG_eeg.set": {
+        "bytes": 172995312,
+        "path": "sub-008/ses-002/eeg/sub-008_ses-002_task-sleep_acq-earEEG_eeg.set",
+        "sha256": "02a5e653ad4acb9f08822588fa9c0fb1f83a9b17e9ea62d7b4db803eedd2f0bd",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005178/sub-008/ses-002/eeg/sub-008_ses-002_task-sleep_acq-earEEG_eeg.set?versionId=8eWCiSY8mszhfnu_m32SuNUycOPDhox1"
+      },
+      "sub-008/ses-002/earEEGtrigger_events.tsv": {
+        "bytes": 55,
+        "path": "sub-008/ses-002/eeg/sub-008_ses-002_task-sleep_acq-earEEGtrigger_events.tsv",
+        "sha256": "443d9ef20a503ae79351e129c08cfc748848fec40cd02a5e01e639db3b7afff6",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-008/ses-002/eeg/sub-008_ses-002_task-sleep_acq-earEEGtrigger_events.tsv"
+      },
+      "sub-008/ses-002/scoring_events.tsv": {
+        "bytes": 16916,
+        "path": "sub-008/ses-002/eeg/sub-008_ses-002_task-sleep_acq-scoring_events.tsv",
+        "sha256": "24e3fef5922ef8729cde10c296235baf1cbcbe41a034c6a2d4e09f46574822bf",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-008/ses-002/eeg/sub-008_ses-002_task-sleep_acq-scoring_events.tsv"
+      },
+      "sub-009/ses-001/PSG_channels.tsv": {
+        "bytes": 170,
+        "path": "sub-009/ses-001/eeg/sub-009_ses-001_task-sleep_acq-PSG_channels.tsv",
+        "sha256": "bc58772879a1c034fd8938d7f6e9695b64f64ffbbf11ab5be6308255217d60ba",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-009/ses-001/eeg/sub-009_ses-001_task-sleep_acq-PSG_channels.tsv"
+      },
+      "sub-009/ses-001/PSG_eeg.set": {
+        "bytes": 553378264,
+        "path": "sub-009/ses-001/eeg/sub-009_ses-001_task-sleep_acq-PSG_eeg.set",
+        "sha256": "cd70154c64e622b61b615310abb4d4add405d456f2e64a0fbb91543364214d01",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005178/sub-009/ses-001/eeg/sub-009_ses-001_task-sleep_acq-PSG_eeg.set?versionId=_LJ2s_p.2ZWigIEarZ5yWYlVqEMmEwhA"
+      },
+      "sub-009/ses-001/PSGtrigger_events.tsv": {
+        "bytes": 56,
+        "path": "sub-009/ses-001/eeg/sub-009_ses-001_task-sleep_acq-PSGtrigger_events.tsv",
+        "sha256": "67756ec5d357b830de36ffdf14721198db5ee9e5c1236d1635c1be9cd3194fd2",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-009/ses-001/eeg/sub-009_ses-001_task-sleep_acq-PSGtrigger_events.tsv"
+      },
+      "sub-009/ses-001/earEEGRecordingFailures_events.tsv": {
+        "bytes": 3544,
+        "path": "sub-009/ses-001/eeg/sub-009_ses-001_task-sleep_acq-earEEGRecordingFailures_events.tsv",
+        "sha256": "0c2daff1e1adcaa9eb908c803fbd8eac598c2b7688bbfccae3ed0dee38828205",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-009/ses-001/eeg/sub-009_ses-001_task-sleep_acq-earEEGRecordingFailures_events.tsv"
+      },
+      "sub-009/ses-001/earEEG_channels.tsv": {
+        "bytes": 61,
+        "path": "sub-009/ses-001/eeg/sub-009_ses-001_task-sleep_acq-earEEG_channels.tsv",
+        "sha256": "ea1f6b7548595e0d604c7ec9737fcd10eb4c81292fc4cf19e4ec5a9fe46b49cf",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-009/ses-001/eeg/sub-009_ses-001_task-sleep_acq-earEEG_channels.tsv"
+      },
+      "sub-009/ses-001/earEEG_eeg.set": {
+        "bytes": 211030752,
+        "path": "sub-009/ses-001/eeg/sub-009_ses-001_task-sleep_acq-earEEG_eeg.set",
+        "sha256": "8f87c0f6b1adc2707f1a2cfb2bfc8b7b29326418408ffa649e3343c779aecb6f",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005178/sub-009/ses-001/eeg/sub-009_ses-001_task-sleep_acq-earEEG_eeg.set?versionId=50Js78JDJNIQxjWkSeQ.URyccLdLzWcP"
+      },
+      "sub-009/ses-001/earEEGtrigger_events.tsv": {
+        "bytes": 56,
+        "path": "sub-009/ses-001/eeg/sub-009_ses-001_task-sleep_acq-earEEGtrigger_events.tsv",
+        "sha256": "e206a81f889aedd8392bca8919b22551a67fa00349530fb0da69f477f29435dd",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-009/ses-001/eeg/sub-009_ses-001_task-sleep_acq-earEEGtrigger_events.tsv"
+      },
+      "sub-009/ses-001/scoring_events.tsv": {
+        "bytes": 20703,
+        "path": "sub-009/ses-001/eeg/sub-009_ses-001_task-sleep_acq-scoring_events.tsv",
+        "sha256": "69010dc24dd7a133c479b5df3e922abf8f78739f643e64aaf6da6c5aad00dfe4",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-009/ses-001/eeg/sub-009_ses-001_task-sleep_acq-scoring_events.tsv"
+      },
+      "sub-009/ses-002/PSG_channels.tsv": {
+        "bytes": 170,
+        "path": "sub-009/ses-002/eeg/sub-009_ses-002_task-sleep_acq-PSG_channels.tsv",
+        "sha256": "bc58772879a1c034fd8938d7f6e9695b64f64ffbbf11ab5be6308255217d60ba",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-009/ses-002/eeg/sub-009_ses-002_task-sleep_acq-PSG_channels.tsv"
+      },
+      "sub-009/ses-002/PSG_eeg.set": {
+        "bytes": 667279896,
+        "path": "sub-009/ses-002/eeg/sub-009_ses-002_task-sleep_acq-PSG_eeg.set",
+        "sha256": "7661a873995c14cdf8317730df1b5e8a073cf9f00f74395c595a007b4c2b9db8",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005178/sub-009/ses-002/eeg/sub-009_ses-002_task-sleep_acq-PSG_eeg.set?versionId=rYh1idDvrhcsZthMzmgfHstX6l8lZ4fR"
+      },
+      "sub-009/ses-002/PSGtrigger_events.tsv": {
+        "bytes": 58,
+        "path": "sub-009/ses-002/eeg/sub-009_ses-002_task-sleep_acq-PSGtrigger_events.tsv",
+        "sha256": "5d9dd28c52176eba1476b4acf9e837ee83544f6880c8cccc02f4c7a33b4e24b3",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-009/ses-002/eeg/sub-009_ses-002_task-sleep_acq-PSGtrigger_events.tsv"
+      },
+      "sub-009/ses-002/earEEGRecordingFailures_events.tsv": {
+        "bytes": 4728,
+        "path": "sub-009/ses-002/eeg/sub-009_ses-002_task-sleep_acq-earEEGRecordingFailures_events.tsv",
+        "sha256": "d497943123bb59edc1736929ddfddaad053d17c49aceadef9fbae759af2a2f15",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-009/ses-002/eeg/sub-009_ses-002_task-sleep_acq-earEEGRecordingFailures_events.tsv"
+      },
+      "sub-009/ses-002/earEEG_channels.tsv": {
+        "bytes": 61,
+        "path": "sub-009/ses-002/eeg/sub-009_ses-002_task-sleep_acq-earEEG_channels.tsv",
+        "sha256": "ea1f6b7548595e0d604c7ec9737fcd10eb4c81292fc4cf19e4ec5a9fe46b49cf",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-009/ses-002/eeg/sub-009_ses-002_task-sleep_acq-earEEG_channels.tsv"
+      },
+      "sub-009/ses-002/earEEG_eeg.set": {
+        "bytes": 240919408,
+        "path": "sub-009/ses-002/eeg/sub-009_ses-002_task-sleep_acq-earEEG_eeg.set",
+        "sha256": "7d68e494d5aed99b8a19b1f79a81bd7db76cfd92aaf19a6c666e5748d68e559c",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005178/sub-009/ses-002/eeg/sub-009_ses-002_task-sleep_acq-earEEG_eeg.set?versionId=yLFPQBQKzfjD9UzWrxH.ypXyB73Xf1._"
+      },
+      "sub-009/ses-002/earEEGtrigger_events.tsv": {
+        "bytes": 56,
+        "path": "sub-009/ses-002/eeg/sub-009_ses-002_task-sleep_acq-earEEGtrigger_events.tsv",
+        "sha256": "fc6388b24567146cbdd9aec4cb8d918d005a5bb2908656ea9f79bbe9f2162ac2",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-009/ses-002/eeg/sub-009_ses-002_task-sleep_acq-earEEGtrigger_events.tsv"
+      },
+      "sub-009/ses-002/scoring_events.tsv": {
+        "bytes": 20220,
+        "path": "sub-009/ses-002/eeg/sub-009_ses-002_task-sleep_acq-scoring_events.tsv",
+        "sha256": "0b8d0a8830583c29c56f1e7cd0c9a6085097a369f10933f4d776cdbdf6dcdbc0",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-009/ses-002/eeg/sub-009_ses-002_task-sleep_acq-scoring_events.tsv"
+      },
+      "sub-010/ses-001/PSG_channels.tsv": {
+        "bytes": 170,
+        "path": "sub-010/ses-001/eeg/sub-010_ses-001_task-sleep_acq-PSG_channels.tsv",
+        "sha256": "bc58772879a1c034fd8938d7f6e9695b64f64ffbbf11ab5be6308255217d60ba",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-010/ses-001/eeg/sub-010_ses-001_task-sleep_acq-PSG_channels.tsv"
+      },
+      "sub-010/ses-001/PSG_eeg.set": {
+        "bytes": 476757448,
+        "path": "sub-010/ses-001/eeg/sub-010_ses-001_task-sleep_acq-PSG_eeg.set",
+        "sha256": "a994be4a13628177526b2b3218266ed1ddf30f0c3c83faeea032f714e609dfac",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005178/sub-010/ses-001/eeg/sub-010_ses-001_task-sleep_acq-PSG_eeg.set?versionId=dKPqCLI2rYqhl.Xz5Ktf6cKwyNksq1v7"
+      },
+      "sub-010/ses-001/PSGtrigger_events.tsv": {
+        "bytes": 58,
+        "path": "sub-010/ses-001/eeg/sub-010_ses-001_task-sleep_acq-PSGtrigger_events.tsv",
+        "sha256": "93905d76e1d526c97fca800417df0829e2931230202856964441b6c287453aef",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-010/ses-001/eeg/sub-010_ses-001_task-sleep_acq-PSGtrigger_events.tsv"
+      },
+      "sub-010/ses-001/earEEGRecordingFailures_events.tsv": {
+        "bytes": 2281,
+        "path": "sub-010/ses-001/eeg/sub-010_ses-001_task-sleep_acq-earEEGRecordingFailures_events.tsv",
+        "sha256": "04cb9c385a9e46bd1c1e0570f8840a3855d1f1b3082164b3c96dec6857c8dc2a",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-010/ses-001/eeg/sub-010_ses-001_task-sleep_acq-earEEGRecordingFailures_events.tsv"
+      },
+      "sub-010/ses-001/earEEG_channels.tsv": {
+        "bytes": 61,
+        "path": "sub-010/ses-001/eeg/sub-010_ses-001_task-sleep_acq-earEEG_channels.tsv",
+        "sha256": "ea1f6b7548595e0d604c7ec9737fcd10eb4c81292fc4cf19e4ec5a9fe46b49cf",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-010/ses-001/eeg/sub-010_ses-001_task-sleep_acq-earEEG_channels.tsv"
+      },
+      "sub-010/ses-001/earEEG_eeg.set": {
+        "bytes": 141395760,
+        "path": "sub-010/ses-001/eeg/sub-010_ses-001_task-sleep_acq-earEEG_eeg.set",
+        "sha256": "778a81a38c8b40e78eebd1112cc52683e243aabadf29328547d45d6e82c8a720",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005178/sub-010/ses-001/eeg/sub-010_ses-001_task-sleep_acq-earEEG_eeg.set?versionId=6a1Sfi3XustXuf7M5CDhE90s900AtUkN"
+      },
+      "sub-010/ses-001/earEEGtrigger_events.tsv": {
+        "bytes": 56,
+        "path": "sub-010/ses-001/eeg/sub-010_ses-001_task-sleep_acq-earEEGtrigger_events.tsv",
+        "sha256": "3d51a44abf0d6d03b2a0b061ddb3f6757227d5f6b66e3a979115afa590b58e41",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-010/ses-001/eeg/sub-010_ses-001_task-sleep_acq-earEEGtrigger_events.tsv"
+      },
+      "sub-010/ses-001/scoring_events.tsv": {
+        "bytes": 15481,
+        "path": "sub-010/ses-001/eeg/sub-010_ses-001_task-sleep_acq-scoring_events.tsv",
+        "sha256": "f66141e5f8c50c36e04c9ca5fcd44e8f696c7d97eccb3bc0727587d8fb89c178",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-010/ses-001/eeg/sub-010_ses-001_task-sleep_acq-scoring_events.tsv"
+      },
+      "sub-010/ses-002/PSG_channels.tsv": {
+        "bytes": 170,
+        "path": "sub-010/ses-002/eeg/sub-010_ses-002_task-sleep_acq-PSG_channels.tsv",
+        "sha256": "bc58772879a1c034fd8938d7f6e9695b64f64ffbbf11ab5be6308255217d60ba",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-010/ses-002/eeg/sub-010_ses-002_task-sleep_acq-PSG_channels.tsv"
+      },
+      "sub-010/ses-002/PSG_eeg.set": {
+        "bytes": 366638760,
+        "path": "sub-010/ses-002/eeg/sub-010_ses-002_task-sleep_acq-PSG_eeg.set",
+        "sha256": "a5430f683d9b491df078d0cf90a203529f117bce05fa6f23f10976a91e8ceaea",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005178/sub-010/ses-002/eeg/sub-010_ses-002_task-sleep_acq-PSG_eeg.set?versionId=7EjYWENVLADZIb_6pO7U_dkpcf7d5QGt"
+      },
+      "sub-010/ses-002/PSGtrigger_events.tsv": {
+        "bytes": 56,
+        "path": "sub-010/ses-002/eeg/sub-010_ses-002_task-sleep_acq-PSGtrigger_events.tsv",
+        "sha256": "d5ebbeda4d5dc3f8dfbd94ce4b6c64b41b39a2155681b8cba1e6b3eb6c53baa5",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-010/ses-002/eeg/sub-010_ses-002_task-sleep_acq-PSGtrigger_events.tsv"
+      },
+      "sub-010/ses-002/earEEGRecordingFailures_events.tsv": {
+        "bytes": 2367,
+        "path": "sub-010/ses-002/eeg/sub-010_ses-002_task-sleep_acq-earEEGRecordingFailures_events.tsv",
+        "sha256": "736fb33ea22f471d088d34628c7b051a965c17be23d5630728d148806e950fb4",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-010/ses-002/eeg/sub-010_ses-002_task-sleep_acq-earEEGRecordingFailures_events.tsv"
+      },
+      "sub-010/ses-002/earEEG_channels.tsv": {
+        "bytes": 61,
+        "path": "sub-010/ses-002/eeg/sub-010_ses-002_task-sleep_acq-earEEG_channels.tsv",
+        "sha256": "ea1f6b7548595e0d604c7ec9737fcd10eb4c81292fc4cf19e4ec5a9fe46b49cf",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-010/ses-002/eeg/sub-010_ses-002_task-sleep_acq-earEEG_channels.tsv"
+      },
+      "sub-010/ses-002/earEEG_eeg.set": {
+        "bytes": 139657360,
+        "path": "sub-010/ses-002/eeg/sub-010_ses-002_task-sleep_acq-earEEG_eeg.set",
+        "sha256": "a17ba70fa45d527b08b480cf0e5f52abe011503b434df55aaed73124547045ca",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005178/sub-010/ses-002/eeg/sub-010_ses-002_task-sleep_acq-earEEG_eeg.set?versionId=AGpqZYrGutGyWDaEcA5UW75f6Z_LRdpc"
+      },
+      "sub-010/ses-002/earEEGtrigger_events.tsv": {
+        "bytes": 54,
+        "path": "sub-010/ses-002/eeg/sub-010_ses-002_task-sleep_acq-earEEGtrigger_events.tsv",
+        "sha256": "bc1ea32353729bd9a74f6b501868c67ec58969e5f66aa5be2c52609846f4d425",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-010/ses-002/eeg/sub-010_ses-002_task-sleep_acq-earEEGtrigger_events.tsv"
+      },
+      "sub-010/ses-002/scoring_events.tsv": {
+        "bytes": 13747,
+        "path": "sub-010/ses-002/eeg/sub-010_ses-002_task-sleep_acq-scoring_events.tsv",
+        "sha256": "4a580d575c40a6d20b93e3a1fd2c7e32dbfbd028c67bd174833e29b4cacc1048",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/sub-010/ses-002/eeg/sub-010_ses-002_task-sleep_acq-scoring_events.tsv"
+      },
+      "task-sleep_acq-scoring_events.json": {
+        "bytes": 882,
+        "path": "task-sleep_acq-scoring_events.json",
+        "sha256": "03daf0ec1a8c471137796af608f78c3145ca9aca25ba46176c98176c6d735e67",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/task-sleep_acq-scoring_events.json"
+      }
+    },
+    "git_commit": "a57deb78cf1294497db88d73aaed06813850f236",
+    "license": "CC0",
+    "subjects": [
+      "sub-001",
+      "sub-002",
+      "sub-003",
+      "sub-004",
+      "sub-005",
+      "sub-006",
+      "sub-007",
+      "sub-008",
+      "sub-009",
+      "sub-010"
+    ],
+    "version": "1.0.0"
+  }
+}

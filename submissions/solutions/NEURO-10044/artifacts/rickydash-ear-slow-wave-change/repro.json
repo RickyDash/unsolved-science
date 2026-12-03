@@ -1,0 +1,925 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "NEURO-10044",
+  "title": "Does ear EEG track overnight N2 slow-wave power change measured at the frontal scalp?",
+  "entrypoint": {
+    "script": "analysis.py",
+    "command": "export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 && python analysis.py --cache /tmp/ear-n2 --output replay.json && python verify.py --cache /tmp/ear-n2 --result replay.json --output checked.json && cmp result.json replay.json && cmp independent.json checked.json"
+  },
+  "environment": {
+    "python": "3.12.14",
+    "requirements": "requirements.txt",
+    "hardware": "CPU Linux, public HTTPS range access to OpenNeuro and BIDS metadata"
+  },
+  "random_seed": 10044,
+  "deterministic_notes": "Fixed first two PSG sessions, eight chronological midpoint windows per third and named sensor derivations. NumPy default_rng seeds separate draws by study within each 10,000-replicate analysis. Full-object SHA-256 identifiers in catalog.json come from the tagged releases. The replay hashes every fetched waveform and MAT-header range. A second implementation reconstructs N2 selection, clock mapping, spectra and weighted regressions. SciPy independently parses three representative recording headers.",
+  "datasets": [
+    {
+      "name": "EESM19 sub-001/ses-001/PSG_eeg.fdt",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-001/ses-001/eeg/sub-001_ses-001_task-sleep_acq-PSG_eeg.fdt?versionId=H46vNTmIPtN9kokDM8KHx3mS4doBwnq4",
+      "sha256": "0dd4c9df8b3a7123f28ed393d8243bf072a3b030140a621f548aeaeba2ad455d",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM19 sub-001/ses-001/PSG_eeg.set",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-001/ses-001/eeg/sub-001_ses-001_task-sleep_acq-PSG_eeg.set?versionId=usNpUmr2CUSd7KinJwo0tk.387H0syWj",
+      "sha256": "90b5e3c4aa652644c885ca0fe0383df7cd75430522ea26a3362f7c5d1eb3d3fb",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM19 sub-001/ses-002/PSG_eeg.fdt",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-001/ses-002/eeg/sub-001_ses-002_task-sleep_acq-PSG_eeg.fdt?versionId=6MYC_0S_wZmcaByt9x56bL5dIbSUA6Ai",
+      "sha256": "fcdfa3b341abeb53c5c72d44b9c9aa7ceaabfaf28521049efde44efe3e01db82",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM19 sub-001/ses-002/PSG_eeg.set",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-001/ses-002/eeg/sub-001_ses-002_task-sleep_acq-PSG_eeg.set?versionId=Pun14zg0wy84lschh3b7TvAh54fS1v.n",
+      "sha256": "b0363030b6dbd32e581804e31e322ea1bd8f8107e05803c26c11e2bc75872dda",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM19 sub-002/ses-001/PSG_eeg.fdt",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-002/ses-001/eeg/sub-002_ses-001_task-sleep_acq-PSG_eeg.fdt?versionId=m.S7yX7iB8mrQDmyjFx5s0A3EniyR5U4",
+      "sha256": "bea66ba586afa100f677ce9e0dabfde7a576943baac393f2fc9ed24c0147a024",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM19 sub-002/ses-001/PSG_eeg.set",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-002/ses-001/eeg/sub-002_ses-001_task-sleep_acq-PSG_eeg.set?versionId=049fULL9j_hnXWa24ing9yq9difYUY6P",
+      "sha256": "c0b0bbe3872222d077b44db35a22811718fa6a826285d5df19e15056d7505220",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM19 sub-002/ses-002/PSG_eeg.fdt",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-002/ses-002/eeg/sub-002_ses-002_task-sleep_acq-PSG_eeg.fdt?versionId=qMwH3mz5SbH0IM.SUIepJo4XdFuR_nGQ",
+      "sha256": "24fdf619cf8fdb100067184696da029f3966b06c2811351acc4885cf28f7d791",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM19 sub-002/ses-002/PSG_eeg.set",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-002/ses-002/eeg/sub-002_ses-002_task-sleep_acq-PSG_eeg.set?versionId=j6o99WWyF8sTl5PvNymG4k2oACcYO6ul",
+      "sha256": "02fc762cab86b2937c1e9a5948f790713fe2105595f7428c46e295c9fb05114c",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM19 sub-003/ses-001/PSG_eeg.fdt",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-003/ses-001/eeg/sub-003_ses-001_task-sleep_acq-PSG_eeg.fdt?versionId=JyKE2go_f3R9mgn.F1yE5.8s42PaMU1y",
+      "sha256": "422e1df78ba553ab69082215e5181cde16141497e9b7691d1d4e069edafad76f",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM19 sub-003/ses-001/PSG_eeg.set",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-003/ses-001/eeg/sub-003_ses-001_task-sleep_acq-PSG_eeg.set?versionId=KCqHBYDAZ1sm0Pw3ygfFlXFQxEh9kGIq",
+      "sha256": "7c0faa012185299b320a674b5a24e2518048bd00b2988aad68123a0b2716b6a5",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM19 sub-003/ses-002/PSG_eeg.fdt",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-003/ses-002/eeg/sub-003_ses-002_task-sleep_acq-PSG_eeg.fdt?versionId=jHx8s91mgW67KEzNyDJPQKVDWkIh_2Rj",
+      "sha256": "0d9a7978edaa697883a88d709c7f5f9880349e8bc49fda9bf24a202124fa1805",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM19 sub-003/ses-002/PSG_eeg.set",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-003/ses-002/eeg/sub-003_ses-002_task-sleep_acq-PSG_eeg.set?versionId=dTE4QfsEPbQPkpsvE2F268U8S4QWdPDm",
+      "sha256": "44a1568ad9fb28d668823339235a6b5bbb1a6bafc6fea396a828c047e6326c9b",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM19 sub-004/ses-001/PSG_eeg.fdt",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-004/ses-001/eeg/sub-004_ses-001_task-sleep_acq-PSG_eeg.fdt?versionId=APQFbBlrJV0w.fxKoDzXMX5m1pRat3yO",
+      "sha256": "c5c432d4f3ae927c06a42ac220f3ef250db38aad9c91653af7f1ca27152581dc",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM19 sub-004/ses-001/PSG_eeg.set",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-004/ses-001/eeg/sub-004_ses-001_task-sleep_acq-PSG_eeg.set?versionId=8u1xO3vMpcIsbdFFSc2lmGn_bhXG6B9O",
+      "sha256": "a3d4aa1cc05e7a1f03cb5aef1ea5f660b34e67422f72a28694ed507577f2a655",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM19 sub-004/ses-002/PSG_eeg.fdt",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-004/ses-002/eeg/sub-004_ses-002_task-sleep_acq-PSG_eeg.fdt?versionId=qLooDScOEv4u0EhxjiS6TGqLVGEQ4Zf8",
+      "sha256": "e963ffcb27629a75c18136bc67fde1bb0b4c805ab74f5653fb644278a50c3701",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM19 sub-004/ses-002/PSG_eeg.set",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-004/ses-002/eeg/sub-004_ses-002_task-sleep_acq-PSG_eeg.set?versionId=wy4iGK10AjAUzZ3P8CPSSqUUZ2ApOUzm",
+      "sha256": "72505780871466b743cd217b91d9cb641b80031a4a776a9f57b7bc41eaeb6d3a",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM19 sub-005/ses-001/PSG_eeg.fdt",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-005/ses-001/eeg/sub-005_ses-001_task-sleep_acq-PSG_eeg.fdt?versionId=cdbKggTstxaH23rKtGuCCeF3Ufqao8K9",
+      "sha256": "56a7bb833bf5257938a59ac1979997311816c72ff3fabed0d549b9d6e966342b",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM19 sub-005/ses-001/PSG_eeg.set",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-005/ses-001/eeg/sub-005_ses-001_task-sleep_acq-PSG_eeg.set?versionId=CDL4r205N2XlakJG2nBMt00kSK4K0_St",
+      "sha256": "25ca656d7fa903385a8a907f6a2e1039e9ae45aa789bd0102d9b0f0930f2f4d1",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM19 sub-005/ses-002/PSG_eeg.fdt",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-005/ses-002/eeg/sub-005_ses-002_task-sleep_acq-PSG_eeg.fdt?versionId=1vteas96Yo4oomsXnQNFhtqwxvso.eHv",
+      "sha256": "b6a9aab0bbcc442d83beeafaf119185ff1e7219ef61cec70a2a3bbe15ee6e2d6",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM19 sub-005/ses-002/PSG_eeg.set",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-005/ses-002/eeg/sub-005_ses-002_task-sleep_acq-PSG_eeg.set?versionId=X3mkh.acE5uobDNa57iF2gQbDgsUe2Xs",
+      "sha256": "3aa08c258681e153856d301b25b7cfe1d5debb5ea452472f2fd0849f09f90fa3",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM19 sub-006/ses-001/PSG_eeg.fdt",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-006/ses-001/eeg/sub-006_ses-001_task-sleep_acq-PSG_eeg.fdt?versionId=EbbYmB6eXkeen6mNY0rfDamrILmDsIru",
+      "sha256": "d03f45455fdbeacde721a29864796a579e39497b9cf38c93ef995eef386ba70c",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM19 sub-006/ses-001/PSG_eeg.set",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-006/ses-001/eeg/sub-006_ses-001_task-sleep_acq-PSG_eeg.set?versionId=LlKY0Kp7BoR1l8B7KJG9_MAjUeOH0S1X",
+      "sha256": "229b57c66c1e801e20cfed70214b7b39703a35260e5909d6110b426c3e8b054d",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM19 sub-006/ses-002/PSG_eeg.fdt",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-006/ses-002/eeg/sub-006_ses-002_task-sleep_acq-PSG_eeg.fdt?versionId=d74BQA5Tyw9DeJ736hXaMNrjFNupdmSf",
+      "sha256": "c80ebb9322d3f4db5518153a6f58d7d06ffcb57ba7fd2cc93e4004bb099c127a",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM19 sub-006/ses-002/PSG_eeg.set",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-006/ses-002/eeg/sub-006_ses-002_task-sleep_acq-PSG_eeg.set?versionId=tABf1D0FD3I81D8P8yZ.9OEhxXYiXBDi",
+      "sha256": "f73576dfeeb7413ff4242459c8e0325be9fb92189ad37a4e1065cda939598021",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM19 sub-007/ses-001/PSG_eeg.fdt",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-007/ses-001/eeg/sub-007_ses-001_task-sleep_acq-PSG_eeg.fdt?versionId=kkag8VoFyI0M6ujURWWsUvs9ZQlopTMn",
+      "sha256": "22f1ac407b9791d49433c940b4a8904bbf59ef175b7da2f9dd22d62f025e15c8",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM19 sub-007/ses-001/PSG_eeg.set",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-007/ses-001/eeg/sub-007_ses-001_task-sleep_acq-PSG_eeg.set?versionId=AfUNThCL5Qh7K70cbHWC6lNBAaDPJeMf",
+      "sha256": "2b9d8dc9227a7093e8fdbce5d7ad26fd10a066389845f5882a28138c45642efc",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM19 sub-007/ses-002/PSG_eeg.fdt",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-007/ses-002/eeg/sub-007_ses-002_task-sleep_acq-PSG_eeg.fdt?versionId=KpRQgT605Cjep6g5r3jHVJP56chbqYKh",
+      "sha256": "267cf134ff9257ec1d6e12bd07aaadf8c9f16c6181f8669007688508d763c5d8",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM19 sub-007/ses-002/PSG_eeg.set",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-007/ses-002/eeg/sub-007_ses-002_task-sleep_acq-PSG_eeg.set?versionId=KbSVwlNMRe1bj0RcCv1RfGyQuf8ElXaJ",
+      "sha256": "10963dd28e27619148f9af4443d9bf1cb9e0879c11dce081041c1db7415416e9",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM19 sub-008/ses-001/PSG_eeg.fdt",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-008/ses-001/eeg/sub-008_ses-001_task-sleep_acq-PSG_eeg.fdt?versionId=iqLwGlsDTTxCulJHcZ1o1aqvJJMkJA_G",
+      "sha256": "529700c47471217a388a841d1cf62a8ee1dc5044ccb1ab4e79bc129a28ebdb35",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM19 sub-008/ses-001/PSG_eeg.set",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-008/ses-001/eeg/sub-008_ses-001_task-sleep_acq-PSG_eeg.set?versionId=DrZOyd_9dfiplekJHL1VnjYfodgxsh6t",
+      "sha256": "d06bd1dfbce299259b06c8aa6abe884b27a997fd501ff567e15354ec0b10a4b0",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM19 sub-008/ses-002/PSG_eeg.fdt",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-008/ses-002/eeg/sub-008_ses-002_task-sleep_acq-PSG_eeg.fdt?versionId=8owSLr.n8JTjhBId1ecYdSLWl8aCzdUp",
+      "sha256": "15cdccb44c69c2d75261c98b62a4a9760c993b73f65f959a088cfa9e6e9c89b3",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM19 sub-008/ses-002/PSG_eeg.set",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-008/ses-002/eeg/sub-008_ses-002_task-sleep_acq-PSG_eeg.set?versionId=0C3fVwIBh3e7P8vTnQKgz95TtWFWkjGz",
+      "sha256": "7c75ea9b4ae923a552c9e7051950f93c6a893933da59404c64d676c40c36c978",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM19 sub-009/ses-001/PSG_eeg.fdt",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-009/ses-001/eeg/sub-009_ses-001_task-sleep_acq-PSG_eeg.fdt?versionId=8Cdu5WqstsUi6nUXwW7AiDyn892PxYif",
+      "sha256": "a03a841fb7d0a5e26b54314df7e4941bbb1bc5d12492e6ff46c0ec86a399f2ec",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM19 sub-009/ses-001/PSG_eeg.set",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-009/ses-001/eeg/sub-009_ses-001_task-sleep_acq-PSG_eeg.set?versionId=I54oqbFlzCfzer18iFMiH.CawgYywvXm",
+      "sha256": "20888c5143aea322977a5b7249f82e3bf15cda116b7020ee6e259b5f171f25a0",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM19 sub-009/ses-002/PSG_eeg.fdt",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-009/ses-002/eeg/sub-009_ses-002_task-sleep_acq-PSG_eeg.fdt?versionId=zAUU9uYFrJznYgFZQzgwPsIiN3hccIvV",
+      "sha256": "0a4c907e28f5bf9ba19b1c192983f99ef9aa2d52c881723b1748e8c0735a3220",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM19 sub-009/ses-002/PSG_eeg.set",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-009/ses-002/eeg/sub-009_ses-002_task-sleep_acq-PSG_eeg.set?versionId=jtyotbUi3_sttC2mOkcsTWUoC2p5DL2m",
+      "sha256": "67462a3bd106471023cea0f6b1035483f57d3439eead076c4c8882a57a8ebeea",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM19 sub-010/ses-001/PSG_eeg.fdt",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-010/ses-001/eeg/sub-010_ses-001_task-sleep_acq-PSG_eeg.fdt?versionId=R3HmM.qOc44a1Htc4mWhH8q7Ds76BjpW",
+      "sha256": "500f7d40f2088103b2f580c6fc14242ba4fe3346ebd9da4230c0806db370c9ae",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM19 sub-010/ses-001/PSG_eeg.set",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-010/ses-001/eeg/sub-010_ses-001_task-sleep_acq-PSG_eeg.set?versionId=uByCm5Cs6MeEDrft49jwIwUrahIeT4XN",
+      "sha256": "729392b556d57b6fdd5b3e7f7ef55848032958aa305332be0d4761741e23c884",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM19 sub-010/ses-002/PSG_eeg.fdt",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-010/ses-002/eeg/sub-010_ses-002_task-sleep_acq-PSG_eeg.fdt?versionId=UvTXXHzfyKSBIP4F8J14q_zAAKw92Idy",
+      "sha256": "6bb14951deba606d6e9bfd40a0c7c0602660bf058425ac0717db0a6c31f3a83c",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM19 sub-010/ses-002/PSG_eeg.set",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-010/ses-002/eeg/sub-010_ses-002_task-sleep_acq-PSG_eeg.set?versionId=_RjLb76NUVgSs5t0Qeje539cUpBSZdkn",
+      "sha256": "ab07d630279c5cf5ad43c6799853799a5378353da61779ed6b485a1351b2f944",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM19 sub-011/ses-001/PSG_eeg.fdt",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-011/ses-001/eeg/sub-011_ses-001_task-sleep_acq-PSG_eeg.fdt?versionId=jO9n2wcJo7wQbVEYB4cFnG35_5yuAyXG",
+      "sha256": "d844af31beb2a3f2eceebec7e0628137ebc1661458ccfa4b1e60d078b9ea2465",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM19 sub-011/ses-001/PSG_eeg.set",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-011/ses-001/eeg/sub-011_ses-001_task-sleep_acq-PSG_eeg.set?versionId=DifvTR0IVMZm2xhPJ80c2ZOzXBsFrGAF",
+      "sha256": "aa1c2e8d016f71c5b3eab3933a1eee9e13bfbabe416d2e15357cbbfb99a192f0",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM19 sub-011/ses-002/PSG_eeg.fdt",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-011/ses-002/eeg/sub-011_ses-002_task-sleep_acq-PSG_eeg.fdt?versionId=GEKncnwMMsAspddaoocRfKSXTgPuf8v.",
+      "sha256": "7177dbba196da016e43eff169cda0e0dc04cc62b444ba26084b96c7d7a4ddca8",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM19 sub-011/ses-002/PSG_eeg.set",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-011/ses-002/eeg/sub-011_ses-002_task-sleep_acq-PSG_eeg.set?versionId=5fmDHXdK4EbJafyBYsQqyqPYtOBhwURq",
+      "sha256": "f8358da5bbf9f24fbb164bc453b1bc8f58c8742b14cfdc0a52d4e1bd34422787",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM19 sub-012/ses-001/PSG_eeg.fdt",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-012/ses-001/eeg/sub-012_ses-001_task-sleep_acq-PSG_eeg.fdt?versionId=gQVJru7S0EecPzw_s.8WZxXDN3su8gxl",
+      "sha256": "9541629f7ffd79e6db2b87dc225a5544c65df9e7257fd8bd72bfe9e0cf865348",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM19 sub-012/ses-001/PSG_eeg.set",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-012/ses-001/eeg/sub-012_ses-001_task-sleep_acq-PSG_eeg.set?versionId=dJBOQtSIxlvSV3si2Bx9e4wbuwizZR0s",
+      "sha256": "aa200fa1461927550081ea0598324423dd50a63bb524707e279b645e538eabd4",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM19 sub-012/ses-002/PSG_eeg.fdt",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-012/ses-002/eeg/sub-012_ses-002_task-sleep_acq-PSG_eeg.fdt?versionId=TXPhi9uQEKe1MRknVABb4smKZLa60_8_",
+      "sha256": "5674655377b314d08dae627079ba38fb71034e76b819bebd8d74f386fe246ccd",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM19 sub-012/ses-002/PSG_eeg.set",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-012/ses-002/eeg/sub-012_ses-002_task-sleep_acq-PSG_eeg.set?versionId=NvT_p0wxQYt.XRRVzRs8cIPXALzTrPYP",
+      "sha256": "72382aed9723ff32aba29dd30e53de961bdfea811cdec3ed72eac5193677e676",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM19 sub-013/ses-001/PSG_eeg.fdt",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-013/ses-001/eeg/sub-013_ses-001_task-sleep_acq-PSG_eeg.fdt?versionId=KMYivHRECsp22v7ZmecHTil6UdHZZuRr",
+      "sha256": "cba5f0722bb66dca7a92f022cd82045d73e56e90336d992796c155481ca7bdef",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM19 sub-013/ses-001/PSG_eeg.set",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-013/ses-001/eeg/sub-013_ses-001_task-sleep_acq-PSG_eeg.set?versionId=fyAsOLUqU4VcPMbfa9ZpNqlg1h88fQus",
+      "sha256": "7bdca1cc60920749909f362c863fb5639f895dc87b129f41e35f9ee163606d40",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM19 sub-013/ses-002/PSG_eeg.fdt",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-013/ses-002/eeg/sub-013_ses-002_task-sleep_acq-PSG_eeg.fdt?versionId=DVOYtcLxqNs8Vj6b.1QUqkmfmB0zwpDf",
+      "sha256": "a3d4e355b400a754a746865b74ce8fde6a3f87db86f641398328e7ddea2fe9be",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM19 sub-013/ses-002/PSG_eeg.set",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-013/ses-002/eeg/sub-013_ses-002_task-sleep_acq-PSG_eeg.set?versionId=11RV68FdZ3ZE_ed5RUWCilesLvDsur7I",
+      "sha256": "9f69ad435238832c5c2636932bfef608d21e5aa146d192098cc114165d92e7fe",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM19 sub-014/ses-001/PSG_eeg.fdt",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-014/ses-001/eeg/sub-014_ses-001_task-sleep_acq-PSG_eeg.fdt?versionId=ucQBkmpaX43Q5O4e9J.cU8rwVM2tuukz",
+      "sha256": "777c5fd4e9f762ce35dd2f1a6266f46bbd001f80ca539722f0e2085cf3a67e44",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM19 sub-014/ses-001/PSG_eeg.set",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-014/ses-001/eeg/sub-014_ses-001_task-sleep_acq-PSG_eeg.set?versionId=1fe4uuaINm8nO0NFxS7m7r6EXIuYTBLg",
+      "sha256": "2ed2b990ad7b669ef69f71f9f4cbc91bdf43e85cbc67cb79db101e34e20df955",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM19 sub-014/ses-002/PSG_eeg.fdt",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-014/ses-002/eeg/sub-014_ses-002_task-sleep_acq-PSG_eeg.fdt?versionId=wUstCy83JikNPe_FO0GjV3tNze4Yx0e1",
+      "sha256": "25302de2db16aeef8b1ab512746a0fe869caed63bae2277572f55b548facb5a8",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM19 sub-014/ses-002/PSG_eeg.set",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-014/ses-002/eeg/sub-014_ses-002_task-sleep_acq-PSG_eeg.set?versionId=5n.8qzlL.n.VyMYPwQjfOxfgBw0ANSCj",
+      "sha256": "8e4ed9393fa68f54a4597ac7608f93d57dfef204c313ae46f7ca3c908c3372dc",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM19 sub-015/ses-001/PSG_eeg.fdt",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-015/ses-001/eeg/sub-015_ses-001_task-sleep_acq-PSG_eeg.fdt?versionId=Cy4AdQte5bjscXswlzHxw5sfHiJbFRHW",
+      "sha256": "b1848391e26957f5d140f4e9df069be4a338c634f79bc252bf6995a88e76e6fe",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM19 sub-015/ses-001/PSG_eeg.set",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-015/ses-001/eeg/sub-015_ses-001_task-sleep_acq-PSG_eeg.set?versionId=lke86uSQluAAjN5tzaMcLzgnxBtIqYs_",
+      "sha256": "d8543e9b004c5e860fa705640ab1b6744cd8bf5c026a0ea7d5cfe4a9a2021c6e",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM19 sub-015/ses-002/PSG_eeg.fdt",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-015/ses-002/eeg/sub-015_ses-002_task-sleep_acq-PSG_eeg.fdt?versionId=kU4RKlshy3_61KnfRX2VKng2UVV_FTFb",
+      "sha256": "06a165fce6ffdcf2465ebda5de7aa0ee03654748359ab5b71f46c33f1309960d",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM19 sub-015/ses-002/PSG_eeg.set",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-015/ses-002/eeg/sub-015_ses-002_task-sleep_acq-PSG_eeg.set?versionId=Lk5y3uOgQcZoTjxkk88Lsfxryi9IC7vs",
+      "sha256": "159e0178f25b9374ace162bab38fd9eb1af3c822aef9b927335d84d86a3d53e8",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM19 sub-016/ses-001/PSG_eeg.fdt",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-016/ses-001/eeg/sub-016_ses-001_task-sleep_acq-PSG_eeg.fdt?versionId=6wpwtxLOyYnJftTh7xb1cke0J7n5Wroe",
+      "sha256": "9b367e185b38fafdd3b1e614620d057dad0133a9871fe50f5bf523c02f7855df",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM19 sub-016/ses-001/PSG_eeg.set",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-016/ses-001/eeg/sub-016_ses-001_task-sleep_acq-PSG_eeg.set?versionId=FDLG1wysAFgaWZVw5Q3wZTmj2yVvdHHA",
+      "sha256": "de7d390ca460d9fe39360968c5e582f03c8c207514d4d6cfe1991797fffda5df",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM19 sub-016/ses-002/PSG_eeg.fdt",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-016/ses-002/eeg/sub-016_ses-002_task-sleep_acq-PSG_eeg.fdt?versionId=datLAzJolFpLtR37gJ2G25H8r8N3rMzv",
+      "sha256": "b0c7d3d575243a6816b5c0a4c5f6158e9ce667e3a00cf269f2bcf144edfbafdf",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM19 sub-016/ses-002/PSG_eeg.set",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-016/ses-002/eeg/sub-016_ses-002_task-sleep_acq-PSG_eeg.set?versionId=cpMEKCch70DGnISixHaAeVmksGjFmZzM",
+      "sha256": "38f9f0a7050554f351d3582dde4c0c13077d9871e49d679dd6253310465c6a22",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM19 sub-017/ses-001/PSG_eeg.fdt",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-017/ses-001/eeg/sub-017_ses-001_task-sleep_acq-PSG_eeg.fdt?versionId=bQp6VMXryztS4MjxkbRnsX_iOzBeM.Ix",
+      "sha256": "57a09456ef7b1249c1e4ab3cff5c3a0f1898d47a23bd16210988bd167ea9cac2",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM19 sub-017/ses-001/PSG_eeg.set",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-017/ses-001/eeg/sub-017_ses-001_task-sleep_acq-PSG_eeg.set?versionId=L3VJX6RO3sYZCQGSJgvNVR4yRvXemDDz",
+      "sha256": "bc0b8beabf2f984e06eb1af4f8f2bfa677a3dad8dee2357bd33a76bd2abe7359",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM19 sub-017/ses-002/PSG_eeg.fdt",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-017/ses-002/eeg/sub-017_ses-002_task-sleep_acq-PSG_eeg.fdt?versionId=qnVzSRbUm7N_Xlm61lmoK_m1sD3KYV2P",
+      "sha256": "7d1d2483e37245b44e12e278c92cbd07469949057d649f00c1ab92d56d59e5dd",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM19 sub-017/ses-002/PSG_eeg.set",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-017/ses-002/eeg/sub-017_ses-002_task-sleep_acq-PSG_eeg.set?versionId=AP3JMuBV.AbwAQmu8aJbnOKttIs72Vz1",
+      "sha256": "67724fe99102cbd30dd11ff2c99b111e92ef08c4ea840f72d2a92b3cf896075c",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM19 sub-018/ses-001/PSG_eeg.fdt",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-018/ses-001/eeg/sub-018_ses-001_task-sleep_acq-PSG_eeg.fdt?versionId=WvWuNygrjn.Csk9fFtejokIKXwJPSQUf",
+      "sha256": "8469013c82511973783063d7e2727cb2bf65cee87470d49f49201f617614f0e7",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM19 sub-018/ses-001/PSG_eeg.set",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-018/ses-001/eeg/sub-018_ses-001_task-sleep_acq-PSG_eeg.set?versionId=eu2wogPQV4EYq5LRkGyZx_rV7u.MJR4t",
+      "sha256": "c662467886c0924e7811f15d375545a2332582a81bfd30d664dd3b99ebee341e",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM19 sub-018/ses-002/PSG_eeg.fdt",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-018/ses-002/eeg/sub-018_ses-002_task-sleep_acq-PSG_eeg.fdt?versionId=.tJXHwAYW2ofGgUFqEjCstMJ4CvoXp3r",
+      "sha256": "68851c7f28cca879d92d3b23f3e17c668e0ee711e8ca14f73c62d77701290095",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM19 sub-018/ses-002/PSG_eeg.set",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-018/ses-002/eeg/sub-018_ses-002_task-sleep_acq-PSG_eeg.set?versionId=fHZVxfEjOVOZVWShUUlenHiEDmsQ0gMt",
+      "sha256": "2b1b7ee12f908fded670d98c43dba02d10e92fd714a2c14529a4882ad8583f16",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM19 sub-019/ses-001/PSG_eeg.fdt",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-019/ses-001/eeg/sub-019_ses-001_task-sleep_acq-PSG_eeg.fdt?versionId=jFznnu0q9mVY1065TJJFIXR7IazPDqo7",
+      "sha256": "911998de9d8ab5f7a8bab62ff3703d07182b6f5f037c28ae8070132af3251257",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM19 sub-019/ses-001/PSG_eeg.set",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-019/ses-001/eeg/sub-019_ses-001_task-sleep_acq-PSG_eeg.set?versionId=IsPUk8WW1kk2p.lyE.XpKHzdLmPDayBI",
+      "sha256": "8df51ebe4894925b62e9013d563ec6b97270c93dec446b708ea43405d6a32812",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM19 sub-019/ses-002/PSG_eeg.fdt",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-019/ses-002/eeg/sub-019_ses-002_task-sleep_acq-PSG_eeg.fdt?versionId=TRjS1u5cYwG3xXYhB1k96Kq39LXDmj.n",
+      "sha256": "c1f56975d948a0853a86cdf89dfae3cea604c52e503dbc4c4e31587ac2a97fbd",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM19 sub-019/ses-002/PSG_eeg.set",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-019/ses-002/eeg/sub-019_ses-002_task-sleep_acq-PSG_eeg.set?versionId=b0.gleKI2HhLwo.pqCdzZC4Ctm8TQaPh",
+      "sha256": "ad5ede54fa02e248ffaebf296666c5a9f68fa8b334788f7f4e9234e50343d104",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM19 sub-020/ses-001/PSG_eeg.fdt",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-020/ses-001/eeg/sub-020_ses-001_task-sleep_acq-PSG_eeg.fdt?versionId=D6TaI.cYMzld1MkNB9nzKa0DbeBu_6jm",
+      "sha256": "4887e691c443b835da7baf500b7d5400b14f4ac51ce17a68b8e3ebb16bd271a9",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM19 sub-020/ses-001/PSG_eeg.set",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-020/ses-001/eeg/sub-020_ses-001_task-sleep_acq-PSG_eeg.set?versionId=eZ8GG3sd2VIyuVdxpowjadqtJh3JNmk3",
+      "sha256": "9e3e43d47b3ef12766f163e71673e249b00c25f3f50c9aaff0809a75c2ef332f",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM19 sub-020/ses-002/PSG_eeg.fdt",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-020/ses-002/eeg/sub-020_ses-002_task-sleep_acq-PSG_eeg.fdt?versionId=9N5wY3Ho3YFDaumbipF.ie8HMnGm3Hpk",
+      "sha256": "409e4dda0fb9e644d31961b1fe4378a1ee8251aab167b795a729c5a1c5245a3a",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM19 sub-020/ses-002/PSG_eeg.set",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005185/sub-020/ses-002/eeg/sub-020_ses-002_task-sleep_acq-PSG_eeg.set?versionId=BXLPTvT_.tZY2myHkNdsBoiYq9mi1VEp",
+      "sha256": "7146541217b92c2909fd6099365f5e57334d2bbb875f9dab8d373710c0d80ab3",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM19 task-sleep_events.json",
+      "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005185/0857858f7a2ba1582930f23eca3ec56f90a96da9/task-sleep_events.json",
+      "sha256": "4724052f56b395159cf27e6a16fbcd27e8d884fba9550d1e3489ff29236b8efc",
+      "version": "ds005185 v1.0.2 at 0857858f7a2ba1582930f23eca3ec56f90a96da9",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM23 sub-001/ses-001/PSG_eeg.set",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005178/sub-001/ses-001/eeg/sub-001_ses-001_task-sleep_acq-PSG_eeg.set?versionId=x.flT63bwsemLrriFwVUt0QEvkbiNnGe",
+      "sha256": "70c5b00300a186fcd46ce538d10d5524786fbee5fc75bd706ec0d5971c9ca3b2",
+      "version": "ds005178 v1.0.0 at a57deb78cf1294497db88d73aaed06813850f236",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM23 sub-001/ses-001/earEEG_eeg.set",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005178/sub-001/ses-001/eeg/sub-001_ses-001_task-sleep_acq-earEEG_eeg.set?versionId=2V7NnnGY5.sNCeROUVSx_XhPkxnYydXX",
+      "sha256": "4a48c81877a7ffffa1ccd090cfb2d9f3dfcfac478fff52640b16b9a7aef90efe",
+      "version": "ds005178 v1.0.0 at a57deb78cf1294497db88d73aaed06813850f236",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM23 sub-002/ses-002/PSG_eeg.set",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005178/sub-002/ses-002/eeg/sub-002_ses-002_task-sleep_acq-PSG_eeg.set?versionId=NDUE4zPkSyfnpSsd0jzgOy4EazWg6SJn",
+      "sha256": "1f5f8a3145991a55a6d276938da080acd4d665db3919a7cdc0949f14e0e39ba9",
+      "version": "ds005178 v1.0.0 at a57deb78cf1294497db88d73aaed06813850f236",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM23 sub-002/ses-002/earEEG_eeg.set",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005178/sub-002/ses-002/eeg/sub-002_ses-002_task-sleep_acq-earEEG_eeg.set?versionId=JUOLtsdXrsjOephGI8jkwA_M_6_okvuG",
+      "sha256": "6db2252503fbc623a1a6d2bc847100d49ec68b6969974ec509e0729ae976758b",
+      "version": "ds005178 v1.0.0 at a57deb78cf1294497db88d73aaed06813850f236",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM23 sub-003/ses-001/PSG_eeg.set",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005178/sub-003/ses-001/eeg/sub-003_ses-001_task-sleep_acq-PSG_eeg.set?versionId=y7u5h56f_kD1Gii78LTrg7sLen_aeCvy",
+      "sha256": "8a4efaaa00a27b9088994bff4a230df79fd6b6bd96335633b520f89f931e7ea3",
+      "version": "ds005178 v1.0.0 at a57deb78cf1294497db88d73aaed06813850f236",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM23 sub-003/ses-001/earEEG_eeg.set",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005178/sub-003/ses-001/eeg/sub-003_ses-001_task-sleep_acq-earEEG_eeg.set?versionId=2.FBHDfQtg26Z0XRNI.uqgGAfb0JKSiW",
+      "sha256": "076e478bfc223c0f81105ac31ee2ec13307298945ce40e5172bea7a3ca30a968",
+      "version": "ds005178 v1.0.0 at a57deb78cf1294497db88d73aaed06813850f236",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM23 sub-003/ses-002/PSG_eeg.set",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005178/sub-003/ses-002/eeg/sub-003_ses-002_task-sleep_acq-PSG_eeg.set?versionId=i3GaFP5mHUjNdsYhzW.FLIQgdc2YoAwA",
+      "sha256": "8a7eb72715e4992bcfe0426d3c5cde3571c58610a508da00459f106b8b03e651",
+      "version": "ds005178 v1.0.0 at a57deb78cf1294497db88d73aaed06813850f236",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM23 sub-003/ses-002/earEEG_eeg.set",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005178/sub-003/ses-002/eeg/sub-003_ses-002_task-sleep_acq-earEEG_eeg.set?versionId=gIQxo_LlXkUtQlXmPP8_IpeFZJkD0lTM",
+      "sha256": "299b93354588e12e3738fd2dab3882a3f966313a644a4430273da87af5a8139e",
+      "version": "ds005178 v1.0.0 at a57deb78cf1294497db88d73aaed06813850f236",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM23 sub-004/ses-001/PSG_eeg.set",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005178/sub-004/ses-001/eeg/sub-004_ses-001_task-sleep_acq-PSG_eeg.set?versionId=5AxK_fg6TUWNO5j2EnmnuvBQFsb_42kJ",
+      "sha256": "8de0e74bf05b412bbcb7577638bababc91eba054d8431277121ccc0b89d1e8a6",
+      "version": "ds005178 v1.0.0 at a57deb78cf1294497db88d73aaed06813850f236",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM23 sub-004/ses-001/earEEG_eeg.set",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005178/sub-004/ses-001/eeg/sub-004_ses-001_task-sleep_acq-earEEG_eeg.set?versionId=O511RlnftzZU00YXi.3SAwcHXhNwqUxI",
+      "sha256": "42943e46ec611cac3a3dbcecfd92912f35e092c573b23f35d2c447b5c66c187a",
+      "version": "ds005178 v1.0.0 at a57deb78cf1294497db88d73aaed06813850f236",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM23 sub-004/ses-002/PSG_eeg.set",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005178/sub-004/ses-002/eeg/sub-004_ses-002_task-sleep_acq-PSG_eeg.set?versionId=yEZg6_vdrSIDD26_QOY3EpH3vnZa8p2w",
+      "sha256": "5c1b54a89ca59dfb371319e5be1406c50a84107b38e46769c42d40b2914e3888",
+      "version": "ds005178 v1.0.0 at a57deb78cf1294497db88d73aaed06813850f236",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM23 sub-004/ses-002/earEEG_eeg.set",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005178/sub-004/ses-002/eeg/sub-004_ses-002_task-sleep_acq-earEEG_eeg.set?versionId=voLvJG66PiR5uQ14LZ0pnAZmaEw_jwrQ",
+      "sha256": "adecd20dca40ac42a25c304884410600d1adb8314281a4f68d8c9af1ef078dc9",
+      "version": "ds005178 v1.0.0 at a57deb78cf1294497db88d73aaed06813850f236",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM23 sub-005/ses-001/PSG_eeg.set",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005178/sub-005/ses-001/eeg/sub-005_ses-001_task-sleep_acq-PSG_eeg.set?versionId=uK9.Rbb.yanb9XPiSzUONrTvXS1TSaVz",
+      "sha256": "bee80969470a2d58cc36271981d183908ecc449489bad557f84b5c01e750e69e",
+      "version": "ds005178 v1.0.0 at a57deb78cf1294497db88d73aaed06813850f236",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM23 sub-005/ses-001/earEEG_eeg.set",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005178/sub-005/ses-001/eeg/sub-005_ses-001_task-sleep_acq-earEEG_eeg.set?versionId=hMiTvoYDG6tRw.r1i3bRaleKtYB_v3mb",
+      "sha256": "fb84f5e4354e9a08db8bebd215b8f13b3f8a884b09846e1f4dae788e5c0b38a4",
+      "version": "ds005178 v1.0.0 at a57deb78cf1294497db88d73aaed06813850f236",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM23 sub-005/ses-002/PSG_eeg.set",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005178/sub-005/ses-002/eeg/sub-005_ses-002_task-sleep_acq-PSG_eeg.set?versionId=aOdXK1COvMiYeEX9oS1La9bQBspWJEgW",
+      "sha256": "a4a8d07daeed0517a4ed8220736aa4a55bab1c12ea9d900766523da637340203",
+      "version": "ds005178 v1.0.0 at a57deb78cf1294497db88d73aaed06813850f236",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM23 sub-005/ses-002/earEEG_eeg.set",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005178/sub-005/ses-002/eeg/sub-005_ses-002_task-sleep_acq-earEEG_eeg.set?versionId=rrF7nQIL5J_P1mp4..I6Tv4lCDZj6OJE",
+      "sha256": "c2177909cb2d825e0dae42b9860c6e8897981f310f902d1cda967118d20384b6",
+      "version": "ds005178 v1.0.0 at a57deb78cf1294497db88d73aaed06813850f236",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM23 sub-006/ses-001/PSG_eeg.set",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005178/sub-006/ses-001/eeg/sub-006_ses-001_task-sleep_acq-PSG_eeg.set?versionId=BUAoZbqDuzUirV5eNhpLLNuPlmgbNQHh",
+      "sha256": "d65d7896567daa547b276790a8af3fda81a1da8f82ef69b45bd2758cbfd41ba3",
+      "version": "ds005178 v1.0.0 at a57deb78cf1294497db88d73aaed06813850f236",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM23 sub-006/ses-001/earEEG_eeg.set",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005178/sub-006/ses-001/eeg/sub-006_ses-001_task-sleep_acq-earEEG_eeg.set?versionId=hJd4F6knTirtzVFXzHAvfGrjREJzXYEH",
+      "sha256": "5db81e10f81b9b67d9c3bfe876b754d7645ce5f3bb2a95df7e9b3e289179d132",
+      "version": "ds005178 v1.0.0 at a57deb78cf1294497db88d73aaed06813850f236",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM23 sub-006/ses-002/PSG_eeg.set",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005178/sub-006/ses-002/eeg/sub-006_ses-002_task-sleep_acq-PSG_eeg.set?versionId=hPGZNf_2uRYzqAGJ9YUnEvGv_zecqTEh",
+      "sha256": "4a2273ea6ae8a225f1952a35aa956cf47228163b2481f28f716c0176b84e02f7",
+      "version": "ds005178 v1.0.0 at a57deb78cf1294497db88d73aaed06813850f236",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM23 sub-008/ses-001/PSG_eeg.set",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005178/sub-008/ses-001/eeg/sub-008_ses-001_task-sleep_acq-PSG_eeg.set?versionId=1MPH6UXtQnDFas98AyMcaH2OJK7.Pvfm",
+      "sha256": "adf676f00741bae3cc11c8b8d79a13bd8e696508ab835d927f17562f548c15b1",
+      "version": "ds005178 v1.0.0 at a57deb78cf1294497db88d73aaed06813850f236",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM23 sub-008/ses-001/earEEG_eeg.set",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005178/sub-008/ses-001/eeg/sub-008_ses-001_task-sleep_acq-earEEG_eeg.set?versionId=JzIcCdklwzsoMoIWrb0AOeuL9HM4fRsi",
+      "sha256": "fd979142c4428ba3d0fd3ef448667e592d0d54b4f6fc9bf3426a69b89bd874fb",
+      "version": "ds005178 v1.0.0 at a57deb78cf1294497db88d73aaed06813850f236",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM23 sub-008/ses-002/PSG_eeg.set",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005178/sub-008/ses-002/eeg/sub-008_ses-002_task-sleep_acq-PSG_eeg.set?versionId=dzhx1N4iTc_0Q4YPKDIAoSQv4H5qWV5x",
+      "sha256": "146af5ef4ebb2a5988e05fbb93990a632414ff52c924ebf032052e214772a3b1",
+      "version": "ds005178 v1.0.0 at a57deb78cf1294497db88d73aaed06813850f236",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM23 sub-008/ses-002/earEEG_eeg.set",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005178/sub-008/ses-002/eeg/sub-008_ses-002_task-sleep_acq-earEEG_eeg.set?versionId=8eWCiSY8mszhfnu_m32SuNUycOPDhox1",
+      "sha256": "02a5e653ad4acb9f08822588fa9c0fb1f83a9b17e9ea62d7b4db803eedd2f0bd",
+      "version": "ds005178 v1.0.0 at a57deb78cf1294497db88d73aaed06813850f236",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM23 sub-009/ses-002/PSG_eeg.set",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005178/sub-009/ses-002/eeg/sub-009_ses-002_task-sleep_acq-PSG_eeg.set?versionId=rYh1idDvrhcsZthMzmgfHstX6l8lZ4fR",
+      "sha256": "7661a873995c14cdf8317730df1b5e8a073cf9f00f74395c595a007b4c2b9db8",
+      "version": "ds005178 v1.0.0 at a57deb78cf1294497db88d73aaed06813850f236",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM23 sub-009/ses-002/earEEG_eeg.set",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005178/sub-009/ses-002/eeg/sub-009_ses-002_task-sleep_acq-earEEG_eeg.set?versionId=yLFPQBQKzfjD9UzWrxH.ypXyB73Xf1._",
+      "sha256": "7d68e494d5aed99b8a19b1f79a81bd7db76cfd92aaf19a6c666e5748d68e559c",
+      "version": "ds005178 v1.0.0 at a57deb78cf1294497db88d73aaed06813850f236",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM23 sub-010/ses-001/PSG_eeg.set",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005178/sub-010/ses-001/eeg/sub-010_ses-001_task-sleep_acq-PSG_eeg.set?versionId=dKPqCLI2rYqhl.Xz5Ktf6cKwyNksq1v7",
+      "sha256": "a994be4a13628177526b2b3218266ed1ddf30f0c3c83faeea032f714e609dfac",
+      "version": "ds005178 v1.0.0 at a57deb78cf1294497db88d73aaed06813850f236",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM23 sub-010/ses-001/earEEG_eeg.set",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005178/sub-010/ses-001/eeg/sub-010_ses-001_task-sleep_acq-earEEG_eeg.set?versionId=6a1Sfi3XustXuf7M5CDhE90s900AtUkN",
+      "sha256": "778a81a38c8b40e78eebd1112cc52683e243aabadf29328547d45d6e82c8a720",
+      "version": "ds005178 v1.0.0 at a57deb78cf1294497db88d73aaed06813850f236",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM23 sub-010/ses-002/PSG_eeg.set",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005178/sub-010/ses-002/eeg/sub-010_ses-002_task-sleep_acq-PSG_eeg.set?versionId=7EjYWENVLADZIb_6pO7U_dkpcf7d5QGt",
+      "sha256": "a5430f683d9b491df078d0cf90a203529f117bce05fa6f23f10976a91e8ceaea",
+      "version": "ds005178 v1.0.0 at a57deb78cf1294497db88d73aaed06813850f236",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM23 sub-010/ses-002/earEEG_eeg.set",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005178/sub-010/ses-002/eeg/sub-010_ses-002_task-sleep_acq-earEEG_eeg.set?versionId=AGpqZYrGutGyWDaEcA5UW75f6Z_LRdpc",
+      "sha256": "a17ba70fa45d527b08b480cf0e5f52abe011503b434df55aaed73124547045ca",
+      "version": "ds005178 v1.0.0 at a57deb78cf1294497db88d73aaed06813850f236",
+      "license": "CC0"
+    },
+    {
+      "name": "EESM23 task-sleep_acq-scoring_events.json",
+      "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005178/a57deb78cf1294497db88d73aaed06813850f236/task-sleep_acq-scoring_events.json",
+      "sha256": "03daf0ec1a8c471137796af608f78c3145ca9aca25ba46176c98176c6d735e67",
+      "version": "ds005178 v1.0.0 at a57deb78cf1294497db88d73aaed06813850f236",
+      "license": "CC0"
+    }
+  ],
+  "files": [
+    {
+      "path": "REPORT.md",
+      "sha256": "a8530b591021e55b3ef25ca61900589504bc4c6a739936ffe20aee371b57eed0"
+    },
+    {
+      "path": "plan.txt",
+      "sha256": "59336c7a685e6b2cc27f8b97cba0b9120a738145e1de79e1f546f775933248a6"
+    },
+    {
+      "path": "timing-plan.txt",
+      "sha256": "38e4aecfb56ba06233ede7dbff215c6a201a8d967b029c197b4ca70c8fd829ab"
+    },
+    {
+      "path": "sources.json",
+      "sha256": "9e1fd33c334b5496a53d67956961a4f5bed5c10f616800647f4ec7bf38c4ad49"
+    },
+    {
+      "path": "calibration.json",
+      "sha256": "1c3b5dca5e4e020ab32895e2a3a2cbcdf137a5917922909d49eb1afc27f2a8a4"
+    },
+    {
+      "path": "catalog.json",
+      "sha256": "d15643a8ee34bc8d94ca568544c0c0000bf06db4a4f4b595906d3eb6732f5e81"
+    },
+    {
+      "path": "fragments.json",
+      "sha256": "821c0335c28190ce934490ed850c08e663f8efb0bb1e2563e5fee48f0608034d"
+    },
+    {
+      "path": "analysis.py",
+      "sha256": "ca058bf15a2740c070ac6572ed8163e5b8c3169069bc77fa832b02972983326e"
+    },
+    {
+      "path": "epochs.py",
+      "sha256": "25fc24d2301a5f9d5af6fedc7209a58c95b1399e9c29e6eb39f0f987f2c55891"
+    },
+    {
+      "path": "waveio.py",
+      "sha256": "11457136ee4f856d69aa3d3382ad330440338b79c8ff4317420542adf3fc3dae"
+    },
+    {
+      "path": "timing.py",
+      "sha256": "c5422aae10e124ee00a61a42ff3515924ac3f41848058bc941c279cd01bb5522"
+    },
+    {
+      "path": "verify.py",
+      "sha256": "a51ec1a6df28c1841176ff7f060fac540f8ffa8537b3d4d81e68a69f731d3f4a"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "1668a3152e33680d94637b13421c15e68bd97cd8701f7f555c691f5bc5c0b9f3"
+    },
+    {
+      "path": "result.json",
+      "sha256": "005da21504a25fc07383cf183adb04f2842e5afe71ce7858e191e5793e2f39ec"
+    },
+    {
+      "path": "independent.json",
+      "sha256": "0748bd6e159fde0221d164c465a86750bfa97575ee70e1cbb38ced615c9b7527"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "EESM19 accepted primary nights",
+      "value": 10,
+      "output_file": "result.json",
+      "tolerance": 0
+    },
+    {
+      "metric": "EESM23 accepted primary nights",
+      "value": 3,
+      "output_file": "result.json",
+      "tolerance": 0
+    },
+    {
+      "metric": "EESM23 accepted primary people",
+      "value": 3,
+      "output_file": "result.json",
+      "tolerance": 0
+    },
+    {
+      "metric": "EESM23 excluded nights for recorder trigger alignment",
+      "value": 5,
+      "output_file": "result.json",
+      "tolerance": 0
+    },
+    {
+      "metric": "Held-out mean-benchmark RMSE (log2 power ratios)",
+      "value": 0.4564068206721092,
+      "output_file": "result.json",
+      "tolerance": 1e-08
+    },
+    {
+      "metric": "Held-out calibrated ear RMSE (log2 power ratios)",
+      "value": 0.5146622287939185,
+      "output_file": "result.json",
+      "tolerance": 1e-08
+    },
+    {
+      "metric": "Participant-weighted held-out RMSE reduction (log2 power ratios)",
+      "value": -0.05825540812180935,
+      "output_file": "result.json",
+      "tolerance": 1e-08
+    },
+    {
+      "metric": "Held-out direct ear RMSE (log2 power ratios)",
+      "value": 0.328410143639953,
+      "output_file": "result.json",
+      "tolerance": 1e-08
+    },
+    {
+      "metric": "Participant-weighted ear-to-frontal direction agreement",
+      "value": 1.0,
+      "output_file": "result.json",
+      "tolerance": 1e-08
+    },
+    {
+      "metric": "Lower percentile limit of bootstrapped primary RMSE reduction",
+      "value": -0.4539356906399826,
+      "output_file": "result.json",
+      "tolerance": 1e-08
+    },
+    {
+      "metric": "Upper percentile limit of bootstrapped primary RMSE reduction",
+      "value": 0.2760815252947159,
+      "output_file": "result.json",
+      "tolerance": 1e-08
+    }
+  ]
+}

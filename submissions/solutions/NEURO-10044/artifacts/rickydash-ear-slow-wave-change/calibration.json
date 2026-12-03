@@ -1,0 +1,28 @@
+{
+  "calibrations": {
+    "alternating_F3_M2": {
+      "intercept": -0.0167150887,
+      "nights": 6,
+      "people": 6,
+      "slope": 0.2900822189,
+      "training_mean_scalp": -0.1710972113
+    },
+    "common_support_F4_M1": {
+      "intercept": -0.230017005,
+      "nights": 8,
+      "people": 7,
+      "slope": 0.7210409702,
+      "training_mean_scalp": -0.5963671088
+    },
+    "primary_F3_M2": {
+      "intercept": -0.6565731264,
+      "nights": 10,
+      "people": 8,
+      "slope": -0.1239155756,
+      "training_mean_scalp": -0.578177141
+    }
+  },
+  "cohort": "EESM19",
+  "screened_nights": 40,
+  "training_features_sha256_at_1e_6": "9257d7edf594025110f18db51d035014753ed60cfd37fe830e54c11a8762d9cc"
+}

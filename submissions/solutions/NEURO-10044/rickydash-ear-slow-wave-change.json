@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "NEURO-10044",
+  "contribution_type": "reduction",
+  "github_handle": "RickyDash",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "summary": "The second Aarhus home study supplied 3 of 20 nights in 3 of 10 people for paired ear and frontal scalp EEG. The frozen ear calibration had RMSE 0.515 versus 0.456 for the training mean when predicting overnight N2 slow-wave log2 power change. The paired reduction was -0.058 (whole-person refitted 95% bootstrap interval -0.454 to 0.276). The uncalibrated ear change had RMSE 0.328 on the same nights.",
+  "date": "2026-12-03",
+  "agent": "Codex",
+  "artifact_file": "artifacts/rickydash-ear-slow-wave-change/repro.json",
+  "reduction": {
+    "target": "Whether ear EEG can measure individual overnight frontal slow-wave power change within PSG-confirmed N2 in a separate home sleep study.",
+    "argument": "Fix the scoring, alignment, waveform sampling and signal-quality rules before calculating slow-wave power. Calibrate ear change against simultaneous frontal scalp change in EESM19 and compare the frozen model with the training mean on EESM23. Give each person's evaluable nights total weight one and refit both models in the two-cohort person bootstrap."
+  },
+  "novelty": {
+    "class": "special_case",
+    "searched": [
+      "Upstream PRs in all states, including the card audit #133",
+      "Site claims, verified results, milestones and Graveyard",
+      "EESM19, EESM23, OpenNeuro tags and the 2025 descriptor",
+      "PubMed/Europe PMC participant studies and citing work",
+      "Official offline and online prior-art results"
+    ],
+    "claim_delta": "The original studies scored sleep stages. This held-out study tests individual N2 slow-wave power change against simultaneous frontal EEG, a frozen average-change benchmark and a second frontal derivation."
+  },
+  "impact": {
+    "what": "On 3 of 20 nights in 3 of 10 people, ear-model RMSE was 0.515 and fixed-mean RMSE was 0.456 log2-ratio units. The signed reduction was -0.058 (95% interval -0.454 to 0.276). The uncalibrated ear change had RMSE 0.328 on the same nights.",
+    "why_it_matters": "Sleep researchers can quantify both usable coverage and the information a wearable adds about an individual's measured change within the same scored sleep stage.",
+    "honest_size": "ant",
+    "honest_size_reason": "A small held-out cohort, sparse scored windows and one laboratory group constrain the precision and scope.",
+    "if_scaled": "Independent, artifact-reviewed all-night recordings in another setting could test whether wearable measurements reliably track this physiological endpoint.",
+    "limits": "The endpoint uses PSG-derived N2 and two clock thirds. Only synchronized nights with sufficient signals contribute. Hardware and scoring differ by study. Causal sleep function, disease monitoring and effects of sleep deprivation require other evidence."
+  },
+  "references": [
+    "https://doi.org/10.1038/s41597-025-04579-8",
+    "https://doi.org/10.1038/s41598-019-53115-3",
+    "https://doi.org/10.3389/fnins.2023.987578",
+    "https://doi.org/10.18112/openneuro.ds005185.v1.0.2",
+    "https://doi.org/10.18112/openneuro.ds005178.v1.0.0",
+    "https://doi.org/10.1016/j.slsci.2016.05.006"
+  ],
+  "paper": "artifacts/rickydash-ear-slow-wave-change/REPORT.md"
+}
