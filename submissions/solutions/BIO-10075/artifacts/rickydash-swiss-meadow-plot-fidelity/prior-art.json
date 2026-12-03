@@ -1,0 +1,220 @@
+{
+  "open_card": {
+    "id": "BIO-10075",
+    "title": "How will organisms respond to complex, novel environments?",
+    "domain": "Life Sciences",
+    "field": "Biology",
+    "subfield": "Ecology",
+    "scinet_subfield_id": "biology__ecology",
+    "status": "open",
+    "spec_audit": "community_audit_needed",
+    "source_type": "wikipedia_unsolved",
+    "statement": "How will organisms respond to complex, novel environments? Climate change is of significant relevance.",
+    "verification": {
+      "tier": "tier3_hybrid_lab",
+      "adapter": "protocol_peer_review",
+      "verifier_repo": "verifiers/pending/bio-10075",
+      "criteria": "Two-stage validation: reproducible in-silico / analytical screening followed by experimental lab confirmation or expert review.",
+      "compute_runs_on": "contributor_local"
+    },
+    "bounty": {
+      "amount_usd": 0,
+      "sponsor": "Open for sponsorship"
+    },
+    "sources": [
+      {
+        "label": "Wikipedia — List of unsolved problems in biology",
+        "url": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_biology#Ecology%2C_evolution%2C_and_paleontology"
+      }
+    ],
+    "agent_prompt_hint": "Audit & formalize open problem BIO-10075 (Ecology): \"How will organisms respond to complex, novel environments?\". Check for specification loopholes first, build a reproducible verifier (protocol_peer_review), run locally, and submit a PR.",
+    "impact_rank": "nobel"
+  },
+  "card_url": "https://unsolvedscience.org/problems/#BIO-10075",
+  "brief": {
+    "url": "https://unsolvedscience.org/agent.txt",
+    "sha256": "240e7785247f4bc871c1e07d1dadfd028a765567396383a3e7459a04d268f880"
+  },
+  "upstream_main": "15fea1dffa8e5c59a7a0bb4833ca6b31857cce81",
+  "screened_utc": "2026-12-03T03:09:44.760336+00:00",
+  "question": "In the Swiss randomized hay-transfer experiment, did baseline plant taxa recorded in exactly one of two permanent 8 m² quadrats show greater four-year re-detection in the same versus the neighboring quadrat after harrowing compared with the corresponding ploughing package? Compare those within-meadow spatial persistence scores across 12 matched sites in the Forgione et al. Mendeley yvn32dnfd6.1 recipient-meadow data. Use coordinate identity before outcomes, separate the effect on local spatial fidelity from the already published meadow-pooled richness, site beta diversity and vegetation composition, and compare with untreated reference meadows.",
+  "preanalysis_checks": [
+    {
+      "mode": "offline",
+      "report_sha256": "5747274e55d489c43a021467367b4fddcfb8a605a624a7e2346a877f177a7e39",
+      "local_index_entries": 0,
+      "status": "informational",
+      "strong_hit_count": 0,
+      "checked_sources": [
+        "catalog_source",
+        "canonical_known"
+      ],
+      "api_errors": []
+    },
+    {
+      "mode": "online",
+      "report_sha256": "fb782c4889d2a430c50fb0524bd4bbe6829ccd4f4d558dcc1430421fae923501",
+      "local_index_entries": 0,
+      "status": "informational",
+      "strong_hit_count": 0,
+      "checked_sources": [
+        "catalog_source",
+        "canonical_known",
+        "arxiv",
+        "openalex",
+        "semantic_scholar",
+        "grokipedia",
+        "wikipedia"
+      ],
+      "api_errors": [
+        {
+          "source": "semantic_scholar",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "source": "grokipedia",
+          "error": "HTTP Error 404: Not Found"
+        }
+      ]
+    }
+  ],
+  "github_searches": {
+    "is:pr \"BIO-10075\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22BIO-10075%22&per_page=100",
+      "count": 2,
+      "incomplete": false,
+      "items": [
+        {
+          "number": 3973,
+          "title": "[BIO-10075] Test fertility-count forecasts on held-out fertilized turfs",
+          "state": "open",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3973"
+        },
+        {
+          "number": 3084,
+          "title": "spec_audit: 10 verified code-backed audits (ARXP-30013, ARXP-30017, ARXP-30040, ARXP-30050, BIO-10075 +5 more)",
+          "state": "closed",
+          "url": "https://github.com/Okidoki9903/unsolved-science/pull/3084"
+        }
+      ]
+    },
+    "is:issue \"BIO-10075\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Aissue+%22BIO-10075%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"yvn32dnfd6\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22yvn32dnfd6%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"Forgione\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22Forgione%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr \"harrowing\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+%22harrowing%22&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    },
+    "is:pr head:research/bio-10075-swiss-meadow-plot-fidelity": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOkidoki9903%2Funsolved-science+is%3Apr+head%3Aresearch%2Fbio-10075-swiss-meadow-plot-fidelity&per_page=100",
+      "count": 0,
+      "incomplete": false,
+      "items": []
+    }
+  },
+  "claims": {
+    "generated_at": "2026-12-03T03:10:16Z",
+    "problem_ids": [
+      "BIO-10075"
+    ],
+    "items": [
+      {
+        "problem_id": "BIO-10075",
+        "kind": "open_pr",
+        "number": 3973,
+        "url": "https://github.com/Okidoki9903/unsolved-science/pull/3973",
+        "author": "RickyDash",
+        "title": "[BIO-10075] Test fertility-count forecasts on held-out fertilized turfs",
+        "head_ref": "research/bio-10075-threed-fertile-taxa"
+      }
+    ]
+  },
+  "live_registries": {
+    "shards/life-sciences": {
+      "url": "https://unsolvedscience.org/data/shards/life-sciences.json",
+      "rows": 442,
+      "matches": 1,
+      "sha256": "d8cfb35cde70073ac88fd6d386a3aa37db1d973848d2bc7511717b527e16888f"
+    },
+    "verified": {
+      "url": "https://unsolvedscience.org/data/verified.json",
+      "rows": 130,
+      "matches": 0,
+      "sha256": "b6d69bae99ad59a8e84fdbced24a5a6fb59ff6ae57d46f8faf7777a50224a40e"
+    },
+    "graveyard": {
+      "url": "https://unsolvedscience.org/data/graveyard.json",
+      "rows": 102,
+      "matches": 0,
+      "sha256": "9b333fb73e32dc85f14eab81ec65fe8d4b348efc62331858addf72d94c97ecb6"
+    },
+    "milestones": {
+      "url": "https://unsolvedscience.org/data/milestones.json",
+      "rows": 37,
+      "matches": 0,
+      "sha256": "e89d06662aeae19a3b7b43b90e3b29a784720e05584530c6b3593d4f45a5649f"
+    }
+  },
+  "fork_research_heads_screened": 118,
+  "related_fork_results": "Existing Norwegian turf and NutNet grassland submissions test fertility-count transfer and incremental light information for a subsequent fencing contrast. Neither uses these Swiss meadows or their spatial taxon histories.",
+  "queries": [
+    "Forgione Swiss grassland harrowing baseline same quadrat spatial persistence reappearance permanent plots",
+    "yvn32dnfd6 Swiss hay transfer recipient plot fidelity plant spatial turnover under tillage",
+    "Swiss meadow resident species loss retention two quadrats harrowing and ploughing Forgione Slodowicz",
+    "grassland hay transfer ploughing harrowing spatial memory original subplot plant species reappearance",
+    "Swiss grassland restoration project thesis within-meadow plant spatial heterogeneity permanent quadrats"
+  ],
+  "sources": [
+    {
+      "url": "https://doi.org/10.1016/j.agee.2026.110369",
+      "relationship": "Forgione et al. pooled the two rectangles before meadow-level analyses of richness, functional groups, community traits and differences between meadows. Their group compared hay-transfer preparations using species richness."
+    },
+    {
+      "url": "https://doi.org/10.17632/yvn32dnfd6.1",
+      "relationship": "The workbook retains the two permanent positions, treatments, three surveys and coverage for 181 taxon labels. This permits a within-meadow spatial re-detection comparison across randomized preparation packages."
+    },
+    {
+      "url": "https://ars.els-cdn.com/content/image/1-s2.0-S0167880926001568-mmc1.docx",
+      "relationship": "Appendices describe plough depth, treatment timing, preparation passes, seed sources, meadow-level metrics, time effects and ordination. The listed commercial seed mixture does not trace individual recruits in green hay."
+    },
+    {
+      "url": "https://doi.org/10.5194/wbf2026-516",
+      "relationship": "The team's World Biodiversity Forum abstract covered plant diversity, between-meadow diversity, payments, bees and butterflies after restoration."
+    },
+    {
+      "url": "https://doi.org/10.1111/rec.13259",
+      "relationship": "Wagner et al. investigated capture of species in green hay and subsequent establishment. This addresses donor-to-recipient transfer, a different endpoint from re-detection at a baseline recipient position."
+    },
+    {
+      "url": "https://doi.org/10.1111/avsc.70098",
+      "relationship": "A different Northern Switzerland restoration study evaluated long-term success of flower-rich mesic grasslands after 25 years."
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6953687/",
+      "relationship": "A separate hay-transfer study examined early vegetation trajectories under management on formerly arable land."
+    },
+    {
+      "url": "https://doi.org/10.1007/s10841-020-00282-8",
+      "relationship": "The related Swiss project quantified invertebrate transfer in green hay."
+    }
+  ],
+  "limits": "The local index had zero entries. Semantic Scholar returned HTTP 429 and Grokipedia HTTP 404. Separate public registry, upstream, source, archive and targeted searches supplemented the official checks. Priority is bounded by these sources.",
+  "claim_delta": "Uses the spatial identities of two permanent quadrats per meadow to estimate how the original-position re-detection advantage of baseline-localized taxa differs between randomized hay-transfer preparation packages four years later. Forgione et al. pooled quadrats for their published meadow-level endpoints."
+}

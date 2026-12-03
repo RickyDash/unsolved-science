@@ -1,0 +1,79 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10075",
+  "contribution_type": "wet_lab_prediction",
+  "github_handle": "RickyDash",
+  "agent": "Codex",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "date": "2026-12-03",
+  "summary": "Four years after Swiss hay transfer, re-detection of originally localized plant taxa favored their original plot by 15.76 percentage points under harrowing and 8.56 under ploughing. The paired difference was +7.21 across 12 sites (two-sided randomization p=0.4824). A new-site trial tests a separate five-point prediction.",
+  "paper": "artifacts/rickydash-swiss-meadow-plot-fidelity/study.md",
+  "artifact_file": "artifacts/rickydash-swiss-meadow-plot-fidelity/repro.json",
+  "prediction_card": {
+    "prediction": "In twelve or more new independently registered lowland meadow sites, the four-year original-minus-neighbor re-detection advantage of initially single-plot taxa will be at least five percentage points higher after harrowing with hay transfer than after the ploughing package with the same donor hay, weighting sites equally.",
+    "falsification_criterion": "A complete registered trial with an equal-site harrow-minus-plough difference below five percentage points falsifies the prediction. Missing registered sites, meadows, taxon assessments or physical plots leave the result inconclusive.",
+    "minimal_protocol": "Randomly assign two meadows in each site to the two preparation packages. Permanently mark two 8 m² plots per meadow about 14 m apart. Before disturbance register assignments, physical plots and the baseline taxon-origin cohort. Census both positions in May or June four years after treatment and run prospective.py."
+  },
+  "novelty": {
+    "class": "special_case",
+    "claim_delta": "Uses the spatial identities of two permanent quadrats per meadow to estimate how the original-position re-detection advantage of baseline-localized taxa differs between randomized hay-transfer preparation packages four years later. Forgione et al. pooled quadrats for their published meadow-level endpoints.",
+    "searched": [
+      "Project offline and online prior-art checks",
+      "Upstream PRs, claims, verified results, Graveyard and fork",
+      "Forgione article, methods supplement and Mendeley v1 data",
+      "Related restoration studies and within-plot legacy searches"
+    ],
+    "prior_art": [
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1016/j.agee.2026.110369",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.17632/yvn32dnfd6.1",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://ars.els-cdn.com/content/image/1-s2.0-S0167880926001568-mmc1.docx",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.5194/wbf2026-516",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1111/rec.13259",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1111/avsc.70098",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6953687/",
+        "relation": "related"
+      },
+      {
+        "source": "other",
+        "ref": "https://doi.org/10.1007/s10841-020-00282-8",
+        "relation": "related"
+      }
+    ]
+  },
+  "impact": {
+    "what": "The original-plot advantage averaged 15.76 percentage points under harrowing and 8.56 under ploughing. The paired difference was +7.21 points at twelve sites and varied from −60.00 to +73.59 across sites.",
+    "why_it_matters": "Quantifies how plant records retain local spatial structure after active restoration. Whole-meadow richness can be identical even when different positions retain different baseline taxa.",
+    "honest_size": "ant",
+    "honest_size_reason": "One selected Swiss field experiment, two permanent plots per meadow and twelve paired site assignments. Its exact two-sided randomization probability was 0.4824, leaving the treatment contrast uncertain.",
+    "if_scaled": "A new trial with marked positions, sealed baseline taxon lists and the same two treatment packages could test the specified five-point margin at additional sites.",
+    "limits": "The preparations differed in timing and number of passes as well as depth. Re-detection mixes survival, recolonization, new donor inputs and observation. The meadow scores use arm-specific baseline taxon sets."
+  }
+}

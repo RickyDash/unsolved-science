@@ -1,0 +1,243 @@
+{
+  "source_taxon_labels": 181,
+  "selected_sites": 12,
+  "meadows": 36,
+  "plot_label_reversals": [
+    {
+      "meadow": "HE_htp",
+      "year": 2021
+    },
+    {
+      "meadow": "HE_htp",
+      "year": 2023
+    }
+  ],
+  "panels": {
+    "four_year": {
+      "sites": 12,
+      "sites_omitted": [],
+      "equal_site_arm_score_pp": {
+        "Hay Transfer Harrow": 15.760651385651386,
+        "Hay Transfer Plough": 8.555102305102306,
+        "Control": 10.356691919191919
+      },
+      "taxon_fates": {
+        "Hay Transfer Harrow": {
+          "origin_only": 24,
+          "neighbor_only": 4,
+          "both": 36,
+          "neither": 41
+        },
+        "Hay Transfer Plough": {
+          "origin_only": 13,
+          "neighbor_only": 10,
+          "both": 41,
+          "neither": 58
+        },
+        "Control": {
+          "origin_only": 21,
+          "neighbor_only": 8,
+          "both": 36,
+          "neither": 39
+        }
+      },
+      "harrow_minus_plough_pp": 7.205549080549081,
+      "positive_sites": 7,
+      "negative_sites": 4,
+      "tied_sites": 1,
+      "leave_one_min_pp": 1.1703195794104886,
+      "leave_one_max_pp": 13.315144451508088,
+      "exact_extreme_assignments": 1976,
+      "assignments": 4096,
+      "two_sided_p": 0.482421875
+    },
+    "two_year": {
+      "sites": 12,
+      "sites_omitted": [],
+      "equal_site_arm_score_pp": {
+        "Hay Transfer Harrow": 17.64911014911015,
+        "Hay Transfer Plough": 8.756105006105006,
+        "Control": 13.143939393939394
+      },
+      "taxon_fates": {
+        "Hay Transfer Harrow": {
+          "origin_only": 21,
+          "neighbor_only": 7,
+          "both": 38,
+          "neither": 39
+        },
+        "Hay Transfer Plough": {
+          "origin_only": 21,
+          "neighbor_only": 10,
+          "both": 39,
+          "neither": 52
+        },
+        "Control": {
+          "origin_only": 27,
+          "neighbor_only": 9,
+          "both": 27,
+          "neither": 41
+        }
+      },
+      "harrow_minus_plough_pp": 8.893005143005142,
+      "positive_sites": 8,
+      "negative_sites": 3,
+      "tied_sites": 1,
+      "leave_one_min_pp": 6.67115712570258,
+      "leave_one_max_pp": 11.393707302798212,
+      "exact_extreme_assignments": 452,
+      "assignments": 4096,
+      "two_sided_p": 0.1103515625
+    },
+    "baseline_at_least_one_percent": {
+      "sites": 12,
+      "sites_omitted": [],
+      "equal_site_arm_score_pp": {
+        "Hay Transfer Harrow": 19.35185185185185,
+        "Hay Transfer Plough": 14.109848484848484,
+        "Control": 17.727272727272727
+      },
+      "taxon_fates": {
+        "Hay Transfer Harrow": {
+          "origin_only": 12,
+          "neighbor_only": 1,
+          "both": 18,
+          "neither": 23
+        },
+        "Hay Transfer Plough": {
+          "origin_only": 9,
+          "neighbor_only": 4,
+          "both": 28,
+          "neither": 34
+        },
+        "Control": {
+          "origin_only": 11,
+          "neighbor_only": 3,
+          "both": 21,
+          "neither": 17
+        }
+      },
+      "harrow_minus_plough_pp": 5.242003367003367,
+      "positive_sites": 5,
+      "negative_sites": 3,
+      "tied_sites": 4,
+      "leave_one_min_pp": -5.025252525252525,
+      "leave_one_max_pp": 14.809458218549128,
+      "exact_extreme_assignments": 2816,
+      "assignments": 4096,
+      "two_sided_p": 0.6875
+    },
+    "genus": {
+      "sites": 12,
+      "sites_omitted": [],
+      "equal_site_arm_score_pp": {
+        "Hay Transfer Harrow": 16.62037037037037,
+        "Hay Transfer Plough": 7.496693121693122,
+        "Control": 21.850649350649352
+      },
+      "taxon_fates": {
+        "Hay Transfer Harrow": {
+          "origin_only": 21,
+          "neighbor_only": 5,
+          "both": 33,
+          "neither": 22
+        },
+        "Hay Transfer Plough": {
+          "origin_only": 8,
+          "neighbor_only": 7,
+          "both": 42,
+          "neither": 33
+        },
+        "Control": {
+          "origin_only": 20,
+          "neighbor_only": 3,
+          "both": 27,
+          "neither": 14
+        }
+      },
+      "harrow_minus_plough_pp": 9.123677248677248,
+      "positive_sites": 6,
+      "negative_sites": 3,
+      "tied_sites": 3,
+      "leave_one_min_pp": 4.271284271284271,
+      "leave_one_max_pp": 14.498556998556998,
+      "exact_extreme_assignments": 1376,
+      "assignments": 4096,
+      "two_sided_p": 0.3359375
+    },
+    "numeric_plot_labels": {
+      "sites": 12,
+      "sites_omitted": [],
+      "equal_site_arm_score_pp": {
+        "Hay Transfer Harrow": 15.760651385651386,
+        "Hay Transfer Plough": 10.221768971768972,
+        "Control": 10.356691919191919
+      },
+      "taxon_fates": {
+        "Hay Transfer Harrow": {
+          "origin_only": 24,
+          "neighbor_only": 4,
+          "both": 36,
+          "neither": 41
+        },
+        "Hay Transfer Plough": {
+          "origin_only": 14,
+          "neighbor_only": 9,
+          "both": 41,
+          "neither": 58
+        },
+        "Control": {
+          "origin_only": 21,
+          "neighbor_only": 8,
+          "both": 36,
+          "neither": 39
+        }
+      },
+      "harrow_minus_plough_pp": 5.538882413882414,
+      "positive_sites": 7,
+      "negative_sites": 4,
+      "tied_sites": 1,
+      "leave_one_min_pp": -0.6478622387713296,
+      "leave_one_max_pp": 11.49696263332627,
+      "exact_extreme_assignments": 2328,
+      "assignments": 4096,
+      "two_sided_p": 0.568359375
+    },
+    "shared_baseline_taxa": {
+      "sites": 8,
+      "sites_omitted": [
+        "Belmont-Broye",
+        "La Brillaz",
+        "Pfaffnau",
+        "Puidoux"
+      ],
+      "equal_site_arm_score_pp": {
+        "Hay Transfer Harrow": 14.583333333333334,
+        "Hay Transfer Plough": -8.680555555555555
+      },
+      "taxon_fates": {
+        "Hay Transfer Harrow": {
+          "origin_only": 8,
+          "neighbor_only": 0,
+          "both": 7,
+          "neither": 6
+        },
+        "Hay Transfer Plough": {
+          "origin_only": 0,
+          "neighbor_only": 5,
+          "both": 7,
+          "neither": 9
+        }
+      },
+      "harrow_minus_plough_pp": 23.26388888888889,
+      "positive_sites": 2,
+      "negative_sites": 0,
+      "tied_sites": 6,
+      "leave_one_min_pp": 10.714285714285714,
+      "leave_one_max_pp": 26.58730158730159,
+      "exact_extreme_assignments": 128,
+      "assignments": 256,
+      "two_sided_p": 0.5
+    }
+  }
+}

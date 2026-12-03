@@ -1,0 +1,44 @@
+{
+  "dataset": {
+    "name": "TableA.1.xlsx",
+    "url": "https://data.mendeley.com/public-files/datasets/yvn32dnfd6/files/fd92ecd7-0f58-45b0-aae0-6df7eae49844/file_viewed",
+    "version": "Mendeley Data yvn32dnfd6 v1, 2026-03-20",
+    "sha256": "5d7e7fc014a57686694d96f0a2b81bf689f09c7353e23238edce182faa80f412",
+    "license": "CC BY 4.0"
+  },
+  "authors": [
+    "Laura Forgione",
+    "Daniel Slodowicz",
+    "Miro Bergauer",
+    "Richard Arthur Dupont",
+    "Raphaël Arlettaz",
+    "Jean-Yves Humbert"
+  ],
+  "title": "Restoring plant diversity in lowland grasslands: efficacy of different seed addition and soil preparation methods (dataset)",
+  "doi": "https://doi.org/10.17632/yvn32dnfd6.1",
+  "public_file_id": "fd92ecd7-0f58-45b0-aae0-6df7eae49844",
+  "content_id": "71e8e822-a91e-4e94-9015-ffae6d8309f8",
+  "bytes": 230173,
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "publisher_file_list": "https://data.mendeley.com/public-api/datasets/yvn32dnfd6/files?folder_id=root&version=1",
+  "second_source": {
+    "official_bulk_archive": "https://data.mendeley.com/public-api/zip/yvn32dnfd6/download/1",
+    "extracted_workbook_sha256": "5d7e7fc014a57686694d96f0a2b81bf689f09c7353e23238edce182faa80f412"
+  },
+  "source_handling": "Unmodified workbook included with attribution. Analysis uses repeated recipient quadrat records, exact physical coordinates, source taxon labels and cover percentages. Other released arms are outside the primary contrast.",
+  "paper": {
+    "doi": "https://doi.org/10.1016/j.agee.2026.110369",
+    "institutional_pdf": "https://www.cb.iee.unibe.ch/unibe/portal/fak_naturwis/d_dbio/b_ioekev/abt_cb/content/e58879/e337551/e1778300/e1797446/Forgione_AgrEcosysEnv2026_eng.pdf",
+    "sha256": "1fdec1e571dd4404b3f24bc7a0f4b1cb0314f5f7430427adac8b12508318ca8d"
+  },
+  "supplement": {
+    "url": "https://ars.els-cdn.com/content/image/1-s2.0-S0167880926001568-mmc1.docx",
+    "sha256": "528fdfd465d7afdb2cc907838b10779d246908aa4b45e0b801189924286cc6eb",
+    "role": "Design, treatment packages, seed mix and scope of published analyses."
+  },
+  "registration": {
+    "url": "https://github.com/RickyDash/unsolved-science/blob/af9656f087d911cf0e960f077fa7604ac5bc2ca1/research-handoff/checks/swiss-meadow-plot-fidelity-plan.md",
+    "commit": "af9656f087d911cf0e960f077fa7604ac5bc2ca1",
+    "sha256": "c3c07f7cd932f901832ccae4f5069eb77969cc16bf441a45ba56264b25320f9e"
+  }
+}

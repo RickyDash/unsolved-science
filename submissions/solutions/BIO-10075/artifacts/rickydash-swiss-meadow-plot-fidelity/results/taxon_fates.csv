@@ -1,0 +1,1452 @@
+panel,site,meadow,arm,taxon,origin_x,origin_y,baseline_cover,origin_present,neighbor_present,fate
+four_year,Aarberg,AA_hth,Hay Transfer Harrow,Leucanthemum vulgare aggr.,2589978,1210970,1,1,1,both
+four_year,Aarberg,AA_hth,Hay Transfer Harrow,Lolium multiflorum,2589964,1210970,0.5,1,1,both
+four_year,Aarberg,AA_hth,Hay Transfer Harrow,Lolium perenne,2589978,1210970,1,1,1,both
+four_year,Aarberg,AA_hth,Hay Transfer Harrow,Myosotis arvensis,2589964,1210970,0.5,0,1,neighbor_only
+four_year,Aarberg,AA_hth,Hay Transfer Harrow,Poa trivialis,2589978,1210970,0.5,1,1,both
+four_year,Aarberg,AA_hth,Hay Transfer Harrow,Rumex acetosa,2589964,1210970,0.5,1,1,both
+four_year,Aarberg,AA_hth,Hay Transfer Harrow,Veronica arvensis,2589964,1210970,0.5,1,1,both
+four_year,Aarberg,AA_hth,Hay Transfer Harrow,Veronica chamaedrys,2589964,1210970,0.5,1,1,both
+four_year,Aarberg,AA_htp,Hay Transfer Plough,Anthoxanthum odoratum aggr.,2592212,1211182,10,1,1,both
+four_year,Aarberg,AA_htp,Hay Transfer Plough,Cynosurus cristatus,2592226,1211182,25,1,0,origin_only
+four_year,Aarberg,AA_htp,Hay Transfer Plough,Dactylis glomerata,2592212,1211182,1,1,1,both
+four_year,Aarberg,AA_htp,Hay Transfer Plough,Festuca pratensis,2592226,1211182,1,0,0,neither
+four_year,Aarberg,AA_htp,Hay Transfer Plough,Festuca rubra aggr.,2592226,1211182,0.5,1,1,both
+four_year,Aarberg,AA_htp,Hay Transfer Plough,Leontodon hispidus,2592226,1211182,0.5,0,0,neither
+four_year,Aarberg,AA_htp,Hay Transfer Plough,Lotus corniculatus,2592226,1211182,0.5,0,1,neighbor_only
+four_year,Aarberg,AA_htp,Hay Transfer Plough,Plantago lanceolata,2592226,1211182,1,1,1,both
+four_year,Aarberg,AA_htp,Hay Transfer Plough,Poa pratensis aggr.,2592212,1211182,1,1,1,both
+four_year,Aarberg,AA_htp,Hay Transfer Plough,Poa trivialis,2592212,1211182,1,0,0,neither
+four_year,Aarberg,AA_htp,Hay Transfer Plough,Taraxacum spp.,2592226,1211182,0.5,0,0,neither
+four_year,Aarberg,AA_htp,Hay Transfer Plough,Trifolium dubium,2592226,1211182,0.5,1,1,both
+four_year,Aarberg,AA_htp,Hay Transfer Plough,Veronica chamaedrys,2592226,1211182,0.5,1,1,both
+four_year,Aarberg,AA_c,Control,Daucus carota,2590413,1211629,0.5,1,1,both
+four_year,Aarberg,AA_c,Control,Vicia sepium,2590413,1211629,0.5,1,1,both
+four_year,Belmont-Broye,BB_hth,Hay Transfer Harrow,Anthoxanthum odoratum aggr.,2570652,1191637,10,1,1,both
+four_year,Belmont-Broye,BB_hth,Hay Transfer Harrow,Bromus hordeaceus,2570652,1191637,0.5,1,0,origin_only
+four_year,Belmont-Broye,BB_hth,Hay Transfer Harrow,Cardamine pratensis,2570652,1191637,0.1,0,0,neither
+four_year,Belmont-Broye,BB_hth,Hay Transfer Harrow,Galium mollugo aggr.,2570652,1191651,0.5,1,1,both
+four_year,Belmont-Broye,BB_hth,Hay Transfer Harrow,Leucanthemum vulgare aggr.,2570652,1191651,1,1,0,origin_only
+four_year,Belmont-Broye,BB_hth,Hay Transfer Harrow,Plantago lanceolata,2570652,1191637,1,1,1,both
+four_year,Belmont-Broye,BB_hth,Hay Transfer Harrow,Rhinanthus minor,2570652,1191651,0.5,1,0,origin_only
+four_year,Belmont-Broye,BB_hth,Hay Transfer Harrow,Trifolium pratense,2570652,1191651,1,1,0,origin_only
+four_year,Belmont-Broye,BB_hth,Hay Transfer Harrow,Trisetum flavescens,2570652,1191651,20,1,1,both
+four_year,Belmont-Broye,BB_hth,Hay Transfer Harrow,Veronica filiformis,2570652,1191637,0.5,0,0,neither
+four_year,Belmont-Broye,BB_htp,Hay Transfer Plough,Calystegia sepium,2567856,1191036,1,0,0,neither
+four_year,Belmont-Broye,BB_htp,Hay Transfer Plough,Crepis biennis,2567870,1191036,1,1,0,origin_only
+four_year,Belmont-Broye,BB_htp,Hay Transfer Plough,Dactylis glomerata,2567870,1191036,5,1,1,both
+four_year,Belmont-Broye,BB_htp,Hay Transfer Plough,Daucus carota,2567856,1191036,3,0,0,neither
+four_year,Belmont-Broye,BB_htp,Hay Transfer Plough,Glechoma hederacea,2567856,1191036,3,0,0,neither
+four_year,Belmont-Broye,BB_htp,Hay Transfer Plough,Medicago lupulina,2567856,1191036,2,1,0,origin_only
+four_year,Belmont-Broye,BB_htp,Hay Transfer Plough,Ranunculus acris,2567870,1191036,0.5,1,1,both
+four_year,Belmont-Broye,BB_c,Control,Dactylis glomerata,2568413,1189958,5,1,1,both
+four_year,Belmont-Broye,BB_c,Control,Galium mollugo aggr.,2568413,1189958,0.1,1,0,origin_only
+four_year,Belmont-Broye,BB_c,Control,Taraxacum spp.,2568413,1189972,0.5,0,0,neither
+four_year,Belmont-Broye,BB_c,Control,Trisetum flavescens,2568413,1189958,1,0,0,neither
+four_year,Belmont-Broye,BB_c,Control,Veronica arvensis,2568413,1189958,0.5,0,0,neither
+four_year,Belmont-Broye,BB_c,Control,Veronica serpyllifolia,2568413,1189972,0.5,0,1,neighbor_only
+four_year,Deitingen,DE_hth,Hay Transfer Harrow,Ajuga reptans,2613991,1230379,0.5,1,1,both
+four_year,Deitingen,DE_hth,Hay Transfer Harrow,Bromus hordeaceus,2613991,1230365,1,0,0,neither
+four_year,Deitingen,DE_hth,Hay Transfer Harrow,Cardamine pratensis,2613991,1230379,0.5,1,0,origin_only
+four_year,Deitingen,DE_hth,Hay Transfer Harrow,Centaurea jacea,2613991,1230379,1,1,0,origin_only
+four_year,Deitingen,DE_hth,Hay Transfer Harrow,Heracleum sphondylium,2613991,1230365,1,1,1,both
+four_year,Deitingen,DE_hth,Hay Transfer Harrow,Poa pratensis aggr.,2613991,1230365,1,1,0,origin_only
+four_year,Deitingen,DE_hth,Hay Transfer Harrow,Poa trivialis,2613991,1230379,1,1,1,both
+four_year,Deitingen,DE_hth,Hay Transfer Harrow,Prunella vulgaris,2613991,1230365,0.5,1,1,both
+four_year,Deitingen,DE_hth,Hay Transfer Harrow,Taraxacum spp.,2613991,1230365,1,0,0,neither
+four_year,Deitingen,DE_hth,Hay Transfer Harrow,Trisetum flavescens,2613991,1230365,1,1,1,both
+four_year,Deitingen,DE_hth,Hay Transfer Harrow,Vicia sativa,2613991,1230379,1,0,0,neither
+four_year,Deitingen,DE_hth,Hay Transfer Harrow,Vicia sepium,2613991,1230365,3,1,1,both
+four_year,Deitingen,DE_htp,Hay Transfer Plough,Achillea millefolium,2612664,1229821,4,0,0,neither
+four_year,Deitingen,DE_htp,Hay Transfer Plough,Achillea millefolium aggr.,2612664,1229821,4,0,0,neither
+four_year,Deitingen,DE_htp,Hay Transfer Plough,Bromus hordeaceus,2612664,1229821,1,0,0,neither
+four_year,Deitingen,DE_htp,Hay Transfer Plough,Cerastium fontanum,2612664,1229835,0.5,0,0,neither
+four_year,Deitingen,DE_htp,Hay Transfer Plough,Festuca rubra aggr.,2612664,1229821,1,0,1,neighbor_only
+four_year,Deitingen,DE_htp,Hay Transfer Plough,Leucanthemum vulgare aggr.,2612664,1229821,0.5,0,1,neighbor_only
+four_year,Deitingen,DE_htp,Hay Transfer Plough,Phleum pratense aggr.,2612664,1229821,2,0,0,neither
+four_year,Deitingen,DE_htp,Hay Transfer Plough,Rhinanthus alectorolophus,2612664,1229835,0.5,0,0,neither
+four_year,Deitingen,DE_htp,Hay Transfer Plough,Rumex acetosa,2612664,1229835,1,1,0,origin_only
+four_year,Deitingen,DE_htp,Hay Transfer Plough,Rumex obtusifolius,2612664,1229821,0.5,1,0,origin_only
+four_year,Deitingen,DE_htp,Hay Transfer Plough,Trisetum flavescens,2612664,1229835,5,1,1,both
+four_year,Deitingen,DE_htp,Hay Transfer Plough,Veronica arvensis,2612664,1229821,0.5,0,0,neither
+four_year,Deitingen,DE_htp,Hay Transfer Plough,Veronica chamaedrys,2612664,1229835,2,1,0,origin_only
+four_year,Deitingen,DE_htp,Hay Transfer Plough,Veronica serpyllifolia,2612664,1229821,0.5,1,1,both
+four_year,Deitingen,DE_c,Control,Arrhenatherum elatius,2616650,1229747,34,1,1,both
+four_year,Deitingen,DE_c,Control,Cynosurus cristatus,2616636,1229747,0.5,1,0,origin_only
+four_year,Deitingen,DE_c,Control,Festuca pratensis,2616650,1229747,1,1,1,both
+four_year,Deitingen,DE_c,Control,Festuca rubra aggr.,2616636,1229747,7,0,1,neighbor_only
+four_year,Deitingen,DE_c,Control,Lolium perenne,2616650,1229747,1,1,0,origin_only
+four_year,Deitingen,DE_c,Control,Luzula campestris,2616636,1229747,1,0,0,neither
+four_year,Deitingen,DE_c,Control,Poa pratensis aggr.,2616650,1229747,1,0,0,neither
+four_year,Deitingen,DE_c,Control,Poa trivialis,2616636,1229747,0.5,0,0,neither
+four_year,Deitingen,DE_c,Control,Trifolium dubium,2616650,1229747,0.5,1,1,both
+four_year,Deitingen,DE_c,Control,Trifolium repens,2616636,1229747,1,1,1,both
+four_year,Deitingen,DE_c,Control,Trisetum flavescens,2616650,1229747,1,0,0,neither
+four_year,Duedingen,DU_hth,Hay Transfer Harrow,Alopecurus pratensis,2581096,1187300,2,0,1,neighbor_only
+four_year,Duedingen,DU_hth,Hay Transfer Harrow,Crepis biennis,2581096,1187286,0.5,1,1,both
+four_year,Duedingen,DU_hth,Hay Transfer Harrow,Festuca rubra aggr.,2581096,1187286,4,0,0,neither
+four_year,Duedingen,DU_hth,Hay Transfer Harrow,Leucanthemum vulgare aggr.,2581096,1187300,2,1,1,both
+four_year,Duedingen,DU_hth,Hay Transfer Harrow,Poa trivialis,2581096,1187286,1,1,0,origin_only
+four_year,Duedingen,DU_hth,Hay Transfer Harrow,Trifolium repens,2581096,1187300,1,0,0,neither
+four_year,Duedingen,DU_hth,Hay Transfer Harrow,Vicia sativa,2581096,1187286,1,0,0,neither
+four_year,Duedingen,DU_htp,Hay Transfer Plough,Cynosurus cristatus,2579843,1186564,8,0,0,neither
+four_year,Duedingen,DU_htp,Hay Transfer Plough,Dactylis glomerata,2579843,1186578,3,1,1,both
+four_year,Duedingen,DU_htp,Hay Transfer Plough,Galium mollugo aggr.,2579843,1186564,1,1,1,both
+four_year,Duedingen,DU_htp,Hay Transfer Plough,Glechoma hederacea,2579843,1186578,4,1,0,origin_only
+four_year,Duedingen,DU_htp,Hay Transfer Plough,Trifolium repens,2579843,1186578,1,0,0,neither
+four_year,Duedingen,DU_htp,Hay Transfer Plough,Trisetum flavescens,2579843,1186578,12,1,1,both
+four_year,Duedingen,DU_htp,Hay Transfer Plough,Veronica arvensis,2579843,1186564,1,0,0,neither
+four_year,Duedingen,DU_htp,Hay Transfer Plough,Veronica chamaedrys,2579843,1186564,1,1,0,origin_only
+four_year,Duedingen,DU_c,Control,Achillea millefolium,2579302,1187213,0.1,0,0,neither
+four_year,Duedingen,DU_c,Control,Achillea millefolium aggr.,2579302,1187213,0.1,1,0,origin_only
+four_year,Duedingen,DU_c,Control,Alopecurus pratensis,2579302,1187213,2,1,0,origin_only
+four_year,Duedingen,DU_c,Control,Anthoxanthum odoratum aggr.,2579302,1187213,1,1,0,origin_only
+four_year,Duedingen,DU_c,Control,Bromus sterilis,2579302,1187213,0.1,0,0,neither
+four_year,Duedingen,DU_c,Control,Capsella bursa-pastoris,2579302,1187213,0.5,1,0,origin_only
+four_year,Duedingen,DU_c,Control,Cerastium fontanum,2579316,1187213,0.1,1,1,both
+four_year,Duedingen,DU_c,Control,Crepis biennis,2579316,1187213,0.5,0,0,neither
+four_year,Duedingen,DU_c,Control,Festuca pratensis,2579316,1187213,3,0,0,neither
+four_year,Duedingen,DU_c,Control,Galium mollugo aggr.,2579316,1187213,2,1,0,origin_only
+four_year,Duedingen,DU_c,Control,Geranium pyrenaicum,2579302,1187213,0.5,0,0,neither
+four_year,Duedingen,DU_c,Control,Medicago sativa,2579302,1187213,1,1,0,origin_only
+four_year,Duedingen,DU_c,Control,Poa trivialis,2579302,1187213,5,0,0,neither
+four_year,Duedingen,DU_c,Control,Stellaria media,2579302,1187213,0.5,0,0,neither
+four_year,Duedingen,DU_c,Control,Stellaria media aggr.,2579302,1187213,0.5,0,0,neither
+four_year,Hessigkofen,HE_hth,Hay Transfer Harrow,Alopecurus pratensis,2601705,1218873,1,0,0,neither
+four_year,Hessigkofen,HE_hth,Hay Transfer Harrow,Cardamine pratensis,2601705,1218873,0.5,0,0,neither
+four_year,Hessigkofen,HE_hth,Hay Transfer Harrow,Cynosurus cristatus,2601691,1218873,3,0,0,neither
+four_year,Hessigkofen,HE_hth,Hay Transfer Harrow,Dactylis glomerata,2601691,1218873,1,1,1,both
+four_year,Hessigkofen,HE_hth,Hay Transfer Harrow,Festuca rubra aggr.,2601705,1218873,10,0,0,neither
+four_year,Hessigkofen,HE_hth,Hay Transfer Harrow,Helictotrichon pubescens,2601691,1218873,2,1,1,both
+four_year,Hessigkofen,HE_hth,Hay Transfer Harrow,Leucanthemum vulgare aggr.,2601691,1218873,1,1,0,origin_only
+four_year,Hessigkofen,HE_hth,Hay Transfer Harrow,Lolium perenne,2601691,1218873,1,1,0,origin_only
+four_year,Hessigkofen,HE_hth,Hay Transfer Harrow,Poa pratensis aggr.,2601705,1218873,1,0,0,neither
+four_year,Hessigkofen,HE_hth,Hay Transfer Harrow,Poa trivialis,2601691,1218873,1,1,1,both
+four_year,Hessigkofen,HE_hth,Hay Transfer Harrow,Prunella vulgaris,2601705,1218873,0.5,1,0,origin_only
+four_year,Hessigkofen,HE_hth,Hay Transfer Harrow,Trifolium medium,2601691,1218873,1,0,0,neither
+four_year,Hessigkofen,HE_hth,Hay Transfer Harrow,Veronica serpyllifolia,2601691,1218873,0.5,1,0,origin_only
+four_year,Hessigkofen,HE_htp,Hay Transfer Plough,Achillea millefolium,2602342,1218887,0.5,0,0,neither
+four_year,Hessigkofen,HE_htp,Hay Transfer Plough,Achillea millefolium aggr.,2602342,1218887,0.5,1,1,both
+four_year,Hessigkofen,HE_htp,Hay Transfer Plough,Dactylis glomerata,2602342,1218887,4,1,1,both
+four_year,Hessigkofen,HE_htp,Hay Transfer Plough,Galium mollugo aggr.,2602351,1218896,1,1,1,both
+four_year,Hessigkofen,HE_htp,Hay Transfer Plough,Helictotrichon pubescens,2602351,1218896,3,1,1,both
+four_year,Hessigkofen,HE_htp,Hay Transfer Plough,Heracleum sphondylium,2602351,1218896,1,0,0,neither
+four_year,Hessigkofen,HE_htp,Hay Transfer Plough,Knautia dipsacifolia,2602342,1218887,1,0,0,neither
+four_year,Hessigkofen,HE_htp,Hay Transfer Plough,Lolium perenne,2602351,1218896,1,1,1,both
+four_year,Hessigkofen,HE_htp,Hay Transfer Plough,Ranunculus repens,2602342,1218887,2,0,0,neither
+four_year,Hessigkofen,HE_htp,Hay Transfer Plough,Veronica serpyllifolia,2602351,1218896,0.1,0,1,neighbor_only
+four_year,Hessigkofen,HE_c,Control,Anthriscus sylvestris,2600411,1221483,0.5,0,0,neither
+four_year,Hessigkofen,HE_c,Control,Bromus hordeaceus,2600411,1221483,0.5,1,1,both
+four_year,Hessigkofen,HE_c,Control,Cardamine pratensis,2600425,1221483,0.1,1,0,origin_only
+four_year,Hessigkofen,HE_c,Control,Glechoma hederacea,2600425,1221483,0.5,1,1,both
+four_year,Hessigkofen,HE_c,Control,Lolium multiflorum,2600425,1221483,1,0,0,neither
+four_year,Hessigkofen,HE_c,Control,Lysimachia nummularia,2600411,1221483,0.5,0,0,neither
+four_year,Hessigkofen,HE_c,Control,Prunella vulgaris,2600425,1221483,2,1,0,origin_only
+four_year,Hessigkofen,HE_c,Control,Veronica arvensis,2600425,1221483,0.5,0,0,neither
+four_year,Hessigkofen,HE_c,Control,Veronica chamaedrys,2600411,1221483,0.5,1,1,both
+four_year,Hessigkofen,HE_c,Control,Veronica filiformis,2600425,1221483,0.5,0,0,neither
+four_year,Hessigkofen,HE_c,Control,Vicia sativa,2600425,1221483,0.5,0,0,neither
+four_year,Kirchberg,KI_hth,Hay Transfer Harrow,Ajuga reptans,2612418,1215102,0.5,0,1,neighbor_only
+four_year,Kirchberg,KI_hth,Hay Transfer Harrow,Alopecurus pratensis,2612418,1215088,3,0,0,neither
+four_year,Kirchberg,KI_hth,Hay Transfer Harrow,Arrhenatherum elatius,2612418,1215102,15,1,1,both
+four_year,Kirchberg,KI_hth,Hay Transfer Harrow,Cardamine pratensis,2612418,1215102,0.5,0,0,neither
+four_year,Kirchberg,KI_hth,Hay Transfer Harrow,Centaurea jacea,2612418,1215088,1,0,0,neither
+four_year,Kirchberg,KI_hth,Hay Transfer Harrow,Dactylis glomerata,2612418,1215088,4,0,0,neither
+four_year,Kirchberg,KI_hth,Hay Transfer Harrow,Glechoma hederacea,2612418,1215102,0.5,1,0,origin_only
+four_year,Kirchberg,KI_hth,Hay Transfer Harrow,Leucanthemum vulgare aggr.,2612418,1215088,0.1,1,1,both
+four_year,Kirchberg,KI_hth,Hay Transfer Harrow,Lolium multiflorum,2612418,1215088,5,1,1,both
+four_year,Kirchberg,KI_hth,Hay Transfer Harrow,Lolium perenne,2612418,1215102,0.5,0,0,neither
+four_year,Kirchberg,KI_hth,Hay Transfer Harrow,Poa trivialis,2612418,1215088,0.5,1,1,both
+four_year,Kirchberg,KI_hth,Hay Transfer Harrow,Taraxacum spp.,2612418,1215088,2,0,0,neither
+four_year,Kirchberg,KI_hth,Hay Transfer Harrow,Trifolium repens,2612418,1215088,2,0,0,neither
+four_year,Kirchberg,KI_htp,Hay Transfer Plough,Cerastium fontanum,2613678,1215759,0.1,1,1,both
+four_year,Kirchberg,KI_htp,Hay Transfer Plough,Convolvulus arvensis,2613678,1215745,1,0,0,neither
+four_year,Kirchberg,KI_htp,Hay Transfer Plough,Lolium perenne,2613678,1215759,0.1,0,0,neither
+four_year,Kirchberg,KI_htp,Hay Transfer Plough,Myosotis arvensis,2613678,1215759,0.2,0,0,neither
+four_year,Kirchberg,KI_htp,Hay Transfer Plough,Trisetum flavescens,2613678,1215745,10,0,0,neither
+four_year,Kirchberg,KI_c,Control,Bromus hordeaceus,2613310,1214928,0.5,0,1,neighbor_only
+four_year,Kirchberg,KI_c,Control,Cerastium fontanum,2613310,1214928,0.5,1,1,both
+four_year,Kirchberg,KI_c,Control,Dactylis glomerata,2613310,1214928,25,1,1,both
+four_year,Kirchberg,KI_c,Control,Festuca pratensis,2613324,1214928,0.3,0,0,neither
+four_year,Kirchberg,KI_c,Control,Poa trivialis,2613310,1214928,1,0,0,neither
+four_year,Kirchberg,KI_c,Control,Prunella vulgaris,2613324,1214928,1,1,1,both
+four_year,La Brillaz,LB_hth,Hay Transfer Harrow,Alchemilla xanthochlora aggr.,2568279,1180541,1,0,0,neither
+four_year,La Brillaz,LB_hth,Hay Transfer Harrow,Alopecurus pratensis,2568293,1180541,0.5,1,0,origin_only
+four_year,La Brillaz,LB_hth,Hay Transfer Harrow,Bellis perennis,2568293,1180541,1,0,0,neither
+four_year,La Brillaz,LB_hth,Hay Transfer Harrow,Crepis biennis,2568293,1180541,1,1,1,both
+four_year,La Brillaz,LB_hth,Hay Transfer Harrow,Cynosurus cristatus,2568293,1180541,3,1,0,origin_only
+four_year,La Brillaz,LB_hth,Hay Transfer Harrow,Helictotrichon pubescens,2568293,1180541,1,0,0,neither
+four_year,La Brillaz,LB_hth,Hay Transfer Harrow,Lolium perenne,2568293,1180541,0.5,1,1,both
+four_year,La Brillaz,LB_hth,Hay Transfer Harrow,Poa pratensis aggr.,2568279,1180541,1,0,0,neither
+four_year,La Brillaz,LB_hth,Hay Transfer Harrow,Veronica arvensis,2568279,1180541,0.5,0,0,neither
+four_year,La Brillaz,LB_htp,Hay Transfer Plough,Ajuga reptans,2567638,1179611,2,1,0,origin_only
+four_year,La Brillaz,LB_htp,Hay Transfer Plough,Festuca arundinacea,2567638,1179611,1,1,1,both
+four_year,La Brillaz,LB_htp,Hay Transfer Plough,Festuca pratensis,2567638,1179611,1,1,1,both
+four_year,La Brillaz,LB_htp,Hay Transfer Plough,Taraxacum spp.,2567652,1179611,2,0,0,neither
+four_year,La Brillaz,LB_htp,Hay Transfer Plough,Trisetum flavescens,2567638,1179611,3,1,1,both
+four_year,La Brillaz,LB_htp,Hay Transfer Plough,Veronica chamaedrys,2567638,1179611,1,1,1,both
+four_year,La Brillaz,LB_c,Control,Bellis perennis,2566607,1180710,1,0,0,neither
+four_year,La Brillaz,LB_c,Control,Galium mollugo aggr.,2566607,1180724,0.5,0,0,neither
+four_year,La Brillaz,LB_c,Control,Poa pratensis aggr.,2566607,1180710,2,1,0,origin_only
+four_year,La Brillaz,LB_c,Control,Prunella vulgaris,2566607,1180724,0.5,1,0,origin_only
+four_year,La Brillaz,LB_c,Control,Tragopogon pratensis,2566607,1180724,2,1,1,both
+four_year,La Brillaz,LB_c,Control,Veronica chamaedrys,2566607,1180724,3,1,1,both
+four_year,Muehleberg,MU_hth,Hay Transfer Harrow,Ajuga reptans,2584490,1197625,0.5,0,0,neither
+four_year,Muehleberg,MU_hth,Hay Transfer Harrow,Bellis perennis,2584490,1197625,0.5,0,0,neither
+four_year,Muehleberg,MU_hth,Hay Transfer Harrow,Festuca rubra aggr.,2584476,1197625,0.5,0,0,neither
+four_year,Muehleberg,MU_hth,Hay Transfer Harrow,Lolium perenne,2584490,1197625,0.5,0,1,neighbor_only
+four_year,Muehleberg,MU_hth,Hay Transfer Harrow,Medicago sativa,2584490,1197625,2,0,0,neither
+four_year,Muehleberg,MU_hth,Hay Transfer Harrow,Potentilla reptans,2584490,1197625,0.5,0,0,neither
+four_year,Muehleberg,MU_hth,Hay Transfer Harrow,Prunella vulgaris,2584476,1197625,0.5,1,0,origin_only
+four_year,Muehleberg,MU_hth,Hay Transfer Harrow,Ranunculus repens,2584490,1197625,0.5,1,0,origin_only
+four_year,Muehleberg,MU_hth,Hay Transfer Harrow,Taraxacum spp.,2584476,1197625,0.5,0,0,neither
+four_year,Muehleberg,MU_hth,Hay Transfer Harrow,Veronica arvensis,2584476,1197625,0.5,0,0,neither
+four_year,Muehleberg,MU_hth,Hay Transfer Harrow,Veronica serpyllifolia,2584476,1197625,0.5,1,1,both
+four_year,Muehleberg,MU_htp,Hay Transfer Plough,Anthoxanthum odoratum aggr.,2588459,1200847,2,1,1,both
+four_year,Muehleberg,MU_htp,Hay Transfer Plough,Arrhenatherum elatius,2588459,1200847,61,0,0,neither
+four_year,Muehleberg,MU_htp,Hay Transfer Plough,Cerastium fontanum,2588459,1200847,0.5,1,1,both
+four_year,Muehleberg,MU_htp,Hay Transfer Plough,Lolium multiflorum,2588473,1200847,2,0,0,neither
+four_year,Muehleberg,MU_htp,Hay Transfer Plough,Myosotis arvensis,2588459,1200847,0.5,0,0,neither
+four_year,Muehleberg,MU_htp,Hay Transfer Plough,Poa pratensis aggr.,2588459,1200847,1,0,0,neither
+four_year,Muehleberg,MU_htp,Hay Transfer Plough,Ranunculus acris,2588459,1200847,0.5,1,1,both
+four_year,Muehleberg,MU_htp,Hay Transfer Plough,Trifolium dubium,2588459,1200847,0.5,0,1,neighbor_only
+four_year,Muehleberg,MU_htp,Hay Transfer Plough,Trifolium pratense,2588459,1200847,1,1,1,both
+four_year,Muehleberg,MU_htp,Hay Transfer Plough,Trifolium repens,2588459,1200847,1,0,0,neither
+four_year,Muehleberg,MU_htp,Hay Transfer Plough,Trisetum flavescens,2588459,1200847,4,0,0,neither
+four_year,Muehleberg,MU_htp,Hay Transfer Plough,Veronica arvensis,2588459,1200847,0.5,0,0,neither
+four_year,Muehleberg,MU_htp,Hay Transfer Plough,Vicia sepium,2588473,1200847,0.5,0,0,neither
+four_year,Muehleberg,MU_c,Control,Alopecurus pratensis,2586915,1198968,25,1,1,both
+four_year,Muehleberg,MU_c,Control,Crepis biennis,2586915,1198954,1,1,1,both
+four_year,Muehleberg,MU_c,Control,Leucanthemum vulgare aggr.,2586915,1198954,1,1,1,both
+four_year,Muehleberg,MU_c,Control,Poa trivialis,2586915,1198968,0.5,0,1,neighbor_only
+four_year,Muehleberg,MU_c,Control,Prunella vulgaris,2586915,1198954,1,0,0,neither
+four_year,Muehleberg,MU_c,Control,Ranunculus repens,2586915,1198954,2,0,0,neither
+four_year,Muehleberg,MU_c,Control,Veronica arvensis,2586915,1198954,0.3,0,0,neither
+four_year,Muehleberg,MU_c,Control,Veronica serpyllifolia,2586915,1198954,0.5,1,1,both
+four_year,Nyon,NY_hth,Hay Transfer Harrow,Centaurea jacea,2503621,1137152,0.5,1,1,both
+four_year,Nyon,NY_hth,Hay Transfer Harrow,Cerastium fontanum,2503621,1137152,0.5,0,0,neither
+four_year,Nyon,NY_hth,Hay Transfer Harrow,Daucus carota,2503621,1137152,1,1,0,origin_only
+four_year,Nyon,NY_hth,Hay Transfer Harrow,Holcus lanatus,2503607,1137152,0.5,1,0,origin_only
+four_year,Nyon,NY_hth,Hay Transfer Harrow,Lotus corniculatus,2503607,1137152,0.1,1,0,origin_only
+four_year,Nyon,NY_hth,Hay Transfer Harrow,Myosotis arvensis,2503607,1137152,0.1,1,1,both
+four_year,Nyon,NY_hth,Hay Transfer Harrow,Poa pratensis aggr.,2503607,1137152,1,1,0,origin_only
+four_year,Nyon,NY_hth,Hay Transfer Harrow,Prunella vulgaris,2503621,1137152,0.5,1,0,origin_only
+four_year,Nyon,NY_hth,Hay Transfer Harrow,Ranunculus acris,2503607,1137152,1,1,0,origin_only
+four_year,Nyon,NY_hth,Hay Transfer Harrow,Trifolium pratense,2503621,1137152,0.5,1,1,both
+four_year,Nyon,NY_hth,Hay Transfer Harrow,Veronica arvensis,2503621,1137152,0.5,1,1,both
+four_year,Nyon,NY_htp,Hay Transfer Plough,Anthoxanthum odoratum aggr.,2503437,1136105,1,1,1,both
+four_year,Nyon,NY_htp,Hay Transfer Plough,Bromus hordeaceus,2503437,1136105,0.5,0,0,neither
+four_year,Nyon,NY_htp,Hay Transfer Plough,Cerastium fontanum,2503437,1136105,0.5,0,1,neighbor_only
+four_year,Nyon,NY_htp,Hay Transfer Plough,Daucus carota,2503437,1136105,0.5,0,0,neither
+four_year,Nyon,NY_htp,Hay Transfer Plough,Erigeron annuus,2503437,1136105,1,1,1,both
+four_year,Nyon,NY_htp,Hay Transfer Plough,Festuca pratensis,2503437,1136105,0.5,1,1,both
+four_year,Nyon,NY_htp,Hay Transfer Plough,Festuca rubra aggr.,2503437,1136105,0.5,0,0,neither
+four_year,Nyon,NY_htp,Hay Transfer Plough,Holcus lanatus,2503437,1136105,10,1,1,both
+four_year,Nyon,NY_htp,Hay Transfer Plough,Lolium multiflorum,2503423,1136105,1,0,0,neither
+four_year,Nyon,NY_htp,Hay Transfer Plough,Lotus corniculatus,2503437,1136105,2,0,1,neighbor_only
+four_year,Nyon,NY_htp,Hay Transfer Plough,Medicago sativa,2503423,1136105,37,0,0,neither
+four_year,Nyon,NY_htp,Hay Transfer Plough,Poa pratensis aggr.,2503437,1136105,15,0,1,neighbor_only
+four_year,Nyon,NY_htp,Hay Transfer Plough,Prunella vulgaris,2503437,1136105,0.5,0,1,neighbor_only
+four_year,Nyon,NY_htp,Hay Transfer Plough,Ranunculus acris,2503437,1136105,1,0,0,neither
+four_year,Nyon,NY_htp,Hay Transfer Plough,Rumex obtusifolius,2503423,1136105,1,0,0,neither
+four_year,Nyon,NY_htp,Hay Transfer Plough,Taraxacum spp.,2503437,1136105,0.5,0,0,neither
+four_year,Nyon,NY_htp,Hay Transfer Plough,Trifolium pratense,2503437,1136105,5,1,1,both
+four_year,Nyon,NY_htp,Hay Transfer Plough,Trifolium repens,2503437,1136105,0.5,0,0,neither
+four_year,Nyon,NY_htp,Hay Transfer Plough,Trisetum flavescens,2503437,1136105,5,1,1,both
+four_year,Nyon,NY_htp,Hay Transfer Plough,Veronica arvensis,2503437,1136105,0.5,0,0,neither
+four_year,Nyon,NY_htp,Hay Transfer Plough,Vicia sativa,2503437,1136105,0.1,1,1,both
+four_year,Nyon,NY_c,Control,Achillea millefolium,2501544,1138380,8,0,0,neither
+four_year,Nyon,NY_c,Control,Achillea millefolium aggr.,2501544,1138380,8,1,1,both
+four_year,Nyon,NY_c,Control,Anthoxanthum odoratum aggr.,2501553,1138374,3,1,0,origin_only
+four_year,Nyon,NY_c,Control,Crepis biennis,2501544,1138380,1,0,0,neither
+four_year,Nyon,NY_c,Control,Festuca arundinacea,2501544,1138380,1,1,1,both
+four_year,Nyon,NY_c,Control,Festuca pratensis,2501553,1138374,1,0,1,neighbor_only
+four_year,Nyon,NY_c,Control,Myosotis arvensis,2501544,1138380,0.5,1,1,both
+four_year,Nyon,NY_c,Control,Plantago lanceolata,2501544,1138380,3,1,1,both
+four_year,Nyon,NY_c,Control,Rhinanthus alectorolophus,2501553,1138374,0.5,0,0,neither
+four_year,Nyon,NY_c,Control,Rumex obtusifolius,2501553,1138374,0.5,1,0,origin_only
+four_year,Nyon,NY_c,Control,Trifolium repens,2501553,1138374,1,0,0,neither
+four_year,Pfaffnau,PF_hth,Hay Transfer Harrow,Ajuga reptans,2635117,1230119,0.5,0,0,neither
+four_year,Pfaffnau,PF_hth,Hay Transfer Harrow,Bromus hordeaceus,2635117,1230105,1,1,1,both
+four_year,Pfaffnau,PF_hth,Hay Transfer Harrow,Elymus repens,2635117,1230105,0.5,0,0,neither
+four_year,Pfaffnau,PF_htp,Hay Transfer Plough,Crepis biennis,2636047,1228942,0.5,1,0,origin_only
+four_year,Pfaffnau,PF_htp,Hay Transfer Plough,Lolium perenne,2636047,1228942,0.5,0,0,neither
+four_year,Pfaffnau,PF_htp,Hay Transfer Plough,Ranunculus acris,2636047,1228942,0.5,1,0,origin_only
+four_year,Pfaffnau,PF_htp,Hay Transfer Plough,Ranunculus repens,2636033,1228942,0.5,1,1,both
+four_year,Pfaffnau,PF_htp,Hay Transfer Plough,Rumex obtusifolius,2636047,1228942,2,1,0,origin_only
+four_year,Pfaffnau,PF_c,Control,Achillea millefolium,2635522,1229542,0.5,0,0,neither
+four_year,Pfaffnau,PF_c,Control,Achillea millefolium aggr.,2635522,1229542,0.5,1,0,origin_only
+four_year,Pfaffnau,PF_c,Control,Cardamine pratensis,2635522,1229528,0.5,1,1,both
+four_year,Pfaffnau,PF_c,Control,Cynosurus cristatus,2635522,1229542,1,1,1,both
+four_year,Pfaffnau,PF_c,Control,Lolium multiflorum,2635522,1229542,1,0,1,neighbor_only
+four_year,Pfaffnau,PF_c,Control,Lolium perenne,2635522,1229528,1,1,1,both
+four_year,Pfaffnau,PF_c,Control,Myosotis arvensis,2635522,1229528,0.5,0,0,neither
+four_year,Pfaffnau,PF_c,Control,Phleum pratense aggr.,2635522,1229542,1,1,0,origin_only
+four_year,Pfaffnau,PF_c,Control,Poa pratensis aggr.,2635522,1229542,1,0,0,neither
+four_year,Pfaffnau,PF_c,Control,Poa trivialis,2635522,1229528,1,1,1,both
+four_year,Pfaffnau,PF_c,Control,Prunella vulgaris,2635522,1229528,0.5,1,1,both
+four_year,Pfaffnau,PF_c,Control,Trifolium dubium,2635522,1229528,0.5,1,1,both
+four_year,Pfaffnau,PF_c,Control,Veronica arvensis,2635522,1229542,0.5,0,0,neither
+four_year,Pfaffnau,PF_c,Control,Veronica chamaedrys,2635522,1229528,0.5,1,1,both
+four_year,Pfaffnau,PF_c,Control,Veronica filiformis,2635522,1229542,0.5,1,0,origin_only
+four_year,Pfaffnau,PF_c,Control,Veronica serpyllifolia,2635522,1229528,0.5,0,1,neighbor_only
+four_year,Puidoux,PU_hth,Hay Transfer Harrow,Bellis perennis,2550876,1151605,0.5,0,0,neither
+four_year,Puidoux,PU_hth,Hay Transfer Harrow,Ranunculus repens,2550876,1151591,5,0,0,neither
+four_year,Puidoux,PU_hth,Hay Transfer Harrow,Rhinanthus alectorolophus,2550876,1151591,0.5,1,1,both
+four_year,Puidoux,PU_htp,Hay Transfer Plough,Ajuga reptans,2551023,1153037,1,0,0,neither
+four_year,Puidoux,PU_htp,Hay Transfer Plough,Dactylis glomerata,2551037,1153037,2,1,1,both
+four_year,Puidoux,PU_htp,Hay Transfer Plough,Heracleum sphondylium,2551023,1153037,1,0,0,neither
+four_year,Puidoux,PU_htp,Hay Transfer Plough,Phleum pratense aggr.,2551037,1153037,0.5,0,0,neither
+four_year,Puidoux,PU_htp,Hay Transfer Plough,Poa trivialis,2551023,1153037,1,0,0,neither
+four_year,Puidoux,PU_htp,Hay Transfer Plough,Rhinanthus minor,2551037,1153037,0.5,1,0,origin_only
+four_year,Puidoux,PU_htp,Hay Transfer Plough,Trifolium repens,2551037,1153037,1,1,1,both
+four_year,Puidoux,PU_htp,Hay Transfer Plough,Veronica chamaedrys,2551037,1153037,0.2,0,0,neither
+four_year,Puidoux,PU_htp,Hay Transfer Plough,Veronica serpyllifolia,2551037,1153037,0.2,0,0,neither
+four_year,Puidoux,PU_c,Control,Ajuga reptans,2551488,1151933,1,1,1,both
+four_year,Puidoux,PU_c,Control,Alopecurus pratensis,2551488,1151947,5,1,0,origin_only
+four_year,Puidoux,PU_c,Control,Crepis biennis,2551488,1151947,0.2,1,1,both
+four_year,Puidoux,PU_c,Control,Lolium perenne,2551488,1151947,2,1,1,both
+four_year,Puidoux,PU_c,Control,Poa pratensis aggr.,2551488,1151933,1,0,0,neither
+four_year,Puidoux,PU_c,Control,Rumex acetosa,2551488,1151933,0.1,0,1,neighbor_only
+four_year,Puidoux,PU_c,Control,Trifolium pratense,2551488,1151947,1,1,1,both
+four_year,Puidoux,PU_c,Control,Veronica chamaedrys,2551488,1151933,0.5,1,0,origin_only
+four_year,Worb,WO_hth,Hay Transfer Harrow,Bromus hordeaceus,2610239,1195889,2,1,0,origin_only
+four_year,Worb,WO_hth,Hay Transfer Harrow,Lotus corniculatus,2610239,1195875,1,0,0,neither
+four_year,Worb,WO_hth,Hay Transfer Harrow,Myosotis arvensis,2610239,1195875,0.5,0,0,neither
+four_year,Worb,WO_hth,Hay Transfer Harrow,Veronica chamaedrys,2610239,1195889,1,1,1,both
+four_year,Worb,WO_hth,Hay Transfer Harrow,Vicia sativa,2610239,1195875,0.5,0,0,neither
+four_year,Worb,WO_htp,Hay Transfer Plough,Bellis perennis,2611660,1195647,0.5,0,0,neither
+four_year,Worb,WO_htp,Hay Transfer Plough,Capsella rubella,2611674,1195647,0.1,0,0,neither
+four_year,Worb,WO_htp,Hay Transfer Plough,Dactylis glomerata,2611660,1195647,1,0,1,neighbor_only
+four_year,Worb,WO_htp,Hay Transfer Plough,Heracleum sphondylium,2611660,1195647,1,0,0,neither
+four_year,Worb,WO_htp,Hay Transfer Plough,Leucanthemum vulgare aggr.,2611674,1195647,1,1,1,both
+four_year,Worb,WO_htp,Hay Transfer Plough,Myosotis arvensis,2611660,1195647,0.5,0,0,neither
+four_year,Worb,WO_htp,Hay Transfer Plough,Phleum pratense aggr.,2611674,1195647,5,0,0,neither
+four_year,Worb,WO_htp,Hay Transfer Plough,Poa trivialis,2611674,1195647,10,0,0,neither
+four_year,Worb,WO_htp,Hay Transfer Plough,Rhinanthus alectorolophus,2611660,1195647,2,0,0,neither
+four_year,Worb,WO_htp,Hay Transfer Plough,Trifolium dubium,2611660,1195647,0.5,1,1,both
+four_year,Worb,WO_htp,Hay Transfer Plough,Trisetum flavescens,2611660,1195647,1,1,1,both
+four_year,Worb,WO_c,Control,Ajuga reptans,2612033,1195245,1,1,0,origin_only
+four_year,Worb,WO_c,Control,Alchemilla xanthochlora aggr.,2612019,1195245,0.5,0,0,neither
+four_year,Worb,WO_c,Control,Festuca pratensis,2612019,1195245,1,0,0,neither
+four_year,Worb,WO_c,Control,Trifolium repens,2612033,1195245,4,1,1,both
+two_year,Aarberg,AA_hth,Hay Transfer Harrow,Leucanthemum vulgare aggr.,2589978,1210970,1,1,1,both
+two_year,Aarberg,AA_hth,Hay Transfer Harrow,Lolium multiflorum,2589964,1210970,0.5,0,0,neither
+two_year,Aarberg,AA_hth,Hay Transfer Harrow,Lolium perenne,2589978,1210970,1,0,0,neither
+two_year,Aarberg,AA_hth,Hay Transfer Harrow,Myosotis arvensis,2589964,1210970,0.5,1,1,both
+two_year,Aarberg,AA_hth,Hay Transfer Harrow,Poa trivialis,2589978,1210970,0.5,1,1,both
+two_year,Aarberg,AA_hth,Hay Transfer Harrow,Rumex acetosa,2589964,1210970,0.5,0,1,neighbor_only
+two_year,Aarberg,AA_hth,Hay Transfer Harrow,Veronica arvensis,2589964,1210970,0.5,0,0,neither
+two_year,Aarberg,AA_hth,Hay Transfer Harrow,Veronica chamaedrys,2589964,1210970,0.5,1,0,origin_only
+two_year,Aarberg,AA_htp,Hay Transfer Plough,Anthoxanthum odoratum aggr.,2592212,1211182,10,1,1,both
+two_year,Aarberg,AA_htp,Hay Transfer Plough,Cynosurus cristatus,2592226,1211182,25,0,0,neither
+two_year,Aarberg,AA_htp,Hay Transfer Plough,Dactylis glomerata,2592212,1211182,1,1,1,both
+two_year,Aarberg,AA_htp,Hay Transfer Plough,Festuca pratensis,2592226,1211182,1,1,1,both
+two_year,Aarberg,AA_htp,Hay Transfer Plough,Festuca rubra aggr.,2592226,1211182,0.5,1,0,origin_only
+two_year,Aarberg,AA_htp,Hay Transfer Plough,Leontodon hispidus,2592226,1211182,0.5,0,0,neither
+two_year,Aarberg,AA_htp,Hay Transfer Plough,Lotus corniculatus,2592226,1211182,0.5,0,0,neither
+two_year,Aarberg,AA_htp,Hay Transfer Plough,Plantago lanceolata,2592226,1211182,1,1,0,origin_only
+two_year,Aarberg,AA_htp,Hay Transfer Plough,Poa pratensis aggr.,2592212,1211182,1,0,0,neither
+two_year,Aarberg,AA_htp,Hay Transfer Plough,Poa trivialis,2592212,1211182,1,0,0,neither
+two_year,Aarberg,AA_htp,Hay Transfer Plough,Taraxacum spp.,2592226,1211182,0.5,0,0,neither
+two_year,Aarberg,AA_htp,Hay Transfer Plough,Trifolium dubium,2592226,1211182,0.5,1,1,both
+two_year,Aarberg,AA_htp,Hay Transfer Plough,Veronica chamaedrys,2592226,1211182,0.5,1,1,both
+two_year,Aarberg,AA_c,Control,Daucus carota,2590413,1211629,0.5,0,0,neither
+two_year,Aarberg,AA_c,Control,Vicia sepium,2590413,1211629,0.5,0,0,neither
+two_year,Belmont-Broye,BB_hth,Hay Transfer Harrow,Anthoxanthum odoratum aggr.,2570652,1191637,10,1,1,both
+two_year,Belmont-Broye,BB_hth,Hay Transfer Harrow,Bromus hordeaceus,2570652,1191637,0.5,1,1,both
+two_year,Belmont-Broye,BB_hth,Hay Transfer Harrow,Cardamine pratensis,2570652,1191637,0.1,0,0,neither
+two_year,Belmont-Broye,BB_hth,Hay Transfer Harrow,Galium mollugo aggr.,2570652,1191651,0.5,1,1,both
+two_year,Belmont-Broye,BB_hth,Hay Transfer Harrow,Leucanthemum vulgare aggr.,2570652,1191651,1,1,0,origin_only
+two_year,Belmont-Broye,BB_hth,Hay Transfer Harrow,Plantago lanceolata,2570652,1191637,1,1,1,both
+two_year,Belmont-Broye,BB_hth,Hay Transfer Harrow,Rhinanthus minor,2570652,1191651,0.5,1,0,origin_only
+two_year,Belmont-Broye,BB_hth,Hay Transfer Harrow,Trifolium pratense,2570652,1191651,1,1,1,both
+two_year,Belmont-Broye,BB_hth,Hay Transfer Harrow,Trisetum flavescens,2570652,1191651,20,1,1,both
+two_year,Belmont-Broye,BB_hth,Hay Transfer Harrow,Veronica filiformis,2570652,1191637,0.5,0,0,neither
+two_year,Belmont-Broye,BB_htp,Hay Transfer Plough,Calystegia sepium,2567856,1191036,1,1,0,origin_only
+two_year,Belmont-Broye,BB_htp,Hay Transfer Plough,Crepis biennis,2567870,1191036,1,1,0,origin_only
+two_year,Belmont-Broye,BB_htp,Hay Transfer Plough,Dactylis glomerata,2567870,1191036,5,1,1,both
+two_year,Belmont-Broye,BB_htp,Hay Transfer Plough,Daucus carota,2567856,1191036,3,0,0,neither
+two_year,Belmont-Broye,BB_htp,Hay Transfer Plough,Glechoma hederacea,2567856,1191036,3,1,0,origin_only
+two_year,Belmont-Broye,BB_htp,Hay Transfer Plough,Medicago lupulina,2567856,1191036,2,0,1,neighbor_only
+two_year,Belmont-Broye,BB_htp,Hay Transfer Plough,Ranunculus acris,2567870,1191036,0.5,1,1,both
+two_year,Belmont-Broye,BB_c,Control,Dactylis glomerata,2568413,1189958,5,0,0,neither
+two_year,Belmont-Broye,BB_c,Control,Galium mollugo aggr.,2568413,1189958,0.1,1,0,origin_only
+two_year,Belmont-Broye,BB_c,Control,Taraxacum spp.,2568413,1189972,0.5,0,0,neither
+two_year,Belmont-Broye,BB_c,Control,Trisetum flavescens,2568413,1189958,1,0,0,neither
+two_year,Belmont-Broye,BB_c,Control,Veronica arvensis,2568413,1189958,0.5,1,1,both
+two_year,Belmont-Broye,BB_c,Control,Veronica serpyllifolia,2568413,1189972,0.5,1,1,both
+two_year,Deitingen,DE_hth,Hay Transfer Harrow,Ajuga reptans,2613991,1230379,0.5,1,0,origin_only
+two_year,Deitingen,DE_hth,Hay Transfer Harrow,Bromus hordeaceus,2613991,1230365,1,1,1,both
+two_year,Deitingen,DE_hth,Hay Transfer Harrow,Cardamine pratensis,2613991,1230379,0.5,0,0,neither
+two_year,Deitingen,DE_hth,Hay Transfer Harrow,Centaurea jacea,2613991,1230379,1,1,0,origin_only
+two_year,Deitingen,DE_hth,Hay Transfer Harrow,Heracleum sphondylium,2613991,1230365,1,1,1,both
+two_year,Deitingen,DE_hth,Hay Transfer Harrow,Poa pratensis aggr.,2613991,1230365,1,0,0,neither
+two_year,Deitingen,DE_hth,Hay Transfer Harrow,Poa trivialis,2613991,1230379,1,1,1,both
+two_year,Deitingen,DE_hth,Hay Transfer Harrow,Prunella vulgaris,2613991,1230365,0.5,1,1,both
+two_year,Deitingen,DE_hth,Hay Transfer Harrow,Taraxacum spp.,2613991,1230365,1,0,0,neither
+two_year,Deitingen,DE_hth,Hay Transfer Harrow,Trisetum flavescens,2613991,1230365,1,1,1,both
+two_year,Deitingen,DE_hth,Hay Transfer Harrow,Vicia sativa,2613991,1230379,1,0,0,neither
+two_year,Deitingen,DE_hth,Hay Transfer Harrow,Vicia sepium,2613991,1230365,3,1,1,both
+two_year,Deitingen,DE_htp,Hay Transfer Plough,Achillea millefolium,2612664,1229821,4,0,0,neither
+two_year,Deitingen,DE_htp,Hay Transfer Plough,Achillea millefolium aggr.,2612664,1229821,4,0,0,neither
+two_year,Deitingen,DE_htp,Hay Transfer Plough,Bromus hordeaceus,2612664,1229821,1,0,0,neither
+two_year,Deitingen,DE_htp,Hay Transfer Plough,Cerastium fontanum,2612664,1229835,0.5,1,1,both
+two_year,Deitingen,DE_htp,Hay Transfer Plough,Festuca rubra aggr.,2612664,1229821,1,0,0,neither
+two_year,Deitingen,DE_htp,Hay Transfer Plough,Leucanthemum vulgare aggr.,2612664,1229821,0.5,1,1,both
+two_year,Deitingen,DE_htp,Hay Transfer Plough,Phleum pratense aggr.,2612664,1229821,2,0,0,neither
+two_year,Deitingen,DE_htp,Hay Transfer Plough,Rhinanthus alectorolophus,2612664,1229835,0.5,0,0,neither
+two_year,Deitingen,DE_htp,Hay Transfer Plough,Rumex acetosa,2612664,1229835,1,1,0,origin_only
+two_year,Deitingen,DE_htp,Hay Transfer Plough,Rumex obtusifolius,2612664,1229821,0.5,1,0,origin_only
+two_year,Deitingen,DE_htp,Hay Transfer Plough,Trisetum flavescens,2612664,1229835,5,1,1,both
+two_year,Deitingen,DE_htp,Hay Transfer Plough,Veronica arvensis,2612664,1229821,0.5,0,0,neither
+two_year,Deitingen,DE_htp,Hay Transfer Plough,Veronica chamaedrys,2612664,1229835,2,0,0,neither
+two_year,Deitingen,DE_htp,Hay Transfer Plough,Veronica serpyllifolia,2612664,1229821,0.5,0,0,neither
+two_year,Deitingen,DE_c,Control,Arrhenatherum elatius,2616650,1229747,34,1,1,both
+two_year,Deitingen,DE_c,Control,Cynosurus cristatus,2616636,1229747,0.5,0,0,neither
+two_year,Deitingen,DE_c,Control,Festuca pratensis,2616650,1229747,1,1,0,origin_only
+two_year,Deitingen,DE_c,Control,Festuca rubra aggr.,2616636,1229747,7,1,0,origin_only
+two_year,Deitingen,DE_c,Control,Lolium perenne,2616650,1229747,1,0,1,neighbor_only
+two_year,Deitingen,DE_c,Control,Luzula campestris,2616636,1229747,1,1,0,origin_only
+two_year,Deitingen,DE_c,Control,Poa pratensis aggr.,2616650,1229747,1,1,0,origin_only
+two_year,Deitingen,DE_c,Control,Poa trivialis,2616636,1229747,0.5,0,0,neither
+two_year,Deitingen,DE_c,Control,Trifolium dubium,2616650,1229747,0.5,1,0,origin_only
+two_year,Deitingen,DE_c,Control,Trifolium repens,2616636,1229747,1,0,1,neighbor_only
+two_year,Deitingen,DE_c,Control,Trisetum flavescens,2616650,1229747,1,0,0,neither
+two_year,Duedingen,DU_hth,Hay Transfer Harrow,Alopecurus pratensis,2581096,1187300,2,0,0,neither
+two_year,Duedingen,DU_hth,Hay Transfer Harrow,Crepis biennis,2581096,1187286,0.5,1,0,origin_only
+two_year,Duedingen,DU_hth,Hay Transfer Harrow,Festuca rubra aggr.,2581096,1187286,4,1,0,origin_only
+two_year,Duedingen,DU_hth,Hay Transfer Harrow,Leucanthemum vulgare aggr.,2581096,1187300,2,1,0,origin_only
+two_year,Duedingen,DU_hth,Hay Transfer Harrow,Poa trivialis,2581096,1187286,1,1,0,origin_only
+two_year,Duedingen,DU_hth,Hay Transfer Harrow,Trifolium repens,2581096,1187300,1,1,1,both
+two_year,Duedingen,DU_hth,Hay Transfer Harrow,Vicia sativa,2581096,1187286,1,1,1,both
+two_year,Duedingen,DU_htp,Hay Transfer Plough,Cynosurus cristatus,2579843,1186564,8,0,0,neither
+two_year,Duedingen,DU_htp,Hay Transfer Plough,Dactylis glomerata,2579843,1186578,3,1,0,origin_only
+two_year,Duedingen,DU_htp,Hay Transfer Plough,Galium mollugo aggr.,2579843,1186564,1,1,1,both
+two_year,Duedingen,DU_htp,Hay Transfer Plough,Glechoma hederacea,2579843,1186578,4,1,0,origin_only
+two_year,Duedingen,DU_htp,Hay Transfer Plough,Trifolium repens,2579843,1186578,1,0,0,neither
+two_year,Duedingen,DU_htp,Hay Transfer Plough,Trisetum flavescens,2579843,1186578,12,1,0,origin_only
+two_year,Duedingen,DU_htp,Hay Transfer Plough,Veronica arvensis,2579843,1186564,1,0,1,neighbor_only
+two_year,Duedingen,DU_htp,Hay Transfer Plough,Veronica chamaedrys,2579843,1186564,1,0,0,neither
+two_year,Duedingen,DU_c,Control,Achillea millefolium,2579302,1187213,0.1,0,0,neither
+two_year,Duedingen,DU_c,Control,Achillea millefolium aggr.,2579302,1187213,0.1,1,0,origin_only
+two_year,Duedingen,DU_c,Control,Alopecurus pratensis,2579302,1187213,2,1,0,origin_only
+two_year,Duedingen,DU_c,Control,Anthoxanthum odoratum aggr.,2579302,1187213,1,1,0,origin_only
+two_year,Duedingen,DU_c,Control,Bromus sterilis,2579302,1187213,0.1,0,1,neighbor_only
+two_year,Duedingen,DU_c,Control,Capsella bursa-pastoris,2579302,1187213,0.5,0,0,neither
+two_year,Duedingen,DU_c,Control,Cerastium fontanum,2579316,1187213,0.1,0,1,neighbor_only
+two_year,Duedingen,DU_c,Control,Crepis biennis,2579316,1187213,0.5,0,0,neither
+two_year,Duedingen,DU_c,Control,Festuca pratensis,2579316,1187213,3,1,0,origin_only
+two_year,Duedingen,DU_c,Control,Galium mollugo aggr.,2579316,1187213,2,1,0,origin_only
+two_year,Duedingen,DU_c,Control,Geranium pyrenaicum,2579302,1187213,0.5,1,1,both
+two_year,Duedingen,DU_c,Control,Medicago sativa,2579302,1187213,1,0,0,neither
+two_year,Duedingen,DU_c,Control,Poa trivialis,2579302,1187213,5,0,0,neither
+two_year,Duedingen,DU_c,Control,Stellaria media,2579302,1187213,0.5,0,0,neither
+two_year,Duedingen,DU_c,Control,Stellaria media aggr.,2579302,1187213,0.5,1,0,origin_only
+two_year,Hessigkofen,HE_hth,Hay Transfer Harrow,Alopecurus pratensis,2601705,1218873,1,0,0,neither
+two_year,Hessigkofen,HE_hth,Hay Transfer Harrow,Cardamine pratensis,2601705,1218873,0.5,0,0,neither
+two_year,Hessigkofen,HE_hth,Hay Transfer Harrow,Cynosurus cristatus,2601691,1218873,3,0,0,neither
+two_year,Hessigkofen,HE_hth,Hay Transfer Harrow,Dactylis glomerata,2601691,1218873,1,1,1,both
+two_year,Hessigkofen,HE_hth,Hay Transfer Harrow,Festuca rubra aggr.,2601705,1218873,10,0,0,neither
+two_year,Hessigkofen,HE_hth,Hay Transfer Harrow,Helictotrichon pubescens,2601691,1218873,2,0,1,neighbor_only
+two_year,Hessigkofen,HE_hth,Hay Transfer Harrow,Leucanthemum vulgare aggr.,2601691,1218873,1,1,0,origin_only
+two_year,Hessigkofen,HE_hth,Hay Transfer Harrow,Lolium perenne,2601691,1218873,1,0,0,neither
+two_year,Hessigkofen,HE_hth,Hay Transfer Harrow,Poa pratensis aggr.,2601705,1218873,1,0,1,neighbor_only
+two_year,Hessigkofen,HE_hth,Hay Transfer Harrow,Poa trivialis,2601691,1218873,1,1,1,both
+two_year,Hessigkofen,HE_hth,Hay Transfer Harrow,Prunella vulgaris,2601705,1218873,0.5,1,0,origin_only
+two_year,Hessigkofen,HE_hth,Hay Transfer Harrow,Trifolium medium,2601691,1218873,1,0,0,neither
+two_year,Hessigkofen,HE_hth,Hay Transfer Harrow,Veronica serpyllifolia,2601691,1218873,0.5,1,0,origin_only
+two_year,Hessigkofen,HE_htp,Hay Transfer Plough,Achillea millefolium,2602342,1218887,0.5,0,0,neither
+two_year,Hessigkofen,HE_htp,Hay Transfer Plough,Achillea millefolium aggr.,2602342,1218887,0.5,1,1,both
+two_year,Hessigkofen,HE_htp,Hay Transfer Plough,Dactylis glomerata,2602342,1218887,4,1,1,both
+two_year,Hessigkofen,HE_htp,Hay Transfer Plough,Galium mollugo aggr.,2602351,1218896,1,1,1,both
+two_year,Hessigkofen,HE_htp,Hay Transfer Plough,Helictotrichon pubescens,2602351,1218896,3,0,1,neighbor_only
+two_year,Hessigkofen,HE_htp,Hay Transfer Plough,Heracleum sphondylium,2602351,1218896,1,0,0,neither
+two_year,Hessigkofen,HE_htp,Hay Transfer Plough,Knautia dipsacifolia,2602342,1218887,1,0,0,neither
+two_year,Hessigkofen,HE_htp,Hay Transfer Plough,Lolium perenne,2602351,1218896,1,1,1,both
+two_year,Hessigkofen,HE_htp,Hay Transfer Plough,Ranunculus repens,2602342,1218887,2,0,0,neither
+two_year,Hessigkofen,HE_htp,Hay Transfer Plough,Veronica serpyllifolia,2602351,1218896,0.1,1,1,both
+two_year,Hessigkofen,HE_c,Control,Anthriscus sylvestris,2600411,1221483,0.5,0,0,neither
+two_year,Hessigkofen,HE_c,Control,Bromus hordeaceus,2600411,1221483,0.5,1,0,origin_only
+two_year,Hessigkofen,HE_c,Control,Cardamine pratensis,2600425,1221483,0.1,1,0,origin_only
+two_year,Hessigkofen,HE_c,Control,Glechoma hederacea,2600425,1221483,0.5,0,0,neither
+two_year,Hessigkofen,HE_c,Control,Lolium multiflorum,2600425,1221483,1,0,0,neither
+two_year,Hessigkofen,HE_c,Control,Lysimachia nummularia,2600411,1221483,0.5,0,0,neither
+two_year,Hessigkofen,HE_c,Control,Prunella vulgaris,2600425,1221483,2,0,1,neighbor_only
+two_year,Hessigkofen,HE_c,Control,Veronica arvensis,2600425,1221483,0.5,1,0,origin_only
+two_year,Hessigkofen,HE_c,Control,Veronica chamaedrys,2600411,1221483,0.5,1,0,origin_only
+two_year,Hessigkofen,HE_c,Control,Veronica filiformis,2600425,1221483,0.5,0,0,neither
+two_year,Hessigkofen,HE_c,Control,Vicia sativa,2600425,1221483,0.5,0,0,neither
+two_year,Kirchberg,KI_hth,Hay Transfer Harrow,Ajuga reptans,2612418,1215102,0.5,0,0,neither
+two_year,Kirchberg,KI_hth,Hay Transfer Harrow,Alopecurus pratensis,2612418,1215088,3,0,0,neither
+two_year,Kirchberg,KI_hth,Hay Transfer Harrow,Arrhenatherum elatius,2612418,1215102,15,1,1,both
+two_year,Kirchberg,KI_hth,Hay Transfer Harrow,Cardamine pratensis,2612418,1215102,0.5,0,1,neighbor_only
+two_year,Kirchberg,KI_hth,Hay Transfer Harrow,Centaurea jacea,2612418,1215088,1,0,0,neither
+two_year,Kirchberg,KI_hth,Hay Transfer Harrow,Dactylis glomerata,2612418,1215088,4,0,1,neighbor_only
+two_year,Kirchberg,KI_hth,Hay Transfer Harrow,Glechoma hederacea,2612418,1215102,0.5,1,0,origin_only
+two_year,Kirchberg,KI_hth,Hay Transfer Harrow,Leucanthemum vulgare aggr.,2612418,1215088,0.1,1,1,both
+two_year,Kirchberg,KI_hth,Hay Transfer Harrow,Lolium multiflorum,2612418,1215088,5,1,1,both
+two_year,Kirchberg,KI_hth,Hay Transfer Harrow,Lolium perenne,2612418,1215102,0.5,0,0,neither
+two_year,Kirchberg,KI_hth,Hay Transfer Harrow,Poa trivialis,2612418,1215088,0.5,1,1,both
+two_year,Kirchberg,KI_hth,Hay Transfer Harrow,Taraxacum spp.,2612418,1215088,2,0,0,neither
+two_year,Kirchberg,KI_hth,Hay Transfer Harrow,Trifolium repens,2612418,1215088,2,0,0,neither
+two_year,Kirchberg,KI_htp,Hay Transfer Plough,Cerastium fontanum,2613678,1215759,0.1,0,0,neither
+two_year,Kirchberg,KI_htp,Hay Transfer Plough,Convolvulus arvensis,2613678,1215745,1,0,0,neither
+two_year,Kirchberg,KI_htp,Hay Transfer Plough,Lolium perenne,2613678,1215759,0.1,0,0,neither
+two_year,Kirchberg,KI_htp,Hay Transfer Plough,Myosotis arvensis,2613678,1215759,0.2,0,1,neighbor_only
+two_year,Kirchberg,KI_htp,Hay Transfer Plough,Trisetum flavescens,2613678,1215745,10,0,0,neither
+two_year,Kirchberg,KI_c,Control,Bromus hordeaceus,2613310,1214928,0.5,0,1,neighbor_only
+two_year,Kirchberg,KI_c,Control,Cerastium fontanum,2613310,1214928,0.5,1,1,both
+two_year,Kirchberg,KI_c,Control,Dactylis glomerata,2613310,1214928,25,1,1,both
+two_year,Kirchberg,KI_c,Control,Festuca pratensis,2613324,1214928,0.3,1,0,origin_only
+two_year,Kirchberg,KI_c,Control,Poa trivialis,2613310,1214928,1,0,0,neither
+two_year,Kirchberg,KI_c,Control,Prunella vulgaris,2613324,1214928,1,1,1,both
+two_year,La Brillaz,LB_hth,Hay Transfer Harrow,Alchemilla xanthochlora aggr.,2568279,1180541,1,1,0,origin_only
+two_year,La Brillaz,LB_hth,Hay Transfer Harrow,Alopecurus pratensis,2568293,1180541,0.5,1,0,origin_only
+two_year,La Brillaz,LB_hth,Hay Transfer Harrow,Bellis perennis,2568293,1180541,1,0,0,neither
+two_year,La Brillaz,LB_hth,Hay Transfer Harrow,Crepis biennis,2568293,1180541,1,1,1,both
+two_year,La Brillaz,LB_hth,Hay Transfer Harrow,Cynosurus cristatus,2568293,1180541,3,0,0,neither
+two_year,La Brillaz,LB_hth,Hay Transfer Harrow,Helictotrichon pubescens,2568293,1180541,1,0,0,neither
+two_year,La Brillaz,LB_hth,Hay Transfer Harrow,Lolium perenne,2568293,1180541,0.5,1,1,both
+two_year,La Brillaz,LB_hth,Hay Transfer Harrow,Poa pratensis aggr.,2568279,1180541,1,0,0,neither
+two_year,La Brillaz,LB_hth,Hay Transfer Harrow,Veronica arvensis,2568279,1180541,0.5,1,1,both
+two_year,La Brillaz,LB_htp,Hay Transfer Plough,Ajuga reptans,2567638,1179611,2,1,0,origin_only
+two_year,La Brillaz,LB_htp,Hay Transfer Plough,Festuca arundinacea,2567638,1179611,1,0,0,neither
+two_year,La Brillaz,LB_htp,Hay Transfer Plough,Festuca pratensis,2567638,1179611,1,1,1,both
+two_year,La Brillaz,LB_htp,Hay Transfer Plough,Taraxacum spp.,2567652,1179611,2,0,0,neither
+two_year,La Brillaz,LB_htp,Hay Transfer Plough,Trisetum flavescens,2567638,1179611,3,1,1,both
+two_year,La Brillaz,LB_htp,Hay Transfer Plough,Veronica chamaedrys,2567638,1179611,1,1,1,both
+two_year,La Brillaz,LB_c,Control,Bellis perennis,2566607,1180710,1,1,0,origin_only
+two_year,La Brillaz,LB_c,Control,Galium mollugo aggr.,2566607,1180724,0.5,0,0,neither
+two_year,La Brillaz,LB_c,Control,Poa pratensis aggr.,2566607,1180710,2,1,1,both
+two_year,La Brillaz,LB_c,Control,Prunella vulgaris,2566607,1180724,0.5,1,1,both
+two_year,La Brillaz,LB_c,Control,Tragopogon pratensis,2566607,1180724,2,1,1,both
+two_year,La Brillaz,LB_c,Control,Veronica chamaedrys,2566607,1180724,3,1,1,both
+two_year,Muehleberg,MU_hth,Hay Transfer Harrow,Ajuga reptans,2584490,1197625,0.5,0,0,neither
+two_year,Muehleberg,MU_hth,Hay Transfer Harrow,Bellis perennis,2584490,1197625,0.5,0,0,neither
+two_year,Muehleberg,MU_hth,Hay Transfer Harrow,Festuca rubra aggr.,2584476,1197625,0.5,0,0,neither
+two_year,Muehleberg,MU_hth,Hay Transfer Harrow,Lolium perenne,2584490,1197625,0.5,0,0,neither
+two_year,Muehleberg,MU_hth,Hay Transfer Harrow,Medicago sativa,2584490,1197625,2,0,0,neither
+two_year,Muehleberg,MU_hth,Hay Transfer Harrow,Potentilla reptans,2584490,1197625,0.5,0,0,neither
+two_year,Muehleberg,MU_hth,Hay Transfer Harrow,Prunella vulgaris,2584476,1197625,0.5,1,0,origin_only
+two_year,Muehleberg,MU_hth,Hay Transfer Harrow,Ranunculus repens,2584490,1197625,0.5,1,0,origin_only
+two_year,Muehleberg,MU_hth,Hay Transfer Harrow,Taraxacum spp.,2584476,1197625,0.5,0,0,neither
+two_year,Muehleberg,MU_hth,Hay Transfer Harrow,Veronica arvensis,2584476,1197625,0.5,1,1,both
+two_year,Muehleberg,MU_hth,Hay Transfer Harrow,Veronica serpyllifolia,2584476,1197625,0.5,0,0,neither
+two_year,Muehleberg,MU_htp,Hay Transfer Plough,Anthoxanthum odoratum aggr.,2588459,1200847,2,1,1,both
+two_year,Muehleberg,MU_htp,Hay Transfer Plough,Arrhenatherum elatius,2588459,1200847,61,1,1,both
+two_year,Muehleberg,MU_htp,Hay Transfer Plough,Cerastium fontanum,2588459,1200847,0.5,1,1,both
+two_year,Muehleberg,MU_htp,Hay Transfer Plough,Lolium multiflorum,2588473,1200847,2,0,0,neither
+two_year,Muehleberg,MU_htp,Hay Transfer Plough,Myosotis arvensis,2588459,1200847,0.5,0,0,neither
+two_year,Muehleberg,MU_htp,Hay Transfer Plough,Poa pratensis aggr.,2588459,1200847,1,0,0,neither
+two_year,Muehleberg,MU_htp,Hay Transfer Plough,Ranunculus acris,2588459,1200847,0.5,1,1,both
+two_year,Muehleberg,MU_htp,Hay Transfer Plough,Trifolium dubium,2588459,1200847,0.5,0,0,neither
+two_year,Muehleberg,MU_htp,Hay Transfer Plough,Trifolium pratense,2588459,1200847,1,1,1,both
+two_year,Muehleberg,MU_htp,Hay Transfer Plough,Trifolium repens,2588459,1200847,1,0,1,neighbor_only
+two_year,Muehleberg,MU_htp,Hay Transfer Plough,Trisetum flavescens,2588459,1200847,4,1,1,both
+two_year,Muehleberg,MU_htp,Hay Transfer Plough,Veronica arvensis,2588459,1200847,0.5,0,1,neighbor_only
+two_year,Muehleberg,MU_htp,Hay Transfer Plough,Vicia sepium,2588473,1200847,0.5,1,0,origin_only
+two_year,Muehleberg,MU_c,Control,Alopecurus pratensis,2586915,1198968,25,1,0,origin_only
+two_year,Muehleberg,MU_c,Control,Crepis biennis,2586915,1198954,1,1,1,both
+two_year,Muehleberg,MU_c,Control,Leucanthemum vulgare aggr.,2586915,1198954,1,1,1,both
+two_year,Muehleberg,MU_c,Control,Poa trivialis,2586915,1198968,0.5,1,1,both
+two_year,Muehleberg,MU_c,Control,Prunella vulgaris,2586915,1198954,1,0,1,neighbor_only
+two_year,Muehleberg,MU_c,Control,Ranunculus repens,2586915,1198954,2,0,0,neither
+two_year,Muehleberg,MU_c,Control,Veronica arvensis,2586915,1198954,0.3,1,1,both
+two_year,Muehleberg,MU_c,Control,Veronica serpyllifolia,2586915,1198954,0.5,0,0,neither
+two_year,Nyon,NY_hth,Hay Transfer Harrow,Centaurea jacea,2503621,1137152,0.5,0,1,neighbor_only
+two_year,Nyon,NY_hth,Hay Transfer Harrow,Cerastium fontanum,2503621,1137152,0.5,0,0,neither
+two_year,Nyon,NY_hth,Hay Transfer Harrow,Daucus carota,2503621,1137152,1,0,0,neither
+two_year,Nyon,NY_hth,Hay Transfer Harrow,Holcus lanatus,2503607,1137152,0.5,1,1,both
+two_year,Nyon,NY_hth,Hay Transfer Harrow,Lotus corniculatus,2503607,1137152,0.1,1,1,both
+two_year,Nyon,NY_hth,Hay Transfer Harrow,Myosotis arvensis,2503607,1137152,0.1,1,1,both
+two_year,Nyon,NY_hth,Hay Transfer Harrow,Poa pratensis aggr.,2503607,1137152,1,1,1,both
+two_year,Nyon,NY_hth,Hay Transfer Harrow,Prunella vulgaris,2503621,1137152,0.5,0,0,neither
+two_year,Nyon,NY_hth,Hay Transfer Harrow,Ranunculus acris,2503607,1137152,1,1,1,both
+two_year,Nyon,NY_hth,Hay Transfer Harrow,Trifolium pratense,2503621,1137152,0.5,1,1,both
+two_year,Nyon,NY_hth,Hay Transfer Harrow,Veronica arvensis,2503621,1137152,0.5,1,1,both
+two_year,Nyon,NY_htp,Hay Transfer Plough,Anthoxanthum odoratum aggr.,2503437,1136105,1,1,1,both
+two_year,Nyon,NY_htp,Hay Transfer Plough,Bromus hordeaceus,2503437,1136105,0.5,0,0,neither
+two_year,Nyon,NY_htp,Hay Transfer Plough,Cerastium fontanum,2503437,1136105,0.5,1,1,both
+two_year,Nyon,NY_htp,Hay Transfer Plough,Daucus carota,2503437,1136105,0.5,0,0,neither
+two_year,Nyon,NY_htp,Hay Transfer Plough,Erigeron annuus,2503437,1136105,1,1,1,both
+two_year,Nyon,NY_htp,Hay Transfer Plough,Festuca pratensis,2503437,1136105,0.5,1,1,both
+two_year,Nyon,NY_htp,Hay Transfer Plough,Festuca rubra aggr.,2503437,1136105,0.5,0,0,neither
+two_year,Nyon,NY_htp,Hay Transfer Plough,Holcus lanatus,2503437,1136105,10,1,1,both
+two_year,Nyon,NY_htp,Hay Transfer Plough,Lolium multiflorum,2503423,1136105,1,0,0,neither
+two_year,Nyon,NY_htp,Hay Transfer Plough,Lotus corniculatus,2503437,1136105,2,0,0,neither
+two_year,Nyon,NY_htp,Hay Transfer Plough,Medicago sativa,2503423,1136105,37,1,1,both
+two_year,Nyon,NY_htp,Hay Transfer Plough,Poa pratensis aggr.,2503437,1136105,15,0,0,neither
+two_year,Nyon,NY_htp,Hay Transfer Plough,Prunella vulgaris,2503437,1136105,0.5,0,1,neighbor_only
+two_year,Nyon,NY_htp,Hay Transfer Plough,Ranunculus acris,2503437,1136105,1,1,0,origin_only
+two_year,Nyon,NY_htp,Hay Transfer Plough,Rumex obtusifolius,2503423,1136105,1,1,0,origin_only
+two_year,Nyon,NY_htp,Hay Transfer Plough,Taraxacum spp.,2503437,1136105,0.5,0,0,neither
+two_year,Nyon,NY_htp,Hay Transfer Plough,Trifolium pratense,2503437,1136105,5,1,0,origin_only
+two_year,Nyon,NY_htp,Hay Transfer Plough,Trifolium repens,2503437,1136105,0.5,0,0,neither
+two_year,Nyon,NY_htp,Hay Transfer Plough,Trisetum flavescens,2503437,1136105,5,1,1,both
+two_year,Nyon,NY_htp,Hay Transfer Plough,Veronica arvensis,2503437,1136105,0.5,0,0,neither
+two_year,Nyon,NY_htp,Hay Transfer Plough,Vicia sativa,2503437,1136105,0.1,1,1,both
+two_year,Nyon,NY_c,Control,Achillea millefolium,2501544,1138380,8,0,0,neither
+two_year,Nyon,NY_c,Control,Achillea millefolium aggr.,2501544,1138380,8,1,1,both
+two_year,Nyon,NY_c,Control,Anthoxanthum odoratum aggr.,2501553,1138374,3,1,0,origin_only
+two_year,Nyon,NY_c,Control,Crepis biennis,2501544,1138380,1,0,0,neither
+two_year,Nyon,NY_c,Control,Festuca arundinacea,2501544,1138380,1,0,0,neither
+two_year,Nyon,NY_c,Control,Festuca pratensis,2501553,1138374,1,0,0,neither
+two_year,Nyon,NY_c,Control,Myosotis arvensis,2501544,1138380,0.5,1,1,both
+two_year,Nyon,NY_c,Control,Plantago lanceolata,2501544,1138380,3,1,1,both
+two_year,Nyon,NY_c,Control,Rhinanthus alectorolophus,2501553,1138374,0.5,0,0,neither
+two_year,Nyon,NY_c,Control,Rumex obtusifolius,2501553,1138374,0.5,1,0,origin_only
+two_year,Nyon,NY_c,Control,Trifolium repens,2501553,1138374,1,0,0,neither
+two_year,Pfaffnau,PF_hth,Hay Transfer Harrow,Ajuga reptans,2635117,1230119,0.5,1,0,origin_only
+two_year,Pfaffnau,PF_hth,Hay Transfer Harrow,Bromus hordeaceus,2635117,1230105,1,1,1,both
+two_year,Pfaffnau,PF_hth,Hay Transfer Harrow,Elymus repens,2635117,1230105,0.5,0,0,neither
+two_year,Pfaffnau,PF_htp,Hay Transfer Plough,Crepis biennis,2636047,1228942,0.5,0,0,neither
+two_year,Pfaffnau,PF_htp,Hay Transfer Plough,Lolium perenne,2636047,1228942,0.5,0,1,neighbor_only
+two_year,Pfaffnau,PF_htp,Hay Transfer Plough,Ranunculus acris,2636047,1228942,0.5,1,0,origin_only
+two_year,Pfaffnau,PF_htp,Hay Transfer Plough,Ranunculus repens,2636033,1228942,0.5,1,0,origin_only
+two_year,Pfaffnau,PF_htp,Hay Transfer Plough,Rumex obtusifolius,2636047,1228942,2,0,1,neighbor_only
+two_year,Pfaffnau,PF_c,Control,Achillea millefolium,2635522,1229542,0.5,0,0,neither
+two_year,Pfaffnau,PF_c,Control,Achillea millefolium aggr.,2635522,1229542,0.5,0,0,neither
+two_year,Pfaffnau,PF_c,Control,Cardamine pratensis,2635522,1229528,0.5,0,0,neither
+two_year,Pfaffnau,PF_c,Control,Cynosurus cristatus,2635522,1229542,1,1,1,both
+two_year,Pfaffnau,PF_c,Control,Lolium multiflorum,2635522,1229542,1,0,0,neither
+two_year,Pfaffnau,PF_c,Control,Lolium perenne,2635522,1229528,1,1,0,origin_only
+two_year,Pfaffnau,PF_c,Control,Myosotis arvensis,2635522,1229528,0.5,1,0,origin_only
+two_year,Pfaffnau,PF_c,Control,Phleum pratense aggr.,2635522,1229542,1,0,0,neither
+two_year,Pfaffnau,PF_c,Control,Poa pratensis aggr.,2635522,1229542,1,0,0,neither
+two_year,Pfaffnau,PF_c,Control,Poa trivialis,2635522,1229528,1,1,1,both
+two_year,Pfaffnau,PF_c,Control,Prunella vulgaris,2635522,1229528,0.5,1,0,origin_only
+two_year,Pfaffnau,PF_c,Control,Trifolium dubium,2635522,1229528,0.5,1,0,origin_only
+two_year,Pfaffnau,PF_c,Control,Veronica arvensis,2635522,1229542,0.5,1,1,both
+two_year,Pfaffnau,PF_c,Control,Veronica chamaedrys,2635522,1229528,0.5,1,1,both
+two_year,Pfaffnau,PF_c,Control,Veronica filiformis,2635522,1229542,0.5,0,0,neither
+two_year,Pfaffnau,PF_c,Control,Veronica serpyllifolia,2635522,1229528,0.5,1,1,both
+two_year,Puidoux,PU_hth,Hay Transfer Harrow,Bellis perennis,2550876,1151605,0.5,1,1,both
+two_year,Puidoux,PU_hth,Hay Transfer Harrow,Ranunculus repens,2550876,1151591,5,1,0,origin_only
+two_year,Puidoux,PU_hth,Hay Transfer Harrow,Rhinanthus alectorolophus,2550876,1151591,0.5,1,1,both
+two_year,Puidoux,PU_htp,Hay Transfer Plough,Ajuga reptans,2551023,1153037,1,1,1,both
+two_year,Puidoux,PU_htp,Hay Transfer Plough,Dactylis glomerata,2551037,1153037,2,1,1,both
+two_year,Puidoux,PU_htp,Hay Transfer Plough,Heracleum sphondylium,2551023,1153037,1,1,0,origin_only
+two_year,Puidoux,PU_htp,Hay Transfer Plough,Phleum pratense aggr.,2551037,1153037,0.5,0,0,neither
+two_year,Puidoux,PU_htp,Hay Transfer Plough,Poa trivialis,2551023,1153037,1,1,0,origin_only
+two_year,Puidoux,PU_htp,Hay Transfer Plough,Rhinanthus minor,2551037,1153037,0.5,0,0,neither
+two_year,Puidoux,PU_htp,Hay Transfer Plough,Trifolium repens,2551037,1153037,1,1,1,both
+two_year,Puidoux,PU_htp,Hay Transfer Plough,Veronica chamaedrys,2551037,1153037,0.2,1,0,origin_only
+two_year,Puidoux,PU_htp,Hay Transfer Plough,Veronica serpyllifolia,2551037,1153037,0.2,0,0,neither
+two_year,Puidoux,PU_c,Control,Ajuga reptans,2551488,1151933,1,1,1,both
+two_year,Puidoux,PU_c,Control,Alopecurus pratensis,2551488,1151947,5,1,0,origin_only
+two_year,Puidoux,PU_c,Control,Crepis biennis,2551488,1151947,0.2,0,1,neighbor_only
+two_year,Puidoux,PU_c,Control,Lolium perenne,2551488,1151947,2,0,1,neighbor_only
+two_year,Puidoux,PU_c,Control,Poa pratensis aggr.,2551488,1151933,1,0,0,neither
+two_year,Puidoux,PU_c,Control,Rumex acetosa,2551488,1151933,0.1,1,1,both
+two_year,Puidoux,PU_c,Control,Trifolium pratense,2551488,1151947,1,1,1,both
+two_year,Puidoux,PU_c,Control,Veronica chamaedrys,2551488,1151933,0.5,1,0,origin_only
+two_year,Worb,WO_hth,Hay Transfer Harrow,Bromus hordeaceus,2610239,1195889,2,1,1,both
+two_year,Worb,WO_hth,Hay Transfer Harrow,Lotus corniculatus,2610239,1195875,1,0,0,neither
+two_year,Worb,WO_hth,Hay Transfer Harrow,Myosotis arvensis,2610239,1195875,0.5,0,1,neighbor_only
+two_year,Worb,WO_hth,Hay Transfer Harrow,Veronica chamaedrys,2610239,1195889,1,1,0,origin_only
+two_year,Worb,WO_hth,Hay Transfer Harrow,Vicia sativa,2610239,1195875,0.5,1,0,origin_only
+two_year,Worb,WO_htp,Hay Transfer Plough,Bellis perennis,2611660,1195647,0.5,0,0,neither
+two_year,Worb,WO_htp,Hay Transfer Plough,Capsella rubella,2611674,1195647,0.1,0,0,neither
+two_year,Worb,WO_htp,Hay Transfer Plough,Dactylis glomerata,2611660,1195647,1,1,0,origin_only
+two_year,Worb,WO_htp,Hay Transfer Plough,Heracleum sphondylium,2611660,1195647,1,0,0,neither
+two_year,Worb,WO_htp,Hay Transfer Plough,Leucanthemum vulgare aggr.,2611674,1195647,1,1,1,both
+two_year,Worb,WO_htp,Hay Transfer Plough,Myosotis arvensis,2611660,1195647,0.5,0,1,neighbor_only
+two_year,Worb,WO_htp,Hay Transfer Plough,Phleum pratense aggr.,2611674,1195647,5,0,0,neither
+two_year,Worb,WO_htp,Hay Transfer Plough,Poa trivialis,2611674,1195647,10,0,0,neither
+two_year,Worb,WO_htp,Hay Transfer Plough,Rhinanthus alectorolophus,2611660,1195647,2,0,0,neither
+two_year,Worb,WO_htp,Hay Transfer Plough,Trifolium dubium,2611660,1195647,0.5,1,1,both
+two_year,Worb,WO_htp,Hay Transfer Plough,Trisetum flavescens,2611660,1195647,1,1,1,both
+two_year,Worb,WO_c,Control,Ajuga reptans,2612033,1195245,1,0,0,neither
+two_year,Worb,WO_c,Control,Alchemilla xanthochlora aggr.,2612019,1195245,0.5,0,0,neither
+two_year,Worb,WO_c,Control,Festuca pratensis,2612019,1195245,1,0,0,neither
+two_year,Worb,WO_c,Control,Trifolium repens,2612033,1195245,4,1,1,both
+baseline_at_least_one_percent,Aarberg,AA_hth,Hay Transfer Harrow,Leucanthemum vulgare aggr.,2589978,1210970,1,1,1,both
+baseline_at_least_one_percent,Aarberg,AA_hth,Hay Transfer Harrow,Lolium perenne,2589978,1210970,1,1,1,both
+baseline_at_least_one_percent,Aarberg,AA_htp,Hay Transfer Plough,Anthoxanthum odoratum aggr.,2592212,1211182,10,1,1,both
+baseline_at_least_one_percent,Aarberg,AA_htp,Hay Transfer Plough,Cynosurus cristatus,2592226,1211182,25,1,0,origin_only
+baseline_at_least_one_percent,Aarberg,AA_htp,Hay Transfer Plough,Dactylis glomerata,2592212,1211182,1,1,1,both
+baseline_at_least_one_percent,Aarberg,AA_htp,Hay Transfer Plough,Festuca pratensis,2592226,1211182,1,0,0,neither
+baseline_at_least_one_percent,Aarberg,AA_htp,Hay Transfer Plough,Plantago lanceolata,2592226,1211182,1,1,1,both
+baseline_at_least_one_percent,Aarberg,AA_htp,Hay Transfer Plough,Poa pratensis aggr.,2592212,1211182,1,1,1,both
+baseline_at_least_one_percent,Aarberg,AA_htp,Hay Transfer Plough,Poa trivialis,2592212,1211182,1,0,0,neither
+baseline_at_least_one_percent,Belmont-Broye,BB_hth,Hay Transfer Harrow,Anthoxanthum odoratum aggr.,2570652,1191637,10,1,1,both
+baseline_at_least_one_percent,Belmont-Broye,BB_hth,Hay Transfer Harrow,Leucanthemum vulgare aggr.,2570652,1191651,1,1,0,origin_only
+baseline_at_least_one_percent,Belmont-Broye,BB_hth,Hay Transfer Harrow,Plantago lanceolata,2570652,1191637,1,1,1,both
+baseline_at_least_one_percent,Belmont-Broye,BB_hth,Hay Transfer Harrow,Trifolium pratense,2570652,1191651,1,1,0,origin_only
+baseline_at_least_one_percent,Belmont-Broye,BB_hth,Hay Transfer Harrow,Trisetum flavescens,2570652,1191651,20,1,1,both
+baseline_at_least_one_percent,Belmont-Broye,BB_htp,Hay Transfer Plough,Calystegia sepium,2567856,1191036,1,0,0,neither
+baseline_at_least_one_percent,Belmont-Broye,BB_htp,Hay Transfer Plough,Crepis biennis,2567870,1191036,1,1,0,origin_only
+baseline_at_least_one_percent,Belmont-Broye,BB_htp,Hay Transfer Plough,Dactylis glomerata,2567870,1191036,5,1,1,both
+baseline_at_least_one_percent,Belmont-Broye,BB_htp,Hay Transfer Plough,Daucus carota,2567856,1191036,3,0,0,neither
+baseline_at_least_one_percent,Belmont-Broye,BB_htp,Hay Transfer Plough,Glechoma hederacea,2567856,1191036,3,0,0,neither
+baseline_at_least_one_percent,Belmont-Broye,BB_htp,Hay Transfer Plough,Medicago lupulina,2567856,1191036,2,1,0,origin_only
+baseline_at_least_one_percent,Belmont-Broye,BB_c,Control,Dactylis glomerata,2568413,1189958,5,1,1,both
+baseline_at_least_one_percent,Belmont-Broye,BB_c,Control,Trisetum flavescens,2568413,1189958,1,0,0,neither
+baseline_at_least_one_percent,Deitingen,DE_hth,Hay Transfer Harrow,Bromus hordeaceus,2613991,1230365,1,0,0,neither
+baseline_at_least_one_percent,Deitingen,DE_hth,Hay Transfer Harrow,Centaurea jacea,2613991,1230379,1,1,0,origin_only
+baseline_at_least_one_percent,Deitingen,DE_hth,Hay Transfer Harrow,Heracleum sphondylium,2613991,1230365,1,1,1,both
+baseline_at_least_one_percent,Deitingen,DE_hth,Hay Transfer Harrow,Poa pratensis aggr.,2613991,1230365,1,1,0,origin_only
+baseline_at_least_one_percent,Deitingen,DE_hth,Hay Transfer Harrow,Poa trivialis,2613991,1230379,1,1,1,both
+baseline_at_least_one_percent,Deitingen,DE_hth,Hay Transfer Harrow,Taraxacum spp.,2613991,1230365,1,0,0,neither
+baseline_at_least_one_percent,Deitingen,DE_hth,Hay Transfer Harrow,Trisetum flavescens,2613991,1230365,1,1,1,both
+baseline_at_least_one_percent,Deitingen,DE_hth,Hay Transfer Harrow,Vicia sativa,2613991,1230379,1,0,0,neither
+baseline_at_least_one_percent,Deitingen,DE_hth,Hay Transfer Harrow,Vicia sepium,2613991,1230365,3,1,1,both
+baseline_at_least_one_percent,Deitingen,DE_htp,Hay Transfer Plough,Achillea millefolium,2612664,1229821,4,0,0,neither
+baseline_at_least_one_percent,Deitingen,DE_htp,Hay Transfer Plough,Achillea millefolium aggr.,2612664,1229821,4,0,0,neither
+baseline_at_least_one_percent,Deitingen,DE_htp,Hay Transfer Plough,Bromus hordeaceus,2612664,1229821,1,0,0,neither
+baseline_at_least_one_percent,Deitingen,DE_htp,Hay Transfer Plough,Festuca rubra aggr.,2612664,1229821,1,0,1,neighbor_only
+baseline_at_least_one_percent,Deitingen,DE_htp,Hay Transfer Plough,Phleum pratense aggr.,2612664,1229821,2,0,0,neither
+baseline_at_least_one_percent,Deitingen,DE_htp,Hay Transfer Plough,Rumex acetosa,2612664,1229835,1,1,0,origin_only
+baseline_at_least_one_percent,Deitingen,DE_htp,Hay Transfer Plough,Trisetum flavescens,2612664,1229835,5,1,1,both
+baseline_at_least_one_percent,Deitingen,DE_htp,Hay Transfer Plough,Veronica chamaedrys,2612664,1229835,2,1,0,origin_only
+baseline_at_least_one_percent,Deitingen,DE_c,Control,Arrhenatherum elatius,2616650,1229747,34,1,1,both
+baseline_at_least_one_percent,Deitingen,DE_c,Control,Festuca pratensis,2616650,1229747,1,1,1,both
+baseline_at_least_one_percent,Deitingen,DE_c,Control,Festuca rubra aggr.,2616636,1229747,7,0,1,neighbor_only
+baseline_at_least_one_percent,Deitingen,DE_c,Control,Lolium perenne,2616650,1229747,1,1,0,origin_only
+baseline_at_least_one_percent,Deitingen,DE_c,Control,Luzula campestris,2616636,1229747,1,0,0,neither
+baseline_at_least_one_percent,Deitingen,DE_c,Control,Poa pratensis aggr.,2616650,1229747,1,0,0,neither
+baseline_at_least_one_percent,Deitingen,DE_c,Control,Trifolium repens,2616636,1229747,1,1,1,both
+baseline_at_least_one_percent,Deitingen,DE_c,Control,Trisetum flavescens,2616650,1229747,1,0,0,neither
+baseline_at_least_one_percent,Duedingen,DU_hth,Hay Transfer Harrow,Alopecurus pratensis,2581096,1187300,2,0,1,neighbor_only
+baseline_at_least_one_percent,Duedingen,DU_hth,Hay Transfer Harrow,Festuca rubra aggr.,2581096,1187286,4,0,0,neither
+baseline_at_least_one_percent,Duedingen,DU_hth,Hay Transfer Harrow,Leucanthemum vulgare aggr.,2581096,1187300,2,1,1,both
+baseline_at_least_one_percent,Duedingen,DU_hth,Hay Transfer Harrow,Poa trivialis,2581096,1187286,1,1,0,origin_only
+baseline_at_least_one_percent,Duedingen,DU_hth,Hay Transfer Harrow,Trifolium repens,2581096,1187300,1,0,0,neither
+baseline_at_least_one_percent,Duedingen,DU_hth,Hay Transfer Harrow,Vicia sativa,2581096,1187286,1,0,0,neither
+baseline_at_least_one_percent,Duedingen,DU_htp,Hay Transfer Plough,Cynosurus cristatus,2579843,1186564,8,0,0,neither
+baseline_at_least_one_percent,Duedingen,DU_htp,Hay Transfer Plough,Dactylis glomerata,2579843,1186578,3,1,1,both
+baseline_at_least_one_percent,Duedingen,DU_htp,Hay Transfer Plough,Galium mollugo aggr.,2579843,1186564,1,1,1,both
+baseline_at_least_one_percent,Duedingen,DU_htp,Hay Transfer Plough,Glechoma hederacea,2579843,1186578,4,1,0,origin_only
+baseline_at_least_one_percent,Duedingen,DU_htp,Hay Transfer Plough,Trifolium repens,2579843,1186578,1,0,0,neither
+baseline_at_least_one_percent,Duedingen,DU_htp,Hay Transfer Plough,Trisetum flavescens,2579843,1186578,12,1,1,both
+baseline_at_least_one_percent,Duedingen,DU_htp,Hay Transfer Plough,Veronica arvensis,2579843,1186564,1,0,0,neither
+baseline_at_least_one_percent,Duedingen,DU_htp,Hay Transfer Plough,Veronica chamaedrys,2579843,1186564,1,1,0,origin_only
+baseline_at_least_one_percent,Duedingen,DU_c,Control,Alopecurus pratensis,2579302,1187213,2,1,0,origin_only
+baseline_at_least_one_percent,Duedingen,DU_c,Control,Anthoxanthum odoratum aggr.,2579302,1187213,1,1,0,origin_only
+baseline_at_least_one_percent,Duedingen,DU_c,Control,Festuca pratensis,2579316,1187213,3,0,0,neither
+baseline_at_least_one_percent,Duedingen,DU_c,Control,Galium mollugo aggr.,2579316,1187213,2,1,0,origin_only
+baseline_at_least_one_percent,Duedingen,DU_c,Control,Medicago sativa,2579302,1187213,1,1,0,origin_only
+baseline_at_least_one_percent,Duedingen,DU_c,Control,Poa trivialis,2579302,1187213,5,0,0,neither
+baseline_at_least_one_percent,Hessigkofen,HE_hth,Hay Transfer Harrow,Alopecurus pratensis,2601705,1218873,1,0,0,neither
+baseline_at_least_one_percent,Hessigkofen,HE_hth,Hay Transfer Harrow,Cynosurus cristatus,2601691,1218873,3,0,0,neither
+baseline_at_least_one_percent,Hessigkofen,HE_hth,Hay Transfer Harrow,Dactylis glomerata,2601691,1218873,1,1,1,both
+baseline_at_least_one_percent,Hessigkofen,HE_hth,Hay Transfer Harrow,Festuca rubra aggr.,2601705,1218873,10,0,0,neither
+baseline_at_least_one_percent,Hessigkofen,HE_hth,Hay Transfer Harrow,Helictotrichon pubescens,2601691,1218873,2,1,1,both
+baseline_at_least_one_percent,Hessigkofen,HE_hth,Hay Transfer Harrow,Leucanthemum vulgare aggr.,2601691,1218873,1,1,0,origin_only
+baseline_at_least_one_percent,Hessigkofen,HE_hth,Hay Transfer Harrow,Lolium perenne,2601691,1218873,1,1,0,origin_only
+baseline_at_least_one_percent,Hessigkofen,HE_hth,Hay Transfer Harrow,Poa pratensis aggr.,2601705,1218873,1,0,0,neither
+baseline_at_least_one_percent,Hessigkofen,HE_hth,Hay Transfer Harrow,Poa trivialis,2601691,1218873,1,1,1,both
+baseline_at_least_one_percent,Hessigkofen,HE_hth,Hay Transfer Harrow,Trifolium medium,2601691,1218873,1,0,0,neither
+baseline_at_least_one_percent,Hessigkofen,HE_htp,Hay Transfer Plough,Dactylis glomerata,2602342,1218887,4,1,1,both
+baseline_at_least_one_percent,Hessigkofen,HE_htp,Hay Transfer Plough,Galium mollugo aggr.,2602351,1218896,1,1,1,both
+baseline_at_least_one_percent,Hessigkofen,HE_htp,Hay Transfer Plough,Helictotrichon pubescens,2602351,1218896,3,1,1,both
+baseline_at_least_one_percent,Hessigkofen,HE_htp,Hay Transfer Plough,Heracleum sphondylium,2602351,1218896,1,0,0,neither
+baseline_at_least_one_percent,Hessigkofen,HE_htp,Hay Transfer Plough,Knautia dipsacifolia,2602342,1218887,1,0,0,neither
+baseline_at_least_one_percent,Hessigkofen,HE_htp,Hay Transfer Plough,Lolium perenne,2602351,1218896,1,1,1,both
+baseline_at_least_one_percent,Hessigkofen,HE_htp,Hay Transfer Plough,Ranunculus repens,2602342,1218887,2,0,0,neither
+baseline_at_least_one_percent,Hessigkofen,HE_c,Control,Lolium multiflorum,2600425,1221483,1,0,0,neither
+baseline_at_least_one_percent,Hessigkofen,HE_c,Control,Prunella vulgaris,2600425,1221483,2,1,0,origin_only
+baseline_at_least_one_percent,Kirchberg,KI_hth,Hay Transfer Harrow,Alopecurus pratensis,2612418,1215088,3,0,0,neither
+baseline_at_least_one_percent,Kirchberg,KI_hth,Hay Transfer Harrow,Arrhenatherum elatius,2612418,1215102,15,1,1,both
+baseline_at_least_one_percent,Kirchberg,KI_hth,Hay Transfer Harrow,Centaurea jacea,2612418,1215088,1,0,0,neither
+baseline_at_least_one_percent,Kirchberg,KI_hth,Hay Transfer Harrow,Dactylis glomerata,2612418,1215088,4,0,0,neither
+baseline_at_least_one_percent,Kirchberg,KI_hth,Hay Transfer Harrow,Lolium multiflorum,2612418,1215088,5,1,1,both
+baseline_at_least_one_percent,Kirchberg,KI_hth,Hay Transfer Harrow,Taraxacum spp.,2612418,1215088,2,0,0,neither
+baseline_at_least_one_percent,Kirchberg,KI_hth,Hay Transfer Harrow,Trifolium repens,2612418,1215088,2,0,0,neither
+baseline_at_least_one_percent,Kirchberg,KI_htp,Hay Transfer Plough,Convolvulus arvensis,2613678,1215745,1,0,0,neither
+baseline_at_least_one_percent,Kirchberg,KI_htp,Hay Transfer Plough,Trisetum flavescens,2613678,1215745,10,0,0,neither
+baseline_at_least_one_percent,Kirchberg,KI_c,Control,Dactylis glomerata,2613310,1214928,25,1,1,both
+baseline_at_least_one_percent,Kirchberg,KI_c,Control,Poa trivialis,2613310,1214928,1,0,0,neither
+baseline_at_least_one_percent,Kirchberg,KI_c,Control,Prunella vulgaris,2613324,1214928,1,1,1,both
+baseline_at_least_one_percent,La Brillaz,LB_hth,Hay Transfer Harrow,Alchemilla xanthochlora aggr.,2568279,1180541,1,0,0,neither
+baseline_at_least_one_percent,La Brillaz,LB_hth,Hay Transfer Harrow,Bellis perennis,2568293,1180541,1,0,0,neither
+baseline_at_least_one_percent,La Brillaz,LB_hth,Hay Transfer Harrow,Crepis biennis,2568293,1180541,1,1,1,both
+baseline_at_least_one_percent,La Brillaz,LB_hth,Hay Transfer Harrow,Cynosurus cristatus,2568293,1180541,3,1,0,origin_only
+baseline_at_least_one_percent,La Brillaz,LB_hth,Hay Transfer Harrow,Helictotrichon pubescens,2568293,1180541,1,0,0,neither
+baseline_at_least_one_percent,La Brillaz,LB_hth,Hay Transfer Harrow,Poa pratensis aggr.,2568279,1180541,1,0,0,neither
+baseline_at_least_one_percent,La Brillaz,LB_htp,Hay Transfer Plough,Ajuga reptans,2567638,1179611,2,1,0,origin_only
+baseline_at_least_one_percent,La Brillaz,LB_htp,Hay Transfer Plough,Festuca arundinacea,2567638,1179611,1,1,1,both
+baseline_at_least_one_percent,La Brillaz,LB_htp,Hay Transfer Plough,Festuca pratensis,2567638,1179611,1,1,1,both
+baseline_at_least_one_percent,La Brillaz,LB_htp,Hay Transfer Plough,Taraxacum spp.,2567652,1179611,2,0,0,neither
+baseline_at_least_one_percent,La Brillaz,LB_htp,Hay Transfer Plough,Trisetum flavescens,2567638,1179611,3,1,1,both
+baseline_at_least_one_percent,La Brillaz,LB_htp,Hay Transfer Plough,Veronica chamaedrys,2567638,1179611,1,1,1,both
+baseline_at_least_one_percent,La Brillaz,LB_c,Control,Bellis perennis,2566607,1180710,1,0,0,neither
+baseline_at_least_one_percent,La Brillaz,LB_c,Control,Poa pratensis aggr.,2566607,1180710,2,1,0,origin_only
+baseline_at_least_one_percent,La Brillaz,LB_c,Control,Tragopogon pratensis,2566607,1180724,2,1,1,both
+baseline_at_least_one_percent,La Brillaz,LB_c,Control,Veronica chamaedrys,2566607,1180724,3,1,1,both
+baseline_at_least_one_percent,Muehleberg,MU_hth,Hay Transfer Harrow,Medicago sativa,2584490,1197625,2,0,0,neither
+baseline_at_least_one_percent,Muehleberg,MU_htp,Hay Transfer Plough,Anthoxanthum odoratum aggr.,2588459,1200847,2,1,1,both
+baseline_at_least_one_percent,Muehleberg,MU_htp,Hay Transfer Plough,Arrhenatherum elatius,2588459,1200847,61,0,0,neither
+baseline_at_least_one_percent,Muehleberg,MU_htp,Hay Transfer Plough,Lolium multiflorum,2588473,1200847,2,0,0,neither
+baseline_at_least_one_percent,Muehleberg,MU_htp,Hay Transfer Plough,Poa pratensis aggr.,2588459,1200847,1,0,0,neither
+baseline_at_least_one_percent,Muehleberg,MU_htp,Hay Transfer Plough,Trifolium pratense,2588459,1200847,1,1,1,both
+baseline_at_least_one_percent,Muehleberg,MU_htp,Hay Transfer Plough,Trifolium repens,2588459,1200847,1,0,0,neither
+baseline_at_least_one_percent,Muehleberg,MU_htp,Hay Transfer Plough,Trisetum flavescens,2588459,1200847,4,0,0,neither
+baseline_at_least_one_percent,Muehleberg,MU_c,Control,Alopecurus pratensis,2586915,1198968,25,1,1,both
+baseline_at_least_one_percent,Muehleberg,MU_c,Control,Crepis biennis,2586915,1198954,1,1,1,both
+baseline_at_least_one_percent,Muehleberg,MU_c,Control,Leucanthemum vulgare aggr.,2586915,1198954,1,1,1,both
+baseline_at_least_one_percent,Muehleberg,MU_c,Control,Prunella vulgaris,2586915,1198954,1,0,0,neither
+baseline_at_least_one_percent,Muehleberg,MU_c,Control,Ranunculus repens,2586915,1198954,2,0,0,neither
+baseline_at_least_one_percent,Nyon,NY_hth,Hay Transfer Harrow,Daucus carota,2503621,1137152,1,1,0,origin_only
+baseline_at_least_one_percent,Nyon,NY_hth,Hay Transfer Harrow,Poa pratensis aggr.,2503607,1137152,1,1,0,origin_only
+baseline_at_least_one_percent,Nyon,NY_hth,Hay Transfer Harrow,Ranunculus acris,2503607,1137152,1,1,0,origin_only
+baseline_at_least_one_percent,Nyon,NY_htp,Hay Transfer Plough,Anthoxanthum odoratum aggr.,2503437,1136105,1,1,1,both
+baseline_at_least_one_percent,Nyon,NY_htp,Hay Transfer Plough,Erigeron annuus,2503437,1136105,1,1,1,both
+baseline_at_least_one_percent,Nyon,NY_htp,Hay Transfer Plough,Holcus lanatus,2503437,1136105,10,1,1,both
+baseline_at_least_one_percent,Nyon,NY_htp,Hay Transfer Plough,Lolium multiflorum,2503423,1136105,1,0,0,neither
+baseline_at_least_one_percent,Nyon,NY_htp,Hay Transfer Plough,Lotus corniculatus,2503437,1136105,2,0,1,neighbor_only
+baseline_at_least_one_percent,Nyon,NY_htp,Hay Transfer Plough,Medicago sativa,2503423,1136105,37,0,0,neither
+baseline_at_least_one_percent,Nyon,NY_htp,Hay Transfer Plough,Poa pratensis aggr.,2503437,1136105,15,0,1,neighbor_only
+baseline_at_least_one_percent,Nyon,NY_htp,Hay Transfer Plough,Ranunculus acris,2503437,1136105,1,0,0,neither
+baseline_at_least_one_percent,Nyon,NY_htp,Hay Transfer Plough,Rumex obtusifolius,2503423,1136105,1,0,0,neither
+baseline_at_least_one_percent,Nyon,NY_htp,Hay Transfer Plough,Trifolium pratense,2503437,1136105,5,1,1,both
+baseline_at_least_one_percent,Nyon,NY_htp,Hay Transfer Plough,Trisetum flavescens,2503437,1136105,5,1,1,both
+baseline_at_least_one_percent,Nyon,NY_c,Control,Achillea millefolium,2501544,1138380,8,0,0,neither
+baseline_at_least_one_percent,Nyon,NY_c,Control,Achillea millefolium aggr.,2501544,1138380,8,1,1,both
+baseline_at_least_one_percent,Nyon,NY_c,Control,Anthoxanthum odoratum aggr.,2501553,1138374,3,1,0,origin_only
+baseline_at_least_one_percent,Nyon,NY_c,Control,Crepis biennis,2501544,1138380,1,0,0,neither
+baseline_at_least_one_percent,Nyon,NY_c,Control,Festuca arundinacea,2501544,1138380,1,1,1,both
+baseline_at_least_one_percent,Nyon,NY_c,Control,Festuca pratensis,2501553,1138374,1,0,1,neighbor_only
+baseline_at_least_one_percent,Nyon,NY_c,Control,Plantago lanceolata,2501544,1138380,3,1,1,both
+baseline_at_least_one_percent,Nyon,NY_c,Control,Trifolium repens,2501553,1138374,1,0,0,neither
+baseline_at_least_one_percent,Pfaffnau,PF_hth,Hay Transfer Harrow,Bromus hordeaceus,2635117,1230105,1,1,1,both
+baseline_at_least_one_percent,Pfaffnau,PF_htp,Hay Transfer Plough,Rumex obtusifolius,2636047,1228942,2,1,0,origin_only
+baseline_at_least_one_percent,Pfaffnau,PF_c,Control,Cynosurus cristatus,2635522,1229542,1,1,1,both
+baseline_at_least_one_percent,Pfaffnau,PF_c,Control,Lolium multiflorum,2635522,1229542,1,0,1,neighbor_only
+baseline_at_least_one_percent,Pfaffnau,PF_c,Control,Lolium perenne,2635522,1229528,1,1,1,both
+baseline_at_least_one_percent,Pfaffnau,PF_c,Control,Phleum pratense aggr.,2635522,1229542,1,1,0,origin_only
+baseline_at_least_one_percent,Pfaffnau,PF_c,Control,Poa pratensis aggr.,2635522,1229542,1,0,0,neither
+baseline_at_least_one_percent,Pfaffnau,PF_c,Control,Poa trivialis,2635522,1229528,1,1,1,both
+baseline_at_least_one_percent,Puidoux,PU_hth,Hay Transfer Harrow,Ranunculus repens,2550876,1151591,5,0,0,neither
+baseline_at_least_one_percent,Puidoux,PU_htp,Hay Transfer Plough,Ajuga reptans,2551023,1153037,1,0,0,neither
+baseline_at_least_one_percent,Puidoux,PU_htp,Hay Transfer Plough,Dactylis glomerata,2551037,1153037,2,1,1,both
+baseline_at_least_one_percent,Puidoux,PU_htp,Hay Transfer Plough,Heracleum sphondylium,2551023,1153037,1,0,0,neither
+baseline_at_least_one_percent,Puidoux,PU_htp,Hay Transfer Plough,Poa trivialis,2551023,1153037,1,0,0,neither
+baseline_at_least_one_percent,Puidoux,PU_htp,Hay Transfer Plough,Trifolium repens,2551037,1153037,1,1,1,both
+baseline_at_least_one_percent,Puidoux,PU_c,Control,Ajuga reptans,2551488,1151933,1,1,1,both
+baseline_at_least_one_percent,Puidoux,PU_c,Control,Alopecurus pratensis,2551488,1151947,5,1,0,origin_only
+baseline_at_least_one_percent,Puidoux,PU_c,Control,Lolium perenne,2551488,1151947,2,1,1,both
+baseline_at_least_one_percent,Puidoux,PU_c,Control,Poa pratensis aggr.,2551488,1151933,1,0,0,neither
+baseline_at_least_one_percent,Puidoux,PU_c,Control,Trifolium pratense,2551488,1151947,1,1,1,both
+baseline_at_least_one_percent,Worb,WO_hth,Hay Transfer Harrow,Bromus hordeaceus,2610239,1195889,2,1,0,origin_only
+baseline_at_least_one_percent,Worb,WO_hth,Hay Transfer Harrow,Lotus corniculatus,2610239,1195875,1,0,0,neither
+baseline_at_least_one_percent,Worb,WO_hth,Hay Transfer Harrow,Veronica chamaedrys,2610239,1195889,1,1,1,both
+baseline_at_least_one_percent,Worb,WO_htp,Hay Transfer Plough,Dactylis glomerata,2611660,1195647,1,0,1,neighbor_only
+baseline_at_least_one_percent,Worb,WO_htp,Hay Transfer Plough,Heracleum sphondylium,2611660,1195647,1,0,0,neither
+baseline_at_least_one_percent,Worb,WO_htp,Hay Transfer Plough,Leucanthemum vulgare aggr.,2611674,1195647,1,1,1,both
+baseline_at_least_one_percent,Worb,WO_htp,Hay Transfer Plough,Phleum pratense aggr.,2611674,1195647,5,0,0,neither
+baseline_at_least_one_percent,Worb,WO_htp,Hay Transfer Plough,Poa trivialis,2611674,1195647,10,0,0,neither
+baseline_at_least_one_percent,Worb,WO_htp,Hay Transfer Plough,Rhinanthus alectorolophus,2611660,1195647,2,0,0,neither
+baseline_at_least_one_percent,Worb,WO_htp,Hay Transfer Plough,Trisetum flavescens,2611660,1195647,1,1,1,both
+baseline_at_least_one_percent,Worb,WO_c,Control,Ajuga reptans,2612033,1195245,1,1,0,origin_only
+baseline_at_least_one_percent,Worb,WO_c,Control,Festuca pratensis,2612019,1195245,1,0,0,neither
+baseline_at_least_one_percent,Worb,WO_c,Control,Trifolium repens,2612033,1195245,4,1,1,both
+genus,Aarberg,AA_hth,Hay Transfer Harrow,Leucanthemum,2589978,1210970,1,1,1,both
+genus,Aarberg,AA_hth,Hay Transfer Harrow,Myosotis,2589964,1210970,0.5,0,1,neighbor_only
+genus,Aarberg,AA_hth,Hay Transfer Harrow,Poa,2589978,1210970,0.5,1,1,both
+genus,Aarberg,AA_hth,Hay Transfer Harrow,Rumex,2589964,1210970,0.5,1,1,both
+genus,Aarberg,AA_hth,Hay Transfer Harrow,Veronica,2589964,1210970,0.5,1,1,both
+genus,Aarberg,AA_htp,Hay Transfer Plough,Anthoxanthum,2592212,1211182,10,1,1,both
+genus,Aarberg,AA_htp,Hay Transfer Plough,Cynosurus,2592226,1211182,25,1,0,origin_only
+genus,Aarberg,AA_htp,Hay Transfer Plough,Dactylis,2592212,1211182,1,1,1,both
+genus,Aarberg,AA_htp,Hay Transfer Plough,Festuca,2592226,1211182,1,1,1,both
+genus,Aarberg,AA_htp,Hay Transfer Plough,Leontodon,2592226,1211182,0.5,0,0,neither
+genus,Aarberg,AA_htp,Hay Transfer Plough,Lotus,2592226,1211182,0.5,0,1,neighbor_only
+genus,Aarberg,AA_htp,Hay Transfer Plough,Plantago,2592226,1211182,1,1,1,both
+genus,Aarberg,AA_htp,Hay Transfer Plough,Poa,2592212,1211182,1,1,1,both
+genus,Aarberg,AA_htp,Hay Transfer Plough,Taraxacum,2592226,1211182,0.5,0,0,neither
+genus,Aarberg,AA_htp,Hay Transfer Plough,Veronica,2592226,1211182,0.5,1,1,both
+genus,Aarberg,AA_c,Control,Daucus,2590413,1211629,0.5,1,1,both
+genus,Aarberg,AA_c,Control,Vicia,2590413,1211629,0.5,1,1,both
+genus,Belmont-Broye,BB_hth,Hay Transfer Harrow,Anthoxanthum,2570652,1191637,10,1,1,both
+genus,Belmont-Broye,BB_hth,Hay Transfer Harrow,Bromus,2570652,1191637,0.5,1,0,origin_only
+genus,Belmont-Broye,BB_hth,Hay Transfer Harrow,Cardamine,2570652,1191637,0.1,0,0,neither
+genus,Belmont-Broye,BB_hth,Hay Transfer Harrow,Galium,2570652,1191651,0.5,1,1,both
+genus,Belmont-Broye,BB_hth,Hay Transfer Harrow,Leucanthemum,2570652,1191651,1,1,0,origin_only
+genus,Belmont-Broye,BB_hth,Hay Transfer Harrow,Plantago,2570652,1191637,1,1,1,both
+genus,Belmont-Broye,BB_hth,Hay Transfer Harrow,Rhinanthus,2570652,1191651,0.5,1,0,origin_only
+genus,Belmont-Broye,BB_hth,Hay Transfer Harrow,Trisetum,2570652,1191651,20,1,1,both
+genus,Belmont-Broye,BB_htp,Hay Transfer Plough,Calystegia,2567856,1191036,1,0,0,neither
+genus,Belmont-Broye,BB_htp,Hay Transfer Plough,Crepis,2567870,1191036,1,1,0,origin_only
+genus,Belmont-Broye,BB_htp,Hay Transfer Plough,Dactylis,2567870,1191036,5,1,1,both
+genus,Belmont-Broye,BB_htp,Hay Transfer Plough,Daucus,2567856,1191036,3,0,0,neither
+genus,Belmont-Broye,BB_htp,Hay Transfer Plough,Glechoma,2567856,1191036,3,0,0,neither
+genus,Belmont-Broye,BB_htp,Hay Transfer Plough,Medicago,2567856,1191036,2,1,0,origin_only
+genus,Belmont-Broye,BB_htp,Hay Transfer Plough,Ranunculus,2567870,1191036,0.5,1,1,both
+genus,Belmont-Broye,BB_c,Control,Dactylis,2568413,1189958,5,1,1,both
+genus,Belmont-Broye,BB_c,Control,Galium,2568413,1189958,0.1,1,0,origin_only
+genus,Belmont-Broye,BB_c,Control,Taraxacum,2568413,1189972,0.5,0,0,neither
+genus,Belmont-Broye,BB_c,Control,Trisetum,2568413,1189958,1,0,0,neither
+genus,Deitingen,DE_hth,Hay Transfer Harrow,Ajuga,2613991,1230379,0.5,1,1,both
+genus,Deitingen,DE_hth,Hay Transfer Harrow,Bromus,2613991,1230365,1,1,1,both
+genus,Deitingen,DE_hth,Hay Transfer Harrow,Cardamine,2613991,1230379,0.5,1,0,origin_only
+genus,Deitingen,DE_hth,Hay Transfer Harrow,Centaurea,2613991,1230379,1,1,0,origin_only
+genus,Deitingen,DE_hth,Hay Transfer Harrow,Heracleum,2613991,1230365,1,1,1,both
+genus,Deitingen,DE_hth,Hay Transfer Harrow,Prunella,2613991,1230365,0.5,1,1,both
+genus,Deitingen,DE_hth,Hay Transfer Harrow,Taraxacum,2613991,1230365,1,0,1,neighbor_only
+genus,Deitingen,DE_hth,Hay Transfer Harrow,Trisetum,2613991,1230365,1,1,1,both
+genus,Deitingen,DE_htp,Hay Transfer Plough,Achillea,2612664,1229821,4,0,0,neither
+genus,Deitingen,DE_htp,Hay Transfer Plough,Bromus,2612664,1229821,1,1,0,origin_only
+genus,Deitingen,DE_htp,Hay Transfer Plough,Cerastium,2612664,1229835,0.5,0,0,neither
+genus,Deitingen,DE_htp,Hay Transfer Plough,Festuca,2612664,1229821,1,1,1,both
+genus,Deitingen,DE_htp,Hay Transfer Plough,Leucanthemum,2612664,1229821,0.5,0,1,neighbor_only
+genus,Deitingen,DE_htp,Hay Transfer Plough,Phleum,2612664,1229821,2,0,0,neither
+genus,Deitingen,DE_htp,Hay Transfer Plough,Rhinanthus,2612664,1229835,0.5,0,0,neither
+genus,Deitingen,DE_htp,Hay Transfer Plough,Trisetum,2612664,1229835,5,1,1,both
+genus,Deitingen,DE_c,Control,Arrhenatherum,2616650,1229747,34,1,1,both
+genus,Deitingen,DE_c,Control,Cynosurus,2616636,1229747,0.5,1,0,origin_only
+genus,Deitingen,DE_c,Control,Lolium,2616650,1229747,1,1,0,origin_only
+genus,Deitingen,DE_c,Control,Luzula,2616636,1229747,1,1,1,both
+genus,Deitingen,DE_c,Control,Trisetum,2616650,1229747,1,0,0,neither
+genus,Duedingen,DU_hth,Hay Transfer Harrow,Alopecurus,2581096,1187300,2,0,1,neighbor_only
+genus,Duedingen,DU_hth,Hay Transfer Harrow,Crepis,2581096,1187286,0.5,1,1,both
+genus,Duedingen,DU_hth,Hay Transfer Harrow,Festuca,2581096,1187286,4,1,1,both
+genus,Duedingen,DU_hth,Hay Transfer Harrow,Leucanthemum,2581096,1187300,2,1,1,both
+genus,Duedingen,DU_hth,Hay Transfer Harrow,Poa,2581096,1187286,1,1,0,origin_only
+genus,Duedingen,DU_hth,Hay Transfer Harrow,Vicia,2581096,1187286,1,1,1,both
+genus,Duedingen,DU_htp,Hay Transfer Plough,Cynosurus,2579843,1186564,8,0,0,neither
+genus,Duedingen,DU_htp,Hay Transfer Plough,Dactylis,2579843,1186578,3,1,1,both
+genus,Duedingen,DU_htp,Hay Transfer Plough,Galium,2579843,1186564,1,1,1,both
+genus,Duedingen,DU_htp,Hay Transfer Plough,Glechoma,2579843,1186578,4,1,0,origin_only
+genus,Duedingen,DU_htp,Hay Transfer Plough,Trisetum,2579843,1186578,12,1,1,both
+genus,Duedingen,DU_c,Control,Achillea,2579302,1187213,0.1,1,0,origin_only
+genus,Duedingen,DU_c,Control,Alopecurus,2579302,1187213,2,1,0,origin_only
+genus,Duedingen,DU_c,Control,Anthoxanthum,2579302,1187213,1,1,0,origin_only
+genus,Duedingen,DU_c,Control,Capsella,2579302,1187213,0.5,1,0,origin_only
+genus,Duedingen,DU_c,Control,Cerastium,2579316,1187213,0.1,1,1,both
+genus,Duedingen,DU_c,Control,Crepis,2579316,1187213,0.5,0,0,neither
+genus,Duedingen,DU_c,Control,Festuca,2579316,1187213,3,1,0,origin_only
+genus,Duedingen,DU_c,Control,Galium,2579316,1187213,2,1,0,origin_only
+genus,Duedingen,DU_c,Control,Geranium,2579302,1187213,0.5,1,1,both
+genus,Duedingen,DU_c,Control,Medicago,2579302,1187213,1,1,0,origin_only
+genus,Duedingen,DU_c,Control,Stellaria,2579302,1187213,0.5,0,0,neither
+genus,Hessigkofen,HE_hth,Hay Transfer Harrow,Alopecurus,2601705,1218873,1,0,0,neither
+genus,Hessigkofen,HE_hth,Hay Transfer Harrow,Cardamine,2601705,1218873,0.5,0,0,neither
+genus,Hessigkofen,HE_hth,Hay Transfer Harrow,Cynosurus,2601691,1218873,3,0,0,neither
+genus,Hessigkofen,HE_hth,Hay Transfer Harrow,Dactylis,2601691,1218873,1,1,1,both
+genus,Hessigkofen,HE_hth,Hay Transfer Harrow,Festuca,2601705,1218873,10,1,1,both
+genus,Hessigkofen,HE_hth,Hay Transfer Harrow,Helictotrichon,2601691,1218873,2,1,1,both
+genus,Hessigkofen,HE_hth,Hay Transfer Harrow,Leucanthemum,2601691,1218873,1,1,0,origin_only
+genus,Hessigkofen,HE_hth,Hay Transfer Harrow,Lolium,2601691,1218873,1,1,0,origin_only
+genus,Hessigkofen,HE_hth,Hay Transfer Harrow,Prunella,2601705,1218873,0.5,1,0,origin_only
+genus,Hessigkofen,HE_htp,Hay Transfer Plough,Achillea,2602342,1218887,0.5,1,1,both
+genus,Hessigkofen,HE_htp,Hay Transfer Plough,Dactylis,2602342,1218887,4,1,1,both
+genus,Hessigkofen,HE_htp,Hay Transfer Plough,Galium,2602351,1218896,1,1,1,both
+genus,Hessigkofen,HE_htp,Hay Transfer Plough,Helictotrichon,2602351,1218896,3,1,1,both
+genus,Hessigkofen,HE_htp,Hay Transfer Plough,Heracleum,2602351,1218896,1,0,0,neither
+genus,Hessigkofen,HE_htp,Hay Transfer Plough,Knautia,2602342,1218887,1,1,1,both
+genus,Hessigkofen,HE_htp,Hay Transfer Plough,Lolium,2602351,1218896,1,1,1,both
+genus,Hessigkofen,HE_c,Control,Anthriscus,2600411,1221483,0.5,0,0,neither
+genus,Hessigkofen,HE_c,Control,Bromus,2600411,1221483,0.5,1,1,both
+genus,Hessigkofen,HE_c,Control,Cardamine,2600425,1221483,0.1,1,0,origin_only
+genus,Hessigkofen,HE_c,Control,Glechoma,2600425,1221483,0.5,1,1,both
+genus,Hessigkofen,HE_c,Control,Lysimachia,2600411,1221483,0.5,0,0,neither
+genus,Hessigkofen,HE_c,Control,Prunella,2600425,1221483,2,1,0,origin_only
+genus,Hessigkofen,HE_c,Control,Vicia,2600425,1221483,0.5,1,1,both
+genus,Kirchberg,KI_hth,Hay Transfer Harrow,Ajuga,2612418,1215102,0.5,0,1,neighbor_only
+genus,Kirchberg,KI_hth,Hay Transfer Harrow,Alopecurus,2612418,1215088,3,0,0,neither
+genus,Kirchberg,KI_hth,Hay Transfer Harrow,Arrhenatherum,2612418,1215102,15,1,1,both
+genus,Kirchberg,KI_hth,Hay Transfer Harrow,Cardamine,2612418,1215102,0.5,0,0,neither
+genus,Kirchberg,KI_hth,Hay Transfer Harrow,Centaurea,2612418,1215088,1,0,0,neither
+genus,Kirchberg,KI_hth,Hay Transfer Harrow,Dactylis,2612418,1215088,4,0,0,neither
+genus,Kirchberg,KI_hth,Hay Transfer Harrow,Glechoma,2612418,1215102,0.5,1,0,origin_only
+genus,Kirchberg,KI_hth,Hay Transfer Harrow,Leucanthemum,2612418,1215088,0.1,1,1,both
+genus,Kirchberg,KI_hth,Hay Transfer Harrow,Taraxacum,2612418,1215088,2,0,0,neither
+genus,Kirchberg,KI_htp,Hay Transfer Plough,Cerastium,2613678,1215759,0.1,1,1,both
+genus,Kirchberg,KI_htp,Hay Transfer Plough,Convolvulus,2613678,1215745,1,0,0,neither
+genus,Kirchberg,KI_htp,Hay Transfer Plough,Lolium,2613678,1215759,0.1,0,0,neither
+genus,Kirchberg,KI_htp,Hay Transfer Plough,Myosotis,2613678,1215759,0.2,0,0,neither
+genus,Kirchberg,KI_htp,Hay Transfer Plough,Trisetum,2613678,1215745,10,0,0,neither
+genus,Kirchberg,KI_c,Control,Bromus,2613310,1214928,0.5,0,1,neighbor_only
+genus,Kirchberg,KI_c,Control,Cerastium,2613310,1214928,0.5,1,1,both
+genus,Kirchberg,KI_c,Control,Dactylis,2613310,1214928,25,1,1,both
+genus,Kirchberg,KI_c,Control,Festuca,2613324,1214928,0.3,1,0,origin_only
+genus,Kirchberg,KI_c,Control,Prunella,2613324,1214928,1,1,1,both
+genus,La Brillaz,LB_hth,Hay Transfer Harrow,Alchemilla,2568279,1180541,1,0,0,neither
+genus,La Brillaz,LB_hth,Hay Transfer Harrow,Alopecurus,2568293,1180541,0.5,1,0,origin_only
+genus,La Brillaz,LB_hth,Hay Transfer Harrow,Bellis,2568293,1180541,1,0,0,neither
+genus,La Brillaz,LB_hth,Hay Transfer Harrow,Crepis,2568293,1180541,1,1,1,both
+genus,La Brillaz,LB_hth,Hay Transfer Harrow,Cynosurus,2568293,1180541,3,1,0,origin_only
+genus,La Brillaz,LB_hth,Hay Transfer Harrow,Helictotrichon,2568293,1180541,1,0,0,neither
+genus,La Brillaz,LB_hth,Hay Transfer Harrow,Lolium,2568293,1180541,0.5,1,1,both
+genus,La Brillaz,LB_hth,Hay Transfer Harrow,Veronica,2568279,1180541,0.5,0,0,neither
+genus,La Brillaz,LB_htp,Hay Transfer Plough,Ajuga,2567638,1179611,2,1,0,origin_only
+genus,La Brillaz,LB_htp,Hay Transfer Plough,Festuca,2567638,1179611,1,1,1,both
+genus,La Brillaz,LB_htp,Hay Transfer Plough,Taraxacum,2567652,1179611,2,0,0,neither
+genus,La Brillaz,LB_htp,Hay Transfer Plough,Trisetum,2567638,1179611,3,1,1,both
+genus,La Brillaz,LB_c,Control,Bellis,2566607,1180710,1,0,0,neither
+genus,La Brillaz,LB_c,Control,Galium,2566607,1180724,0.5,0,0,neither
+genus,La Brillaz,LB_c,Control,Prunella,2566607,1180724,0.5,1,0,origin_only
+genus,La Brillaz,LB_c,Control,Tragopogon,2566607,1180724,2,1,1,both
+genus,Muehleberg,MU_hth,Hay Transfer Harrow,Ajuga,2584490,1197625,0.5,0,0,neither
+genus,Muehleberg,MU_hth,Hay Transfer Harrow,Bellis,2584490,1197625,0.5,0,0,neither
+genus,Muehleberg,MU_hth,Hay Transfer Harrow,Festuca,2584476,1197625,0.5,1,1,both
+genus,Muehleberg,MU_hth,Hay Transfer Harrow,Lolium,2584490,1197625,0.5,0,1,neighbor_only
+genus,Muehleberg,MU_hth,Hay Transfer Harrow,Medicago,2584490,1197625,2,1,0,origin_only
+genus,Muehleberg,MU_hth,Hay Transfer Harrow,Potentilla,2584490,1197625,0.5,0,0,neither
+genus,Muehleberg,MU_hth,Hay Transfer Harrow,Prunella,2584476,1197625,0.5,1,0,origin_only
+genus,Muehleberg,MU_hth,Hay Transfer Harrow,Taraxacum,2584476,1197625,0.5,1,1,both
+genus,Muehleberg,MU_hth,Hay Transfer Harrow,Veronica,2584476,1197625,0.5,1,1,both
+genus,Muehleberg,MU_htp,Hay Transfer Plough,Anthoxanthum,2588459,1200847,2,1,1,both
+genus,Muehleberg,MU_htp,Hay Transfer Plough,Arrhenatherum,2588459,1200847,61,0,0,neither
+genus,Muehleberg,MU_htp,Hay Transfer Plough,Cerastium,2588459,1200847,0.5,1,1,both
+genus,Muehleberg,MU_htp,Hay Transfer Plough,Lolium,2588473,1200847,2,1,1,both
+genus,Muehleberg,MU_htp,Hay Transfer Plough,Myosotis,2588459,1200847,0.5,0,0,neither
+genus,Muehleberg,MU_htp,Hay Transfer Plough,Ranunculus,2588459,1200847,0.5,1,1,both
+genus,Muehleberg,MU_htp,Hay Transfer Plough,Trifolium,2588459,1200847,1,1,1,both
+genus,Muehleberg,MU_htp,Hay Transfer Plough,Trisetum,2588459,1200847,4,0,0,neither
+genus,Muehleberg,MU_htp,Hay Transfer Plough,Veronica,2588459,1200847,0.5,0,1,neighbor_only
+genus,Muehleberg,MU_htp,Hay Transfer Plough,Vicia,2588473,1200847,0.5,1,1,both
+genus,Muehleberg,MU_c,Control,Alopecurus,2586915,1198968,25,1,1,both
+genus,Muehleberg,MU_c,Control,Crepis,2586915,1198954,1,1,1,both
+genus,Muehleberg,MU_c,Control,Leucanthemum,2586915,1198954,1,1,1,both
+genus,Muehleberg,MU_c,Control,Poa,2586915,1198968,0.5,0,1,neighbor_only
+genus,Muehleberg,MU_c,Control,Prunella,2586915,1198954,1,0,0,neither
+genus,Nyon,NY_hth,Hay Transfer Harrow,Centaurea,2503621,1137152,0.5,1,1,both
+genus,Nyon,NY_hth,Hay Transfer Harrow,Cerastium,2503621,1137152,0.5,0,0,neither
+genus,Nyon,NY_hth,Hay Transfer Harrow,Daucus,2503621,1137152,1,1,0,origin_only
+genus,Nyon,NY_hth,Hay Transfer Harrow,Holcus,2503607,1137152,0.5,1,0,origin_only
+genus,Nyon,NY_hth,Hay Transfer Harrow,Lotus,2503607,1137152,0.1,1,0,origin_only
+genus,Nyon,NY_hth,Hay Transfer Harrow,Myosotis,2503607,1137152,0.1,1,1,both
+genus,Nyon,NY_hth,Hay Transfer Harrow,Prunella,2503621,1137152,0.5,1,0,origin_only
+genus,Nyon,NY_hth,Hay Transfer Harrow,Ranunculus,2503607,1137152,1,1,0,origin_only
+genus,Nyon,NY_hth,Hay Transfer Harrow,Trifolium,2503621,1137152,0.5,1,1,both
+genus,Nyon,NY_hth,Hay Transfer Harrow,Veronica,2503621,1137152,0.5,1,1,both
+genus,Nyon,NY_htp,Hay Transfer Plough,Anthoxanthum,2503437,1136105,1,1,1,both
+genus,Nyon,NY_htp,Hay Transfer Plough,Bromus,2503437,1136105,0.5,0,0,neither
+genus,Nyon,NY_htp,Hay Transfer Plough,Cerastium,2503437,1136105,0.5,0,1,neighbor_only
+genus,Nyon,NY_htp,Hay Transfer Plough,Daucus,2503437,1136105,0.5,0,0,neither
+genus,Nyon,NY_htp,Hay Transfer Plough,Erigeron,2503437,1136105,1,1,1,both
+genus,Nyon,NY_htp,Hay Transfer Plough,Festuca,2503437,1136105,0.5,1,1,both
+genus,Nyon,NY_htp,Hay Transfer Plough,Holcus,2503437,1136105,10,1,1,both
+genus,Nyon,NY_htp,Hay Transfer Plough,Lolium,2503423,1136105,1,1,1,both
+genus,Nyon,NY_htp,Hay Transfer Plough,Lotus,2503437,1136105,2,0,1,neighbor_only
+genus,Nyon,NY_htp,Hay Transfer Plough,Medicago,2503423,1136105,37,1,0,origin_only
+genus,Nyon,NY_htp,Hay Transfer Plough,Prunella,2503437,1136105,0.5,0,1,neighbor_only
+genus,Nyon,NY_htp,Hay Transfer Plough,Rumex,2503423,1136105,1,1,1,both
+genus,Nyon,NY_htp,Hay Transfer Plough,Taraxacum,2503437,1136105,0.5,1,1,both
+genus,Nyon,NY_htp,Hay Transfer Plough,Trifolium,2503437,1136105,5,1,1,both
+genus,Nyon,NY_htp,Hay Transfer Plough,Trisetum,2503437,1136105,5,1,1,both
+genus,Nyon,NY_htp,Hay Transfer Plough,Vicia,2503437,1136105,0.1,1,1,both
+genus,Nyon,NY_c,Control,Achillea,2501544,1138380,8,1,1,both
+genus,Nyon,NY_c,Control,Anthoxanthum,2501553,1138374,3,1,0,origin_only
+genus,Nyon,NY_c,Control,Crepis,2501544,1138380,1,0,0,neither
+genus,Nyon,NY_c,Control,Myosotis,2501544,1138380,0.5,1,1,both
+genus,Nyon,NY_c,Control,Plantago,2501544,1138380,3,1,1,both
+genus,Nyon,NY_c,Control,Rhinanthus,2501553,1138374,0.5,0,0,neither
+genus,Pfaffnau,PF_hth,Hay Transfer Harrow,Ajuga,2635117,1230119,0.5,0,0,neither
+genus,Pfaffnau,PF_hth,Hay Transfer Harrow,Bromus,2635117,1230105,1,1,1,both
+genus,Pfaffnau,PF_hth,Hay Transfer Harrow,Elymus,2635117,1230105,0.5,0,0,neither
+genus,Pfaffnau,PF_htp,Hay Transfer Plough,Crepis,2636047,1228942,0.5,1,0,origin_only
+genus,Pfaffnau,PF_htp,Hay Transfer Plough,Lolium,2636047,1228942,0.5,0,0,neither
+genus,Pfaffnau,PF_c,Control,Achillea,2635522,1229542,0.5,1,0,origin_only
+genus,Pfaffnau,PF_c,Control,Cardamine,2635522,1229528,0.5,1,1,both
+genus,Pfaffnau,PF_c,Control,Cynosurus,2635522,1229542,1,1,1,both
+genus,Pfaffnau,PF_c,Control,Myosotis,2635522,1229528,0.5,1,0,origin_only
+genus,Pfaffnau,PF_c,Control,Phleum,2635522,1229542,1,1,0,origin_only
+genus,Pfaffnau,PF_c,Control,Prunella,2635522,1229528,0.5,1,1,both
+genus,Puidoux,PU_hth,Hay Transfer Harrow,Bellis,2550876,1151605,0.5,0,0,neither
+genus,Puidoux,PU_hth,Hay Transfer Harrow,Rhinanthus,2550876,1151591,0.5,1,1,both
+genus,Puidoux,PU_htp,Hay Transfer Plough,Ajuga,2551023,1153037,1,0,0,neither
+genus,Puidoux,PU_htp,Hay Transfer Plough,Dactylis,2551037,1153037,2,1,1,both
+genus,Puidoux,PU_htp,Hay Transfer Plough,Heracleum,2551023,1153037,1,0,0,neither
+genus,Puidoux,PU_htp,Hay Transfer Plough,Phleum,2551037,1153037,0.5,0,0,neither
+genus,Puidoux,PU_htp,Hay Transfer Plough,Poa,2551023,1153037,1,0,0,neither
+genus,Puidoux,PU_htp,Hay Transfer Plough,Rhinanthus,2551037,1153037,0.5,1,1,both
+genus,Puidoux,PU_htp,Hay Transfer Plough,Veronica,2551037,1153037,0.2,0,0,neither
+genus,Puidoux,PU_c,Control,Ajuga,2551488,1151933,1,1,1,both
+genus,Puidoux,PU_c,Control,Alopecurus,2551488,1151947,5,1,0,origin_only
+genus,Puidoux,PU_c,Control,Crepis,2551488,1151947,0.2,1,1,both
+genus,Puidoux,PU_c,Control,Lolium,2551488,1151947,2,1,1,both
+genus,Puidoux,PU_c,Control,Rumex,2551488,1151933,0.1,0,1,neighbor_only
+genus,Puidoux,PU_c,Control,Trifolium,2551488,1151947,1,1,1,both
+genus,Worb,WO_hth,Hay Transfer Harrow,Bromus,2610239,1195889,2,1,0,origin_only
+genus,Worb,WO_hth,Hay Transfer Harrow,Lotus,2610239,1195875,1,0,0,neither
+genus,Worb,WO_hth,Hay Transfer Harrow,Myosotis,2610239,1195875,0.5,0,0,neither
+genus,Worb,WO_hth,Hay Transfer Harrow,Vicia,2610239,1195875,0.5,1,0,origin_only
+genus,Worb,WO_htp,Hay Transfer Plough,Bellis,2611660,1195647,0.5,0,0,neither
+genus,Worb,WO_htp,Hay Transfer Plough,Capsella,2611674,1195647,0.1,0,0,neither
+genus,Worb,WO_htp,Hay Transfer Plough,Dactylis,2611660,1195647,1,0,1,neighbor_only
+genus,Worb,WO_htp,Hay Transfer Plough,Heracleum,2611660,1195647,1,0,0,neither
+genus,Worb,WO_htp,Hay Transfer Plough,Leucanthemum,2611674,1195647,1,1,1,both
+genus,Worb,WO_htp,Hay Transfer Plough,Myosotis,2611660,1195647,0.5,0,0,neither
+genus,Worb,WO_htp,Hay Transfer Plough,Phleum,2611674,1195647,5,0,0,neither
+genus,Worb,WO_htp,Hay Transfer Plough,Rhinanthus,2611660,1195647,2,0,0,neither
+genus,Worb,WO_htp,Hay Transfer Plough,Trisetum,2611660,1195647,1,1,1,both
+genus,Worb,WO_c,Control,Ajuga,2612033,1195245,1,1,0,origin_only
+genus,Worb,WO_c,Control,Alchemilla,2612019,1195245,0.5,0,0,neither
+genus,Worb,WO_c,Control,Festuca,2612019,1195245,1,0,0,neither
+numeric_plot_labels,Aarberg,AA_hth,Hay Transfer Harrow,Leucanthemum vulgare aggr.,2589978,1210970,1,1,1,both
+numeric_plot_labels,Aarberg,AA_hth,Hay Transfer Harrow,Lolium multiflorum,2589964,1210970,0.5,1,1,both
+numeric_plot_labels,Aarberg,AA_hth,Hay Transfer Harrow,Lolium perenne,2589978,1210970,1,1,1,both
+numeric_plot_labels,Aarberg,AA_hth,Hay Transfer Harrow,Myosotis arvensis,2589964,1210970,0.5,0,1,neighbor_only
+numeric_plot_labels,Aarberg,AA_hth,Hay Transfer Harrow,Poa trivialis,2589978,1210970,0.5,1,1,both
+numeric_plot_labels,Aarberg,AA_hth,Hay Transfer Harrow,Rumex acetosa,2589964,1210970,0.5,1,1,both
+numeric_plot_labels,Aarberg,AA_hth,Hay Transfer Harrow,Veronica arvensis,2589964,1210970,0.5,1,1,both
+numeric_plot_labels,Aarberg,AA_hth,Hay Transfer Harrow,Veronica chamaedrys,2589964,1210970,0.5,1,1,both
+numeric_plot_labels,Aarberg,AA_htp,Hay Transfer Plough,Anthoxanthum odoratum aggr.,2592212,1211182,10,1,1,both
+numeric_plot_labels,Aarberg,AA_htp,Hay Transfer Plough,Cynosurus cristatus,2592226,1211182,25,1,0,origin_only
+numeric_plot_labels,Aarberg,AA_htp,Hay Transfer Plough,Dactylis glomerata,2592212,1211182,1,1,1,both
+numeric_plot_labels,Aarberg,AA_htp,Hay Transfer Plough,Festuca pratensis,2592226,1211182,1,0,0,neither
+numeric_plot_labels,Aarberg,AA_htp,Hay Transfer Plough,Festuca rubra aggr.,2592226,1211182,0.5,1,1,both
+numeric_plot_labels,Aarberg,AA_htp,Hay Transfer Plough,Leontodon hispidus,2592226,1211182,0.5,0,0,neither
+numeric_plot_labels,Aarberg,AA_htp,Hay Transfer Plough,Lotus corniculatus,2592226,1211182,0.5,0,1,neighbor_only
+numeric_plot_labels,Aarberg,AA_htp,Hay Transfer Plough,Plantago lanceolata,2592226,1211182,1,1,1,both
+numeric_plot_labels,Aarberg,AA_htp,Hay Transfer Plough,Poa pratensis aggr.,2592212,1211182,1,1,1,both
+numeric_plot_labels,Aarberg,AA_htp,Hay Transfer Plough,Poa trivialis,2592212,1211182,1,0,0,neither
+numeric_plot_labels,Aarberg,AA_htp,Hay Transfer Plough,Taraxacum spp.,2592226,1211182,0.5,0,0,neither
+numeric_plot_labels,Aarberg,AA_htp,Hay Transfer Plough,Trifolium dubium,2592226,1211182,0.5,1,1,both
+numeric_plot_labels,Aarberg,AA_htp,Hay Transfer Plough,Veronica chamaedrys,2592226,1211182,0.5,1,1,both
+numeric_plot_labels,Aarberg,AA_c,Control,Daucus carota,2590413,1211629,0.5,1,1,both
+numeric_plot_labels,Aarberg,AA_c,Control,Vicia sepium,2590413,1211629,0.5,1,1,both
+numeric_plot_labels,Belmont-Broye,BB_hth,Hay Transfer Harrow,Anthoxanthum odoratum aggr.,2570652,1191637,10,1,1,both
+numeric_plot_labels,Belmont-Broye,BB_hth,Hay Transfer Harrow,Bromus hordeaceus,2570652,1191637,0.5,1,0,origin_only
+numeric_plot_labels,Belmont-Broye,BB_hth,Hay Transfer Harrow,Cardamine pratensis,2570652,1191637,0.1,0,0,neither
+numeric_plot_labels,Belmont-Broye,BB_hth,Hay Transfer Harrow,Galium mollugo aggr.,2570652,1191651,0.5,1,1,both
+numeric_plot_labels,Belmont-Broye,BB_hth,Hay Transfer Harrow,Leucanthemum vulgare aggr.,2570652,1191651,1,1,0,origin_only
+numeric_plot_labels,Belmont-Broye,BB_hth,Hay Transfer Harrow,Plantago lanceolata,2570652,1191637,1,1,1,both
+numeric_plot_labels,Belmont-Broye,BB_hth,Hay Transfer Harrow,Rhinanthus minor,2570652,1191651,0.5,1,0,origin_only
+numeric_plot_labels,Belmont-Broye,BB_hth,Hay Transfer Harrow,Trifolium pratense,2570652,1191651,1,1,0,origin_only
+numeric_plot_labels,Belmont-Broye,BB_hth,Hay Transfer Harrow,Trisetum flavescens,2570652,1191651,20,1,1,both
+numeric_plot_labels,Belmont-Broye,BB_hth,Hay Transfer Harrow,Veronica filiformis,2570652,1191637,0.5,0,0,neither
+numeric_plot_labels,Belmont-Broye,BB_htp,Hay Transfer Plough,Calystegia sepium,2567856,1191036,1,0,0,neither
+numeric_plot_labels,Belmont-Broye,BB_htp,Hay Transfer Plough,Crepis biennis,2567870,1191036,1,1,0,origin_only
+numeric_plot_labels,Belmont-Broye,BB_htp,Hay Transfer Plough,Dactylis glomerata,2567870,1191036,5,1,1,both
+numeric_plot_labels,Belmont-Broye,BB_htp,Hay Transfer Plough,Daucus carota,2567856,1191036,3,0,0,neither
+numeric_plot_labels,Belmont-Broye,BB_htp,Hay Transfer Plough,Glechoma hederacea,2567856,1191036,3,0,0,neither
+numeric_plot_labels,Belmont-Broye,BB_htp,Hay Transfer Plough,Medicago lupulina,2567856,1191036,2,1,0,origin_only
+numeric_plot_labels,Belmont-Broye,BB_htp,Hay Transfer Plough,Ranunculus acris,2567870,1191036,0.5,1,1,both
+numeric_plot_labels,Belmont-Broye,BB_c,Control,Dactylis glomerata,2568413,1189958,5,1,1,both
+numeric_plot_labels,Belmont-Broye,BB_c,Control,Galium mollugo aggr.,2568413,1189958,0.1,1,0,origin_only
+numeric_plot_labels,Belmont-Broye,BB_c,Control,Taraxacum spp.,2568413,1189972,0.5,0,0,neither
+numeric_plot_labels,Belmont-Broye,BB_c,Control,Trisetum flavescens,2568413,1189958,1,0,0,neither
+numeric_plot_labels,Belmont-Broye,BB_c,Control,Veronica arvensis,2568413,1189958,0.5,0,0,neither
+numeric_plot_labels,Belmont-Broye,BB_c,Control,Veronica serpyllifolia,2568413,1189972,0.5,0,1,neighbor_only
+numeric_plot_labels,Deitingen,DE_hth,Hay Transfer Harrow,Ajuga reptans,2613991,1230379,0.5,1,1,both
+numeric_plot_labels,Deitingen,DE_hth,Hay Transfer Harrow,Bromus hordeaceus,2613991,1230365,1,0,0,neither
+numeric_plot_labels,Deitingen,DE_hth,Hay Transfer Harrow,Cardamine pratensis,2613991,1230379,0.5,1,0,origin_only
+numeric_plot_labels,Deitingen,DE_hth,Hay Transfer Harrow,Centaurea jacea,2613991,1230379,1,1,0,origin_only
+numeric_plot_labels,Deitingen,DE_hth,Hay Transfer Harrow,Heracleum sphondylium,2613991,1230365,1,1,1,both
+numeric_plot_labels,Deitingen,DE_hth,Hay Transfer Harrow,Poa pratensis aggr.,2613991,1230365,1,1,0,origin_only
+numeric_plot_labels,Deitingen,DE_hth,Hay Transfer Harrow,Poa trivialis,2613991,1230379,1,1,1,both
+numeric_plot_labels,Deitingen,DE_hth,Hay Transfer Harrow,Prunella vulgaris,2613991,1230365,0.5,1,1,both
+numeric_plot_labels,Deitingen,DE_hth,Hay Transfer Harrow,Taraxacum spp.,2613991,1230365,1,0,0,neither
+numeric_plot_labels,Deitingen,DE_hth,Hay Transfer Harrow,Trisetum flavescens,2613991,1230365,1,1,1,both
+numeric_plot_labels,Deitingen,DE_hth,Hay Transfer Harrow,Vicia sativa,2613991,1230379,1,0,0,neither
+numeric_plot_labels,Deitingen,DE_hth,Hay Transfer Harrow,Vicia sepium,2613991,1230365,3,1,1,both
+numeric_plot_labels,Deitingen,DE_htp,Hay Transfer Plough,Achillea millefolium,2612664,1229821,4,0,0,neither
+numeric_plot_labels,Deitingen,DE_htp,Hay Transfer Plough,Achillea millefolium aggr.,2612664,1229821,4,0,0,neither
+numeric_plot_labels,Deitingen,DE_htp,Hay Transfer Plough,Bromus hordeaceus,2612664,1229821,1,0,0,neither
+numeric_plot_labels,Deitingen,DE_htp,Hay Transfer Plough,Cerastium fontanum,2612664,1229835,0.5,0,0,neither
+numeric_plot_labels,Deitingen,DE_htp,Hay Transfer Plough,Festuca rubra aggr.,2612664,1229821,1,0,1,neighbor_only
+numeric_plot_labels,Deitingen,DE_htp,Hay Transfer Plough,Leucanthemum vulgare aggr.,2612664,1229821,0.5,0,1,neighbor_only
+numeric_plot_labels,Deitingen,DE_htp,Hay Transfer Plough,Phleum pratense aggr.,2612664,1229821,2,0,0,neither
+numeric_plot_labels,Deitingen,DE_htp,Hay Transfer Plough,Rhinanthus alectorolophus,2612664,1229835,0.5,0,0,neither
+numeric_plot_labels,Deitingen,DE_htp,Hay Transfer Plough,Rumex acetosa,2612664,1229835,1,1,0,origin_only
+numeric_plot_labels,Deitingen,DE_htp,Hay Transfer Plough,Rumex obtusifolius,2612664,1229821,0.5,1,0,origin_only
+numeric_plot_labels,Deitingen,DE_htp,Hay Transfer Plough,Trisetum flavescens,2612664,1229835,5,1,1,both
+numeric_plot_labels,Deitingen,DE_htp,Hay Transfer Plough,Veronica arvensis,2612664,1229821,0.5,0,0,neither
+numeric_plot_labels,Deitingen,DE_htp,Hay Transfer Plough,Veronica chamaedrys,2612664,1229835,2,1,0,origin_only
+numeric_plot_labels,Deitingen,DE_htp,Hay Transfer Plough,Veronica serpyllifolia,2612664,1229821,0.5,1,1,both
+numeric_plot_labels,Deitingen,DE_c,Control,Arrhenatherum elatius,2616650,1229747,34,1,1,both
+numeric_plot_labels,Deitingen,DE_c,Control,Cynosurus cristatus,2616636,1229747,0.5,1,0,origin_only
+numeric_plot_labels,Deitingen,DE_c,Control,Festuca pratensis,2616650,1229747,1,1,1,both
+numeric_plot_labels,Deitingen,DE_c,Control,Festuca rubra aggr.,2616636,1229747,7,0,1,neighbor_only
+numeric_plot_labels,Deitingen,DE_c,Control,Lolium perenne,2616650,1229747,1,1,0,origin_only
+numeric_plot_labels,Deitingen,DE_c,Control,Luzula campestris,2616636,1229747,1,0,0,neither
+numeric_plot_labels,Deitingen,DE_c,Control,Poa pratensis aggr.,2616650,1229747,1,0,0,neither
+numeric_plot_labels,Deitingen,DE_c,Control,Poa trivialis,2616636,1229747,0.5,0,0,neither
+numeric_plot_labels,Deitingen,DE_c,Control,Trifolium dubium,2616650,1229747,0.5,1,1,both
+numeric_plot_labels,Deitingen,DE_c,Control,Trifolium repens,2616636,1229747,1,1,1,both
+numeric_plot_labels,Deitingen,DE_c,Control,Trisetum flavescens,2616650,1229747,1,0,0,neither
+numeric_plot_labels,Duedingen,DU_hth,Hay Transfer Harrow,Alopecurus pratensis,2581096,1187300,2,0,1,neighbor_only
+numeric_plot_labels,Duedingen,DU_hth,Hay Transfer Harrow,Crepis biennis,2581096,1187286,0.5,1,1,both
+numeric_plot_labels,Duedingen,DU_hth,Hay Transfer Harrow,Festuca rubra aggr.,2581096,1187286,4,0,0,neither
+numeric_plot_labels,Duedingen,DU_hth,Hay Transfer Harrow,Leucanthemum vulgare aggr.,2581096,1187300,2,1,1,both
+numeric_plot_labels,Duedingen,DU_hth,Hay Transfer Harrow,Poa trivialis,2581096,1187286,1,1,0,origin_only
+numeric_plot_labels,Duedingen,DU_hth,Hay Transfer Harrow,Trifolium repens,2581096,1187300,1,0,0,neither
+numeric_plot_labels,Duedingen,DU_hth,Hay Transfer Harrow,Vicia sativa,2581096,1187286,1,0,0,neither
+numeric_plot_labels,Duedingen,DU_htp,Hay Transfer Plough,Cynosurus cristatus,2579843,1186564,8,0,0,neither
+numeric_plot_labels,Duedingen,DU_htp,Hay Transfer Plough,Dactylis glomerata,2579843,1186578,3,1,1,both
+numeric_plot_labels,Duedingen,DU_htp,Hay Transfer Plough,Galium mollugo aggr.,2579843,1186564,1,1,1,both
+numeric_plot_labels,Duedingen,DU_htp,Hay Transfer Plough,Glechoma hederacea,2579843,1186578,4,1,0,origin_only
+numeric_plot_labels,Duedingen,DU_htp,Hay Transfer Plough,Trifolium repens,2579843,1186578,1,0,0,neither
+numeric_plot_labels,Duedingen,DU_htp,Hay Transfer Plough,Trisetum flavescens,2579843,1186578,12,1,1,both
+numeric_plot_labels,Duedingen,DU_htp,Hay Transfer Plough,Veronica arvensis,2579843,1186564,1,0,0,neither
+numeric_plot_labels,Duedingen,DU_htp,Hay Transfer Plough,Veronica chamaedrys,2579843,1186564,1,1,0,origin_only
+numeric_plot_labels,Duedingen,DU_c,Control,Achillea millefolium,2579302,1187213,0.1,0,0,neither
+numeric_plot_labels,Duedingen,DU_c,Control,Achillea millefolium aggr.,2579302,1187213,0.1,1,0,origin_only
+numeric_plot_labels,Duedingen,DU_c,Control,Alopecurus pratensis,2579302,1187213,2,1,0,origin_only
+numeric_plot_labels,Duedingen,DU_c,Control,Anthoxanthum odoratum aggr.,2579302,1187213,1,1,0,origin_only
+numeric_plot_labels,Duedingen,DU_c,Control,Bromus sterilis,2579302,1187213,0.1,0,0,neither
+numeric_plot_labels,Duedingen,DU_c,Control,Capsella bursa-pastoris,2579302,1187213,0.5,1,0,origin_only
+numeric_plot_labels,Duedingen,DU_c,Control,Cerastium fontanum,2579316,1187213,0.1,1,1,both
+numeric_plot_labels,Duedingen,DU_c,Control,Crepis biennis,2579316,1187213,0.5,0,0,neither
+numeric_plot_labels,Duedingen,DU_c,Control,Festuca pratensis,2579316,1187213,3,0,0,neither
+numeric_plot_labels,Duedingen,DU_c,Control,Galium mollugo aggr.,2579316,1187213,2,1,0,origin_only
+numeric_plot_labels,Duedingen,DU_c,Control,Geranium pyrenaicum,2579302,1187213,0.5,0,0,neither
+numeric_plot_labels,Duedingen,DU_c,Control,Medicago sativa,2579302,1187213,1,1,0,origin_only
+numeric_plot_labels,Duedingen,DU_c,Control,Poa trivialis,2579302,1187213,5,0,0,neither
+numeric_plot_labels,Duedingen,DU_c,Control,Stellaria media,2579302,1187213,0.5,0,0,neither
+numeric_plot_labels,Duedingen,DU_c,Control,Stellaria media aggr.,2579302,1187213,0.5,0,0,neither
+numeric_plot_labels,Hessigkofen,HE_hth,Hay Transfer Harrow,Alopecurus pratensis,2601705,1218873,1,0,0,neither
+numeric_plot_labels,Hessigkofen,HE_hth,Hay Transfer Harrow,Cardamine pratensis,2601705,1218873,0.5,0,0,neither
+numeric_plot_labels,Hessigkofen,HE_hth,Hay Transfer Harrow,Cynosurus cristatus,2601691,1218873,3,0,0,neither
+numeric_plot_labels,Hessigkofen,HE_hth,Hay Transfer Harrow,Dactylis glomerata,2601691,1218873,1,1,1,both
+numeric_plot_labels,Hessigkofen,HE_hth,Hay Transfer Harrow,Festuca rubra aggr.,2601705,1218873,10,0,0,neither
+numeric_plot_labels,Hessigkofen,HE_hth,Hay Transfer Harrow,Helictotrichon pubescens,2601691,1218873,2,1,1,both
+numeric_plot_labels,Hessigkofen,HE_hth,Hay Transfer Harrow,Leucanthemum vulgare aggr.,2601691,1218873,1,1,0,origin_only
+numeric_plot_labels,Hessigkofen,HE_hth,Hay Transfer Harrow,Lolium perenne,2601691,1218873,1,1,0,origin_only
+numeric_plot_labels,Hessigkofen,HE_hth,Hay Transfer Harrow,Poa pratensis aggr.,2601705,1218873,1,0,0,neither
+numeric_plot_labels,Hessigkofen,HE_hth,Hay Transfer Harrow,Poa trivialis,2601691,1218873,1,1,1,both
+numeric_plot_labels,Hessigkofen,HE_hth,Hay Transfer Harrow,Prunella vulgaris,2601705,1218873,0.5,1,0,origin_only
+numeric_plot_labels,Hessigkofen,HE_hth,Hay Transfer Harrow,Trifolium medium,2601691,1218873,1,0,0,neither
+numeric_plot_labels,Hessigkofen,HE_hth,Hay Transfer Harrow,Veronica serpyllifolia,2601691,1218873,0.5,1,0,origin_only
+numeric_plot_labels,Hessigkofen,HE_htp,Hay Transfer Plough,Achillea millefolium,2602342,1218887,0.5,0,0,neither
+numeric_plot_labels,Hessigkofen,HE_htp,Hay Transfer Plough,Achillea millefolium aggr.,2602342,1218887,0.5,1,1,both
+numeric_plot_labels,Hessigkofen,HE_htp,Hay Transfer Plough,Dactylis glomerata,2602342,1218887,4,1,1,both
+numeric_plot_labels,Hessigkofen,HE_htp,Hay Transfer Plough,Galium mollugo aggr.,2602351,1218896,1,1,1,both
+numeric_plot_labels,Hessigkofen,HE_htp,Hay Transfer Plough,Helictotrichon pubescens,2602351,1218896,3,1,1,both
+numeric_plot_labels,Hessigkofen,HE_htp,Hay Transfer Plough,Heracleum sphondylium,2602351,1218896,1,0,0,neither
+numeric_plot_labels,Hessigkofen,HE_htp,Hay Transfer Plough,Knautia dipsacifolia,2602342,1218887,1,0,0,neither
+numeric_plot_labels,Hessigkofen,HE_htp,Hay Transfer Plough,Lolium perenne,2602351,1218896,1,1,1,both
+numeric_plot_labels,Hessigkofen,HE_htp,Hay Transfer Plough,Ranunculus repens,2602342,1218887,2,0,0,neither
+numeric_plot_labels,Hessigkofen,HE_htp,Hay Transfer Plough,Veronica serpyllifolia,2602351,1218896,0.1,1,0,origin_only
+numeric_plot_labels,Hessigkofen,HE_c,Control,Anthriscus sylvestris,2600411,1221483,0.5,0,0,neither
+numeric_plot_labels,Hessigkofen,HE_c,Control,Bromus hordeaceus,2600411,1221483,0.5,1,1,both
+numeric_plot_labels,Hessigkofen,HE_c,Control,Cardamine pratensis,2600425,1221483,0.1,1,0,origin_only
+numeric_plot_labels,Hessigkofen,HE_c,Control,Glechoma hederacea,2600425,1221483,0.5,1,1,both
+numeric_plot_labels,Hessigkofen,HE_c,Control,Lolium multiflorum,2600425,1221483,1,0,0,neither
+numeric_plot_labels,Hessigkofen,HE_c,Control,Lysimachia nummularia,2600411,1221483,0.5,0,0,neither
+numeric_plot_labels,Hessigkofen,HE_c,Control,Prunella vulgaris,2600425,1221483,2,1,0,origin_only
+numeric_plot_labels,Hessigkofen,HE_c,Control,Veronica arvensis,2600425,1221483,0.5,0,0,neither
+numeric_plot_labels,Hessigkofen,HE_c,Control,Veronica chamaedrys,2600411,1221483,0.5,1,1,both
+numeric_plot_labels,Hessigkofen,HE_c,Control,Veronica filiformis,2600425,1221483,0.5,0,0,neither
+numeric_plot_labels,Hessigkofen,HE_c,Control,Vicia sativa,2600425,1221483,0.5,0,0,neither
+numeric_plot_labels,Kirchberg,KI_hth,Hay Transfer Harrow,Ajuga reptans,2612418,1215102,0.5,0,1,neighbor_only
+numeric_plot_labels,Kirchberg,KI_hth,Hay Transfer Harrow,Alopecurus pratensis,2612418,1215088,3,0,0,neither
+numeric_plot_labels,Kirchberg,KI_hth,Hay Transfer Harrow,Arrhenatherum elatius,2612418,1215102,15,1,1,both
+numeric_plot_labels,Kirchberg,KI_hth,Hay Transfer Harrow,Cardamine pratensis,2612418,1215102,0.5,0,0,neither
+numeric_plot_labels,Kirchberg,KI_hth,Hay Transfer Harrow,Centaurea jacea,2612418,1215088,1,0,0,neither
+numeric_plot_labels,Kirchberg,KI_hth,Hay Transfer Harrow,Dactylis glomerata,2612418,1215088,4,0,0,neither
+numeric_plot_labels,Kirchberg,KI_hth,Hay Transfer Harrow,Glechoma hederacea,2612418,1215102,0.5,1,0,origin_only
+numeric_plot_labels,Kirchberg,KI_hth,Hay Transfer Harrow,Leucanthemum vulgare aggr.,2612418,1215088,0.1,1,1,both
+numeric_plot_labels,Kirchberg,KI_hth,Hay Transfer Harrow,Lolium multiflorum,2612418,1215088,5,1,1,both
+numeric_plot_labels,Kirchberg,KI_hth,Hay Transfer Harrow,Lolium perenne,2612418,1215102,0.5,0,0,neither
+numeric_plot_labels,Kirchberg,KI_hth,Hay Transfer Harrow,Poa trivialis,2612418,1215088,0.5,1,1,both
+numeric_plot_labels,Kirchberg,KI_hth,Hay Transfer Harrow,Taraxacum spp.,2612418,1215088,2,0,0,neither
+numeric_plot_labels,Kirchberg,KI_hth,Hay Transfer Harrow,Trifolium repens,2612418,1215088,2,0,0,neither
+numeric_plot_labels,Kirchberg,KI_htp,Hay Transfer Plough,Cerastium fontanum,2613678,1215759,0.1,1,1,both
+numeric_plot_labels,Kirchberg,KI_htp,Hay Transfer Plough,Convolvulus arvensis,2613678,1215745,1,0,0,neither
+numeric_plot_labels,Kirchberg,KI_htp,Hay Transfer Plough,Lolium perenne,2613678,1215759,0.1,0,0,neither
+numeric_plot_labels,Kirchberg,KI_htp,Hay Transfer Plough,Myosotis arvensis,2613678,1215759,0.2,0,0,neither
+numeric_plot_labels,Kirchberg,KI_htp,Hay Transfer Plough,Trisetum flavescens,2613678,1215745,10,0,0,neither
+numeric_plot_labels,Kirchberg,KI_c,Control,Bromus hordeaceus,2613310,1214928,0.5,0,1,neighbor_only
+numeric_plot_labels,Kirchberg,KI_c,Control,Cerastium fontanum,2613310,1214928,0.5,1,1,both
+numeric_plot_labels,Kirchberg,KI_c,Control,Dactylis glomerata,2613310,1214928,25,1,1,both
+numeric_plot_labels,Kirchberg,KI_c,Control,Festuca pratensis,2613324,1214928,0.3,0,0,neither
+numeric_plot_labels,Kirchberg,KI_c,Control,Poa trivialis,2613310,1214928,1,0,0,neither
+numeric_plot_labels,Kirchberg,KI_c,Control,Prunella vulgaris,2613324,1214928,1,1,1,both
+numeric_plot_labels,La Brillaz,LB_hth,Hay Transfer Harrow,Alchemilla xanthochlora aggr.,2568279,1180541,1,0,0,neither
+numeric_plot_labels,La Brillaz,LB_hth,Hay Transfer Harrow,Alopecurus pratensis,2568293,1180541,0.5,1,0,origin_only
+numeric_plot_labels,La Brillaz,LB_hth,Hay Transfer Harrow,Bellis perennis,2568293,1180541,1,0,0,neither
+numeric_plot_labels,La Brillaz,LB_hth,Hay Transfer Harrow,Crepis biennis,2568293,1180541,1,1,1,both
+numeric_plot_labels,La Brillaz,LB_hth,Hay Transfer Harrow,Cynosurus cristatus,2568293,1180541,3,1,0,origin_only
+numeric_plot_labels,La Brillaz,LB_hth,Hay Transfer Harrow,Helictotrichon pubescens,2568293,1180541,1,0,0,neither
+numeric_plot_labels,La Brillaz,LB_hth,Hay Transfer Harrow,Lolium perenne,2568293,1180541,0.5,1,1,both
+numeric_plot_labels,La Brillaz,LB_hth,Hay Transfer Harrow,Poa pratensis aggr.,2568279,1180541,1,0,0,neither
+numeric_plot_labels,La Brillaz,LB_hth,Hay Transfer Harrow,Veronica arvensis,2568279,1180541,0.5,0,0,neither
+numeric_plot_labels,La Brillaz,LB_htp,Hay Transfer Plough,Ajuga reptans,2567638,1179611,2,1,0,origin_only
+numeric_plot_labels,La Brillaz,LB_htp,Hay Transfer Plough,Festuca arundinacea,2567638,1179611,1,1,1,both
+numeric_plot_labels,La Brillaz,LB_htp,Hay Transfer Plough,Festuca pratensis,2567638,1179611,1,1,1,both
+numeric_plot_labels,La Brillaz,LB_htp,Hay Transfer Plough,Taraxacum spp.,2567652,1179611,2,0,0,neither
+numeric_plot_labels,La Brillaz,LB_htp,Hay Transfer Plough,Trisetum flavescens,2567638,1179611,3,1,1,both
+numeric_plot_labels,La Brillaz,LB_htp,Hay Transfer Plough,Veronica chamaedrys,2567638,1179611,1,1,1,both
+numeric_plot_labels,La Brillaz,LB_c,Control,Bellis perennis,2566607,1180710,1,0,0,neither
+numeric_plot_labels,La Brillaz,LB_c,Control,Galium mollugo aggr.,2566607,1180724,0.5,0,0,neither
+numeric_plot_labels,La Brillaz,LB_c,Control,Poa pratensis aggr.,2566607,1180710,2,1,0,origin_only
+numeric_plot_labels,La Brillaz,LB_c,Control,Prunella vulgaris,2566607,1180724,0.5,1,0,origin_only
+numeric_plot_labels,La Brillaz,LB_c,Control,Tragopogon pratensis,2566607,1180724,2,1,1,both
+numeric_plot_labels,La Brillaz,LB_c,Control,Veronica chamaedrys,2566607,1180724,3,1,1,both
+numeric_plot_labels,Muehleberg,MU_hth,Hay Transfer Harrow,Ajuga reptans,2584490,1197625,0.5,0,0,neither
+numeric_plot_labels,Muehleberg,MU_hth,Hay Transfer Harrow,Bellis perennis,2584490,1197625,0.5,0,0,neither
+numeric_plot_labels,Muehleberg,MU_hth,Hay Transfer Harrow,Festuca rubra aggr.,2584476,1197625,0.5,0,0,neither
+numeric_plot_labels,Muehleberg,MU_hth,Hay Transfer Harrow,Lolium perenne,2584490,1197625,0.5,0,1,neighbor_only
+numeric_plot_labels,Muehleberg,MU_hth,Hay Transfer Harrow,Medicago sativa,2584490,1197625,2,0,0,neither
+numeric_plot_labels,Muehleberg,MU_hth,Hay Transfer Harrow,Potentilla reptans,2584490,1197625,0.5,0,0,neither
+numeric_plot_labels,Muehleberg,MU_hth,Hay Transfer Harrow,Prunella vulgaris,2584476,1197625,0.5,1,0,origin_only
+numeric_plot_labels,Muehleberg,MU_hth,Hay Transfer Harrow,Ranunculus repens,2584490,1197625,0.5,1,0,origin_only
+numeric_plot_labels,Muehleberg,MU_hth,Hay Transfer Harrow,Taraxacum spp.,2584476,1197625,0.5,0,0,neither
+numeric_plot_labels,Muehleberg,MU_hth,Hay Transfer Harrow,Veronica arvensis,2584476,1197625,0.5,0,0,neither
+numeric_plot_labels,Muehleberg,MU_hth,Hay Transfer Harrow,Veronica serpyllifolia,2584476,1197625,0.5,1,1,both
+numeric_plot_labels,Muehleberg,MU_htp,Hay Transfer Plough,Anthoxanthum odoratum aggr.,2588459,1200847,2,1,1,both
+numeric_plot_labels,Muehleberg,MU_htp,Hay Transfer Plough,Arrhenatherum elatius,2588459,1200847,61,0,0,neither
+numeric_plot_labels,Muehleberg,MU_htp,Hay Transfer Plough,Cerastium fontanum,2588459,1200847,0.5,1,1,both
+numeric_plot_labels,Muehleberg,MU_htp,Hay Transfer Plough,Lolium multiflorum,2588473,1200847,2,0,0,neither
+numeric_plot_labels,Muehleberg,MU_htp,Hay Transfer Plough,Myosotis arvensis,2588459,1200847,0.5,0,0,neither
+numeric_plot_labels,Muehleberg,MU_htp,Hay Transfer Plough,Poa pratensis aggr.,2588459,1200847,1,0,0,neither
+numeric_plot_labels,Muehleberg,MU_htp,Hay Transfer Plough,Ranunculus acris,2588459,1200847,0.5,1,1,both
+numeric_plot_labels,Muehleberg,MU_htp,Hay Transfer Plough,Trifolium dubium,2588459,1200847,0.5,0,1,neighbor_only
+numeric_plot_labels,Muehleberg,MU_htp,Hay Transfer Plough,Trifolium pratense,2588459,1200847,1,1,1,both
+numeric_plot_labels,Muehleberg,MU_htp,Hay Transfer Plough,Trifolium repens,2588459,1200847,1,0,0,neither
+numeric_plot_labels,Muehleberg,MU_htp,Hay Transfer Plough,Trisetum flavescens,2588459,1200847,4,0,0,neither
+numeric_plot_labels,Muehleberg,MU_htp,Hay Transfer Plough,Veronica arvensis,2588459,1200847,0.5,0,0,neither
+numeric_plot_labels,Muehleberg,MU_htp,Hay Transfer Plough,Vicia sepium,2588473,1200847,0.5,0,0,neither
+numeric_plot_labels,Muehleberg,MU_c,Control,Alopecurus pratensis,2586915,1198968,25,1,1,both
+numeric_plot_labels,Muehleberg,MU_c,Control,Crepis biennis,2586915,1198954,1,1,1,both
+numeric_plot_labels,Muehleberg,MU_c,Control,Leucanthemum vulgare aggr.,2586915,1198954,1,1,1,both
+numeric_plot_labels,Muehleberg,MU_c,Control,Poa trivialis,2586915,1198968,0.5,0,1,neighbor_only
+numeric_plot_labels,Muehleberg,MU_c,Control,Prunella vulgaris,2586915,1198954,1,0,0,neither
+numeric_plot_labels,Muehleberg,MU_c,Control,Ranunculus repens,2586915,1198954,2,0,0,neither
+numeric_plot_labels,Muehleberg,MU_c,Control,Veronica arvensis,2586915,1198954,0.3,0,0,neither
+numeric_plot_labels,Muehleberg,MU_c,Control,Veronica serpyllifolia,2586915,1198954,0.5,1,1,both
+numeric_plot_labels,Nyon,NY_hth,Hay Transfer Harrow,Centaurea jacea,2503621,1137152,0.5,1,1,both
+numeric_plot_labels,Nyon,NY_hth,Hay Transfer Harrow,Cerastium fontanum,2503621,1137152,0.5,0,0,neither
+numeric_plot_labels,Nyon,NY_hth,Hay Transfer Harrow,Daucus carota,2503621,1137152,1,1,0,origin_only
+numeric_plot_labels,Nyon,NY_hth,Hay Transfer Harrow,Holcus lanatus,2503607,1137152,0.5,1,0,origin_only
+numeric_plot_labels,Nyon,NY_hth,Hay Transfer Harrow,Lotus corniculatus,2503607,1137152,0.1,1,0,origin_only
+numeric_plot_labels,Nyon,NY_hth,Hay Transfer Harrow,Myosotis arvensis,2503607,1137152,0.1,1,1,both
+numeric_plot_labels,Nyon,NY_hth,Hay Transfer Harrow,Poa pratensis aggr.,2503607,1137152,1,1,0,origin_only
+numeric_plot_labels,Nyon,NY_hth,Hay Transfer Harrow,Prunella vulgaris,2503621,1137152,0.5,1,0,origin_only
+numeric_plot_labels,Nyon,NY_hth,Hay Transfer Harrow,Ranunculus acris,2503607,1137152,1,1,0,origin_only
+numeric_plot_labels,Nyon,NY_hth,Hay Transfer Harrow,Trifolium pratense,2503621,1137152,0.5,1,1,both
+numeric_plot_labels,Nyon,NY_hth,Hay Transfer Harrow,Veronica arvensis,2503621,1137152,0.5,1,1,both
+numeric_plot_labels,Nyon,NY_htp,Hay Transfer Plough,Anthoxanthum odoratum aggr.,2503437,1136105,1,1,1,both
+numeric_plot_labels,Nyon,NY_htp,Hay Transfer Plough,Bromus hordeaceus,2503437,1136105,0.5,0,0,neither
+numeric_plot_labels,Nyon,NY_htp,Hay Transfer Plough,Cerastium fontanum,2503437,1136105,0.5,0,1,neighbor_only
+numeric_plot_labels,Nyon,NY_htp,Hay Transfer Plough,Daucus carota,2503437,1136105,0.5,0,0,neither
+numeric_plot_labels,Nyon,NY_htp,Hay Transfer Plough,Erigeron annuus,2503437,1136105,1,1,1,both
+numeric_plot_labels,Nyon,NY_htp,Hay Transfer Plough,Festuca pratensis,2503437,1136105,0.5,1,1,both
+numeric_plot_labels,Nyon,NY_htp,Hay Transfer Plough,Festuca rubra aggr.,2503437,1136105,0.5,0,0,neither
+numeric_plot_labels,Nyon,NY_htp,Hay Transfer Plough,Holcus lanatus,2503437,1136105,10,1,1,both
+numeric_plot_labels,Nyon,NY_htp,Hay Transfer Plough,Lolium multiflorum,2503423,1136105,1,0,0,neither
+numeric_plot_labels,Nyon,NY_htp,Hay Transfer Plough,Lotus corniculatus,2503437,1136105,2,0,1,neighbor_only
+numeric_plot_labels,Nyon,NY_htp,Hay Transfer Plough,Medicago sativa,2503423,1136105,37,0,0,neither
+numeric_plot_labels,Nyon,NY_htp,Hay Transfer Plough,Poa pratensis aggr.,2503437,1136105,15,0,1,neighbor_only
+numeric_plot_labels,Nyon,NY_htp,Hay Transfer Plough,Prunella vulgaris,2503437,1136105,0.5,0,1,neighbor_only
+numeric_plot_labels,Nyon,NY_htp,Hay Transfer Plough,Ranunculus acris,2503437,1136105,1,0,0,neither
+numeric_plot_labels,Nyon,NY_htp,Hay Transfer Plough,Rumex obtusifolius,2503423,1136105,1,0,0,neither
+numeric_plot_labels,Nyon,NY_htp,Hay Transfer Plough,Taraxacum spp.,2503437,1136105,0.5,0,0,neither
+numeric_plot_labels,Nyon,NY_htp,Hay Transfer Plough,Trifolium pratense,2503437,1136105,5,1,1,both
+numeric_plot_labels,Nyon,NY_htp,Hay Transfer Plough,Trifolium repens,2503437,1136105,0.5,0,0,neither
+numeric_plot_labels,Nyon,NY_htp,Hay Transfer Plough,Trisetum flavescens,2503437,1136105,5,1,1,both
+numeric_plot_labels,Nyon,NY_htp,Hay Transfer Plough,Veronica arvensis,2503437,1136105,0.5,0,0,neither
+numeric_plot_labels,Nyon,NY_htp,Hay Transfer Plough,Vicia sativa,2503437,1136105,0.1,1,1,both
+numeric_plot_labels,Nyon,NY_c,Control,Achillea millefolium,2501544,1138380,8,0,0,neither
+numeric_plot_labels,Nyon,NY_c,Control,Achillea millefolium aggr.,2501544,1138380,8,1,1,both
+numeric_plot_labels,Nyon,NY_c,Control,Anthoxanthum odoratum aggr.,2501553,1138374,3,1,0,origin_only
+numeric_plot_labels,Nyon,NY_c,Control,Crepis biennis,2501544,1138380,1,0,0,neither
+numeric_plot_labels,Nyon,NY_c,Control,Festuca arundinacea,2501544,1138380,1,1,1,both
+numeric_plot_labels,Nyon,NY_c,Control,Festuca pratensis,2501553,1138374,1,0,1,neighbor_only
+numeric_plot_labels,Nyon,NY_c,Control,Myosotis arvensis,2501544,1138380,0.5,1,1,both
+numeric_plot_labels,Nyon,NY_c,Control,Plantago lanceolata,2501544,1138380,3,1,1,both
+numeric_plot_labels,Nyon,NY_c,Control,Rhinanthus alectorolophus,2501553,1138374,0.5,0,0,neither
+numeric_plot_labels,Nyon,NY_c,Control,Rumex obtusifolius,2501553,1138374,0.5,1,0,origin_only
+numeric_plot_labels,Nyon,NY_c,Control,Trifolium repens,2501553,1138374,1,0,0,neither
+numeric_plot_labels,Pfaffnau,PF_hth,Hay Transfer Harrow,Ajuga reptans,2635117,1230119,0.5,0,0,neither
+numeric_plot_labels,Pfaffnau,PF_hth,Hay Transfer Harrow,Bromus hordeaceus,2635117,1230105,1,1,1,both
+numeric_plot_labels,Pfaffnau,PF_hth,Hay Transfer Harrow,Elymus repens,2635117,1230105,0.5,0,0,neither
+numeric_plot_labels,Pfaffnau,PF_htp,Hay Transfer Plough,Crepis biennis,2636047,1228942,0.5,1,0,origin_only
+numeric_plot_labels,Pfaffnau,PF_htp,Hay Transfer Plough,Lolium perenne,2636047,1228942,0.5,0,0,neither
+numeric_plot_labels,Pfaffnau,PF_htp,Hay Transfer Plough,Ranunculus acris,2636047,1228942,0.5,1,0,origin_only
+numeric_plot_labels,Pfaffnau,PF_htp,Hay Transfer Plough,Ranunculus repens,2636033,1228942,0.5,1,1,both
+numeric_plot_labels,Pfaffnau,PF_htp,Hay Transfer Plough,Rumex obtusifolius,2636047,1228942,2,1,0,origin_only
+numeric_plot_labels,Pfaffnau,PF_c,Control,Achillea millefolium,2635522,1229542,0.5,0,0,neither
+numeric_plot_labels,Pfaffnau,PF_c,Control,Achillea millefolium aggr.,2635522,1229542,0.5,1,0,origin_only
+numeric_plot_labels,Pfaffnau,PF_c,Control,Cardamine pratensis,2635522,1229528,0.5,1,1,both
+numeric_plot_labels,Pfaffnau,PF_c,Control,Cynosurus cristatus,2635522,1229542,1,1,1,both
+numeric_plot_labels,Pfaffnau,PF_c,Control,Lolium multiflorum,2635522,1229542,1,0,1,neighbor_only
+numeric_plot_labels,Pfaffnau,PF_c,Control,Lolium perenne,2635522,1229528,1,1,1,both
+numeric_plot_labels,Pfaffnau,PF_c,Control,Myosotis arvensis,2635522,1229528,0.5,0,0,neither
+numeric_plot_labels,Pfaffnau,PF_c,Control,Phleum pratense aggr.,2635522,1229542,1,1,0,origin_only
+numeric_plot_labels,Pfaffnau,PF_c,Control,Poa pratensis aggr.,2635522,1229542,1,0,0,neither
+numeric_plot_labels,Pfaffnau,PF_c,Control,Poa trivialis,2635522,1229528,1,1,1,both
+numeric_plot_labels,Pfaffnau,PF_c,Control,Prunella vulgaris,2635522,1229528,0.5,1,1,both
+numeric_plot_labels,Pfaffnau,PF_c,Control,Trifolium dubium,2635522,1229528,0.5,1,1,both
+numeric_plot_labels,Pfaffnau,PF_c,Control,Veronica arvensis,2635522,1229542,0.5,0,0,neither
+numeric_plot_labels,Pfaffnau,PF_c,Control,Veronica chamaedrys,2635522,1229528,0.5,1,1,both
+numeric_plot_labels,Pfaffnau,PF_c,Control,Veronica filiformis,2635522,1229542,0.5,1,0,origin_only
+numeric_plot_labels,Pfaffnau,PF_c,Control,Veronica serpyllifolia,2635522,1229528,0.5,0,1,neighbor_only
+numeric_plot_labels,Puidoux,PU_hth,Hay Transfer Harrow,Bellis perennis,2550876,1151605,0.5,0,0,neither
+numeric_plot_labels,Puidoux,PU_hth,Hay Transfer Harrow,Ranunculus repens,2550876,1151591,5,0,0,neither
+numeric_plot_labels,Puidoux,PU_hth,Hay Transfer Harrow,Rhinanthus alectorolophus,2550876,1151591,0.5,1,1,both
+numeric_plot_labels,Puidoux,PU_htp,Hay Transfer Plough,Ajuga reptans,2551023,1153037,1,0,0,neither
+numeric_plot_labels,Puidoux,PU_htp,Hay Transfer Plough,Dactylis glomerata,2551037,1153037,2,1,1,both
+numeric_plot_labels,Puidoux,PU_htp,Hay Transfer Plough,Heracleum sphondylium,2551023,1153037,1,0,0,neither
+numeric_plot_labels,Puidoux,PU_htp,Hay Transfer Plough,Phleum pratense aggr.,2551037,1153037,0.5,0,0,neither
+numeric_plot_labels,Puidoux,PU_htp,Hay Transfer Plough,Poa trivialis,2551023,1153037,1,0,0,neither
+numeric_plot_labels,Puidoux,PU_htp,Hay Transfer Plough,Rhinanthus minor,2551037,1153037,0.5,1,0,origin_only
+numeric_plot_labels,Puidoux,PU_htp,Hay Transfer Plough,Trifolium repens,2551037,1153037,1,1,1,both
+numeric_plot_labels,Puidoux,PU_htp,Hay Transfer Plough,Veronica chamaedrys,2551037,1153037,0.2,0,0,neither
+numeric_plot_labels,Puidoux,PU_htp,Hay Transfer Plough,Veronica serpyllifolia,2551037,1153037,0.2,0,0,neither
+numeric_plot_labels,Puidoux,PU_c,Control,Ajuga reptans,2551488,1151933,1,1,1,both
+numeric_plot_labels,Puidoux,PU_c,Control,Alopecurus pratensis,2551488,1151947,5,1,0,origin_only
+numeric_plot_labels,Puidoux,PU_c,Control,Crepis biennis,2551488,1151947,0.2,1,1,both
+numeric_plot_labels,Puidoux,PU_c,Control,Lolium perenne,2551488,1151947,2,1,1,both
+numeric_plot_labels,Puidoux,PU_c,Control,Poa pratensis aggr.,2551488,1151933,1,0,0,neither
+numeric_plot_labels,Puidoux,PU_c,Control,Rumex acetosa,2551488,1151933,0.1,0,1,neighbor_only
+numeric_plot_labels,Puidoux,PU_c,Control,Trifolium pratense,2551488,1151947,1,1,1,both
+numeric_plot_labels,Puidoux,PU_c,Control,Veronica chamaedrys,2551488,1151933,0.5,1,0,origin_only
+numeric_plot_labels,Worb,WO_hth,Hay Transfer Harrow,Bromus hordeaceus,2610239,1195889,2,1,0,origin_only
+numeric_plot_labels,Worb,WO_hth,Hay Transfer Harrow,Lotus corniculatus,2610239,1195875,1,0,0,neither
+numeric_plot_labels,Worb,WO_hth,Hay Transfer Harrow,Myosotis arvensis,2610239,1195875,0.5,0,0,neither
+numeric_plot_labels,Worb,WO_hth,Hay Transfer Harrow,Veronica chamaedrys,2610239,1195889,1,1,1,both
+numeric_plot_labels,Worb,WO_hth,Hay Transfer Harrow,Vicia sativa,2610239,1195875,0.5,0,0,neither
+numeric_plot_labels,Worb,WO_htp,Hay Transfer Plough,Bellis perennis,2611660,1195647,0.5,0,0,neither
+numeric_plot_labels,Worb,WO_htp,Hay Transfer Plough,Capsella rubella,2611674,1195647,0.1,0,0,neither
+numeric_plot_labels,Worb,WO_htp,Hay Transfer Plough,Dactylis glomerata,2611660,1195647,1,0,1,neighbor_only
+numeric_plot_labels,Worb,WO_htp,Hay Transfer Plough,Heracleum sphondylium,2611660,1195647,1,0,0,neither
+numeric_plot_labels,Worb,WO_htp,Hay Transfer Plough,Leucanthemum vulgare aggr.,2611674,1195647,1,1,1,both
+numeric_plot_labels,Worb,WO_htp,Hay Transfer Plough,Myosotis arvensis,2611660,1195647,0.5,0,0,neither
+numeric_plot_labels,Worb,WO_htp,Hay Transfer Plough,Phleum pratense aggr.,2611674,1195647,5,0,0,neither
+numeric_plot_labels,Worb,WO_htp,Hay Transfer Plough,Poa trivialis,2611674,1195647,10,0,0,neither
+numeric_plot_labels,Worb,WO_htp,Hay Transfer Plough,Rhinanthus alectorolophus,2611660,1195647,2,0,0,neither
+numeric_plot_labels,Worb,WO_htp,Hay Transfer Plough,Trifolium dubium,2611660,1195647,0.5,1,1,both
+numeric_plot_labels,Worb,WO_htp,Hay Transfer Plough,Trisetum flavescens,2611660,1195647,1,1,1,both
+numeric_plot_labels,Worb,WO_c,Control,Ajuga reptans,2612033,1195245,1,1,0,origin_only
+numeric_plot_labels,Worb,WO_c,Control,Alchemilla xanthochlora aggr.,2612019,1195245,0.5,0,0,neither
+numeric_plot_labels,Worb,WO_c,Control,Festuca pratensis,2612019,1195245,1,0,0,neither
+numeric_plot_labels,Worb,WO_c,Control,Trifolium repens,2612033,1195245,4,1,1,both
+shared_baseline_taxa,Aarberg,AA_hth,Hay Transfer Harrow,Poa trivialis,2589978,1210970,0.5,1,1,both
+shared_baseline_taxa,Aarberg,AA_hth,Hay Transfer Harrow,Veronica chamaedrys,2589964,1210970,0.5,1,1,both
+shared_baseline_taxa,Aarberg,AA_htp,Hay Transfer Plough,Poa trivialis,2592212,1211182,1,0,0,neither
+shared_baseline_taxa,Aarberg,AA_htp,Hay Transfer Plough,Veronica chamaedrys,2592226,1211182,0.5,1,1,both
+shared_baseline_taxa,Deitingen,DE_hth,Hay Transfer Harrow,Bromus hordeaceus,2613991,1230365,1,0,0,neither
+shared_baseline_taxa,Deitingen,DE_hth,Hay Transfer Harrow,Trisetum flavescens,2613991,1230365,1,1,1,both
+shared_baseline_taxa,Deitingen,DE_htp,Hay Transfer Plough,Bromus hordeaceus,2612664,1229821,1,0,0,neither
+shared_baseline_taxa,Deitingen,DE_htp,Hay Transfer Plough,Trisetum flavescens,2612664,1229835,5,1,1,both
+shared_baseline_taxa,Duedingen,DU_hth,Hay Transfer Harrow,Trifolium repens,2581096,1187300,1,0,0,neither
+shared_baseline_taxa,Duedingen,DU_htp,Hay Transfer Plough,Trifolium repens,2579843,1186578,1,0,0,neither
+shared_baseline_taxa,Hessigkofen,HE_hth,Hay Transfer Harrow,Dactylis glomerata,2601691,1218873,1,1,1,both
+shared_baseline_taxa,Hessigkofen,HE_hth,Hay Transfer Harrow,Helictotrichon pubescens,2601691,1218873,2,1,1,both
+shared_baseline_taxa,Hessigkofen,HE_hth,Hay Transfer Harrow,Lolium perenne,2601691,1218873,1,1,0,origin_only
+shared_baseline_taxa,Hessigkofen,HE_hth,Hay Transfer Harrow,Veronica serpyllifolia,2601691,1218873,0.5,1,0,origin_only
+shared_baseline_taxa,Hessigkofen,HE_htp,Hay Transfer Plough,Dactylis glomerata,2602342,1218887,4,1,1,both
+shared_baseline_taxa,Hessigkofen,HE_htp,Hay Transfer Plough,Helictotrichon pubescens,2602351,1218896,3,1,1,both
+shared_baseline_taxa,Hessigkofen,HE_htp,Hay Transfer Plough,Lolium perenne,2602351,1218896,1,1,1,both
+shared_baseline_taxa,Hessigkofen,HE_htp,Hay Transfer Plough,Veronica serpyllifolia,2602351,1218896,0.1,0,1,neighbor_only
+shared_baseline_taxa,Kirchberg,KI_hth,Hay Transfer Harrow,Lolium perenne,2612418,1215102,0.5,0,0,neither
+shared_baseline_taxa,Kirchberg,KI_htp,Hay Transfer Plough,Lolium perenne,2613678,1215759,0.1,0,0,neither
+shared_baseline_taxa,Muehleberg,MU_hth,Hay Transfer Harrow,Veronica arvensis,2584476,1197625,0.5,0,0,neither
+shared_baseline_taxa,Muehleberg,MU_htp,Hay Transfer Plough,Veronica arvensis,2588459,1200847,0.5,0,0,neither
+shared_baseline_taxa,Nyon,NY_hth,Hay Transfer Harrow,Cerastium fontanum,2503621,1137152,0.5,0,0,neither
+shared_baseline_taxa,Nyon,NY_hth,Hay Transfer Harrow,Daucus carota,2503621,1137152,1,1,0,origin_only
+shared_baseline_taxa,Nyon,NY_hth,Hay Transfer Harrow,Holcus lanatus,2503607,1137152,0.5,1,0,origin_only
+shared_baseline_taxa,Nyon,NY_hth,Hay Transfer Harrow,Lotus corniculatus,2503607,1137152,0.1,1,0,origin_only
+shared_baseline_taxa,Nyon,NY_hth,Hay Transfer Harrow,Poa pratensis aggr.,2503607,1137152,1,1,0,origin_only
+shared_baseline_taxa,Nyon,NY_hth,Hay Transfer Harrow,Prunella vulgaris,2503621,1137152,0.5,1,0,origin_only
+shared_baseline_taxa,Nyon,NY_hth,Hay Transfer Harrow,Ranunculus acris,2503607,1137152,1,1,0,origin_only
+shared_baseline_taxa,Nyon,NY_hth,Hay Transfer Harrow,Trifolium pratense,2503621,1137152,0.5,1,1,both
+shared_baseline_taxa,Nyon,NY_hth,Hay Transfer Harrow,Veronica arvensis,2503621,1137152,0.5,1,1,both
+shared_baseline_taxa,Nyon,NY_htp,Hay Transfer Plough,Cerastium fontanum,2503437,1136105,0.5,0,1,neighbor_only
+shared_baseline_taxa,Nyon,NY_htp,Hay Transfer Plough,Daucus carota,2503437,1136105,0.5,0,0,neither
+shared_baseline_taxa,Nyon,NY_htp,Hay Transfer Plough,Holcus lanatus,2503437,1136105,10,1,1,both
+shared_baseline_taxa,Nyon,NY_htp,Hay Transfer Plough,Lotus corniculatus,2503437,1136105,2,0,1,neighbor_only
+shared_baseline_taxa,Nyon,NY_htp,Hay Transfer Plough,Poa pratensis aggr.,2503437,1136105,15,0,1,neighbor_only
+shared_baseline_taxa,Nyon,NY_htp,Hay Transfer Plough,Prunella vulgaris,2503437,1136105,0.5,0,1,neighbor_only
+shared_baseline_taxa,Nyon,NY_htp,Hay Transfer Plough,Ranunculus acris,2503437,1136105,1,0,0,neither
+shared_baseline_taxa,Nyon,NY_htp,Hay Transfer Plough,Trifolium pratense,2503437,1136105,5,1,1,both
+shared_baseline_taxa,Nyon,NY_htp,Hay Transfer Plough,Veronica arvensis,2503437,1136105,0.5,0,0,neither
+shared_baseline_taxa,Worb,WO_hth,Hay Transfer Harrow,Myosotis arvensis,2610239,1195875,0.5,0,0,neither
+shared_baseline_taxa,Worb,WO_htp,Hay Transfer Plough,Myosotis arvensis,2611660,1195647,0.5,0,0,neither

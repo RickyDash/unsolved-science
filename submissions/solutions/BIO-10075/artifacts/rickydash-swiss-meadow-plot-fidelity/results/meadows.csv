@@ -1,0 +1,205 @@
+panel,site,meadow,arm,baseline_taxa,origin_only,neighbor_only,both,neither,own_minus_neighbor_pp
+four_year,Aarberg,AA_hth,Hay Transfer Harrow,8,0,1,7,0,-12.5
+four_year,Aarberg,AA_htp,Hay Transfer Plough,13,1,1,7,4,0.0
+four_year,Aarberg,AA_c,Control,2,0,0,2,0,0.0
+four_year,Belmont-Broye,BB_hth,Hay Transfer Harrow,10,4,0,4,2,40.0
+four_year,Belmont-Broye,BB_htp,Hay Transfer Plough,7,2,0,2,3,28.571428571428573
+four_year,Belmont-Broye,BB_c,Control,6,1,1,1,3,0.0
+four_year,Deitingen,DE_hth,Hay Transfer Harrow,12,3,0,6,3,25.0
+four_year,Deitingen,DE_htp,Hay Transfer Plough,14,3,2,2,7,7.142857142857143
+four_year,Deitingen,DE_c,Control,11,2,1,4,4,9.090909090909092
+four_year,Duedingen,DU_hth,Hay Transfer Harrow,7,1,1,2,3,0.0
+four_year,Duedingen,DU_htp,Hay Transfer Plough,8,2,0,3,3,25.0
+four_year,Duedingen,DU_c,Control,15,6,0,1,8,40.0
+four_year,Hessigkofen,HE_hth,Hay Transfer Harrow,13,4,0,3,6,30.76923076923077
+four_year,Hessigkofen,HE_htp,Hay Transfer Plough,10,0,1,5,4,-10.0
+four_year,Hessigkofen,HE_c,Control,11,2,0,3,6,18.181818181818183
+four_year,Kirchberg,KI_hth,Hay Transfer Harrow,13,1,1,4,7,0.0
+four_year,Kirchberg,KI_htp,Hay Transfer Plough,5,0,0,1,4,0.0
+four_year,Kirchberg,KI_c,Control,6,0,1,3,2,-16.666666666666668
+four_year,La Brillaz,LB_hth,Hay Transfer Harrow,9,2,0,2,5,22.22222222222222
+four_year,La Brillaz,LB_htp,Hay Transfer Plough,6,1,0,4,1,16.666666666666668
+four_year,La Brillaz,LB_c,Control,6,2,0,2,2,33.333333333333336
+four_year,Muehleberg,MU_hth,Hay Transfer Harrow,11,2,1,1,7,9.090909090909092
+four_year,Muehleberg,MU_htp,Hay Transfer Plough,13,0,1,4,8,-7.6923076923076925
+four_year,Muehleberg,MU_c,Control,8,0,1,4,3,-12.5
+four_year,Nyon,NY_hth,Hay Transfer Harrow,11,6,0,4,1,54.54545454545455
+four_year,Nyon,NY_htp,Hay Transfer Plough,21,0,4,7,10,-19.047619047619047
+four_year,Nyon,NY_c,Control,11,2,1,4,4,9.090909090909092
+four_year,Pfaffnau,PF_hth,Hay Transfer Harrow,3,0,0,1,2,0.0
+four_year,Pfaffnau,PF_htp,Hay Transfer Plough,5,3,0,1,1,60.0
+four_year,Pfaffnau,PF_c,Control,16,3,2,7,4,6.25
+four_year,Puidoux,PU_hth,Hay Transfer Harrow,3,0,0,1,2,0.0
+four_year,Puidoux,PU_htp,Hay Transfer Plough,9,1,0,2,6,11.11111111111111
+four_year,Puidoux,PU_c,Control,8,2,1,4,1,12.5
+four_year,Worb,WO_hth,Hay Transfer Harrow,5,1,0,1,3,20.0
+four_year,Worb,WO_htp,Hay Transfer Plough,11,0,1,3,7,-9.090909090909092
+four_year,Worb,WO_c,Control,4,1,0,1,2,25.0
+two_year,Aarberg,AA_hth,Hay Transfer Harrow,8,1,1,3,3,0.0
+two_year,Aarberg,AA_htp,Hay Transfer Plough,13,2,0,5,6,15.384615384615385
+two_year,Aarberg,AA_c,Control,2,0,0,0,2,0.0
+two_year,Belmont-Broye,BB_hth,Hay Transfer Harrow,10,2,0,6,2,20.0
+two_year,Belmont-Broye,BB_htp,Hay Transfer Plough,7,3,1,2,1,28.571428571428573
+two_year,Belmont-Broye,BB_c,Control,6,1,0,2,3,16.666666666666668
+two_year,Deitingen,DE_hth,Hay Transfer Harrow,12,2,0,6,4,16.666666666666668
+two_year,Deitingen,DE_htp,Hay Transfer Plough,14,2,0,3,9,14.285714285714286
+two_year,Deitingen,DE_c,Control,11,5,2,1,3,27.272727272727273
+two_year,Duedingen,DU_hth,Hay Transfer Harrow,7,4,0,2,1,57.142857142857146
+two_year,Duedingen,DU_htp,Hay Transfer Plough,8,3,1,1,3,25.0
+two_year,Duedingen,DU_c,Control,15,6,2,1,6,26.666666666666668
+two_year,Hessigkofen,HE_hth,Hay Transfer Harrow,13,3,2,2,6,7.6923076923076925
+two_year,Hessigkofen,HE_htp,Hay Transfer Plough,10,0,1,5,4,-10.0
+two_year,Hessigkofen,HE_c,Control,11,4,1,0,6,27.272727272727273
+two_year,Kirchberg,KI_hth,Hay Transfer Harrow,13,1,2,4,6,-7.6923076923076925
+two_year,Kirchberg,KI_htp,Hay Transfer Plough,5,0,1,0,4,-20.0
+two_year,Kirchberg,KI_c,Control,6,1,1,3,1,0.0
+two_year,La Brillaz,LB_hth,Hay Transfer Harrow,9,2,0,3,4,22.22222222222222
+two_year,La Brillaz,LB_htp,Hay Transfer Plough,6,1,0,3,2,16.666666666666668
+two_year,La Brillaz,LB_c,Control,6,1,0,4,1,16.666666666666668
+two_year,Muehleberg,MU_hth,Hay Transfer Harrow,11,2,0,1,8,18.181818181818183
+two_year,Muehleberg,MU_htp,Hay Transfer Plough,13,1,2,6,4,-7.6923076923076925
+two_year,Muehleberg,MU_c,Control,8,1,1,4,2,0.0
+two_year,Nyon,NY_hth,Hay Transfer Harrow,11,0,1,7,3,-9.090909090909092
+two_year,Nyon,NY_htp,Hay Transfer Plough,21,3,1,8,9,9.523809523809524
+two_year,Nyon,NY_c,Control,11,2,0,3,6,18.181818181818183
+two_year,Pfaffnau,PF_hth,Hay Transfer Harrow,3,1,0,1,1,33.333333333333336
+two_year,Pfaffnau,PF_htp,Hay Transfer Plough,5,2,2,0,1,0.0
+two_year,Pfaffnau,PF_c,Control,16,4,0,5,7,25.0
+two_year,Puidoux,PU_hth,Hay Transfer Harrow,3,1,0,2,0,33.333333333333336
+two_year,Puidoux,PU_htp,Hay Transfer Plough,9,3,0,3,3,33.333333333333336
+two_year,Puidoux,PU_c,Control,8,2,2,3,1,0.0
+two_year,Worb,WO_hth,Hay Transfer Harrow,5,2,1,1,1,20.0
+two_year,Worb,WO_htp,Hay Transfer Plough,11,1,1,3,6,0.0
+two_year,Worb,WO_c,Control,4,0,0,1,3,0.0
+baseline_at_least_one_percent,Aarberg,AA_hth,Hay Transfer Harrow,2,0,0,2,0,0.0
+baseline_at_least_one_percent,Aarberg,AA_htp,Hay Transfer Plough,7,1,0,4,2,14.285714285714286
+baseline_at_least_one_percent,Aarberg,AA_c,Control,0,0,0,0,0,
+baseline_at_least_one_percent,Belmont-Broye,BB_hth,Hay Transfer Harrow,5,2,0,3,0,40.0
+baseline_at_least_one_percent,Belmont-Broye,BB_htp,Hay Transfer Plough,6,2,0,1,3,33.333333333333336
+baseline_at_least_one_percent,Belmont-Broye,BB_c,Control,2,0,0,1,1,0.0
+baseline_at_least_one_percent,Deitingen,DE_hth,Hay Transfer Harrow,9,2,0,4,3,22.22222222222222
+baseline_at_least_one_percent,Deitingen,DE_htp,Hay Transfer Plough,8,2,1,1,4,12.5
+baseline_at_least_one_percent,Deitingen,DE_c,Control,8,1,1,3,3,0.0
+baseline_at_least_one_percent,Duedingen,DU_hth,Hay Transfer Harrow,6,1,1,1,3,0.0
+baseline_at_least_one_percent,Duedingen,DU_htp,Hay Transfer Plough,8,2,0,3,3,25.0
+baseline_at_least_one_percent,Duedingen,DU_c,Control,6,4,0,0,2,66.66666666666667
+baseline_at_least_one_percent,Hessigkofen,HE_hth,Hay Transfer Harrow,10,2,0,3,5,20.0
+baseline_at_least_one_percent,Hessigkofen,HE_htp,Hay Transfer Plough,7,0,0,4,3,0.0
+baseline_at_least_one_percent,Hessigkofen,HE_c,Control,2,1,0,0,1,50.0
+baseline_at_least_one_percent,Kirchberg,KI_hth,Hay Transfer Harrow,7,0,0,2,5,0.0
+baseline_at_least_one_percent,Kirchberg,KI_htp,Hay Transfer Plough,2,0,0,0,2,0.0
+baseline_at_least_one_percent,Kirchberg,KI_c,Control,3,0,0,2,1,0.0
+baseline_at_least_one_percent,La Brillaz,LB_hth,Hay Transfer Harrow,6,1,0,1,4,16.666666666666668
+baseline_at_least_one_percent,La Brillaz,LB_htp,Hay Transfer Plough,6,1,0,4,1,16.666666666666668
+baseline_at_least_one_percent,La Brillaz,LB_c,Control,4,1,0,2,1,25.0
+baseline_at_least_one_percent,Muehleberg,MU_hth,Hay Transfer Harrow,1,0,0,0,1,0.0
+baseline_at_least_one_percent,Muehleberg,MU_htp,Hay Transfer Plough,7,0,0,2,5,0.0
+baseline_at_least_one_percent,Muehleberg,MU_c,Control,5,0,0,3,2,0.0
+baseline_at_least_one_percent,Nyon,NY_hth,Hay Transfer Harrow,3,3,0,0,0,100.0
+baseline_at_least_one_percent,Nyon,NY_htp,Hay Transfer Plough,11,0,2,5,4,-18.181818181818183
+baseline_at_least_one_percent,Nyon,NY_c,Control,8,1,1,3,3,0.0
+baseline_at_least_one_percent,Pfaffnau,PF_hth,Hay Transfer Harrow,1,0,0,1,0,0.0
+baseline_at_least_one_percent,Pfaffnau,PF_htp,Hay Transfer Plough,1,1,0,0,0,100.0
+baseline_at_least_one_percent,Pfaffnau,PF_c,Control,6,1,1,3,1,0.0
+baseline_at_least_one_percent,Puidoux,PU_hth,Hay Transfer Harrow,1,0,0,0,1,0.0
+baseline_at_least_one_percent,Puidoux,PU_htp,Hay Transfer Plough,5,0,0,2,3,0.0
+baseline_at_least_one_percent,Puidoux,PU_c,Control,5,1,0,3,1,20.0
+baseline_at_least_one_percent,Worb,WO_hth,Hay Transfer Harrow,3,1,0,1,1,33.333333333333336
+baseline_at_least_one_percent,Worb,WO_htp,Hay Transfer Plough,7,0,1,2,4,-14.285714285714286
+baseline_at_least_one_percent,Worb,WO_c,Control,3,1,0,1,1,33.333333333333336
+genus,Aarberg,AA_hth,Hay Transfer Harrow,5,0,1,4,0,-20.0
+genus,Aarberg,AA_htp,Hay Transfer Plough,10,1,1,6,2,0.0
+genus,Aarberg,AA_c,Control,2,0,0,2,0,0.0
+genus,Belmont-Broye,BB_hth,Hay Transfer Harrow,8,3,0,4,1,37.5
+genus,Belmont-Broye,BB_htp,Hay Transfer Plough,7,2,0,2,3,28.571428571428573
+genus,Belmont-Broye,BB_c,Control,4,1,0,1,2,25.0
+genus,Deitingen,DE_hth,Hay Transfer Harrow,8,2,1,5,0,12.5
+genus,Deitingen,DE_htp,Hay Transfer Plough,8,1,1,2,4,0.0
+genus,Deitingen,DE_c,Control,5,2,0,2,1,40.0
+genus,Duedingen,DU_hth,Hay Transfer Harrow,6,1,1,4,0,0.0
+genus,Duedingen,DU_htp,Hay Transfer Plough,5,1,0,3,1,20.0
+genus,Duedingen,DU_c,Control,11,7,0,2,2,63.63636363636363
+genus,Hessigkofen,HE_hth,Hay Transfer Harrow,9,3,0,3,3,33.333333333333336
+genus,Hessigkofen,HE_htp,Hay Transfer Plough,7,0,0,6,1,0.0
+genus,Hessigkofen,HE_c,Control,7,2,0,3,2,28.571428571428573
+genus,Kirchberg,KI_hth,Hay Transfer Harrow,9,1,1,2,5,0.0
+genus,Kirchberg,KI_htp,Hay Transfer Plough,5,0,0,1,4,0.0
+genus,Kirchberg,KI_c,Control,5,1,1,3,0,0.0
+genus,La Brillaz,LB_hth,Hay Transfer Harrow,8,2,0,2,4,25.0
+genus,La Brillaz,LB_htp,Hay Transfer Plough,4,1,0,2,1,25.0
+genus,La Brillaz,LB_c,Control,4,1,0,1,2,25.0
+genus,Muehleberg,MU_hth,Hay Transfer Harrow,9,2,1,3,3,11.11111111111111
+genus,Muehleberg,MU_htp,Hay Transfer Plough,10,0,1,6,3,-10.0
+genus,Muehleberg,MU_c,Control,5,0,1,3,1,-20.0
+genus,Nyon,NY_hth,Hay Transfer Harrow,10,5,0,4,1,50.0
+genus,Nyon,NY_htp,Hay Transfer Plough,16,1,3,10,2,-12.5
+genus,Nyon,NY_c,Control,6,1,0,3,2,16.666666666666668
+genus,Pfaffnau,PF_hth,Hay Transfer Harrow,3,0,0,1,2,0.0
+genus,Pfaffnau,PF_htp,Hay Transfer Plough,2,1,0,0,1,50.0
+genus,Pfaffnau,PF_c,Control,6,3,0,3,0,50.0
+genus,Puidoux,PU_hth,Hay Transfer Harrow,2,0,0,1,1,0.0
+genus,Puidoux,PU_htp,Hay Transfer Plough,7,0,0,2,5,0.0
+genus,Puidoux,PU_c,Control,6,1,1,4,0,0.0
+genus,Worb,WO_hth,Hay Transfer Harrow,4,2,0,0,2,50.0
+genus,Worb,WO_htp,Hay Transfer Plough,9,0,1,2,6,-11.11111111111111
+genus,Worb,WO_c,Control,3,1,0,0,2,33.333333333333336
+numeric_plot_labels,Aarberg,AA_hth,Hay Transfer Harrow,8,0,1,7,0,-12.5
+numeric_plot_labels,Aarberg,AA_htp,Hay Transfer Plough,13,1,1,7,4,0.0
+numeric_plot_labels,Aarberg,AA_c,Control,2,0,0,2,0,0.0
+numeric_plot_labels,Belmont-Broye,BB_hth,Hay Transfer Harrow,10,4,0,4,2,40.0
+numeric_plot_labels,Belmont-Broye,BB_htp,Hay Transfer Plough,7,2,0,2,3,28.571428571428573
+numeric_plot_labels,Belmont-Broye,BB_c,Control,6,1,1,1,3,0.0
+numeric_plot_labels,Deitingen,DE_hth,Hay Transfer Harrow,12,3,0,6,3,25.0
+numeric_plot_labels,Deitingen,DE_htp,Hay Transfer Plough,14,3,2,2,7,7.142857142857143
+numeric_plot_labels,Deitingen,DE_c,Control,11,2,1,4,4,9.090909090909092
+numeric_plot_labels,Duedingen,DU_hth,Hay Transfer Harrow,7,1,1,2,3,0.0
+numeric_plot_labels,Duedingen,DU_htp,Hay Transfer Plough,8,2,0,3,3,25.0
+numeric_plot_labels,Duedingen,DU_c,Control,15,6,0,1,8,40.0
+numeric_plot_labels,Hessigkofen,HE_hth,Hay Transfer Harrow,13,4,0,3,6,30.76923076923077
+numeric_plot_labels,Hessigkofen,HE_htp,Hay Transfer Plough,10,1,0,5,4,10.0
+numeric_plot_labels,Hessigkofen,HE_c,Control,11,2,0,3,6,18.181818181818183
+numeric_plot_labels,Kirchberg,KI_hth,Hay Transfer Harrow,13,1,1,4,7,0.0
+numeric_plot_labels,Kirchberg,KI_htp,Hay Transfer Plough,5,0,0,1,4,0.0
+numeric_plot_labels,Kirchberg,KI_c,Control,6,0,1,3,2,-16.666666666666668
+numeric_plot_labels,La Brillaz,LB_hth,Hay Transfer Harrow,9,2,0,2,5,22.22222222222222
+numeric_plot_labels,La Brillaz,LB_htp,Hay Transfer Plough,6,1,0,4,1,16.666666666666668
+numeric_plot_labels,La Brillaz,LB_c,Control,6,2,0,2,2,33.333333333333336
+numeric_plot_labels,Muehleberg,MU_hth,Hay Transfer Harrow,11,2,1,1,7,9.090909090909092
+numeric_plot_labels,Muehleberg,MU_htp,Hay Transfer Plough,13,0,1,4,8,-7.6923076923076925
+numeric_plot_labels,Muehleberg,MU_c,Control,8,0,1,4,3,-12.5
+numeric_plot_labels,Nyon,NY_hth,Hay Transfer Harrow,11,6,0,4,1,54.54545454545455
+numeric_plot_labels,Nyon,NY_htp,Hay Transfer Plough,21,0,4,7,10,-19.047619047619047
+numeric_plot_labels,Nyon,NY_c,Control,11,2,1,4,4,9.090909090909092
+numeric_plot_labels,Pfaffnau,PF_hth,Hay Transfer Harrow,3,0,0,1,2,0.0
+numeric_plot_labels,Pfaffnau,PF_htp,Hay Transfer Plough,5,3,0,1,1,60.0
+numeric_plot_labels,Pfaffnau,PF_c,Control,16,3,2,7,4,6.25
+numeric_plot_labels,Puidoux,PU_hth,Hay Transfer Harrow,3,0,0,1,2,0.0
+numeric_plot_labels,Puidoux,PU_htp,Hay Transfer Plough,9,1,0,2,6,11.11111111111111
+numeric_plot_labels,Puidoux,PU_c,Control,8,2,1,4,1,12.5
+numeric_plot_labels,Worb,WO_hth,Hay Transfer Harrow,5,1,0,1,3,20.0
+numeric_plot_labels,Worb,WO_htp,Hay Transfer Plough,11,0,1,3,7,-9.090909090909092
+numeric_plot_labels,Worb,WO_c,Control,4,1,0,1,2,25.0
+shared_baseline_taxa,Aarberg,AA_hth,Hay Transfer Harrow,2,0,0,2,0,0.0
+shared_baseline_taxa,Aarberg,AA_htp,Hay Transfer Plough,2,0,0,1,1,0.0
+shared_baseline_taxa,Belmont-Broye,BB_hth,Hay Transfer Harrow,0,0,0,0,0,
+shared_baseline_taxa,Belmont-Broye,BB_htp,Hay Transfer Plough,0,0,0,0,0,
+shared_baseline_taxa,Deitingen,DE_hth,Hay Transfer Harrow,2,0,0,1,1,0.0
+shared_baseline_taxa,Deitingen,DE_htp,Hay Transfer Plough,2,0,0,1,1,0.0
+shared_baseline_taxa,Duedingen,DU_hth,Hay Transfer Harrow,1,0,0,0,1,0.0
+shared_baseline_taxa,Duedingen,DU_htp,Hay Transfer Plough,1,0,0,0,1,0.0
+shared_baseline_taxa,Hessigkofen,HE_hth,Hay Transfer Harrow,4,2,0,2,0,50.0
+shared_baseline_taxa,Hessigkofen,HE_htp,Hay Transfer Plough,4,0,1,3,0,-25.0
+shared_baseline_taxa,Kirchberg,KI_hth,Hay Transfer Harrow,1,0,0,0,1,0.0
+shared_baseline_taxa,Kirchberg,KI_htp,Hay Transfer Plough,1,0,0,0,1,0.0
+shared_baseline_taxa,La Brillaz,LB_hth,Hay Transfer Harrow,0,0,0,0,0,
+shared_baseline_taxa,La Brillaz,LB_htp,Hay Transfer Plough,0,0,0,0,0,
+shared_baseline_taxa,Muehleberg,MU_hth,Hay Transfer Harrow,1,0,0,0,1,0.0
+shared_baseline_taxa,Muehleberg,MU_htp,Hay Transfer Plough,1,0,0,0,1,0.0
+shared_baseline_taxa,Nyon,NY_hth,Hay Transfer Harrow,9,6,0,2,1,66.66666666666667
+shared_baseline_taxa,Nyon,NY_htp,Hay Transfer Plough,9,0,4,2,3,-44.44444444444444
+shared_baseline_taxa,Pfaffnau,PF_hth,Hay Transfer Harrow,0,0,0,0,0,
+shared_baseline_taxa,Pfaffnau,PF_htp,Hay Transfer Plough,0,0,0,0,0,
+shared_baseline_taxa,Puidoux,PU_hth,Hay Transfer Harrow,0,0,0,0,0,
+shared_baseline_taxa,Puidoux,PU_htp,Hay Transfer Plough,0,0,0,0,0,
+shared_baseline_taxa,Worb,WO_hth,Hay Transfer Harrow,1,0,0,0,1,0.0
+shared_baseline_taxa,Worb,WO_htp,Hay Transfer Plough,1,0,0,0,1,0.0

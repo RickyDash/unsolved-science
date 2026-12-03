@@ -1,0 +1,311 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "BIO-10075",
+  "title": "Swiss meadow restoration and re-detection at the original permanent plot",
+  "entrypoint": {
+    "script": "analyze.py",
+    "command": "python analyze.py input/TableA.1.xlsx /tmp/swiss-meadow-fidelity"
+  },
+  "environment": {
+    "python": "3.12.14",
+    "requirements": "requirements.txt",
+    "hardware": "CPU. openpyxl reads the source workbook. The independent XML, SQL and sign-sum checks use the Python standard library."
+  },
+  "random_seed": 0,
+  "deterministic_notes": "Exact coordinate matching and complete within-site treatment-label swaps with rational differences. No random sampling.",
+  "datasets": [
+    {
+      "name": "TableA.1.xlsx",
+      "url": "https://data.mendeley.com/public-files/datasets/yvn32dnfd6/files/fd92ecd7-0f58-45b0-aae0-6df7eae49844/file_viewed",
+      "version": "Mendeley Data yvn32dnfd6 v1, 2026-03-20",
+      "sha256": "5d7e7fc014a57686694d96f0a2b81bf689f09c7353e23238edce182faa80f412",
+      "license": "CC BY 4.0"
+    }
+  ],
+  "files": [
+    {
+      "path": "analyze.py",
+      "sha256": "81a5a3845fac1768c55338ddfb06c86ccd200946097342efce7583cf1afc2e25"
+    },
+    {
+      "path": "input/TableA.1.xlsx",
+      "sha256": "5d7e7fc014a57686694d96f0a2b81bf689f09c7353e23238edce182faa80f412"
+    },
+    {
+      "path": "prior-art.json",
+      "sha256": "0fc816a142e603ce9a9c82e05c98d29c7d1ed4a9503ff1673f1d3c0f44ac04c8"
+    },
+    {
+      "path": "prospective.py",
+      "sha256": "fe6ebd6b24f635b5eb17a5c69c402a681fa202c914a0167ea2f60af3e0ec8208"
+    },
+    {
+      "path": "protocol.md",
+      "sha256": "c3c07f7cd932f901832ccae4f5069eb77969cc16bf441a45ba56264b25320f9e"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "196ae1602de23bb8a052132fd3ad142cc63695d55ed570e45187e8f47f2bfaee"
+    },
+    {
+      "path": "results/independent.json",
+      "sha256": "cddc9a4564e5bb0f2b27d0b94785c1fd3ef872d907501c7425c429f548cd55c0"
+    },
+    {
+      "path": "results/meadows.csv",
+      "sha256": "d73c4851f418922199b7bd1dea3d08c2258bdff6cb4e5417fd1170788f08e41e"
+    },
+    {
+      "path": "results/scores.json",
+      "sha256": "2ef58b0cd6aa23e02ff8d931faf8f874b22fc291ec71cd975b3875637cd2cb4a"
+    },
+    {
+      "path": "results/site_differences.csv",
+      "sha256": "51b5a2795b29480b02228a31ce3b6f9620a5b7d46abd780044dc7f54efee755f"
+    },
+    {
+      "path": "results/taxon_fates.csv",
+      "sha256": "413c96605e693f371eed1379f39e06c656dff42a53a361a38bf59820839cf272"
+    },
+    {
+      "path": "sources.json",
+      "sha256": "ec8c3d7c37187ffddd607b6369fa5bc5d300f15d9195c2c48ce0886aab5a217c"
+    },
+    {
+      "path": "study.md",
+      "sha256": "83a254403dc195a8c5aec6ba3451d6d50d083057dcdea8a956966b9117464ce1"
+    },
+    {
+      "path": "test_prospective.py",
+      "sha256": "cf94a452bb19c710714b4186330ca3b5f1f4c12c87f83996c565f2054739ef0f"
+    },
+    {
+      "path": "verify.py",
+      "sha256": "54726755342170157bce2b41f7c740a680ec44ea54b86e1422f6afd98cb75f3d"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "selected_sites",
+      "value": 12,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "meadows",
+      "value": 36,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "source_taxon_labels",
+      "value": 181,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "four_year sites",
+      "value": 12,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "four_year harrow_minus_plough_pp",
+      "value": 7.205549080549081,
+      "tolerance": 1e-10,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "four_year two_sided_p",
+      "value": 0.482421875,
+      "tolerance": 1e-10,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "two_year sites",
+      "value": 12,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "two_year harrow_minus_plough_pp",
+      "value": 8.893005143005142,
+      "tolerance": 1e-10,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "two_year two_sided_p",
+      "value": 0.1103515625,
+      "tolerance": 1e-10,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "baseline_at_least_one_percent sites",
+      "value": 12,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "baseline_at_least_one_percent harrow_minus_plough_pp",
+      "value": 5.242003367003367,
+      "tolerance": 1e-10,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "baseline_at_least_one_percent two_sided_p",
+      "value": 0.6875,
+      "tolerance": 1e-10,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "genus sites",
+      "value": 12,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "genus harrow_minus_plough_pp",
+      "value": 9.123677248677248,
+      "tolerance": 1e-10,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "genus two_sided_p",
+      "value": 0.3359375,
+      "tolerance": 1e-10,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "numeric_plot_labels sites",
+      "value": 12,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "numeric_plot_labels harrow_minus_plough_pp",
+      "value": 5.538882413882414,
+      "tolerance": 1e-10,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "numeric_plot_labels two_sided_p",
+      "value": 0.568359375,
+      "tolerance": 1e-10,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "shared_baseline_taxa sites",
+      "value": 8,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "shared_baseline_taxa harrow_minus_plough_pp",
+      "value": 23.26388888888889,
+      "tolerance": 1e-10,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "shared_baseline_taxa two_sided_p",
+      "value": 0.5,
+      "tolerance": 1e-10,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "four_year Hay Transfer Harrow original-minus-neighbor re-detection pp",
+      "value": 15.760651385651386,
+      "tolerance": 1e-10,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "four_year Hay Transfer Plough original-minus-neighbor re-detection pp",
+      "value": 8.555102305102306,
+      "tolerance": 1e-10,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "four_year Control original-minus-neighbor re-detection pp",
+      "value": 10.356691919191919,
+      "tolerance": 1e-10,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "four_year positive_sites",
+      "value": 7,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "four_year negative_sites",
+      "value": 4,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "four_year tied_sites",
+      "value": 1,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "four_year leave_one_min_pp",
+      "value": 1.1703195794104886,
+      "tolerance": 1e-10,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "four_year leave_one_max_pp",
+      "value": 13.315144451508088,
+      "tolerance": 1e-10,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "four_year exact_extreme_assignments",
+      "value": 1976,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "four_year assignments",
+      "value": 4096,
+      "tolerance": 0,
+      "output_file": "results/scores.json"
+    },
+    {
+      "metric": "individual_taxon_fate_rows_checked",
+      "value": 1451,
+      "tolerance": 0,
+      "output_file": "results/independent.json"
+    },
+    {
+      "metric": "meadow_panel_rows_checked",
+      "value": 204,
+      "tolerance": 0,
+      "output_file": "results/independent.json"
+    },
+    {
+      "metric": "site_contrasts_checked",
+      "value": 68,
+      "tolerance": 0,
+      "output_file": "results/independent.json"
+    },
+    {
+      "metric": "analysis_panels_checked",
+      "value": 6,
+      "tolerance": 0,
+      "output_file": "results/independent.json"
+    },
+    {
+      "metric": "within_site_assignments_checked_across_panels",
+      "value": 20736,
+      "tolerance": 0,
+      "output_file": "results/independent.json"
+    },
+    {
+      "metric": "coordinate_reversal_censuses_checked",
+      "value": 2,
+      "tolerance": 0,
+      "output_file": "results/independent.json"
+    }
+  ]
+}
