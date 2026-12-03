@@ -1,0 +1,25 @@
+{
+  "article_doi": "10.1038/s41598-022-19920-z",
+  "pilot_doi": "10.1016/j.apmr.2018.01.035",
+  "pilot_reference": "Methods, data processing and discussion of more-affected-hand mirroring; Melbourne pilot, n=23.",
+  "related_classification": "https://lirias.kuleuven.be/handle/123456789/573002",
+  "version": "PMC9522771.1",
+  "license": "CC BY 4.0",
+  "supplement": {
+    "name": "Publisher Supplementary Information, Figure S1A",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9522771.1/41598_2022_19920_MOESM1_ESM.docx",
+    "publisher_url": "https://media.springernature.com/full/springer-static/esm/art%3A10.1038%2Fs41598-022-19920-z/MediaObjects/41598_2022_19920_MOESM1_ESM.docx",
+    "bytes": 3346667,
+    "sha256": "e590b685cc84260ba50ee3c0ecfe1b3a23688decbec3b46fdbaf5ed4e4c5cf8d",
+    "member": "word/media/image1.tiff",
+    "member_sha256": "95759751a6a86ee5e20dfcaab2cd5dc89692a678499dba6c6ccbcf0999fb4d32"
+  },
+  "tables": {
+    "name": "Article JATS, Tables 1 and 3",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9522771.1/PMC9522771.1.xml",
+    "bytes": 120220,
+    "sha256": "755ad88fdeee0080a45ece40875cd8fff2a71ae9abb5b7916bea0d8600c829c4",
+    "alternate_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9522771/fullTextXML",
+    "alternate_sha256": "bafa3cfdbfd4790835ab2c9ccfe41d779203810129c125acaf54b4ff192ee573"
+  }
+}

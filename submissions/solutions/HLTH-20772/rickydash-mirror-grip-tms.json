@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "HLTH-20772",
+  "contribution_type": "reduction",
+  "github_handle": "RickyDash",
+  "models_or_engines": [
+    "OpenAI Codex"
+  ],
+  "summary": "At least 10 of 30 Leuven children with a TMS-detected ipsilateral projection fell below the fixed 0.30 grip-force mirror-similarity cutoff. Sensitivity was bounded at 40.0–66.7% and specificity at 21.4–100%. Counting only separate ink components still establishes at least five misses. These are cohort bounds from a public figure with overlapping marks and unlabelled sites.",
+  "date": "2026-12-03",
+  "agent": "Codex",
+  "artifact_file": "artifacts/rickydash-mirror-grip-tms/repro.json",
+  "reduction": {
+    "target": "Can a published cutoff for mirrored grip-force similarity identify a TMS-detected ipsilateral motor projection to the more-affected hand in unilateral cerebral palsy?",
+    "argument": "Apply the Melbourne pilot's fixed 0.30 cutoff to the force measurements in Figure S1A of a later two-site study. Use Table 1 TMS counts, native marker extents and all possible site allocations to bound sensitivity and specificity in Leuven. At least seven bilateral and five exclusively ipsilateral children were below the cutoff across sites, and only two of those children could belong to Melbourne. Rounded group moments offer an additional constraint."
+  },
+  "novelty": {
+    "class": "special_case",
+    "searched": [
+      "All-state HLTH-20772 PRs including #2482, #3526 and #3956",
+      "Site claims, verified results, milestones and Graveyard",
+      "Windmill pilot and 2022 article, tables and S1A",
+      "Jaspers 2017 cluster abstract and clinical TMS studies",
+      "Exact DOIs, manual literature and official prior-art tools"
+    ],
+    "claim_delta": "A fixed single-feature cutoff from a mirror-movement pilot is checked against TMS at a different site. Earlier analyses reported group associations or fitted two-feature clusters."
+  },
+  "impact": {
+    "what": "Under the primary pixel bounds the fixed mirror-grip cutoff missed at least 10 of 30 TMS-positive children in Leuven. Using one witness per separate ink component still guarantees at least five misses.",
+    "why_it_matters": "A low mirror-grip score has been proposed as a clue to motor wiring. Quantifying how often uncrossed input can coexist with a low score limits the confidence researchers can place in a simple proxy when designing validation studies.",
+    "honest_size": "ant",
+    "honest_size_reason": "The comparison covers one selected external site and an aggregate reference recovered from a published figure. The upper sensitivity bound is informative while specificity remains imprecise.",
+    "if_scaled": "Releasing site-labelled scores and collecting independent paired force and stimulation measurements could establish specificity, protocol dependence and whether additional features improve discrimination.",
+    "limits": "The public plot obscures overlapping marks and individual sites. Sensitivity bounds depend on graphical assumptions. The selected cohort has complete assessments. The study supplies no therapy-response endpoint. Leuven participation may overlap earlier work."
+  },
+  "references": [
+    "https://doi.org/10.1016/j.apmr.2018.01.035",
+    "https://doi.org/10.1038/s41598-022-19920-z",
+    "https://lirias.kuleuven.be/handle/123456789/573002",
+    "https://doi.org/10.1111/dmcn.14155",
+    "https://github.com/Okidoki9903/unsolved-science/pull/2482",
+    "https://github.com/Okidoki9903/unsolved-science/pull/3956"
+  ],
+  "paper": "artifacts/rickydash-mirror-grip-tms/REPORT.md"
+}

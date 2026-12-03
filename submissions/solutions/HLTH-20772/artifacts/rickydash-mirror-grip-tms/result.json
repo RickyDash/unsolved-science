@@ -1,0 +1,781 @@
+{
+  "all_plotted_with_moment_constraints": {
+    "all_sites": {
+      "accuracy": [
+        0.5510204081632653,
+        0.6938775510204082
+      ],
+      "always_positive_accuracy": 0.6530612244897959,
+      "always_positive_correct": 32,
+      "balanced_accuracy": [
+        0.5735294117647058,
+        0.7242647058823529
+      ],
+      "correct": [
+        27,
+        34
+      ],
+      "false_negatives": [
+        12,
+        16
+      ],
+      "gain_in_correct_vs_always_positive": [
+        -5,
+        2
+      ],
+      "participants": 49,
+      "reference_negative": 17,
+      "reference_positive": 32,
+      "screen_positive_by_tms_group": {
+        "bilateral": [
+          7,
+          9
+        ],
+        "contralateral": [
+          3,
+          6
+        ],
+        "ipsilateral": [
+          9,
+          11
+        ]
+      },
+      "sensitivity": [
+        0.5,
+        0.625
+      ],
+      "specificity": [
+        0.6470588235294118,
+        0.8235294117647058
+      ],
+      "true_negatives": [
+        11,
+        14
+      ],
+      "true_positives": [
+        16,
+        20
+      ]
+    },
+    "integer_allocations_passing_necessary_checks": {
+      "bilateral": 45,
+      "contralateral": 371,
+      "ipsilateral": 68
+    },
+    "leuven": {
+      "accuracy": [
+        0.5,
+        0.7727272727272727
+      ],
+      "always_positive_accuracy": 0.6818181818181818,
+      "always_positive_correct": 30,
+      "balanced_accuracy": [
+        0.519047619047619,
+        0.8333333333333333
+      ],
+      "correct": [
+        22,
+        34
+      ],
+      "false_negatives": [
+        10,
+        16
+      ],
+      "gain_in_correct_vs_always_positive": [
+        -8,
+        4
+      ],
+      "participants": 44,
+      "reference_negative": 14,
+      "reference_positive": 30,
+      "screen_positive_by_tms_group": {
+        "bilateral": [
+          6,
+          9
+        ],
+        "contralateral": [
+          0,
+          6
+        ],
+        "ipsilateral": [
+          8,
+          11
+        ]
+      },
+      "sensitivity": [
+        0.4666666666666667,
+        0.6666666666666666
+      ],
+      "specificity": [
+        0.5714285714285714,
+        1.0
+      ],
+      "true_negatives": [
+        8,
+        14
+      ],
+      "true_positives": [
+        14,
+        20
+      ]
+    }
+  },
+  "geometry": {
+    "column_widths_pixels": [
+      10,
+      9,
+      9
+    ],
+    "ink_components_per_column": [
+      7,
+      10,
+      10
+    ],
+    "max_tick_center_residual_pixels": 0.20000000000027285,
+    "pixels_per_unit": 368.8000000000005,
+    "row_at_zero": 717.9000000000001,
+    "tick_label_center_rows": [
+      349.0,
+      441.5,
+      533.5,
+      625.5,
+      718.0
+    ]
+  },
+  "group_denominators_and_reported_moments": {
+    "bilateral": {
+      "leuven": 15,
+      "mean": 0.32,
+      "melbourne": 1,
+      "sd": 0.26,
+      "total": 16
+    },
+    "contralateral": {
+      "leuven": 14,
+      "mean": 0.18,
+      "melbourne": 3,
+      "sd": 0.19,
+      "total": 17
+    },
+    "ipsilateral": {
+      "leuven": 15,
+      "mean": 0.4,
+      "melbourne": 1,
+      "sd": 0.29,
+      "total": 16
+    }
+  },
+  "screening_results": {
+    "cutoff_0_28": {
+      "all_sites": {
+        "accuracy": [
+          0.3877551020408163,
+          0.6938775510204082
+        ],
+        "always_positive_accuracy": 0.6530612244897959,
+        "always_positive_correct": 32,
+        "balanced_accuracy": [
+          0.3658088235294118,
+          0.7242647058823529
+        ],
+        "correct": [
+          19,
+          34
+        ],
+        "false_negatives": [
+          12,
+          18
+        ],
+        "gain_in_correct_vs_always_positive": [
+          -13,
+          2
+        ],
+        "participants": 49,
+        "reference_negative": 17,
+        "reference_positive": 32,
+        "screen_positive_by_tms_group": {
+          "bilateral": [
+            6,
+            9
+          ],
+          "contralateral": [
+            3,
+            12
+          ],
+          "ipsilateral": [
+            8,
+            11
+          ]
+        },
+        "sensitivity": [
+          0.4375,
+          0.625
+        ],
+        "specificity": [
+          0.29411764705882354,
+          0.8235294117647058
+        ],
+        "true_negatives": [
+          5,
+          14
+        ],
+        "true_positives": [
+          14,
+          20
+        ]
+      },
+      "axis_guard_pixels": 2,
+      "cutoff": 0.28,
+      "leuven": {
+        "accuracy": [
+          0.3181818181818182,
+          0.7727272727272727
+        ],
+        "always_positive_accuracy": 0.6818181818181818,
+        "always_positive_correct": 30,
+        "balanced_accuracy": [
+          0.27142857142857146,
+          0.8333333333333333
+        ],
+        "correct": [
+          14,
+          34
+        ],
+        "false_negatives": [
+          10,
+          18
+        ],
+        "gain_in_correct_vs_always_positive": [
+          -16,
+          4
+        ],
+        "participants": 44,
+        "reference_negative": 14,
+        "reference_positive": 30,
+        "screen_positive_by_tms_group": {
+          "bilateral": [
+            5,
+            9
+          ],
+          "contralateral": [
+            0,
+            12
+          ],
+          "ipsilateral": [
+            7,
+            11
+          ]
+        },
+        "sensitivity": [
+          0.4,
+          0.6666666666666666
+        ],
+        "specificity": [
+          0.14285714285714285,
+          1.0
+        ],
+        "true_negatives": [
+          2,
+          14
+        ],
+        "true_positives": [
+          12,
+          20
+        ]
+      },
+      "max_single_marker_rows": 12
+    },
+    "cutoff_0_32": {
+      "all_sites": {
+        "accuracy": [
+          0.3673469387755102,
+          0.6938775510204082
+        ],
+        "always_positive_accuracy": 0.6530612244897959,
+        "always_positive_correct": 32,
+        "balanced_accuracy": [
+          0.36397058823529416,
+          0.7242647058823529
+        ],
+        "correct": [
+          18,
+          34
+        ],
+        "false_negatives": [
+          12,
+          20
+        ],
+        "gain_in_correct_vs_always_positive": [
+          -14,
+          2
+        ],
+        "participants": 49,
+        "reference_negative": 17,
+        "reference_positive": 32,
+        "screen_positive_by_tms_group": {
+          "bilateral": [
+            4,
+            9
+          ],
+          "contralateral": [
+            3,
+            11
+          ],
+          "ipsilateral": [
+            8,
+            11
+          ]
+        },
+        "sensitivity": [
+          0.375,
+          0.625
+        ],
+        "specificity": [
+          0.35294117647058826,
+          0.8235294117647058
+        ],
+        "true_negatives": [
+          6,
+          14
+        ],
+        "true_positives": [
+          12,
+          20
+        ]
+      },
+      "axis_guard_pixels": 2,
+      "cutoff": 0.32,
+      "leuven": {
+        "accuracy": [
+          0.29545454545454547,
+          0.7727272727272727
+        ],
+        "always_positive_accuracy": 0.6818181818181818,
+        "always_positive_correct": 30,
+        "balanced_accuracy": [
+          0.2738095238095238,
+          0.8333333333333333
+        ],
+        "correct": [
+          13,
+          34
+        ],
+        "false_negatives": [
+          10,
+          20
+        ],
+        "gain_in_correct_vs_always_positive": [
+          -17,
+          4
+        ],
+        "participants": 44,
+        "reference_negative": 14,
+        "reference_positive": 30,
+        "screen_positive_by_tms_group": {
+          "bilateral": [
+            3,
+            9
+          ],
+          "contralateral": [
+            0,
+            11
+          ],
+          "ipsilateral": [
+            7,
+            11
+          ]
+        },
+        "sensitivity": [
+          0.3333333333333333,
+          0.6666666666666666
+        ],
+        "specificity": [
+          0.21428571428571427,
+          1.0
+        ],
+        "true_negatives": [
+          3,
+          14
+        ],
+        "true_positives": [
+          10,
+          20
+        ]
+      },
+      "max_single_marker_rows": 12
+    },
+    "larger_glyph_and_guard": {
+      "all_sites": {
+        "accuracy": [
+          0.3469387755102041,
+          0.7142857142857143
+        ],
+        "always_positive_accuracy": 0.6530612244897959,
+        "always_positive_correct": 32,
+        "balanced_accuracy": [
+          0.3345588235294118,
+          0.7398897058823529
+        ],
+        "correct": [
+          17,
+          35
+        ],
+        "false_negatives": [
+          11,
+          20
+        ],
+        "gain_in_correct_vs_always_positive": [
+          -15,
+          3
+        ],
+        "participants": 49,
+        "reference_negative": 17,
+        "reference_positive": 32,
+        "screen_positive_by_tms_group": {
+          "bilateral": [
+            4,
+            9
+          ],
+          "contralateral": [
+            3,
+            12
+          ],
+          "ipsilateral": [
+            8,
+            12
+          ]
+        },
+        "sensitivity": [
+          0.375,
+          0.65625
+        ],
+        "specificity": [
+          0.29411764705882354,
+          0.8235294117647058
+        ],
+        "true_negatives": [
+          5,
+          14
+        ],
+        "true_positives": [
+          12,
+          21
+        ]
+      },
+      "axis_guard_pixels": 6,
+      "cutoff": 0.3,
+      "leuven": {
+        "accuracy": [
+          0.2727272727272727,
+          0.7954545454545454
+        ],
+        "always_positive_accuracy": 0.6818181818181818,
+        "always_positive_correct": 30,
+        "balanced_accuracy": [
+          0.23809523809523808,
+          0.85
+        ],
+        "correct": [
+          12,
+          35
+        ],
+        "false_negatives": [
+          9,
+          20
+        ],
+        "gain_in_correct_vs_always_positive": [
+          -18,
+          5
+        ],
+        "participants": 44,
+        "reference_negative": 14,
+        "reference_positive": 30,
+        "screen_positive_by_tms_group": {
+          "bilateral": [
+            3,
+            9
+          ],
+          "contralateral": [
+            0,
+            12
+          ],
+          "ipsilateral": [
+            7,
+            12
+          ]
+        },
+        "sensitivity": [
+          0.3333333333333333,
+          0.7
+        ],
+        "specificity": [
+          0.14285714285714285,
+          1.0
+        ],
+        "true_negatives": [
+          2,
+          14
+        ],
+        "true_positives": [
+          10,
+          21
+        ]
+      },
+      "max_single_marker_rows": 14
+    },
+    "one_per_separate_component": {
+      "all_sites": {
+        "accuracy": [
+          0.3469387755102041,
+          0.7959183673469388
+        ],
+        "always_positive_accuracy": 0.6530612244897959,
+        "always_positive_correct": 32,
+        "balanced_accuracy": [
+          0.32077205882352944,
+          0.8023897058823529
+        ],
+        "correct": [
+          17,
+          39
+        ],
+        "false_negatives": [
+          7,
+          19
+        ],
+        "gain_in_correct_vs_always_positive": [
+          -15,
+          7
+        ],
+        "participants": 49,
+        "reference_negative": 17,
+        "reference_positive": 32,
+        "screen_positive_by_tms_group": {
+          "bilateral": [
+            5,
+            11
+          ],
+          "contralateral": [
+            3,
+            13
+          ],
+          "ipsilateral": [
+            8,
+            14
+          ]
+        },
+        "sensitivity": [
+          0.40625,
+          0.78125
+        ],
+        "specificity": [
+          0.23529411764705882,
+          0.8235294117647058
+        ],
+        "true_negatives": [
+          4,
+          14
+        ],
+        "true_positives": [
+          13,
+          25
+        ]
+      },
+      "axis_guard_pixels": 2,
+      "cutoff": 0.3,
+      "leuven": {
+        "accuracy": [
+          0.2727272727272727,
+          0.8863636363636364
+        ],
+        "always_positive_accuracy": 0.6818181818181818,
+        "always_positive_correct": 30,
+        "balanced_accuracy": [
+          0.21904761904761905,
+          0.9166666666666667
+        ],
+        "correct": [
+          12,
+          39
+        ],
+        "false_negatives": [
+          5,
+          19
+        ],
+        "gain_in_correct_vs_always_positive": [
+          -18,
+          9
+        ],
+        "participants": 44,
+        "reference_negative": 14,
+        "reference_positive": 30,
+        "screen_positive_by_tms_group": {
+          "bilateral": [
+            4,
+            11
+          ],
+          "contralateral": [
+            0,
+            13
+          ],
+          "ipsilateral": [
+            7,
+            14
+          ]
+        },
+        "sensitivity": [
+          0.36666666666666664,
+          0.8333333333333334
+        ],
+        "specificity": [
+          0.07142857142857142,
+          1.0
+        ],
+        "true_negatives": [
+          1,
+          14
+        ],
+        "true_positives": [
+          11,
+          25
+        ]
+      },
+      "max_single_marker_rows": null
+    },
+    "primary": {
+      "all_sites": {
+        "accuracy": [
+          0.40816326530612246,
+          0.6938775510204082
+        ],
+        "always_positive_accuracy": 0.6530612244897959,
+        "always_positive_correct": 32,
+        "balanced_accuracy": [
+          0.39522058823529416,
+          0.7242647058823529
+        ],
+        "correct": [
+          20,
+          34
+        ],
+        "false_negatives": [
+          12,
+          18
+        ],
+        "gain_in_correct_vs_always_positive": [
+          -12,
+          2
+        ],
+        "participants": 49,
+        "reference_negative": 17,
+        "reference_positive": 32,
+        "screen_positive_by_tms_group": {
+          "bilateral": [
+            6,
+            9
+          ],
+          "contralateral": [
+            3,
+            11
+          ],
+          "ipsilateral": [
+            8,
+            11
+          ]
+        },
+        "sensitivity": [
+          0.4375,
+          0.625
+        ],
+        "sensitivity_binomial_95_envelope": [
+          0.2636381244109847,
+          0.7889996835760071
+        ],
+        "specificity": [
+          0.35294117647058826,
+          0.8235294117647058
+        ],
+        "specificity_binomial_95_envelope": [
+          0.14209748311022094,
+          0.962014931929374
+        ],
+        "true_negatives": [
+          6,
+          14
+        ],
+        "true_positives": [
+          14,
+          20
+        ]
+      },
+      "axis_guard_pixels": 2,
+      "cutoff": 0.3,
+      "leuven": {
+        "accuracy": [
+          0.3409090909090909,
+          0.7727272727272727
+        ],
+        "always_positive_accuracy": 0.6818181818181818,
+        "always_positive_correct": 30,
+        "balanced_accuracy": [
+          0.30714285714285716,
+          0.8333333333333333
+        ],
+        "correct": [
+          15,
+          34
+        ],
+        "false_negatives": [
+          10,
+          18
+        ],
+        "gain_in_correct_vs_always_positive": [
+          -15,
+          4
+        ],
+        "participants": 44,
+        "reference_negative": 14,
+        "reference_positive": 30,
+        "screen_positive_by_tms_group": {
+          "bilateral": [
+            5,
+            9
+          ],
+          "contralateral": [
+            0,
+            11
+          ],
+          "ipsilateral": [
+            7,
+            11
+          ]
+        },
+        "sensitivity": [
+          0.4,
+          0.6666666666666666
+        ],
+        "sensitivity_binomial_95_envelope": [
+          0.22655764882859367,
+          0.8271257784739607
+        ],
+        "specificity": [
+          0.21428571428571427,
+          1.0
+        ],
+        "specificity_binomial_95_envelope": [
+          0.046579287889867274,
+          1.0
+        ],
+        "true_negatives": [
+          3,
+          14
+        ],
+        "true_positives": [
+          12,
+          20
+        ]
+      },
+      "max_single_marker_rows": 12
+    }
+  }
+}

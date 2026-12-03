@@ -1,0 +1,6 @@
+{
+  "aggregate_fields_checked": 403,
+  "approach": "ImageMagick TIFF decode, 8-connected marker components, exact rational tick calibration and moment inequalities, explicit site allocations, exact-binomial tail inversion.",
+  "figure_sha256": "95759751a6a86ee5e20dfcaab2cd5dc89692a678499dba6c6ccbcf0999fb4d32",
+  "maximum_allowed_absolute_discrepancy": 1e-10
+}

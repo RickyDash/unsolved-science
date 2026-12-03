@@ -1,0 +1,144 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "HLTH-20772",
+  "title": "Fixed mirror-grip cutoff against stimulation-confirmed ipsilateral motor projections",
+  "entrypoint": {
+    "script": "analyze.py",
+    "command": "OPENBLAS_NUM_THREADS=1 python analyze.py --output replay.json && python verify.py --result replay.json --output checked.json && cmp result.json replay.json && cmp independent.json checked.json"
+  },
+  "environment": {
+    "python": "3.12.14",
+    "requirements": "requirements.txt",
+    "hardware": "CPU, ImageMagick 7.1.1-43 for the independent TIFF read, and public HTTPS sources or pinned local files."
+  },
+  "random_seed": 0,
+  "deterministic_notes": "No random draws. Fixed cutoff and native pixels. Exhaustive integer site allocations account for unidentified sites. The optional moment bounds use rounded means and SDs. The independent calculation checks all 403 output fields with a second TIFF decoder, rational geometry and separate enumeration.",
+  "datasets": [
+    {
+      "name": "Publisher Supplementary Information, Figure S1A",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9522771.1/41598_2022_19920_MOESM1_ESM.docx",
+      "version": "PMC9522771.1",
+      "license": "CC BY 4.0",
+      "sha256": "e590b685cc84260ba50ee3c0ecfe1b3a23688decbec3b46fdbaf5ed4e4c5cf8d"
+    },
+    {
+      "name": "Article JATS, Tables 1 and 3",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9522771.1/PMC9522771.1.xml",
+      "version": "PMC9522771.1",
+      "license": "CC BY 4.0",
+      "sha256": "755ad88fdeee0080a45ece40875cd8fff2a71ae9abb5b7916bea0d8600c829c4"
+    }
+  ],
+  "files": [
+    {
+      "path": "REPORT.md",
+      "sha256": "0171c7178139e0345f7f92de3b0de16b527573129afa0010fc35d8c0a8797dcb"
+    },
+    {
+      "path": "plan.txt",
+      "sha256": "2e9100ab4595974c4505a2988e2896ebf1bd296d1ea588143187c93b2ae4910a"
+    },
+    {
+      "path": "sources.json",
+      "sha256": "5024ebb37885ac9bee8fd53ff960dad1ab9f746d484fd96fee6035bc8079d8ae"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "31cafb21cbae49bcc666e12f31c1c7db0ea13866868f041f1d251a776e5016a5"
+    },
+    {
+      "path": "analyze.py",
+      "sha256": "7718eb6a8232f66a2531a919c7026d6695582ad022988401bbb02c87442b79aa"
+    },
+    {
+      "path": "bounds.py",
+      "sha256": "c28512d539d73918529f81aa7d235069a9e60ccee6d272fa4b3d472aede7d36c"
+    },
+    {
+      "path": "verify.py",
+      "sha256": "b1d4c2f7e287e39ae04ab5a047198a508e6fca9aa12845f209e576d60a05e738"
+    },
+    {
+      "path": "result.json",
+      "sha256": "02797cea87d7a6be5c4e59324e7962ad95b01bfa7753809a6b47478a3c1b1ddc"
+    },
+    {
+      "path": "independent.json",
+      "sha256": "cd562a933d0456ca24f1c5fd9d4c781f6222cf45b4846f9f857b01f68a1366fa"
+    }
+  ],
+  "claimed_results": [
+    {
+      "metric": "Leuven TMS-positive children",
+      "value": 30,
+      "output_file": "result.json",
+      "tolerance": 0
+    },
+    {
+      "metric": "Leuven minimum true positives at cutoff 0.30",
+      "value": 12,
+      "output_file": "result.json",
+      "tolerance": 0
+    },
+    {
+      "metric": "Leuven maximum true positives at cutoff 0.30",
+      "value": 20,
+      "output_file": "result.json",
+      "tolerance": 0
+    },
+    {
+      "metric": "Leuven minimum false negatives under primary bounds",
+      "value": 10,
+      "output_file": "result.json",
+      "tolerance": 0
+    },
+    {
+      "metric": "Leuven upper sensitivity bound",
+      "value": 0.6666666666666666,
+      "output_file": "result.json",
+      "tolerance": 1e-10
+    },
+    {
+      "metric": "Leuven minimum true negatives",
+      "value": 3,
+      "output_file": "result.json",
+      "tolerance": 0
+    },
+    {
+      "metric": "Leuven maximum true negatives",
+      "value": 14,
+      "output_file": "result.json",
+      "tolerance": 0
+    },
+    {
+      "metric": "Pooled minimum false negatives",
+      "value": 12,
+      "output_file": "result.json",
+      "tolerance": 0
+    },
+    {
+      "metric": "Leuven minimum false negatives with one witness per ink band",
+      "value": 5,
+      "output_file": "result.json",
+      "tolerance": 0
+    },
+    {
+      "metric": "Leuven minimum false negatives with larger marker and guard",
+      "value": 9,
+      "output_file": "result.json",
+      "tolerance": 0
+    },
+    {
+      "metric": "Leuven minimum true positives with rounded moment constraints",
+      "value": 14,
+      "output_file": "result.json",
+      "tolerance": 0
+    },
+    {
+      "metric": "Leuven minimum true negatives with rounded moment constraints",
+      "value": 8,
+      "output_file": "result.json",
+      "tolerance": 0
+    }
+  ]
+}
